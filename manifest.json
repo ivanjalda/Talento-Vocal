@@ -1,0 +1,11 @@
+{
+ "name": "Talento Vocal",
+ "short_name": "Talento Vocal",
+ "description": "Escáner vocal, canciones originales y autoafinado en tu móvil",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#07080b",
+ "theme_color": "#07080b",
+ "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
