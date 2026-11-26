@@ -32,6 +32,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREMIUM_FILE = os.path.join(ROOT, "data", "premium.json")
 SENT_FILE = os.path.join(ROOT, "data", "licenses_sent.json")
 ACTIVE = {"active", "trialing", "past_due"}
+# Solo cuentan las suscripciones del producto "Talento Vocal PRO".
+# La cuenta de Stripe es compartida con otras webs de Community16 y sus
+# suscriptores nunca deben recibir codigos de Talento Vocal.
+PRODUCT_ID = os.environ.get("TV_PRODUCT_ID", "").strip() or "prod_VhZNSWUGwzfCla"
+PRICE_ID = os.environ.get("TV_PRICE_ID", "").strip()
+
+
+def is_talento_vocal(sub):
+    for item in (sub.get("items") or {}).get("data", []):
+        price = item.get("price") or {}
+        prod = price.get("product")
+        prod = prod.get("id") if isinstance(prod, dict) else prod
+        if prod == PRODUCT_ID:
+            return True
+    return False
 DEFAULT_URL = "https://ivanjalda.github.io/Talento-Vocal/"
 
 
@@ -63,6 +78,8 @@ def stripe_subscriptions(key):
     subs, after = [], None
     while True:
         params = [("status", "all"), ("limit", "100"), ("expand[]", "data.customer")]
+        if PRICE_ID:
+            params.append(("price", PRICE_ID))
         if after:
             params.append(("starting_after", after))
         req = urllib.request.Request("https://api.stripe.com/v1/subscriptions?" + urllib.parse.urlencode(params),
@@ -117,7 +134,7 @@ def main():
     sent_set = set(load(SENT_FILE, {"sent": []}).get("sent", []))
     hashes, new_sent, errors = set(), 0, 0
     for s in subs:
-        if s.get("status") not in ACTIVE:
+        if s.get("status") not in ACTIVE or not is_talento_vocal(s):
             continue
         cust = s.get("customer") or {}
         cid = cust.get("id") if isinstance(cust, dict) else str(cust)
