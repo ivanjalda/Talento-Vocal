@@ -1235,6 +1235,17 @@ let VIDBUSY = false;
 function wrapText(g, text, x, y, maxW, lh){ const words = String(text).split(" "), out = []; let line = "";
   for(const w of words){ const test = line ? line + " " + w : w; if(g.measureText(test).width > maxW && line){ out.push(line); line = w; } else line = test; } out.push(line);
   const y0 = y - (out.length - 1) * lh / 2; out.forEach((l, i) => g.fillText(l, x, y0 + i * lh)); }
+/* Lee nuestro WAV de 16 bits directamente (sin depender del decodificador del navegador) */
+function wavToBuffer(c, ab){
+  const dv = new DataView(ab), ch = dv.getUint16(22, true), sr = dv.getUint32(24, true);
+  let o = 12, dataOff = 44, dataLen = ab.byteLength - 44;
+  while(o + 8 <= ab.byteLength){ const id = String.fromCharCode(dv.getUint8(o), dv.getUint8(o + 1), dv.getUint8(o + 2), dv.getUint8(o + 3)), sz = dv.getUint32(o + 4, true);
+    if(id === "data"){ dataOff = o + 8; dataLen = Math.min(sz, ab.byteLength - dataOff); break; } o += 8 + sz; }
+  const n = Math.floor(dataLen / (2 * ch)), buf = c.createBuffer(ch, n, sr), chans = [];
+  for(let k = 0; k < ch; k++) chans.push(buf.getChannelData(k));
+  for(let i = 0, p = dataOff; i < n; i++) for(let k = 0; k < ch; k++, p += 2) chans[k][i] = dv.getInt16(p, true) / 32768;
+  return buf;
+}
 function siteHost(){ return location.host + location.pathname.replace(/index\.html$/, ""); }
 async function makeVideo(blob, meta, statusEl, btn){
   if(VIDBUSY) return;
@@ -1244,7 +1255,8 @@ async function makeVideo(blob, meta, statusEl, btn){
   if(!mime || !cv.captureStream){ toast(t("d.vidNo")); return; }
   VIDBUSY = true; if(btn) btn.disabled = true;
   try{
-    const c = ctx(), buf = await c.decodeAudioData((await blob.arrayBuffer()).slice(0)), W = 720, H = 1280; cv.width = W; cv.height = H; const g = cv.getContext("2d");
+    const c = ctx(); try{ await c.resume(); }catch(e){}
+    const buf = wavToBuffer(c, await blob.arrayBuffer()), W = 720, H = 1280; cv.width = W; cv.height = H; const g = cv.getContext("2d");
     const dest = c.createMediaStreamDestination(), src = c.createBufferSource(), an = c.createAnalyser(); an.fftSize = 256; an.smoothingTimeConstant = 0.75;
     src.buffer = buf; src.connect(an); an.connect(dest);
     const stream = new MediaStream([...cv.captureStream(30).getVideoTracks(), ...dest.stream.getAudioTracks()]);
