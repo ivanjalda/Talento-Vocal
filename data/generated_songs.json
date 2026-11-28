@@ -1,7 +1,991 @@
 {
- "updated": "2026-11-27T17:26:58Z",
- "total": 15,
+ "updated": "2026-11-28T16:09:56Z",
+ "total": 18,
  "songs": [
+  {
+   "id": "20261128-3",
+   "date": "2026-11-28",
+   "title": {
+    "es": "Latido en mi voz",
+    "en": "Bright Echo"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "sound": "pad",
+   "bpm": 113,
+   "key": "A",
+   "mode": "minor",
+   "tonic": 57,
+   "bars": 8,
+   "progression": [
+    "VI",
+    "VII",
+    "i",
+    "i"
+   ],
+   "chords": [
+    [
+     53,
+     57,
+     60
+    ],
+    [
+     55,
+     59,
+     62
+    ],
+    [
+     45,
+     48,
+     52
+    ],
+    [
+     45,
+     48,
+     52
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 4,
+     "n": 65
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 8,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 10,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 16,
+     "l": 4,
+     "n": 67
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 24,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 26,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 32,
+     "l": 4,
+     "n": 64
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 40,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 42,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 48,
+     "l": 4,
+     "n": 69
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 56,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 58,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 64,
+     "l": 4,
+     "n": 69
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 72,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 74,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 80,
+     "l": 4,
+     "n": 69
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 88,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 90,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 96,
+     "l": 4,
+     "n": 69
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 104,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 106,
+     "l": 6,
+     "n": 64
+    },
+    {
+     "s": 112,
+     "l": 4,
+     "n": 64
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 120,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 122,
+     "l": 6,
+     "n": 69
+    }
+   ],
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
+   "lyrics": {
+    "es": [
+     "Enciendo la luz de esta ciudad dormida",
+     "dejando atrás lo que pesaba",
+     "Camino descalzo sobre el ruido del día",
+     "Canta conmigo hasta que salga el sol"
+    ],
+    "en": [
+     "Walking barefoot through the noise of the day",
+     "like an echo that won't fade away",
+     "Walking barefoot through the noise of the day",
+     "Shine, shine, don't you fade tonight"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261128-2",
+   "date": "2026-11-28",
+   "title": {
+    "es": "Estrella en mi voz",
+    "en": "Fearless Glow"
+   },
+   "genre": "rnb",
+   "genre_name": {
+    "es": "R&B",
+    "en": "R&B"
+   },
+   "sound": "pad",
+   "bpm": 80,
+   "key": "C",
+   "mode": "major",
+   "tonic": 60,
+   "bars": 8,
+   "progression": [
+    "I",
+    "V",
+    "vi",
+    "IV"
+   ],
+   "chords": [
+    [
+     48,
+     52,
+     55
+    ],
+    [
+     55,
+     59,
+     62
+    ],
+    [
+     57,
+     60,
+     64
+    ],
+    [
+     53,
+     57,
+     60
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 3,
+     "n": 64
+    },
+    {
+     "s": 3,
+     "l": 1,
+     "n": 67
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 8,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 16,
+     "l": 3,
+     "n": 67
+    },
+    {
+     "s": 19,
+     "l": 1,
+     "n": 69
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 24,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 32,
+     "l": 3,
+     "n": 69
+    },
+    {
+     "s": 35,
+     "l": 1,
+     "n": 69
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 40,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 48,
+     "l": 3,
+     "n": 69
+    },
+    {
+     "s": 51,
+     "l": 1,
+     "n": 69
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 56,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 64,
+     "l": 3,
+     "n": 64
+    },
+    {
+     "s": 67,
+     "l": 1,
+     "n": 65
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 72,
+     "l": 6,
+     "n": 67
+    },
+    {
+     "s": 80,
+     "l": 3,
+     "n": 67
+    },
+    {
+     "s": 83,
+     "l": 1,
+     "n": 69
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 69
+    },
+    {
+     "s": 88,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 96,
+     "l": 3,
+     "n": 72
+    },
+    {
+     "s": 99,
+     "l": 1,
+     "n": 67
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 104,
+     "l": 6,
+     "n": 69
+    },
+    {
+     "s": 112,
+     "l": 3,
+     "n": 65
+    },
+    {
+     "s": 115,
+     "l": 1,
+     "n": 65
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 120,
+     "l": 6,
+     "n": 69
+    }
+   ],
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Hay un latido que no pide permiso",
+     "mientras la noche se vuelve canción",
+     "Llevo una canción escondida en la garganta",
+     "Todo lo que soy cabe en esta canción"
+    ],
+    "en": [
+     "I light up the city while it's sleeping",
+     "and every step is beating like a drum",
+     "The streets start shining when you look my way",
+     "Everything I am fits in this song"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261128-1",
+   "date": "2026-11-28",
+   "title": {
+    "es": "Latido dorado",
+    "en": "Neon Tide"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "sound": "keys",
+   "bpm": 69,
+   "key": "F",
+   "mode": "major",
+   "tonic": 53,
+   "bars": 8,
+   "progression": [
+    "I",
+    "IV",
+    "vi",
+    "V"
+   ],
+   "chords": [
+    [
+     41,
+     45,
+     48
+    ],
+    [
+     46,
+     50,
+     53
+    ],
+    [
+     50,
+     53,
+     57
+    ],
+    [
+     48,
+     52,
+     55
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 4,
+     "n": 57
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 8,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 10,
+     "l": 6,
+     "n": 52
+    },
+    {
+     "s": 16,
+     "l": 4,
+     "n": 52
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 52
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 52
+    },
+    {
+     "s": 24,
+     "l": 2,
+     "n": 48
+    },
+    {
+     "s": 26,
+     "l": 6,
+     "n": 48
+    },
+    {
+     "s": 32,
+     "l": 4,
+     "n": 53
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 40,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 42,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 48,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 51,
+     "l": 3,
+     "n": 60
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 56,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 60,
+     "l": 4,
+     "n": 64
+    },
+    {
+     "s": 64,
+     "l": 4,
+     "n": 60
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 72,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 74,
+     "l": 6,
+     "n": 53
+    },
+    {
+     "s": 80,
+     "l": 4,
+     "n": 53
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 88,
+     "l": 2,
+     "n": 48
+    },
+    {
+     "s": 90,
+     "l": 6,
+     "n": 48
+    },
+    {
+     "s": 96,
+     "l": 4,
+     "n": 50
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 50
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 48
+    },
+    {
+     "s": 104,
+     "l": 2,
+     "n": 50
+    },
+    {
+     "s": 106,
+     "l": 6,
+     "n": 53
+    },
+    {
+     "s": 112,
+     "l": 2,
+     "n": 52
+    },
+    {
+     "s": 115,
+     "l": 3,
+     "n": 52
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 120,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 124,
+     "l": 4,
+     "n": 52
+    }
+   ],
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
+   "lyrics": {
+    "es": [
+     "Hay un latido que no pide permiso",
+     "y el reloj se olvida de contar",
+     "Abro la ventana y entra todo el verano",
+     "Todo lo que soy cabe en esta canción"
+    ],
+    "en": [
+     "I open the window and the summer rushes in",
+     "like an echo that won't fade away",
+     "The streets start shining when you look my way",
+     "If you're listening, I'll start again"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
   {
    "id": "20261127-3",
    "date": "2026-11-27",
