@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:02:24Z",
+ "updated": "2026-11-29T13:43:28Z",
  "status": "fixed",
  "checks": [
   {
@@ -55,12 +55,12 @@
   {
    "name": "pages build and deployment",
    "ok": true,
-   "note": "relanzado"
+   "note": ""
   },
   {
    "name": "Canciones de hoy",
    "ok": true,
-   "note": "2026-11-28"
+   "note": "motor lanzado"
   },
   {
    "name": "Web publicada",
@@ -69,10 +69,17 @@
   }
  ],
  "fixes": [
-  "«pages build and deployment» había fallado: relanzado automáticamente."
+  "Hoy no había canciones nuevas: motor de canciones lanzado."
  ],
  "attention": [],
  "history": [
+  {
+   "date": "2026-11-29 13:43",
+   "fixes": [
+    "Hoy no había canciones nuevas: motor de canciones lanzado."
+   ],
+   "attention": []
+  },
   {
    "date": "2026-11-29 02:02",
    "fixes": [
@@ -81,5 +88,5 @@
    "attention": []
   }
  ],
- "total_fixes": 1
+ "total_fixes": 2
 }
