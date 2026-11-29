@@ -38,11 +38,6 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
         run: python scripts/maintenance_engine.py
 
-      - name: Motor de mejora diaria (paginas, Google, novedades)
-        env:
-          SITE_URL: ${{ vars.SITE_URL }}
-        run: python scripts/growth_engine.py
-
       - name: Revision final
         run: python scripts/site_check.py
 
@@ -50,11 +45,10 @@ jobs:
         run: |
           git config user.name "talento-vocal-bot"
           git config user.email "talento-vocal-bot@users.noreply.github.com"
-          git add data/ canciones/ sitemap.xml index.html legal.html manifest.json
+          git add data/ index.html legal.html manifest.json
           if git diff --cached --quiet; then
             echo "Todo en orden, sin cambios"
           else
             git commit -m "Mantenimiento y mejora diaria $(date -u +%Y-%m-%d)"
-            git pull --rebase
-            git push
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           fi

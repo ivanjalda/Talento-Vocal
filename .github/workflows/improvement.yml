@@ -1,0 +1,58 @@
+name: Motor de mejora diaria
+
+on:
+  schedule:
+    - cron: "33 8 * * *"     # cada dia a las 09:33 (hora de Espana en invierno)
+  workflow_run:
+    workflows: ["Motor diario Talento Vocal"]
+    types: [completed]       # y justo despues de crear las canciones del dia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mejora-diaria
+  cancel-in-progress: false
+
+jobs:
+  mejorar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Herramienta para crear imagenes
+        run: sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core > /dev/null || true
+
+      - name: Paginas nuevas, mapa para Google y novedades de portada
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/growth_engine.py
+
+      - name: Kit de redes, pines, canal de novedades y reto semanal
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          BRAND_NAME: ${{ vars.BRAND_NAME }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python scripts/improvement_engine.py
+
+      - name: Revision final
+        run: python scripts/site_check.py
+
+      - name: Guardar las mejoras
+        run: |
+          git config user.name "talento-vocal-bot"
+          git config user.email "talento-vocal-bot@users.noreply.github.com"
+          git add -A data/ canciones/ social/ sitemap.xml feed.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Mejora diaria $(date -u +%Y-%m-%d)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
