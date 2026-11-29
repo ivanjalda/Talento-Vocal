@@ -158,6 +158,154 @@ LYRICS = {
     },
 }
 
+# Letras completas ORIGINALES por tema (estrofas, estribillos y puentes).
+# Cada cancion combina 2 estrofas, 1 estribillo y 1 puente de su tema.
+# Orden al cantar: estrofa 1, estribillo, estrofa 2, estribillo, puente, estribillo.
+SHEET_ORDER = ["v1", "ch", "v2", "ch", "br", "ch"]
+SHEETS = [
+    {  # 0 libertad / freedom
+        "v": [
+            {"es": ["Rompí las cadenas que yo mismo até", "dejé la ventana abierta de par en par", "el viento me llama y no sé por qué", "pero esta noche me toca volar"],
+             "en": ["I broke the chains I tied around myself", "I left the window open wide", "the wind keeps calling, I can't tell why", "but tonight it's my turn to fly"]},
+            {"es": ["Nadie me dice por dónde pisar", "tengo un mapa dibujado en la piel", "si me equivoco, me vuelvo a levantar", "y lo amargo hoy me sabe a miel"],
+             "en": ["No one tells me where to go", "there's a map drawn on my skin", "if I stumble, I rise again", "and the bitter turns to sweet within"]},
+            {"es": ["Dejé en la puerta todo lo que pesa", "las dudas viejas, el qué dirán", "mi corazón ya no pide promesas", "solo un camino y ganas de cantar"],
+             "en": ["I left the heavy things outside the door", "the old doubts and what people say", "my heart won't beg for promises anymore", "just one road and a song to play"]},
+        ],
+        "c": [
+            {"es": ["Soy libre, libre como el mar", "nadie me puede parar", "grito mi nombre al cielo azul", "soy libre, igual que tú"],
+             "en": ["I'm free, free like the sea", "nobody can stop me", "I shout my name into the sky", "I'm free, and so are you tonight"]},
+            {"es": ["Abre las alas, no mires atrás", "hoy el miedo se queda sin voz", "abre las alas y vuela un poco más", "que el cielo es nuestro, de los dos"],
+             "en": ["Spread your wings, don't look behind", "today the fear has lost its voice", "spread your wings and fly a little higher", "the sky is ours, it's our choice"]},
+        ],
+        "b": [
+            {"es": ["Y si me caigo, que sea volando", "y si me pierdo, que sea cantando", "no hay frontera, no hay final", "solo mi voz y la verdad"],
+             "en": ["And if I fall, let it be while flying", "and if I'm lost, let it be while singing", "there's no border, there's no end", "just my voice and what is real"]},
+            {"es": ["Cierro los ojos, respiro hondo", "siento la tierra latir conmigo", "ya no hay muros, ya no hay fondo", "solo el horizonte como testigo"],
+             "en": ["I close my eyes and breathe in deep", "I feel the earth beat next to me", "no more walls and no more floor", "just the horizon watching me soar"]},
+        ],
+    },
+    {  # 1 verano / summer
+        "v": [
+            {"es": ["Huele a sal y a crema de sol", "las calles arden al mediodía", "tu risa suena como el mar", "y el reloj se olvida del día"],
+             "en": ["It smells like salt and summer sun", "the streets are burning in the noon", "your laugh is like the ocean's song", "and time forgets to end so soon"]},
+            {"es": ["Bailamos descalzos sobre la arena", "la luna nos guarda el secreto", "una guitarra, una noche buena", "y el mundo entero en un momento"],
+             "en": ["We're dancing barefoot on the sand", "the moon is keeping our secret tight", "a guitar playing in your hand", "the whole world fits in one night"]},
+            {"es": ["Helado de fresa en tu boca", "postales que nunca enviamos", "el sol de agosto nos provoca", "y en cada ola nos buscamos"],
+             "en": ["Strawberry ice cream on your lips", "the postcards that we never sent", "the August sun, the lazy trips", "in every wave a day well spent"]},
+        ],
+        "c": [
+            {"es": ["Que no se acabe este verano", "que el sol se quede un poco más", "dame la mano, dame la mano", "y vamos juntos hasta el mar"],
+             "en": ["Don't let this summer fade away", "let the sun stay a little more", "just take my hand, just take my hand", "and run with me down to the shore"]},
+            {"es": ["Verano, verano, quédate aquí", "pinta de oro cada rincón", "verano, verano, contigo y sin fin", "enciende fuerte esta canción"],
+             "en": ["Summer, summer, stay right here", "paint every corner gold and bright", "summer, summer, the sky is clear", "turn the music up tonight"]},
+        ],
+        "b": [
+            {"es": ["Y cuando llegue septiembre", "guardaré este sol en mi piel", "para que el frío no me encuentre", "sin un recuerdo de miel"],
+             "en": ["And when September comes around", "I'll keep this sunlight on my skin", "so when the cold winds come to town", "I'll have a warm place deep within"]},
+            {"es": ["Una hoguera en la orilla", "mil estrellas sobre ti", "la vida es tan sencilla", "cuando estamos aquí"],
+             "en": ["A bonfire burning by the shore", "a thousand stars above your head", "life is easy, nothing more", "with every word that we have said"]},
+        ],
+    },
+    {  # 2 segunda oportunidad / second chance
+        "v": [
+            {"es": ["Me equivoqué, lo sé muy bien", "perdí el norte y el compás", "pero hoy despierto otra vez", "con ganas de empezar de verdad"],
+             "en": ["I made mistakes, I know it's true", "I lost my rhythm and my way", "but now I'm waking up brand new", "with the will to start today"]},
+            {"es": ["Guardé en un cajón los errores", "y aprendí a mirarlos de frente", "no hay tormenta sin colores", "ni caída que no te haga fuerte"],
+             "en": ["I put my failures in a drawer", "and learned to look them in the eye", "no storm without a rainbow's door", "no fall that doesn't teach to fly"]},
+            {"es": ["Pedí perdón al espejo", "y el espejo me sonrió", "ya no cargo con lo viejo", "la noche oscura ya pasó"],
+             "en": ["I said I'm sorry to the mirror", "and the mirror smiled at me", "the old weight is getting lighter", "the darkest night has set me free"]},
+        ],
+        "c": [
+            {"es": ["Otra vez, otra vez", "me levanto y vuelvo a creer", "cada día es un nuevo amanecer", "otra vez, otra vez"],
+             "en": ["Once again, once again", "I get up and I believe again", "every day's a new sunrise", "once again, once again"]},
+            {"es": ["Dame una oportunidad", "y verás quién soy en realidad", "no soy lo que perdí", "soy lo que queda en mí"],
+             "en": ["Give me one more chance", "and you'll see who I really am", "I'm not what I have lost", "I'm what's left, whatever the cost"]},
+        ],
+        "b": [
+            {"es": ["Las cicatrices cuentan historias", "de las batallas que gané", "no borraré ninguna memoria", "porque de todas me levanté"],
+             "en": ["These scars are telling stories", "of every battle that I won", "I won't erase a single memory", "I rose from every single one"]},
+            {"es": ["Respira, todo va a estar bien", "el sol no pide perdón al salir", "respira, vuelve a nacer", "tienes la vida para seguir"],
+             "en": ["Breathe in, it's gonna be alright", "the sun won't say sorry when it's rising", "breathe in, you're born tonight", "a whole new life is still arriving"]},
+        ],
+    },
+    {  # 3 noche en la ciudad / city night
+        "v": [
+            {"es": ["Luces de neón en el asfalto", "taxis que cruzan sin mirar", "la ciudad respira en lo alto", "y yo me dejo llevar"],
+             "en": ["Neon lights across the pavement", "taxis passing in a blur", "the city's breathing high above me", "and I let it take me far"]},
+            {"es": ["Un bar pequeño en la esquina", "una canción que no conocía", "tu mirada me ilumina", "y la noche se vuelve mía"],
+             "en": ["A tiny bar around the corner", "a song I'd never heard before", "your eyes light up the darkness", "and the night is mine once more"]},
+            {"es": ["Desde la azotea se ve todo", "mil ventanas, mil historias", "la ciudad me abraza a su modo", "y esta noche escribe mi memoria"],
+             "en": ["From the rooftop I see it all", "a thousand windows, thousand lives", "the city holds me, big and tall", "and tonight my story comes alive"]},
+        ],
+        "c": [
+            {"es": ["Esta ciudad no duerme", "y yo tampoco quiero dormir", "bajo las luces de la noche", "aprendo por fin a vivir"],
+             "en": ["This city never sleeps", "and I don't wanna sleep tonight", "under all the city lights", "I'm finally feeling alive"]},
+            {"es": ["Brilla, ciudad, brilla por mí", "que mi voz se pierda en tu ruido", "brilla, ciudad, que estoy aquí", "con el corazón encendido"],
+             "en": ["Shine, city, shine for me", "let my voice get lost inside your sound", "shine, city, can't you see", "my heart is burning all around"]},
+        ],
+        "b": [
+            {"es": ["Las tres de la mañana", "y el metro ya cerró", "caminamos sin prisa", "hasta que el cielo aclaró"],
+             "en": ["It's three o'clock in the morning", "the subway closed an hour ago", "we walk along without a warning", "until the sky begins to glow"]},
+            {"es": ["Sirenas a lo lejos", "un saxo en el portal", "la luna en los reflejos", "de un charco de cristal"],
+             "en": ["Sirens somewhere far away", "a saxophone behind a door", "the moon is caught in the display", "of puddles on the city floor"]},
+        ],
+    },
+    {  # 4 amor propio / self-love
+        "v": [
+            {"es": ["Me miro al espejo sin miedo", "y por fin me sé querer", "ya no busco en otros cielos", "lo que llevo dentro de mi ser"],
+             "en": ["I look into the mirror unafraid", "and finally I love what I see", "I'm not searching other skies", "for what was always inside of me"]},
+            {"es": ["Dejé de pedir permiso", "para ocupar mi lugar", "mi voz no es un compromiso", "es mi forma de brillar"],
+             "en": ["I stopped asking for permission", "to take up space and stand my ground", "my voice is not an imposition", "it's how I shine and make a sound"]},
+            {"es": ["Abrazo mis imperfecciones", "como quien abraza el sol", "no necesito explicaciones", "para saber quién soy yo"],
+             "en": ["I hold my imperfections close", "the way you hold the morning sun", "I don't need to explain to those", "who never knew who I've become"]},
+        ],
+        "c": [
+            {"es": ["Yo me quiero, yo me cuido", "yo me elijo una y otra vez", "y si el mundo hace ruido", "yo bailo sobre mis pies"],
+             "en": ["I love me, I take care of me", "I choose myself again and again", "and if the world gets loud", "I keep on dancing till the end"]},
+            {"es": ["Soy suficiente tal como soy", "no me hace falta brillar por ti", "soy suficiente, aquí estoy", "con todo lo que vive en mí"],
+             "en": ["I'm enough just as I am", "I don't need to shine for you", "I'm enough, here I stand", "with everything I'm going through"]},
+        ],
+        "b": [
+            {"es": ["A mi yo de ayer le digo", "que lo hicimos bastante bien", "que el miedo ya no va conmigo", "que hoy empieza otra vez"],
+             "en": ["To the kid I used to be I say", "we did better than we thought", "the fear is gone, it's out of the way", "and today is all we've got"]},
+            {"es": ["Mírate bien, eres luz", "no la apagues por nadie", "mírate bien, eres tú", "la canción que nadie más sabe"],
+             "en": ["Take a look, you are the light", "don't you dim it for anyone", "take a look, you're shining bright", "you're the song that no one else has sung"]},
+        ],
+    },
+    {  # 5 volver a casa / coming home
+        "v": [
+            {"es": ["Huele a pan recién hecho", "la calle donde aprendí a andar", "llevé el mundo sobre el pecho", "pero hoy vuelvo a mi hogar"],
+             "en": ["It smells like bread fresh from the oven", "the street where I learned how to walk", "I carried the whole world on my back", "but today I'm finally coming back"]},
+            {"es": ["Mi madre en la ventana", "la radio sonando igual", "las sábanas a lavanda", "y risas en el portal"],
+             "en": ["My mother waiting by the window", "the radio still plays the same", "the sheets that smell of lavender", "and laughter calling out my name"]},
+            {"es": ["Recorrí mil carreteras", "dormí lejos de mi rincón", "pero ninguna frontera", "me robó este corazón"],
+             "en": ["I travelled down a thousand highways", "I slept so far from where I'm from", "but not a single border", "could ever steal my heart, my home"]},
+        ],
+        "c": [
+            {"es": ["Vuelvo a casa, vuelvo a ti", "donde todo empezó a latir", "vuelvo a casa, sé que es aquí", "donde quiero vivir"],
+             "en": ["I'm coming home, coming back to you", "where my heart began to beat", "I'm coming home, I know it's true", "this is where my life's complete"]},
+            {"es": ["Hogar, hogar, mi lugar", "donde siempre hay una luz", "hogar, hogar, para descansar", "y ese abrazo eres tú"],
+             "en": ["Home, home, my place to be", "where a light is always on", "home, home, waiting for me", "in your arms is where I belong"]},
+        ],
+        "b": [
+            {"es": ["Las fotos en la nevera", "los nombres en la pared", "el tiempo nunca me espera", "pero aquí lo puedo detener"],
+             "en": ["The photos on the fridge door", "the names carved on the wall", "time never waits for me anymore", "but here it doesn't move at all"]},
+            {"es": ["No importa cuánto tarde", "ni lo lejos que me vaya", "siempre habrá quien me guarde", "un sitio en esta casa"],
+             "en": ["It doesn't matter if I'm late", "or how far away I roam", "there's always someone who will wait", "and save a place for me at home"]},
+        ],
+    },
+]
+
+
+def make_sheet(rng, th):
+    """Letra completa: [{p:'v1'|'ch'|'v2'|'br', es:[...], en:[...]}]."""
+    bank = SHEETS[th % len(SHEETS)]
+    v1, v2 = rng.sample(bank["v"], 2)
+    ch, br = rng.choice(bank["c"]), rng.choice(bank["b"])
+    return [{"p": "v1", **v1}, {"p": "ch", **ch}, {"p": "v2", **v2}, {"p": "br", **br}]
+
+
 VOICE_TYPES = {"bs": "Bajo", "br": "Barítono", "tn": "Tenor", "ct": "Contralto", "mz": "Mezzosoprano", "sp": "Soprano"}
 VOICE_TYPES_EN = {"bs": "Bass", "br": "Baritone", "tn": "Tenor", "ct": "Contralto", "mz": "Mezzo-soprano", "sp": "Soprano"}
 
@@ -279,6 +427,7 @@ def compose_song(day, index, used_titles=()):
     if rng.random() < 0.5:
         hat = [1 if (i % 2 == 0 or rng.random() < 0.15) else 0 for i in range(16)]
     th = int(rng.random() * 6)
+    sheet = make_sheet(random.Random(seed + 3), th)
     title = make_title(rng)
     for _ in range(30):  # sin titulos repetidos en el catalogo
         if title["es"] not in used_titles and title["en"] not in used_titles:
@@ -301,8 +450,8 @@ def compose_song(day, index, used_titles=()):
         "drums": {"kick": g["kick"], "snare": g["snare"], "hat": hat},
         "melody": melody,
         "theme": {"es": LYRICS["es"]["theme"][th], "en": LYRICS["en"]["theme"][th]},
-        "lyrics": {"es": make_lyrics(random.Random(seed + 1), "es", bars),
-                   "en": make_lyrics(random.Random(seed + 2), "en", bars)},
+        "sheet": sheet,
+        "lyrics": {"es": sheet[0]["es"], "en": sheet[0]["en"]},
         "license": LICENSE,
     }
 
@@ -310,6 +459,12 @@ def compose_song(day, index, used_titles=()):
 def update_catalog(today):
     data = load_json(SONGS_FILE, {"songs": []})
     songs = [s for s in data.get("songs", []) if s.get("date")]
+    for s in songs:  # canciones antiguas: se les da su letra completa
+        if "sheet" not in s:
+            th = next((i for i, x in enumerate(LYRICS["es"]["theme"]) if x == s.get("theme", {}).get("es")), 0)
+            sheet = make_sheet(random.Random(int(hashlib.sha256(("sheet-" + s["id"]).encode()).hexdigest(), 16)), th)
+            s["sheet"] = sheet
+            s["lyrics"] = {"es": sheet[0]["es"], "en": sheet[0]["en"]}
     have = {s["id"] for s in songs}
     used = {t for s in songs for t in s["title"].values()}
     count = 12 if not songs else SONGS_PER_DAY  # catalogo inicial mas grande

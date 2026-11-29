@@ -73,7 +73,7 @@ a{color:#22d3ee;text-decoration:none}header{position:sticky;top:0;z-index:5;back
 .grad{background:linear-gradient(135deg,#ff2e7e,#a855f7 50%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
 .tag{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ff2e7e}.muted{color:#9aa4b2}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:22px 0}.facts div{background:#141922;border:1px solid #222a36;border-radius:14px;padding:14px}
-.facts small{display:block;color:#9aa4b2;font-size:12px}.facts b{font-size:20px}.lyr p{font-size:18px;margin:4px 0}.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.facts small{display:block;color:#9aa4b2;font-size:12px}.facts b{font-size:20px}.lyr p{font-size:18px;margin:4px 0}.lyr .pt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#22d3ee;margin:18px 0 6px}.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
 h2{font-size:22px;margin:0 0 12px}.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .list a{display:block;background:#0e1117;border:1px solid #222a36;border-radius:16px;padding:18px;color:#e8edf5}.list a:hover{border-color:#ff2e7e}
 .list small{color:#9aa4b2}footer{border-top:1px solid #222a36;padding:28px 4vw;color:#9aa4b2;font-size:14px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}"""
@@ -96,6 +96,21 @@ def page(title, desc, canon, body, ld=None):
 """
 
 
+PARTS = {"es": {"v1": "Estrofa 1", "ch": "Estribillo", "v2": "Estrofa 2", "br": "Puente"},
+         "en": {"v1": "Verse 1", "ch": "Chorus", "v2": "Verse 2", "br": "Bridge"}}
+ORDER = ["v1", "ch", "v2", "ch", "br", "ch"]
+
+
+def sheet_html(s, lang):
+    sh = {x["p"]: x for x in s.get("sheet", [])}
+    if not sh:
+        return "".join(f"<p>{E(x)}</p>" for x in s["lyrics"][lang])
+    out = []
+    for p in ORDER:
+        out.append(f'<h3 class="pt">{PARTS[lang][p]}</h3>' + "".join(f"<p>{E(x)}</p>" for x in sh[p][lang]))
+    return "".join(out)
+
+
 def song_page(s, live_ids, others):
     t_es, t_en = s["title"]["es"], s["title"]["en"]
     g_es = s.get("genre_name", {}).get("es", "")
@@ -103,11 +118,10 @@ def song_page(s, live_ids, others):
     can = s["id"] in live_ids
     sing = (f'<a class="btn p" href="../?song={E(s["id"])}#studio">🎤 Cantar esta canción gratis</a>' if can
             else '<a class="btn p" href="../#songs">🎤 Canta las canciones de hoy</a>')
-    lyr_es = "".join(f"<p>{E(x)}</p>" for x in s["lyrics"]["es"])
-    lyr_en = "".join(f"<p>{E(x)}</p>" for x in s["lyrics"]["en"])
+    lyr_es, lyr_en = sheet_html(s, "es"), sheet_html(s, "en")
     more = "".join(f'<a href="{E(o["id"])}.html"><b>{E(o["title"]["es"])}</b><br><small>{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
     canon = f"{SITE}canciones/{s['id']}.html"
-    desc = f"«{t_es}» ({t_en}): canción original de {g_es.lower()} a {s['bpm']} BPM en {s.get('key', '')} {mode}. Canta sobre ella gratis, afina tu voz y descarga tu vídeo para TikTok, Reels y Shorts."
+    desc = f"«{t_es}» ({t_en}): canción original con letra completa de {g_es.lower()} a {s['bpm']} BPM en {s.get('key', '')} {mode}. Canta sobre ella gratis, afina tu voz y descarga tu vídeo para TikTok, Reels y Shorts."
     body = f"""<div class="grid"><div class="card"><span class="tag">Canción original · {E(g_es)}</span>
 <h1>{E(t_es)} <span class="grad">· {E(t_en)}</span></h1><p class="muted">{E(desc)}</p>
 <div class="facts"><div><small>Género</small><b>{E(g_es)}</b></div><div><small>Tempo</small><b>{s['bpm']} BPM</b></div>
@@ -119,7 +133,7 @@ def song_page(s, live_ids, others):
     ld = {"@context": "https://schema.org", "@type": "MusicComposition", "name": t_es, "alternateName": t_en,
           "genre": g_es, "datePublished": s["date"], "inLanguage": ["es", "en"], "url": canon,
           "composer": {"@type": "Organization", "name": "Community16 LLC", "logo": SITE + "logo.png"},
-          "lyrics": {"@type": "CreativeWork", "text": " / ".join(s["lyrics"]["es"])}}
+          "lyrics": {"@type": "CreativeWork", "text": " / ".join(l for x in s.get("sheet", [{"es": s["lyrics"]["es"]}]) for l in x["es"])}}
     return page(f"{t_es} · Canción original para cantar | Talento Vocal", desc, canon, body, ld)
 
 
@@ -135,9 +149,11 @@ def main():
             archive = json.load(f)
     except Exception:  # noqa: BLE001
         archive = {"songs": []}
-    keep = ("id", "date", "title", "genre", "genre_name", "bpm", "key", "mode", "lyrics", "license")
+    keep = ("id", "date", "title", "genre", "genre_name", "bpm", "key", "mode", "theme", "lyrics", "sheet", "license")
     known = {s["id"] for s in archive["songs"]}
     added = [{k: s[k] for k in keep if k in s} for s in live if s["id"] not in known]
+    fresh = {s["id"]: {k: s[k] for k in keep if k in s} for s in live}
+    archive["songs"] = [fresh.get(s["id"], s) for s in archive["songs"]]  # al dia (letra completa)
     archive["songs"] = sorted(archive["songs"] + added, key=lambda s: (s["date"], s["id"]), reverse=True)
     archive["total"] = len(archive["songs"])
     with open(ap, "w", encoding="utf-8") as f:
