@@ -198,7 +198,7 @@ def heal_workflows(songs):
             log_check(name, True, "aún sin ejecuciones")
             continue
         last = done[0]
-        if last.get("conclusion") in ("success", "skipped", "neutral"):
+        if last.get("conclusion") in ("success", "skipped", "neutral", "cancelled"):  # cancelado = sustituido por uno mas nuevo
             log_check(name, True)
         elif last.get("run_attempt", 1) < 3:
             ok = gh("POST", f"/actions/runs/{last['id']}/rerun-failed-jobs", {}) is not None
