@@ -24,6 +24,7 @@
 {"@context":"https://schema.org","@type":"WebApplication","name":"Talento Vocal","applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":[{"@type":"Offer","name":"Gratis","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"PRO","price":"2.99","priceCurrency":"EUR"}],"publisher":{"@type":"Organization","name":"Community16 LLC"},"inLanguage":["es","en"]}
 </script>
 <style>
+.daily{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 22px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.daily .dl-k{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}.daily a{font-weight:700}.daily .dl-tip{color:var(--muted,#9aa4b2);font-size:14px;flex-basis:100%}
 :root{
   --bg:#07080b;--panel:#0e1117;--panel2:#141922;--line:#222a36;--line2:#2d3746;
   --text:#e9eef6;--muted:#8d97a9;--dim:#5d6778;
@@ -343,6 +344,7 @@ footer a:hover{color:var(--text)}
         <a class="btn primary" href="#scanner" data-i18n="hero.cta">🎙️ Escanear mi voz gratis</a>
         <a class="btn ghost" href="#songs" data-i18n="hero.cta2">Ver canciones del día</a>
       </div>
+      <div class="daily" id="daily" style="display:none"><span class="dl-k" data-i18n="dl.k">Hoy en Talento Vocal</span><a id="dlSong" href="#songs"></a><span class="dl-tip" id="dlTip"></span></div>
       <div class="stats">
         <div class="stat"><b id="stSongs">—</b><small data-i18n="hero.s1">canciones originales en catálogo</small></div>
         <div class="stat"><b id="stNew">—</b><small data-i18n="hero.s2">nuevas hoy</small></div>
@@ -628,7 +630,7 @@ footer a:hover{color:var(--text)}
       <a class="logo" href="#top"><span><b class="grad-text">Talento</b> Vocal</span></a>
       <p style="margin-top:10px" data-i18n="foot.about">Descubrimiento de talento vocal, canciones originales y autoafinado en tu navegador.</p>
       <p style="margin-top:10px" id="tgFoot"></p>
-      <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="legal.html">Legal</a></p>
+      <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="canciones/">Canciones</a> · <a href="legal.html">Legal</a></p>
     </div>
     <div>
       <h5 data-i18n="foot.nav">Secciones</h5>
@@ -748,7 +750,7 @@ const I18N = {
   "d.e.pass":"La contraseña no coincide. Prueba otra vez o pulsa «He olvidado mi contraseña».","d.e.user":"Ese correo aún no tiene cuenta. Pulsa «Créala gratis».","d.e.inuse":"Ese correo ya tiene cuenta. Entra con él.","d.e.weak":"Usa una contraseña de al menos 6 caracteres.","d.e.mail":"Revisa el correo: parece que falta algo.","d.e.gen":"Vuelve a intentarlo en un momento.","d.e.popup":"Abriendo Google en esta misma pestaña…",
   "d.favOn":"Añadida a tus favoritos ♥","d.favOff":"Quitada de favoritos","d.favHint":"Crea tu cuenta gratis para guardar tus favoritos en todos tus dispositivos.","d.favEmpty":"Pulsa ♡ en cualquier canción para guardarla aquí.","d.free2":"Gratis",
   "d.ad.users":"Usuarios registrados","d.ad.pro":"Suscriptores PRO","d.ad.mrr":"Ingresos al mes (estimado)","d.ad.songs":"Canciones en catálogo","d.ad.rank":"Voces en el ranking","d.ad.favs":"Favoritos guardados","d.ad.upd":"Datos en tiempo real · {d}",
-  "d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
+  "dl.k":"Hoy en Talento Vocal","d.dlSong":"Canción del día: «{t}» →","d.dlTip":"💡 {t}","d.ad.e4":"Mantenimiento automático (busca y corrige fallos)","d.ad.e5":"Mejora diaria (páginas nuevas para Google)","d.ad.fx":"{n} arreglos hechos solo","d.ad.pg":"{n} páginas · {m} en el mapa de Google","d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
   "bot.hello":"¡Hola! Soy el asistente de Talento Vocal. ¿En qué te ayudo? Elige un tema o escríbeme tu pregunta.","bot.fallback":"Puedo ayudarte con el escáner, el estudio, las descargas, los planes, tu cuenta y la privacidad. Elige un tema:","bot.go":"Ir allí →",
   "bot.c1":"Escanear mi voz","bot.c2":"Precio de PRO","bot.c3":"Descargar vídeo","bot.c4":"Crear cuenta","bot.c5":"Cancelar suscripción",
   "bot.a.scan":"Pulsa el botón rojo del Escáner y canta 15 segundos: una nota cómoda, luego sube a tu nota más aguda y baja a la más grave. Verás tu puntuación de 0 a 100 y tu tipo de voz.",
@@ -831,7 +833,7 @@ const I18N = {
   "d.e.pass":"The password doesn't match. Try again or tap “I forgot my password”.","d.e.user":"That email has no account yet. Tap “Create one free”.","d.e.inuse":"That email already has an account. Sign in with it.","d.e.weak":"Use a password with at least 6 characters.","d.e.mail":"Check the email address.","d.e.gen":"Please try again in a moment.","d.e.popup":"Opening Google in this tab…",
   "d.favOn":"Added to your favourites ♥","d.favOff":"Removed from favourites","d.favHint":"Create your free account to keep your favourites on all your devices.","d.favEmpty":"Tap ♡ on any song to save it here.","d.free2":"Free",
   "d.ad.users":"Registered users","d.ad.pro":"PRO subscribers","d.ad.mrr":"Monthly revenue (estimate)","d.ad.songs":"Songs in catalogue","d.ad.rank":"Voices in ranking","d.ad.favs":"Saved favourites","d.ad.upd":"Live data · {d}",
-  "d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
+  "dl.k":"Today on Talento Vocal","d.dlSong":"Song of the day: “{t}” →","d.dlTip":"💡 {t}","d.ad.e4":"Automatic maintenance (finds and fixes issues)","d.ad.e5":"Daily improvement (new pages for Google)","d.ad.fx":"{n} fixes done automatically","d.ad.pg":"{n} pages · {m} in the Google sitemap","d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
   "bot.hello":"Hi! I'm the Talento Vocal assistant. How can I help? Pick a topic or type your question.","bot.fallback":"I can help with the scanner, studio, downloads, plans, your account and privacy. Pick a topic:","bot.go":"Go there →",
   "bot.c1":"Scan my voice","bot.c2":"PRO price","bot.c3":"Download video","bot.c4":"Create account","bot.c5":"Cancel subscription",
   "bot.a.scan":"Tap the red Scanner button and sing for 15 seconds: a comfortable note, then up to your highest and down to your lowest. You'll get a 0–100 score and your voice type.",
@@ -987,6 +989,14 @@ function click(c, out, t, hi){ const o = c.createOscillator(), g = c.createGain(
    ========================================================= */
 let SONGS = [], RANK = null, GENRE = "all", SHOWN = 9, CUR = null, LAST_SCAN = null;
 try{ LAST_SCAN = JSON.parse(store("tv_scan") || "null"); }catch(e){}
+let GROWTH = null;
+function renderDaily(){
+  const g = GROWTH; if(!g) return; const box = $("#daily"); box.style.display = "";
+  const f = g.featured && SONGS.find(s => s.id === g.featured.id);
+  $("#dlSong").textContent = f ? t("d.dlSong", { t:f.title[LANG] }) : "";
+  $("#dlSong").onclick = e => { if(!f) return; e.preventDefault(); if(canSing(f)) selectSong(f.id, true); else document.getElementById("songs").scrollIntoView({ behavior:"smooth" }); };
+  $("#dlTip").textContent = g.tip ? t("d.dlTip", { t:g.tip[LANG] }) : "";
+}
 async function loadData(){
   try{
     const [s, r] = await Promise.all([
@@ -999,10 +1009,11 @@ async function loadData(){
     $("#stNew").textContent = SONGS.filter(x => x.date === today).length;
     $("#stPeople").textContent = (r.entries || []).length;
     if(SONGS.length && !CUR) selectSong(SONGS[0].id, false);
+    fetch("data/growth.json?v=" + Date.now()).then(x => x.json()).then(g => { GROWTH = g; renderDaily(); }).catch(() => {});
   }catch(e){ $("#songList").innerHTML = `<div class="empty">${t("d.loadErr")}</div>`; return; }
   renderAll();
 }
-function renderAll(){ renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(typeof renderUser === "function" && AUTH !== undefined) renderUser(); if(typeof botChips === "function") botChips(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
+function renderAll(){ renderDaily(); renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(typeof renderUser === "function" && AUTH !== undefined) renderUser(); if(typeof botChips === "function") botChips(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
 
 /* =========================================================
    PLANES: GRATIS / PRO
@@ -1645,6 +1656,10 @@ async function loadAdmin(){
       const st = r.status !== "completed" ? ["run", t("d.ad.runS")] : r.conclusion === "success" ? ["ok", t("d.ad.okS")] : ["bad", t("d.ad.badS")];
       const when = new Date(r.updated_at).toLocaleString(LANG === "es" ? "es-ES" : "en-US", { dateStyle:"short", timeStyle:"short" });
       return `<div><span>${t(key)}<br><span class="note">${when}</span></span><span class="${st[0]}">${st[1]}</span></div>`; }).join("");
+    const [hl, gr] = await Promise.all([fetch("data/health.json?v=" + Date.now()).then(r => r.json()).catch(() => null), fetch("data/growth.json?v=" + Date.now()).then(r => r.json()).catch(() => null)]);
+    const fmt = d => new Date(d).toLocaleString(LANG === "es" ? "es-ES" : "en-US", { dateStyle:"short", timeStyle:"short" });
+    eng.innerHTML += hl ? `<div><span>${t("d.ad.e4")}<br><span class="note">${fmt(hl.updated)} · ${t("d.ad.fx", { n:hl.total_fixes || 0 })}</span></span><span class="${hl.status === "attention" ? "bad" : "ok"}">${hl.status === "attention" ? t("d.ad.badS") : t("d.ad.okS")}</span></div>` : `<div><span>${t("d.ad.e4")}</span><span class="muted">${t("d.ad.none")}</span></div>`;
+    eng.innerHTML += gr ? `<div><span>${t("d.ad.e5")}<br><span class="note">${fmt(gr.updated)} · ${t("d.ad.pg", { n:gr.pages, m:gr.sitemap_urls })}</span></span><span class="ok">${t("d.ad.okS")}</span></div>` : `<div><span>${t("d.ad.e5")}</span><span class="muted">${t("d.ad.none")}</span></div>`;
   }catch(e){ eng.innerHTML = `<div><span>${t("d.ad.none")}</span></div>`; }
 }
 
@@ -1736,6 +1751,8 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   loadData().then(() => {
     if(qp.get("pro")) activatePro(qp.get("pro")); else checkPro();
     if(qp.get("pago") === "ok") toast(t("d.paid"));
+    const qs = qp.get("song"), qsong = qs && SONGS.find(s => s.id === qs);
+    if(qsong){ if(canSing(qsong)) selectSong(qsong.id, true); else document.getElementById("songs").scrollIntoView(); }
   });
 }
 </script>
