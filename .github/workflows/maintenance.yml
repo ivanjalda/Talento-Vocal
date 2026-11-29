@@ -1,0 +1,60 @@
+name: Mantenimiento y mejora diaria
+
+on:
+  schedule:
+    - cron: "41 */4 * * *"   # revision cada 4 horas
+  workflow_run:
+    workflows: ["Motor diario Talento Vocal"]
+    types: [completed]       # y justo despues del motor de canciones
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: guardar-datos
+  cancel-in-progress: false
+
+jobs:
+  cuidar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio (con historial para recuperar versiones buenas)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 60
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Motor de mantenimiento (busca y corrige fallos)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/maintenance_engine.py
+
+      - name: Motor de mejora diaria (paginas, Google, novedades)
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/growth_engine.py
+
+      - name: Revision final
+        run: python scripts/site_check.py
+
+      - name: Guardar los cambios
+        run: |
+          git config user.name "talento-vocal-bot"
+          git config user.email "talento-vocal-bot@users.noreply.github.com"
+          git add data/ canciones/ sitemap.xml index.html legal.html manifest.json
+          if git diff --cached --quiet; then
+            echo "Todo en orden, sin cambios"
+          else
+            git commit -m "Mantenimiento y mejora diaria $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
