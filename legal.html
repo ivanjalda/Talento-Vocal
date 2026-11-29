@@ -14,7 +14,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--bg);color:var(--text);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 a{color:var(--cyan)}
 header{position:sticky;top:0;z-index:5;background:rgba(7,8,11,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.bar{max-width:1100px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:14px}
+.bar{max-width:none;margin:0;padding:0 4vw;height:64px;display:flex;align-items:center;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--text);text-decoration:none}
 .logo svg{width:32px;height:32px}
 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -22,7 +22,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(7,8,11,.9);backdrop-filte
 .lang{display:flex;border:1px solid #2d3746;border-radius:10px;overflow:hidden}
 .lang button{background:none;border:0;color:var(--muted);font:700 12px system-ui;padding:7px 11px;cursor:pointer}
 .lang button.on{background:var(--text);color:#000}
-main{max-width:1100px;margin:0 auto;padding:40px 20px 80px}
+main{max-width:none;margin:0;padding:40px 4vw 80px}
 h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.03em;line-height:1.1;margin-bottom:8px}
 .upd{color:var(--muted);font-size:14px;margin-bottom:24px}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
@@ -120,7 +120,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px;bor
       <li><b>Visitas:</b> estadísticas de visitas sin datos personales, con Cloudflare Web Analytics.</li>
     </ul>
     <h3>Proveedores</h3>
-    <p>GitHub Pages (alojamiento de la web), Stripe (pagos), Brevo (correo del código PRO), Telegram (ranking y canal) y Cloudflare (estadísticas sin cookies). Algunos tratan datos en Estados Unidos con las garantías que ofrecen sus propias políticas.</p>
+    <p><b>Cuentas de usuario (opcional).</b> Si creas una cuenta con Google o con tu correo, guardamos en Firebase (Google) tu nombre, tu correo, tus canciones favoritas, tu último resultado del escáner, tu idioma y tu plan, para que tengas tu espacio en cualquier dispositivo. Solo tú (y el titular, para dar soporte) puede verlo. Tus grabaciones nunca salen de tu dispositivo. Puedes cerrar sesión cuando quieras y pedir el borrado escribiendo a community16jalda@gmail.com.</p>
+    <p>GitHub Pages (alojamiento de la web), Firebase de Google (cuentas), Stripe (pagos), Brevo (correo del código PRO), Telegram (ranking y canal) y Cloudflare (estadísticas sin cookies). Algunos tratan datos en Estados Unidos con las garantías que ofrecen sus propias políticas.</p>
     <h3>Tus derechos</h3>
     <p>Puedes pedir acceso, rectificación, borrado u oposición al uso de tus datos escribiendo a community16jalda@gmail.com. Si resides en la Unión Europea, también puedes reclamar ante la autoridad de protección de datos de tu país; si resides en California, tienes los derechos que reconoce la CCPA. No vendemos tus datos personales.</p>
     <h3>Conservación</h3>
@@ -129,7 +130,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px;bor
 
   <section id="cookies">
     <h2>6. Cookies</h2>
-    <p>Talento Vocal funciona sin cookies y sin rastreadores publicitarios. Tu navegador guarda, solo en tu dispositivo, el idioma elegido, tu último resultado del escáner, tu código PRO y tus creaciones, para que la web funcione mejor para ti.</p>
+    <p>Talento Vocal funciona sin cookies y sin rastreadores publicitarios. Tu navegador guarda, solo en tu dispositivo, el idioma elegido, tu último resultado del escáner, tu código PRO, tus favoritos y tus creaciones; si inicias sesión, Firebase guarda tu sesión en el navegador, para que la web funcione mejor para ti.</p>
   </section>
 </div>
 
@@ -197,7 +198,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px;bor
       <li><b>Visits:</b> visit statistics without personal data, with Cloudflare Web Analytics.</li>
     </ul>
     <h3>Providers</h3>
-    <p>GitHub Pages (hosting), Stripe (payments), Brevo (PRO code email), Telegram (ranking and channel) and Cloudflare (cookie-free statistics). Some process data in the United States under the safeguards of their own policies.</p>
+    <p><b>User accounts (optional).</b> If you create an account with Google or your email, we store in Firebase (Google) your name, email, favourite songs, last scan result, language and plan, so your space follows you on any device. Only you (and the owner, for support) can see it. Your recordings never leave your device. You can sign out at any time and request deletion by writing to community16jalda@gmail.com.</p>
+    <p>GitHub Pages (hosting), Google Firebase (accounts), Stripe (payments), Brevo (PRO code email), Telegram (ranking and channel) and Cloudflare (cookie-free statistics). Some process data in the United States under the safeguards of their own policies.</p>
     <h3>Your rights</h3>
     <p>You can request access, correction, deletion or objection to the use of your data by writing to community16jalda@gmail.com. If you live in the European Union you may also complain to your country's data protection authority; if you live in California you have the rights granted by the CCPA. We do not sell your personal data.</p>
     <h3>Retention</h3>
@@ -206,7 +208,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px;bor
 
   <section id="cookies-en">
     <h2>6. Cookies</h2>
-    <p>Talento Vocal works without cookies or advertising trackers. Your browser stores, only on your device, your chosen language, your last scan result, your PRO code and your creations, so the site works better for you.</p>
+    <p>Talento Vocal works without cookies or advertising trackers. Your browser stores, only on your device, your chosen language, your last scan result, your PRO code, your favourites and your creations; if you sign in, Firebase keeps your session in the browser, so the site works better for you.</p>
   </section>
 </div>
 </main>

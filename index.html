@@ -8,11 +8,18 @@
 <meta name="theme-color" content="#07080b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://ivanjalda.github.io/Talento-Vocal/">
+<link rel="apple-touch-icon" href="logo.png">
+<meta property="og:image" content="https://ivanjalda.github.io/Talento-Vocal/og-image.png">
+<meta property="og:url" content="https://ivanjalda.github.io/Talento-Vocal/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ivanjalda.github.io/Talento-Vocal/#org","name":"Talento Vocal","url":"https://ivanjalda.github.io/Talento-Vocal/","logo":"https://ivanjalda.github.io/Talento-Vocal/logo.png","email":"community16jalda@gmail.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"}}},{"@type":"WebSite","name":"Talento Vocal","url":"https://ivanjalda.github.io/Talento-Vocal/","inLanguage":["es","en"],"publisher":{"@id":"https://ivanjalda.github.io/Talento-Vocal/#org"}}]}
+</script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Talento Vocal · Descubre el ADN de tu voz">
 <meta property="og:description" content="Escáner vocal gratuito, canciones originales libres de derechos y autoafinado en tu móvil.">
 <meta property="og:site_name" content="Talento Vocal">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Talento Vocal","applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":[{"@type":"Offer","name":"Gratis","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"PRO","price":"2.99","priceCurrency":"EUR"}],"publisher":{"@type":"Organization","name":"Community16 LLC"},"inLanguage":["es","en"]}
 </script>
@@ -29,7 +36,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70p
 body{background:var(--bg);color:var(--text);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
 a{color:var(--cyan);text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-.wrap{width:100%;max-width:1680px;margin:0 auto;padding:0 var(--pad)}
+.wrap{width:100%;max-width:none;margin:0;padding:0 var(--pad)}
 .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 .muted{color:var(--muted)}
 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -246,6 +253,55 @@ footer h5{color:var(--text);font-size:13px;margin-bottom:10px;letter-spacing:.06
 footer ul{list-style:none;display:grid;gap:6px}
 footer a{color:var(--muted)}
 footer a:hover{color:var(--text)}
+/* cuentas, mi espacio, panel y asistente */
+.userbtn{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:10px;border:1px solid var(--line2);background:var(--panel);font-weight:700;font-size:13px;white-space:nowrap;color:var(--text)}
+.userbtn .av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:12px;font-weight:800}
+.modal{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.show{display:flex}
+.modal .box{width:100%;max-width:440px;background:var(--panel);border:1px solid var(--line2);border-radius:18px;padding:24px;display:grid;gap:12px}
+.modal h3{font-size:22px;letter-spacing:-.02em}
+.modal input{width:100%}
+.gbtn{background:#fff;color:#111;font-weight:750}
+.or{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:12px}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line2)}
+.linkbtn{color:var(--cyan);font-size:13px;font-weight:600;text-align:left}
+.space{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px}
+@media(max-width:960px){.space{grid-template-columns:1fr}}
+.space .panel{padding:22px}
+.prof{display:flex;align-items:center;gap:16px}
+.prof .big{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--grad);font-size:28px;font-weight:850;color:#fff;flex:none}
+.prof h3{font-size:22px;letter-spacing:-.02em}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.kv div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kv small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.kv b{font-size:20px;letter-spacing:-.02em}
+.favlist{display:grid;gap:8px;margin-top:12px}
+.fav{display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.fav b{font-size:14px}
+.heart{min-width:40px;font-size:18px;line-height:1}
+.heart.on{color:var(--pink);border-color:rgba(255,46,126,.5)}
+.admin{margin-top:20px;padding:22px;border-color:rgba(245,185,66,.35);background:linear-gradient(135deg,rgba(245,185,66,.07),transparent),var(--panel)}
+.admin h3{font-size:22px;letter-spacing:-.02em}
+.eng{display:grid;gap:8px;margin-top:10px}
+.eng div{display:flex;justify-content:space-between;gap:10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}.run{color:var(--gold);font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.bot{position:fixed;right:18px;bottom:18px;z-index:80}
+.botbtn{width:60px;height:60px;border-radius:50%;background:var(--grad);color:#fff;font-size:26px;box-shadow:0 12px 30px -8px rgba(255,46,126,.7)}
+.botpanel{position:fixed;right:18px;bottom:90px;width:min(380px,calc(100vw - 36px));height:min(540px,calc(100vh - 130px));background:var(--panel);border:1px solid var(--line2);border-radius:18px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.9)}
+.botpanel.show{display:flex}
+.bothead{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--panel2)}
+.bothead b{font-size:15px}.bothead small{display:block;color:var(--muted);font-size:11px}
+.bothead button{margin-left:auto;font-size:18px;color:var(--muted)}
+.botmsgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;padding:10px 12px;border-radius:14px;font-size:14px;line-height:1.45}
+.msg.b{background:var(--panel2);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.u{background:var(--grad);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.msg .go{display:inline-block;margin-top:8px;font-weight:700;color:var(--cyan)}
+.botchips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.botchips button{font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--text);background:var(--bg)}
+.botform{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.botform input{flex:1}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(140px);background:var(--text);color:#000;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;z-index:99;transition:transform .3s;max-width:92vw;text-align:center}
 .toast.show{transform:translateX(-50%) translateY(0)}
 </style>
@@ -264,9 +320,11 @@ footer a:hover{color:var(--text)}
       <a href="#creaciones" data-i18n="nav.lib">Mis creaciones</a>
       <a href="#ranking" data-i18n="nav.rank">Ranking</a>
       <a href="#planes" data-i18n="nav.plans">Planes</a>
+      <a href="#espacio" data-i18n="nav.space">Mi espacio</a>
       <a href="#legal" data-i18n="nav.faq">Ayuda</a>
     </nav>
     <a class="probtn" id="proBtn" href="#planes">PRO</a>
+    <button class="userbtn" id="userBtn" aria-label="Mi espacio"><span class="av" id="userAv">👤</span><span id="userLbl">Entrar</span></button>
     <button class="burger" id="burger" aria-label="Menú">☰</button>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <button data-lang="es" class="on">ES</button><button data-lang="en">EN</button>
@@ -445,6 +503,55 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
+<section class="block" id="espacio">
+  <div class="wrap">
+    <div class="sh"><div><span class="tag" data-i18n="sp.tag">Tu cuenta</span><h2 data-i18n="sp.title">Mi espacio</h2><p data-i18n="sp.sub">Tu perfil, tu plan, tus canciones favoritas y tu último escáner, guardados en tu cuenta y disponibles en cualquier dispositivo.</p></div></div>
+    <div id="spGuest" class="panel" style="padding:28px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+      <div><h3 style="font-size:22px;letter-spacing:-.02em" data-i18n="sp.gTitle">Crea tu cuenta gratis</h3><p class="muted" data-i18n="sp.gSub">Guarda tus favoritos, tu evolución vocal y tu plan PRO en todos tus dispositivos. Solo con Google o con tu correo.</p></div>
+      <button class="btn primary" id="spLogin" data-i18n="sp.gCta">Entrar o crear cuenta</button>
+    </div>
+    <div id="spUser" style="display:none">
+      <div class="space">
+        <div class="panel">
+          <div class="prof"><div class="big" id="spAv">T</div><div><h3 id="spName">—</h3><p class="muted" id="spEmail"></p></div></div>
+          <div class="kv">
+            <div><small data-i18n="sp.plan">Plan</small><b id="spPlan">—</b></div>
+            <div><small data-i18n="sp.favs">Favoritos</small><b id="spFavN">0</b></div>
+            <div><small data-i18n="sp.crea">Creaciones</small><b id="spCreaN">0</b></div>
+            <div><small data-i18n="sp.scan">Último escáner</small><b id="spScan">—</b></div>
+          </div>
+          <div class="links">
+            <a class="btn ghost small" href="#planes" id="spPlanBtn" data-i18n="sp.manage">Ver planes</a>
+            <a class="btn ghost small" href="#creaciones" data-i18n="nav.lib">Mis creaciones</a>
+            <button class="btn ghost small" id="spLogout" data-i18n="sp.logout">Cerrar sesión</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:20px;letter-spacing:-.02em" data-i18n="sp.favTitle">♥ Mis canciones favoritas</h3>
+          <div class="favlist" id="favList"></div>
+        </div>
+      </div>
+      <div class="panel admin" id="adminBox" style="display:none">
+        <span class="tag" style="color:var(--gold)" data-i18n="ad.tag">Solo para la dueña de la web</span>
+        <h3 data-i18n="ad.title">Panel de control de Talento Vocal</h3>
+        <p class="muted" id="adUpd"></p>
+        <div class="kv" id="adKpis"></div>
+        <div class="space">
+          <div><h4 data-i18n="ad.engines">Motores automáticos</h4><div class="eng" id="adEng"></div></div>
+          <div><h4 data-i18n="ad.top">Canciones favoritas del público</h4><div class="eng" id="adTop"></div><h4 style="margin-top:16px" data-i18n="ad.recent">Últimos usuarios registrados</h4><div class="eng" id="adUsers"></div></div>
+        </div>
+        <div class="links">
+          <a class="btn ghost small" href="https://dashboard.stripe.com/subscriptions" target="_blank" rel="noopener">Stripe</a>
+          <a class="btn ghost small" href="https://github.com/ivanjalda/Talento-Vocal/actions" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost small" href="https://console.firebase.google.com/project/talento-vocal/authentication/users" target="_blank" rel="noopener">Firebase</a>
+          <a class="btn ghost small" href="https://app.brevo.com/" target="_blank" rel="noopener">Brevo</a>
+          <button class="btn primary small" id="adRefresh" data-i18n="ad.refresh">Actualizar panel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="planes">
   <div class="wrap">
     <div class="sh"><div><span class="tag" data-i18n="plan.tag">Planes</span><h2 data-i18n="plan.title">Empieza gratis. Suena profesional con PRO.</h2><p data-i18n="plan.sub">Todo funciona en tu móvil, sin instalar nada. Pasa a PRO cuando quieras y cancela cuando quieras.</p></div></div>
@@ -461,6 +568,7 @@ footer a:hover{color:var(--text)}
           <li data-i18n="plan.f6">Vídeo vertical con el sello de Talento Vocal</li>
           <li data-i18n="plan.f7">Hasta 3 creaciones guardadas</li>
           <li data-i18n="plan.f8">Ranking y tarjeta ADN para compartir</li>
+          <li data-i18n="plan.f9">Cuenta gratuita con Mi espacio y favoritos</li>
         </ul>
         <a class="btn ghost" href="#scanner" data-i18n="plan.freeCta">Empezar gratis</a>
       </div>
@@ -476,6 +584,8 @@ footer a:hover{color:var(--text)}
           <li data-i18n="plan.p5">Vídeos verticales limpios, sin sello</li>
           <li data-i18n="plan.p6">Hasta 50 creaciones guardadas</li>
           <li data-i18n="plan.p7">Tarjeta ADN con tus 4 medidas vocales</li>
+          <li data-i18n="plan.p8">PRO en todos tus dispositivos con tu cuenta</li>
+          <li data-i18n="plan.p9">Canal privado de Telegram PRO con la canción del día (muy pronto)</li>
         </ul>
         <a class="btn primary" id="buyBtn" href="#planes" data-i18n="plan.buy">Hazte PRO</a>
         <p class="note" data-i18n="plan.secure">Pago seguro con Stripe · Cancela cuando quieras · Recibes tu código PRO por correo</p>
@@ -518,7 +628,7 @@ footer a:hover{color:var(--text)}
       <a class="logo" href="#top"><span><b class="grad-text">Talento</b> Vocal</span></a>
       <p style="margin-top:10px" data-i18n="foot.about">Descubrimiento de talento vocal, canciones originales y autoafinado en tu navegador.</p>
       <p style="margin-top:10px" id="tgFoot"></p>
-      <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="legal.html">Aviso legal y Privacidad</a></p>
+      <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="legal.html">Legal</a></p>
     </div>
     <div>
       <h5 data-i18n="foot.nav">Secciones</h5>
@@ -538,10 +648,40 @@ footer a:hover{color:var(--text)}
     </div>
   </div>
 </footer>
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="box">
+    <h3 id="authTitle" data-i18n="au.title">Entra en Talento Vocal</h3>
+    <p class="muted" data-i18n="au.sub">Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.</p>
+    <button class="btn gbtn" id="googleBtn"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.3 0-9.7-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></svg><span data-i18n="au.google">Continuar con Google</span></button>
+    <div class="or" data-i18n="au.or">o con tu correo</div>
+    <input type="text" id="auName" placeholder="Tu nombre" data-i18n-ph="au.name" autocomplete="name" style="display:none">
+    <input type="text" id="auEmail" placeholder="Correo electrónico" data-i18n-ph="au.email" autocomplete="email" inputmode="email">
+    <input type="password" id="auPass" placeholder="Contraseña (mínimo 6)" data-i18n-ph="au.pass" autocomplete="current-password" style="background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px">
+    <button class="btn primary" id="auSubmit" data-i18n="au.login">Entrar</button>
+    <button class="linkbtn" id="auSwitch" data-i18n="au.toSignup">¿No tienes cuenta? Créala gratis</button>
+    <button class="linkbtn" id="auReset" data-i18n="au.reset">He olvidado mi contraseña</button>
+    <p class="err" id="auErr"></p>
+    <button class="btn ghost small" id="auClose" data-i18n="au.close">Cerrar</button>
+  </div>
+</div>
+
+<div class="bot">
+  <div class="botpanel" id="botPanel" role="dialog" aria-label="Asistente">
+    <div class="bothead"><span class="av" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--grad)">🎤</span><div><b data-i18n="bot.name">Asistente de Talento Vocal</b><small data-i18n="bot.sub">Respuestas automáticas al momento</small></div><button id="botClose" aria-label="Cerrar">✕</button></div>
+    <div class="botmsgs" id="botMsgs"></div>
+    <div class="botchips" id="botChips"></div>
+    <form class="botform" id="botForm"><input type="text" id="botIn" placeholder="Escribe tu pregunta…" data-i18n-ph="bot.ph" aria-label="Pregunta"><button class="btn primary small" data-i18n="bot.send">Enviar</button></form>
+  </div>
+  <button class="botbtn" id="botBtn" aria-label="Asistente">💬</button>
+</div>
+
 <div class="toast" id="toast"></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
 /* =========================================================
-   CONFIGURACION
+   CONFIGURACION (lo unico que se toca al final)
    ========================================================= */
 const CONFIG = {
   telegramBot: "",        // nombre del bot sin @
@@ -595,7 +735,34 @@ const I18N = {
   "faq.q5":"Aviso legal y términos de uso","faq.a5":"Talento Vocal es propiedad de Community16 LLC, sociedad de Nuevo México (EE. UU.) · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. Los textos legales completos están en la página «Privacidad y aviso legal» del pie de la web.",
   "faq.q6":"Cómo activar el micrófono","faq.a6":"Acepta el permiso de micrófono cuando el navegador te lo pida. En iPhone usa Safari o Chrome actualizados. Para activarlo después, entra en los ajustes del navegador para esta web y recarga la página.",
   "foot.about":"Descubrimiento de talento vocal, canciones originales y autoafinado en tu navegador.","foot.nav":"Secciones","foot.legal":"Privacidad y aviso legal","foot.more":"Más webs de Community16",
+  "nav.space":"Mi espacio","plan.f9":"Cuenta gratuita con Mi espacio y favoritos","plan.p8":"PRO en todos tus dispositivos con tu cuenta","plan.p9":"Canal privado de Telegram PRO con la canción del día (muy pronto)",
+  "sp.tag":"Tu cuenta","sp.title":"Mi espacio","sp.sub":"Tu perfil, tu plan, tus canciones favoritas y tu último escáner, guardados en tu cuenta y disponibles en cualquier dispositivo.",
+  "sp.gTitle":"Crea tu cuenta gratis","sp.gSub":"Guarda tus favoritos, tu evolución vocal y tu plan PRO en todos tus dispositivos. Solo con Google o con tu correo.","sp.gCta":"Entrar o crear cuenta",
+  "sp.plan":"Plan","sp.favs":"Favoritos","sp.crea":"Creaciones","sp.scan":"Último escáner","sp.manage":"Ver planes","sp.logout":"Cerrar sesión","sp.favTitle":"♥ Mis canciones favoritas",
+  "ad.tag":"Solo para el dueño de la web","ad.title":"Panel de control de Talento Vocal","ad.engines":"Motores automáticos","ad.top":"Canciones favoritas del público","ad.recent":"Últimos usuarios registrados","ad.refresh":"Actualizar panel",
+  "au.title":"Entra en Talento Vocal","au.sub":"Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.","au.google":"Continuar con Google","au.or":"o con tu correo","au.name":"Tu nombre","au.email":"Correo electrónico","au.pass":"Contraseña (mínimo 6)",
+  "au.login":"Entrar","au.toSignup":"¿No tienes cuenta? Créala gratis","au.reset":"He olvidado mi contraseña","au.close":"Cerrar",
+  "bot.name":"Asistente de Talento Vocal","bot.sub":"Respuestas automáticas al momento","bot.ph":"Escribe tu pregunta…","bot.send":"Enviar",
   /* dinamicos */
+  "d.enter":"Entrar","d.signup":"Crear cuenta","d.toLogin":"¿Ya tienes cuenta? Entra","d.welcome":"¡Bienvenido a tu espacio, {n}!","d.bye":"Sesión cerrada. ¡Hasta pronto!","d.resetSent":"Te hemos enviado un correo para crear una contraseña nueva.","d.needEmail":"Escribe tu correo primero.",
+  "d.e.pass":"La contraseña no coincide. Prueba otra vez o pulsa «He olvidado mi contraseña».","d.e.user":"Ese correo aún no tiene cuenta. Pulsa «Créala gratis».","d.e.inuse":"Ese correo ya tiene cuenta. Entra con él.","d.e.weak":"Usa una contraseña de al menos 6 caracteres.","d.e.mail":"Revisa el correo: parece que falta algo.","d.e.gen":"Vuelve a intentarlo en un momento.","d.e.popup":"Abriendo Google en esta misma pestaña…",
+  "d.favOn":"Añadida a tus favoritos ♥","d.favOff":"Quitada de favoritos","d.favHint":"Crea tu cuenta gratis para guardar tus favoritos en todos tus dispositivos.","d.favEmpty":"Pulsa ♡ en cualquier canción para guardarla aquí.","d.free2":"Gratis",
+  "d.ad.users":"Usuarios registrados","d.ad.pro":"Suscriptores PRO","d.ad.mrr":"Ingresos al mes (estimado)","d.ad.songs":"Canciones en catálogo","d.ad.rank":"Voces en el ranking","d.ad.favs":"Favoritos guardados","d.ad.upd":"Datos en tiempo real · {d}",
+  "d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
+  "bot.hello":"¡Hola! Soy el asistente de Talento Vocal. ¿En qué te ayudo? Elige un tema o escríbeme tu pregunta.","bot.fallback":"Puedo ayudarte con el escáner, el estudio, las descargas, los planes, tu cuenta y la privacidad. Elige un tema:","bot.go":"Ir allí →",
+  "bot.c1":"Escanear mi voz","bot.c2":"Precio de PRO","bot.c3":"Descargar vídeo","bot.c4":"Crear cuenta","bot.c5":"Cancelar suscripción",
+  "bot.a.scan":"Pulsa el botón rojo del Escáner y canta 15 segundos: una nota cómoda, luego sube a tu nota más aguda y baja a la más grave. Verás tu puntuación de 0 a 100 y tu tipo de voz.",
+  "bot.a.studio":"En el Estudio eliges una canción, pulsas «Grabar mi voz» y cantas encima de la base. Al terminar, la web afina tu voz, la mezcla y te la deja lista. Con auriculares sale más limpia.",
+  "bot.a.dl":"Después de grabar, pulsa «Guardar en Mis creaciones». Desde ahí descargas el audio o creas un vídeo vertical listo para TikTok, Reels y Shorts.",
+  "bot.a.pro":"PRO cuesta 2,99 € al mes: informe vocal completo, todas las canciones, descargas y vídeos limpios, hasta 50 creaciones y PRO en todos tus dispositivos. Cancelas cuando quieras.",
+  "bot.a.cancel":"Puedes cancelar cuando quieras desde «Gestionar mi suscripción» en la sección Planes. Sigues siendo PRO hasta el final del mes pagado.",
+  "bot.a.code":"Tu código PRO llega por correo unos minutos después del pago. Escríbelo en «¿Ya eres PRO?», en la sección Planes, o pulsa el botón del correo.",
+  "bot.a.account":"Con tu cuenta gratis tienes Mi espacio: favoritos, último escáner y tu plan en todos tus dispositivos. Entra con Google o con tu correo.",
+  "bot.a.privacy":"Tu voz se procesa dentro de tu móvil y tus creaciones se guardan en tu dispositivo. Tienes todos los detalles en Privacidad y aviso legal.",
+  "bot.a.mic":"Cuando el navegador lo pida, pulsa «Permitir» el micrófono. En iPhone usa Safari o Chrome actualizados. Si lo bloqueaste, actívalo en los ajustes del navegador y recarga la página.",
+  "bot.a.lic":"Las canciones son originales de Talento Vocal y puedes usarlas gratis en tus redes (TikTok, Reels, Shorts…) mencionando a Talento Vocal.",
+  "bot.a.rank":"Tras el escáner escribe tu alias y pulsa «Enviar al ranking». Cada día la mejor voz es el Talento Vocal del Día.",
+  "bot.a.contact":"Escríbenos a community16jalda@gmail.com y te respondemos personalmente.",
   "d.listen":"▶ Escuchar","d.stop":"■ Parar","d.sing":"🎤 Cantar esta","d.new":"Nueva hoy","d.all":"Todas","d.locked":"⭐ PRO","d.lockedMsg":"Esta canción es del catálogo completo PRO.",
   "d.major":"mayor","d.minor":"menor","d.micerr":"Activa el permiso de micrófono del navegador para grabar.","d.nosupport":"Para grabar, usa Chrome o Safari actualizados.",
   "d.tooshort":"Acércate un poco más al micrófono y canta de forma continua.","d.listening":"Escuchando…",
@@ -644,7 +811,7 @@ const I18N = {
   "plan.best":"For artists","plan.month":" / month","plan.p1":"Everything in the free plan","plan.p2":"Full vocal report: pitch, stability, range, purity and personal tip","plan.p3":"Full catalogue: every song, including older ones","plan.p4":"Clean downloads, no sound tag","plan.p5":"Clean vertical videos, no stamp","plan.p6":"Up to 50 saved creations","plan.p7":"DNA card with your 4 vocal measures",
   "plan.buy":"Go PRO","plan.secure":"Secure payment with Stripe · Cancel any time · Your PRO code arrives by email","plan.have":"Already PRO?","plan.activate":"Activate","plan.manage":"Manage my subscription",
   "how.tag":"How it works","how.title":"From your voice to your track in 3 steps","how.h1":"1. Scan","how.p1":"Sing for a few seconds. We measure your voice with real-time frequency analysis.","how.h2":"2. Pick a song","how.p2":"Choose a song from the catalogue. We automatically shift the key to your range.","how.h3":"3. Record and post","how.p3":"We tune, mix and sync. Download your track or video and upload it to your socials.",
-  "faq.q1":"How is my score calculated?","faq.a1":"Pitch accuracy (35%): how close your held notes are to the exact note. Stability (25%): how steadily you hold each note. Range (20%): how many semitones you cover (24 semitonos = maximum). Harmonic purity (20%): how clean and periodic your voice signal is. It is an approximate technical measure of your starting point.",
+  "faq.q1":"How is my score calculated?","faq.a1":"Pitch accuracy (35%): how close your held notes are to the exact note. Stability (25%): how steadily you hold each note. Range (20%): how many semitones you cover (24 semitones = maximum). Harmonic purity (20%): how clean and periodic your voice signal is. It is an approximate technical measure of your starting point.",
   "faq.q2":"Where is my voice kept?","faq.a2":"On your own phone. Your recording is processed inside your browser and is only saved in “My creations” if you choose so. If you send your score to the ranking, your nickname, score and voice type travel via Telegram.",
   "faq.q3":"Song licence","faq.a3":"All beats, melodies and lyrics generated by Talento Vocal are original works owned by Community16 LLC. We grant you a free, worldwide, non-exclusive licence to use them in your social media posts (TikTok, Instagram Reels, YouTube Shorts, Facebook and similar), crediting Talento Vocal. Sale, registration as your own work and distribution on music platforms are reserved to Community16 LLC. Your vocal performance is yours.",
   "faq.q7":"PRO subscription: price, cancellation and payments","faq.a7":"PRO costs €2.99 per month and renews monthly. You can cancel any time from “Manage my subscription” and you stay PRO until the end of the paid period. Payments are processed by Stripe, which keeps your card details secure (we never see them). After paying you receive by email a personal code to activate PRO on any device; that email is sent with Brevo. Because PRO gives immediate access to digital content, by subscribing you agree that the service starts before the withdrawal period ends. For any question about a charge, write to community16jalda@gmail.com.",
@@ -652,6 +819,33 @@ const I18N = {
   "faq.q5":"Legal notice and terms of use","faq.a5":"Talento Vocal is owned by Community16 LLC, a New Mexico (USA) company · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. The full legal texts are on the “Privacy and legal notice” page in the site footer.",
   "faq.q6":"How to enable the microphone","faq.a6":"Accept the microphone permission when your browser asks. On iPhone use an up-to-date Safari or Chrome. To enable it later, open your browser settings for this site and reload the page.",
   "foot.about":"Vocal talent discovery, original songs and auto-tune in your browser.","foot.nav":"Sections","foot.legal":"Privacy and legal notice","foot.more":"More Community16 websites",
+  "nav.space":"My space","plan.f9":"Free account with My space and favourites","plan.p8":"PRO on all your devices with your account","plan.p9":"Private PRO Telegram channel with the song of the day (coming soon)",
+  "sp.tag":"Your account","sp.title":"My space","sp.sub":"Your profile, plan, favourite songs and latest scan, saved in your account and available on any device.",
+  "sp.gTitle":"Create your free account","sp.gSub":"Keep your favourites, your vocal progress and your PRO plan on all your devices. Just with Google or your email.","sp.gCta":"Sign in or create account",
+  "sp.plan":"Plan","sp.favs":"Favourites","sp.crea":"Creations","sp.scan":"Latest scan","sp.manage":"See plans","sp.logout":"Sign out","sp.favTitle":"♥ My favourite songs",
+  "ad.tag":"Owner only","ad.title":"Talento Vocal control panel","ad.engines":"Automatic engines","ad.top":"Audience favourite songs","ad.recent":"Latest registered users","ad.refresh":"Refresh panel",
+  "au.title":"Sign in to Talento Vocal","au.sub":"Your account is free and keeps your space, favourites and plan.","au.google":"Continue with Google","au.or":"or with your email","au.name":"Your name","au.email":"Email","au.pass":"Password (6+ characters)",
+  "au.login":"Sign in","au.toSignup":"No account? Create one free","au.reset":"I forgot my password","au.close":"Close",
+  "bot.name":"Talento Vocal assistant","bot.sub":"Instant automatic answers","bot.ph":"Type your question…","bot.send":"Send",
+  "d.enter":"Sign in","d.signup":"Create account","d.toLogin":"Already have an account? Sign in","d.welcome":"Welcome to your space, {n}!","d.bye":"Signed out. See you soon!","d.resetSent":"We've emailed you a link to create a new password.","d.needEmail":"Type your email first.",
+  "d.e.pass":"The password doesn't match. Try again or tap “I forgot my password”.","d.e.user":"That email has no account yet. Tap “Create one free”.","d.e.inuse":"That email already has an account. Sign in with it.","d.e.weak":"Use a password with at least 6 characters.","d.e.mail":"Check the email address.","d.e.gen":"Please try again in a moment.","d.e.popup":"Opening Google in this tab…",
+  "d.favOn":"Added to your favourites ♥","d.favOff":"Removed from favourites","d.favHint":"Create your free account to keep your favourites on all your devices.","d.favEmpty":"Tap ♡ on any song to save it here.","d.free2":"Free",
+  "d.ad.users":"Registered users","d.ad.pro":"PRO subscribers","d.ad.mrr":"Monthly revenue (estimate)","d.ad.songs":"Songs in catalogue","d.ad.rank":"Voices in ranking","d.ad.favs":"Saved favourites","d.ad.upd":"Live data · {d}",
+  "d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
+  "bot.hello":"Hi! I'm the Talento Vocal assistant. How can I help? Pick a topic or type your question.","bot.fallback":"I can help with the scanner, studio, downloads, plans, your account and privacy. Pick a topic:","bot.go":"Go there →",
+  "bot.c1":"Scan my voice","bot.c2":"PRO price","bot.c3":"Download video","bot.c4":"Create account","bot.c5":"Cancel subscription",
+  "bot.a.scan":"Tap the red Scanner button and sing for 15 seconds: a comfortable note, then up to your highest and down to your lowest. You'll get a 0–100 score and your voice type.",
+  "bot.a.studio":"In the Studio pick a song, tap “Record my voice” and sing over the beat. When you finish, the site tunes, mixes and prepares your voice. Headphones give a cleaner result.",
+  "bot.a.dl":"After recording, tap “Save to My creations”. From there you download the audio or create a vertical video ready for TikTok, Reels and Shorts.",
+  "bot.a.pro":"PRO costs €2.99/month: full vocal report, every song, clean downloads and videos, up to 50 creations and PRO on all your devices. Cancel any time.",
+  "bot.a.cancel":"Cancel any time from “Manage my subscription” in the Plans section. You stay PRO until the end of the paid month.",
+  "bot.a.code":"Your PRO code arrives by email a few minutes after paying. Type it in “Already PRO?” in Plans, or tap the button in the email.",
+  "bot.a.account":"With your free account you get My space: favourites, latest scan and your plan on all your devices. Sign in with Google or your email.",
+  "bot.a.privacy":"Your voice is processed on your phone and your creations stay on your device. Full details in Privacy and legal notice.",
+  "bot.a.mic":"When the browser asks, tap “Allow” for the microphone. On iPhone use an up-to-date Safari or Chrome. If you blocked it, enable it in the browser settings and reload.",
+  "bot.a.lic":"The songs are Talento Vocal originals and you can use them free on your socials (TikTok, Reels, Shorts…) crediting Talento Vocal.",
+  "bot.a.rank":"After the scan, type your nickname and tap “Send to ranking”. Every day the best voice becomes the Vocal Talent of the Day.",
+  "bot.a.contact":"Write to community16jalda@gmail.com and we'll reply personally.",
   "d.listen":"▶ Play","d.stop":"■ Stop","d.sing":"🎤 Sing this","d.new":"New today","d.all":"All","d.locked":"⭐ PRO","d.lockedMsg":"This song is part of the full PRO catalogue.",
   "d.major":"major","d.minor":"minor","d.micerr":"Enable your browser's microphone permission to record.","d.nosupport":"To record, use an up-to-date Chrome or Safari.",
   "d.tooshort":"Move a little closer to the mic and sing continuously.","d.listening":"Listening…",
@@ -808,7 +1002,7 @@ async function loadData(){
   }catch(e){ $("#songList").innerHTML = `<div class="empty">${t("d.loadErr")}</div>`; return; }
   renderAll();
 }
-function renderAll(){ renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
+function renderAll(){ renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(typeof renderUser === "function" && AUTH !== undefined) renderUser(); if(typeof botChips === "function") botChips(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
 
 /* =========================================================
    PLANES: GRATIS / PRO
@@ -821,14 +1015,14 @@ async function checkPro(){
   if(!code) PRO = false;
   else { try{ const pj = await fetch("data/premium.json?v=" + Date.now()).then(r => r.json()); PRO = (pj.hashes || []).includes(await sha256hex(code)); }catch(e){ /* sin conexion: se mantiene el ultimo estado */ } }
   store("tv_pro_cache", PRO ? "1" : "0");
-  renderPlan(); renderSongs(); renderStudio();
+  renderPlan(); renderSongs(); renderStudio(); renderSpace();
   return PRO;
 }
 async function activatePro(raw){
   const code = normCode(raw);
   if(!/^TVOC-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)){ toast(t("d.proBad")); return; }
   store("tv_code", code);
-  if(await checkPro()) toast(t("d.proOk")); else { toast(t("d.proBad")); unstore("tv_code"); }
+  if(await checkPro()){ toast(t("d.proOk")); if(USER) saveUser(); } else { toast(t("d.proBad")); unstore("tv_code"); }
 }
 function freeCutoff(){ if(!SONGS.length) return ""; const d = new Date(SONGS[0].date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (CONFIG.freeDays - 1)); return d.toISOString().slice(0, 10); }
 function canSing(s){ return PRO || s.date >= freeCutoff(); }
@@ -889,7 +1083,7 @@ function renderSongs(){
       <div class="art">${songArt(s)}</div>
       <h3>${esc(s.title[LANG])}</h3>
       <div class="meta">${s.date === today ? `<span class="new">${t("d.new")}</span>` : ""}${ok ? "" : `<span class="pro">PRO</span>`}<span>${esc(s.genre_name[LANG])}</span><span>${s.bpm} BPM</span><span>${keyName(s.tonic, s.mode)}</span><span>${esc(s.progression.join(" – "))}</span></div>
-      <div class="acts"><button class="btn ghost small" data-play="${esc(s.id)}">${playing ? t("d.stop") : t("d.listen")}</button><button class="btn primary small" data-sing="${esc(s.id)}">${ok ? t("d.sing") : t("d.locked")}</button></div>
+      <div class="acts"><button class="btn ghost small" data-play="${esc(s.id)}">${playing ? t("d.stop") : t("d.listen")}</button><button class="btn primary small" data-sing="${esc(s.id)}">${ok ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small heart${FAVS.has(s.id) ? " on" : ""}" data-fav="${esc(s.id)}" aria-label="Favorito">${FAVS.has(s.id) ? "♥" : "♡"}</button></div>
     </article>`; }).join("");
   $("#moreBtn").style.display = list.length > SHOWN ? "" : "none";
   el.querySelectorAll("[data-play]").forEach(b => b.onclick = () => {
@@ -899,6 +1093,7 @@ function renderSongs(){
     b.textContent = t("d.stop"); b.closest(".song").classList.add("playing");
   });
   el.querySelectorAll("[data-sing]").forEach(b => b.onclick = () => { const s = SONGS.find(x => x.id === b.dataset.sing); if(!canSing(s)){ goPlans(t("d.lockedMsg")); return; } selectSong(s.id, true); });
+  el.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => toggleFav(b.dataset.fav));
 }
 
 /* =========================================================
@@ -960,7 +1155,7 @@ function stopScan(analyze){
   cancelAnimationFrame(s.raf); s.stream.getTracks().forEach(tr => tr.stop()); try{ s.src.disconnect(); }catch(e){}
   $("#scanBtn").classList.remove("on"); setRing(0); $("#scanTimer").textContent = "0:" + SCAN_SECONDS; $$(".steps span").forEach(x => x.classList.remove("on"));
   $("#scanHint").textContent = t("scan.hint");
-  if(analyze){ const r = analyzeScan(s.frames); if(!r){ $("#scanErr").textContent = t("d.tooshort"); return; } LAST_SCAN = r; store("tv_scan", JSON.stringify(r)); showResult(r, true); renderStudio(); }
+  if(analyze){ const r = analyzeScan(s.frames); if(!r){ $("#scanErr").textContent = t("d.tooshort"); return; } LAST_SCAN = r; store("tv_scan", JSON.stringify(r)); showResult(r, true); renderStudio(); if(USER) saveUser(); renderSpace(); }
 }
 function analyzeScan(frames){
   if(frames.length < 40) return null;
@@ -1340,6 +1535,158 @@ function renderTelegram(){
 }
 
 /* =========================================================
+   CUENTAS DE USUARIO (Firebase, plan gratuito)
+   ========================================================= */
+const FB_CONFIG = { apiKey:"AIzaSyCrIiU8DU7VTogbNqqjUUrq-wncy_Jn2Vw", authDomain:"talento-vocal.firebaseapp.com", projectId:"talento-vocal", storageBucket:"talento-vocal.firebasestorage.app", messagingSenderId:"692385584463", appId:"1:692385584463:web:3eae47a8d77d641324a13a" };
+// Huellas de los correos del dueno (el acceso real lo protegen las reglas de Firebase)
+const ADMIN_HASHES = ["891c8a9d330d7ced174a2a53929b4b26e365eca63e3fd0649e6c10ab07123735","d74a39fb02a078d460e4d22cdcdba3ca42abb46e8b366697f9f3dbf2cb5ac492"];
+let AUTH = null, DB = null, USER = null, UDOC = {}, IS_ADMIN = false, AUTH_MODE = "login";
+let FAVS = new Set(); try{ FAVS = new Set(JSON.parse(store("tv_favs") || "[]")); }catch(e){}
+const saveFavsLocal = () => store("tv_favs", JSON.stringify([...FAVS]));
+function initFirebase(){
+  try{
+    if(!window.firebase) return;
+    firebase.initializeApp(FB_CONFIG); AUTH = firebase.auth(); DB = firebase.firestore();
+    AUTH.onAuthStateChanged(onUser); AUTH.getRedirectResult().catch(() => {});
+  }catch(e){ AUTH = null; }
+}
+async function onUser(u){
+  USER = u; IS_ADMIN = false; UDOC = {};
+  if(u){
+    IS_ADMIN = !!u.email && ADMIN_HASHES.includes(await sha256hex(u.email.toLowerCase()));
+    try{ const s = await DB.collection("users").doc(u.uid).get(); UDOC = s.exists ? s.data() : {}; }catch(e){}
+    FAVS = new Set([...(UDOC.favorites || []), ...FAVS]); saveFavsLocal();
+    if(UDOC.proCode && !store("tv_code")){ store("tv_code", UDOC.proCode); await checkPro(); }
+    if(UDOC.scan && !LAST_SCAN){ LAST_SCAN = UDOC.scan; store("tv_scan", JSON.stringify(UDOC.scan)); }
+    await saveUser(UDOC.created ? {} : { created: firebase.firestore.FieldValue.serverTimestamp() });
+  }
+  renderUser(); renderSongs();
+}
+async function saveUser(extra){
+  if(!USER || !DB) return;
+  const data = { name: USER.displayName || UDOC.name || (USER.email || "").split("@")[0], email: USER.email || "", favorites: [...FAVS].slice(0, 300), lang: LANG, updated: firebase.firestore.FieldValue.serverTimestamp(), ...(extra || {}) };
+  const code = store("tv_code"); if(code && PRO) data.proCode = code;
+  if(LAST_SCAN) data.scan = LAST_SCAN;
+  try{ await DB.collection("users").doc(USER.uid).set(data, { merge:true }); Object.assign(UDOC, data); }catch(e){ console.warn("guardar cuenta", e && e.code); }
+}
+function toggleFav(id){
+  const on = !FAVS.has(id); on ? FAVS.add(id) : FAVS.delete(id); saveFavsLocal();
+  toast(on ? (USER ? t("d.favOn") : t("d.favOn") + " · " + t("d.favHint")) : t("d.favOff"));
+  renderSongs(); renderSpace(); if(USER) saveUser();
+}
+function openAuth(){ if(!AUTH){ toast(t("d.e.gen")); return; } $("#auErr").textContent = ""; setAuthMode("login"); $("#authModal").classList.add("show"); }
+function closeAuth(){ $("#authModal").classList.remove("show"); }
+function setAuthMode(m){ AUTH_MODE = m; const su = m === "signup";
+  $("#auName").style.display = su ? "" : "none"; $("#auSubmit").textContent = su ? t("d.signup") : t("au.login");
+  $("#auSwitch").textContent = su ? t("d.toLogin") : t("au.toSignup"); $("#auPass").autocomplete = su ? "new-password" : "current-password"; }
+function authErr(e){ const c = (e && e.code) || ""; const k = /wrong-password|invalid-credential|invalid-login/.test(c) ? "d.e.pass" : /user-not-found/.test(c) ? "d.e.user" : /email-already/.test(c) ? "d.e.inuse" : /weak-password/.test(c) ? "d.e.weak" : /invalid-email|missing-email/.test(c) ? "d.e.mail" : "d.e.gen"; $("#auErr").textContent = t(k); }
+async function googleLogin(){
+  const prov = new firebase.auth.GoogleAuthProvider();
+  try{ await AUTH.signInWithPopup(prov); closeAuth(); }
+  catch(e){ if(/popup-blocked|operation-not-supported|popup-closed-by-user/.test(e.code || "") && e.code !== "auth/popup-closed-by-user"){ toast(t("d.e.popup")); AUTH.signInWithRedirect(prov); } else if(e.code !== "auth/popup-closed-by-user") authErr(e); }
+}
+async function emailAuth(){
+  const email = $("#auEmail").value.trim(), pass = $("#auPass").value;
+  try{
+    if(AUTH_MODE === "signup"){ const r = await AUTH.createUserWithEmailAndPassword(email, pass); const n = $("#auName").value.trim(); if(n) await r.user.updateProfile({ displayName:n }); USER = r.user; await saveUser({ name:n || email.split("@")[0], created: firebase.firestore.FieldValue.serverTimestamp() }); }
+    else await AUTH.signInWithEmailAndPassword(email, pass);
+    closeAuth();
+  }catch(e){ authErr(e); }
+}
+async function resetPass(){ const email = $("#auEmail").value.trim(); if(!email){ $("#auErr").textContent = t("d.needEmail"); return; } try{ await AUTH.sendPasswordResetEmail(email); $("#auErr").textContent = t("d.resetSent"); }catch(e){ authErr(e); } }
+function firstName(){ return ((USER && (USER.displayName || UDOC.name || (USER.email || "").split("@")[0])) || "").split(" ")[0]; }
+function renderUser(){
+  const lbl = $("#userLbl"), av = $("#userAv");
+  if(USER){ lbl.textContent = firstName() || t("nav.space"); av.textContent = (firstName()[0] || "★").toUpperCase(); }
+  else { lbl.textContent = t("d.enter"); av.textContent = "👤"; }
+  $("#spGuest").style.display = USER ? "none" : "flex"; $("#spUser").style.display = USER ? "" : "none";
+  $("#adminBox").style.display = USER && IS_ADMIN ? "" : "none";
+  renderSpace(); if(USER && IS_ADMIN) loadAdmin();
+}
+async function renderSpace(){
+  if(!USER) return;
+  const nm = USER.displayName || UDOC.name || (USER.email || "").split("@")[0];
+  $("#spName").textContent = nm; $("#spEmail").textContent = USER.email || ""; $("#spAv").textContent = (nm[0] || "★").toUpperCase();
+  $("#spPlan").textContent = PRO ? "PRO ✓" : t("d.free2"); $("#spFavN").textContent = FAVS.size;
+  $("#spScan").textContent = LAST_SCAN ? `${LAST_SCAN.total}/100 · ${t("d.vt." + LAST_SCAN.vt)}` : "—";
+  try{ $("#spCreaN").textContent = (await libAll()).length; }catch(e){ $("#spCreaN").textContent = "—"; }
+  const favs = SONGS.filter(s => FAVS.has(s.id)), el = $("#favList");
+  el.innerHTML = favs.length ? favs.map(s => `<div class="fav"><div><b>${esc(s.title[LANG])}</b><div class="note">${esc(s.genre_name[LANG])} · ${s.bpm} BPM</div></div><div class="acts" style="display:flex;gap:6px"><button class="btn ghost small" data-fplay="${esc(s.id)}">${t("d.listen")}</button><button class="btn primary small" data-fsing="${esc(s.id)}">${canSing(s) ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small heart on" data-fav="${esc(s.id)}" aria-label="Favorito">♥</button></div></div>`).join("")
+    : `<div class="empty" style="padding:20px">${t("d.favEmpty")}</div>`;
+  el.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => toggleFav(b.dataset.fav));
+  el.querySelectorAll("[data-fplay]").forEach(b => b.onclick = () => { const s = SONGS.find(x => x.id === b.dataset.fplay); if(PREVIEW && PREVIEW.id === s.id){ stopPreview(); return; } playSong(s, { loops:1, guide:true, transpose:suggestTranspose(s) }); });
+  el.querySelectorAll("[data-fsing]").forEach(b => b.onclick = () => { const s = SONGS.find(x => x.id === b.dataset.fsing); if(!canSing(s)){ goPlans(t("d.lockedMsg")); return; } selectSong(s.id, true); });
+}
+
+/* Panel del dueno: todo lo que pasa en la web */
+async function loadAdmin(){
+  const kp = $("#adKpis"); kp.innerHTML = "…";
+  let users = [];
+  try{ const q = await DB.collection("users").get(); q.forEach(d => users.push(d.data())); }catch(e){}
+  let pro = 0; try{ pro = ((await fetch("data/premium.json?v=" + Date.now()).then(r => r.json())).hashes || []).length; }catch(e){}
+  const favCount = {}; users.forEach(u => (u.favorites || []).forEach(id => favCount[id] = (favCount[id] || 0) + 1));
+  const totalFavs = Object.values(favCount).reduce((a, b) => a + b, 0);
+  const today = SONGS.length ? SONGS[0].date : "";
+  const kpis = [[t("d.ad.users"), users.length], [t("d.ad.pro"), pro], [t("d.ad.mrr"), (pro * 2.99).toLocaleString(LANG === "es" ? "es-ES" : "en-US", { style:"currency", currency:"EUR" })],
+    [t("d.ad.songs"), `${SONGS.length} (+${SONGS.filter(s => s.date === today).length})`], [t("d.ad.rank"), (RANK && RANK.entries || []).length], [t("d.ad.favs"), totalFavs]];
+  kp.innerHTML = kpis.map(([k, v]) => `<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join("");
+  $("#adUpd").textContent = t("d.ad.upd", { d:new Date().toLocaleString(LANG === "es" ? "es-ES" : "en-US", { dateStyle:"medium", timeStyle:"short" }) });
+  const top = Object.entries(favCount).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  $("#adTop").innerHTML = top.length ? top.map(([id, n]) => { const s = SONGS.find(x => x.id === id); return `<div><span>${esc(s ? s.title[LANG] : id)}</span><b>♥ ${n}</b></div>`; }).join("") : `<div><span>${t("d.ad.none")}</span></div>`;
+  const ts = u => (u.created && u.created.seconds) || 0;
+  const recent = users.slice().sort((a, b) => ts(b) - ts(a)).slice(0, 6);
+  $("#adUsers").innerHTML = recent.length ? recent.map(u => `<div><span>${esc(u.name || "—")} · <span class="muted">${esc(u.email || "")}</span></span><b>${u.proCode ? "PRO" : ""}</b></div>`).join("") : `<div><span>${t("d.ad.none")}</span></div>`;
+  const eng = $("#adEng"); eng.innerHTML = "…";
+  try{
+    const runs = (await fetch("https://api.github.com/repos/ivanjalda/Talento-Vocal/actions/runs?per_page=40").then(r => r.json())).workflow_runs || [];
+    const want = [["Motor diario Talento Vocal", "d.ad.e1"], ["Suscriptores PRO (Stripe)", "d.ad.e2"], ["pages-build-deployment", "d.ad.e3"]];
+    eng.innerHTML = want.map(([name, key]) => { const r = runs.find(x => x.name === name);
+      if(!r) return `<div><span>${t(key)}</span><span class="muted">${t("d.ad.none")}</span></div>`;
+      const st = r.status !== "completed" ? ["run", t("d.ad.runS")] : r.conclusion === "success" ? ["ok", t("d.ad.okS")] : ["bad", t("d.ad.badS")];
+      const when = new Date(r.updated_at).toLocaleString(LANG === "es" ? "es-ES" : "en-US", { dateStyle:"short", timeStyle:"short" });
+      return `<div><span>${t(key)}<br><span class="note">${when}</span></span><span class="${st[0]}">${st[1]}</span></div>`; }).join("");
+  }catch(e){ eng.innerHTML = `<div><span>${t("d.ad.none")}</span></div>`; }
+}
+
+/* =========================================================
+   ASISTENTE VIRTUAL (respuestas automaticas)
+   ========================================================= */
+const BOT = [
+  { k:["escan","scan","puntu","score","tipo de voz","voice type","potencial","adn","dna","rango","range"], a:"bot.a.scan", go:"#scanner" },
+  { k:["grab","record","estudio","studio","cantar","sing","afin","tune","mezcl","mix","base"], a:"bot.a.studio", go:"#studio" },
+  { k:["descarg","download","video","tiktok","reels","shorts","guardar","save","creacion","creation","wav","mp4"], a:"bot.a.dl", go:"#creaciones" },
+  { k:["cancel","baja","darme de baja","unsubscribe"], a:"bot.a.cancel", go:"#planes" },
+  { k:["codigo","code","activar","activate","no me llega","not received"], a:"bot.a.code", go:"#planes" },
+  { k:["pro","precio","price","cuesta","cost","pagar","pay","suscrip","subscri","premium","plan"], a:"bot.a.pro", go:"#planes" },
+  { k:["cuenta","account","registr","sign","login","entrar","favorit","favourite","favorite","perfil","profile","espacio","space"], a:"bot.a.account", go:"#espacio", auth:true },
+  { k:["privac","datos","data","cookie","seguridad","security","se guarda","stored"], a:"bot.a.privacy", go:"legal.html" },
+  { k:["microf","mic","permiso","permission","no graba","not record","no funciona","not working"], a:"bot.a.mic", go:"#legal" },
+  { k:["licen","derecho","copyright","usar la cancion","use the song","redes","social","monetiz"], a:"bot.a.lic", go:"legal.html#licencia" },
+  { k:["ranking","telegram","talento del dia","talent of the day","alias"], a:"bot.a.rank", go:"#ranking" },
+  { k:["contact","correo","email","mail","humano","human","persona","person","ayuda","help","soporte","support"], a:"bot.a.contact" }
+];
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+function botSay(text, go, auth){
+  const m = document.createElement("div"); m.className = "msg b"; m.textContent = text;
+  if(go || auth){ const a = document.createElement(auth ? "button" : "a"); a.className = "go"; a.textContent = t("bot.go");
+    if(auth) a.onclick = () => { if(USER) document.getElementById("espacio").scrollIntoView({ behavior:"smooth" }); else openAuth(); };
+    else { a.href = go; if(go.startsWith("#")) a.addEventListener("click", () => { if(innerWidth < 700) $("#botPanel").classList.remove("show"); }); }
+    m.appendChild(document.createElement("br")); m.appendChild(a); }
+  $("#botMsgs").appendChild(m); $("#botMsgs").scrollTop = 1e9;
+}
+function botUser(text){ const m = document.createElement("div"); m.className = "msg u"; m.textContent = text; $("#botMsgs").appendChild(m); }
+function botAnswer(q){
+  const n = norm(q); let best = null, score = 0;
+  for(const it of BOT){ const s = it.k.filter(k => n.includes(norm(k))).length; if(s > score){ score = s; best = it; } }
+  setTimeout(() => { if(best) botSay(t(best.a), best.go, best.auth); else { botSay(t("bot.fallback")); } }, 350);
+}
+function botChips(){
+  const c = [["bot.c1","escanear voz scan"],["bot.c2","precio pro price"],["bot.c3","descargar video download"],["bot.c4","crear cuenta account"],["bot.c5","cancelar cancel"]];
+  $("#botChips").innerHTML = ""; c.forEach(([k, q]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t(k); b.onclick = () => { botUser(t(k)); botAnswer(q); }; $("#botChips").appendChild(b); });
+}
+function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.classList.contains("show") && !$("#botMsgs").children.length){ botSay(t("bot.hello")); } botChips(); if(p.classList.contains("show") && innerWidth > 700) $("#botIn").focus(); }
+
+/* =========================================================
    ARRANQUE
    ========================================================= */
 {
@@ -1366,12 +1713,23 @@ function renderTelegram(){
   $("#saveBtn").onclick = saveTake;
   $("#videoBtn").onclick = e => { if(TAKE && TAKE.wav) makeVideo(TAKE.wav, { songId:TAKE.song.id, title:TAKE.song.title, bpm:TAKE.song.bpm, lyrics:TAKE.song.lyrics }, $("#videoStatus"), e.currentTarget); };
   $("#proActivate").onclick = () => activatePro($("#proCode").value);
+  $("#userBtn").onclick = () => USER ? document.getElementById("espacio").scrollIntoView({ behavior:"smooth" }) : openAuth();
+  $("#spLogin").onclick = openAuth; $("#auClose").onclick = closeAuth; $("#authModal").addEventListener("click", e => { if(e.target.id === "authModal") closeAuth(); });
+  $("#googleBtn").onclick = googleLogin; $("#auSubmit").onclick = emailAuth; $("#auReset").onclick = resetPass;
+  $("#auSwitch").onclick = () => setAuthMode(AUTH_MODE === "login" ? "signup" : "login");
+  $("#auPass").addEventListener("keydown", e => { if(e.key === "Enter") emailAuth(); });
+  $("#spLogout").onclick = async () => { await AUTH.signOut(); toast(t("d.bye")); };
+  $("#adRefresh").onclick = loadAdmin;
+  $("#botBtn").onclick = openBot; $("#botClose").onclick = () => $("#botPanel").classList.remove("show");
+  $("#botForm").addEventListener("submit", e => { e.preventDefault(); const q = $("#botIn").value.trim(); if(!q) return; botUser(q); $("#botIn").value = ""; botAnswer(q); });
+  document.addEventListener("keydown", e => { if(e.key === "Escape"){ closeAuth(); $("#botPanel").classList.remove("show"); } });
+  initFirebase();
   $("#proCode").addEventListener("keydown", e => { if(e.key === "Enter") activatePro($("#proCode").value); });
   $("#buyBtn").addEventListener("click", e => { if(!CONFIG.stripeLink){ e.preventDefault(); toast(t("d.proSoon")); } });
   [["k_tune","o_tune","%"],["k_speed","o_speed","%"],["k_rev","o_rev","%"],["k_voice","o_voice","%"],["k_beat","o_beat","%"],["k_sync","o_sync"," ms"]].forEach(([k, o, u]) => { $("#" + k).oninput = e => $("#" + o).textContent = e.target.value + u; });
   window.addEventListener("resize", sizeScope); sizeScope();
   const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting) $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin:"-45% 0px -50% 0px" });
-  ["scanner","songs","studio","creaciones","ranking","planes","legal"].forEach(id => io.observe(document.getElementById(id)));
+  ["scanner","songs","studio","creaciones","ranking","espacio","planes","legal"].forEach(id => io.observe(document.getElementById(id)));
   if(CONFIG.cloudflareToken){ const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token:CONFIG.cloudflareToken })); document.body.appendChild(s); }
   applyLang(LANG);
   if(LAST_SCAN) showResult(LAST_SCAN, false);
