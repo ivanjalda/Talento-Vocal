@@ -25,6 +25,13 @@
 </script>
 <style>
 .daily{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 22px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.daily .dl-k{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}.daily a{font-weight:700}.daily .dl-tip{color:var(--muted,#9aa4b2);font-size:14px;flex-basis:100%}
+.lygrid{display:grid;grid-template-columns:minmax(260px,.8fr) 2fr;gap:18px}@media(max-width:860px){.lygrid{grid-template-columns:1fr}}
+.lylist{padding:14px;display:flex;flex-direction:column;gap:10px;max-height:640px}.lylist input{background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px}
+#lyList{overflow:auto;display:flex;flex-direction:column;gap:6px}.lyitem{all:unset;cursor:pointer;display:block;padding:12px 14px;border-radius:12px;border:1px solid transparent;position:relative}.lyitem:hover{background:var(--panel2)}.lyitem.on{border-color:var(--pink);background:var(--panel2)}
+.lyitem b{display:block}.lyitem small{color:var(--dim)}.lyitem .pro{position:absolute;right:12px;top:12px;font-size:10px;font-weight:800;color:var(--gold)}
+.lysheet{padding:22px}.lyhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-start}.seg{display:flex;border:1px solid var(--line2);border-radius:999px;overflow:hidden}.seg button{all:unset;cursor:pointer;padding:8px 14px;font-weight:700;font-size:14px;color:var(--dim)}.seg button.on{background:var(--grad);color:#fff}
+.lybody{columns:2 280px;column-gap:36px;margin:18px 0}.lybody .pt,.lyrics .pt{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin:14px 0 4px;break-after:avoid}.lybody p{font-size:17px;margin:2px 0;break-inside:avoid}
+.lyrics{justify-content:flex-start!important;max-height:460px;overflow:auto;scroll-behavior:smooth}
 :root{
   --bg:#07080b;--panel:#0e1117;--panel2:#141922;--line:#222a36;--line2:#2d3746;
   --text:#e9eef6;--muted:#8d97a9;--dim:#5d6778;
@@ -317,6 +324,7 @@ footer a:hover{color:var(--text)}
     <nav class="main" id="nav">
       <a href="#scanner" data-i18n="nav.scan">Escáner vocal</a>
       <a href="#songs" data-i18n="nav.songs">Canciones</a>
+      <a href="#letras" data-i18n="nav.lyrics">Letras</a>
       <a href="#studio" data-i18n="nav.studio">Estudio</a>
       <a href="#creaciones" data-i18n="nav.lib">Mis creaciones</a>
       <a href="#ranking" data-i18n="nav.rank">Ranking</a>
@@ -343,6 +351,7 @@ footer a:hover{color:var(--text)}
       <div class="cta">
         <a class="btn primary" href="#scanner" data-i18n="hero.cta">🎙️ Escanear mi voz gratis</a>
         <a class="btn ghost" href="#songs" data-i18n="hero.cta2">Ver canciones del día</a>
+        <button class="btn ghost" id="installBtn" style="display:none" data-i18n="d.install">📲 Instalar app</button>
       </div>
       <div class="daily" id="daily" style="display:none"><span class="dl-k" data-i18n="dl.k">Hoy en Talento Vocal</span><a id="dlSong" href="#songs"></a><span class="dl-tip" id="dlTip"></span></div>
       <div class="stats">
@@ -438,6 +447,30 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
+<section class="block" id="letras">
+  <div class="wrap">
+    <div class="sh"><div><span class="tag" data-i18n="ly.tag">Letras originales</span><h2 data-i18n="ly.title">Letras para cantar</h2><p data-i18n="ly.sub">Cada canción trae su letra completa: estrofas, estribillo y puente, en español y en inglés. Elige una, léela, cópiala y cántala en el estudio con la letra en pantalla, como en un karaoke.</p></div><a class="btn ghost small" href="canciones/" data-i18n="ly.all">Ver todas las letras</a></div>
+    <div class="lygrid">
+      <div class="panel lylist">
+        <input type="search" id="lySearch" placeholder="Busca por título o por una frase…" data-i18n-ph="ly.search" aria-label="Buscar letra">
+        <div id="lyList"><div class="empty" data-i18n="songs.loading">Cargando catálogo…</div></div>
+      </div>
+      <div class="panel lysheet">
+        <div class="lyhead"><div><span class="tag" id="lyGenre"></span><h3 id="lyTitle">—</h3><p class="note" id="lyMeta"></p></div>
+          <div class="seg" id="lyLang" role="group" aria-label="Idioma de la letra"><button type="button" data-l="es">Español</button><button type="button" data-l="en">English</button></div></div>
+        <div class="lybody" id="lyBody"></div>
+        <div class="transport">
+          <button class="btn primary" id="lySing" data-i18n="d.lySing">🎤 Cantar con esta letra</button>
+          <button class="btn ghost small" id="lyCopy" data-i18n="ly.copy">📋 Copiar letra</button>
+          <button class="btn ghost small" id="lyDl" data-i18n="ly.dl">⬇ Descargar letra</button>
+          <button class="btn ghost small heart" id="lyFav" aria-label="Favorito">♡</button>
+        </div>
+        <p class="note" data-i18n="ly.lic">Letras originales de Community16 LLC (Talento Vocal). Puedes cantarlas y publicar tu versión en redes mencionando a Talento Vocal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="studio">
   <div class="wrap">
     <div class="sh"><div><span class="tag" data-i18n="studio.tag">Módulo 3 · Autoafinado y mezcla</span><h2 data-i18n="studio.title">Tu estudio de grabación</h2><p data-i18n="studio.sub">Canta encima de la base. Al terminar, afinamos tu voz a la escala de la canción, la ecualizamos, le damos reverberación de estudio y la sincronizamos con el ritmo. Descárgala lista para publicar.</p></div></div>
@@ -449,12 +482,14 @@ footer a:hover{color:var(--text)}
         <div class="ctrl">
           <div class="box"><label data-i18n="studio.song">Canción</label><select id="stSelect" aria-label="Canción"></select></div>
           <div class="box"><label><span data-i18n="studio.key">Tono para tu voz</span> <output id="trOut">0</output></label><input type="range" id="transpose" min="-7" max="7" value="0" aria-label="Tono"></div>
-          <div class="box"><label data-i18n="studio.len">Duración</label><select id="loops" aria-label="Duración"><option value="1" data-i18n="studio.short">Corta (8 compases)</option><option value="2" selected data-i18n="studio.long">Completa (16 compases)</option></select></div>
+          <div class="box"><label data-i18n="studio.len">Duración</label><select id="loops" aria-label="Duración"><option value="1" data-i18n="studio.short">Estrofa (8 compases)</option><option value="2" selected data-i18n="studio.long">Estrofa + estribillo (16 compases)</option><option value="4" data-i18n="studio.l4">Media canción (32 compases)</option><option value="6" data-i18n="studio.l6">⭐ Canción entera (48 compases) · PRO</option></select></div>
+          <div class="box"><label data-i18n="studio.klang">Letra en</label><select id="kLang" aria-label="Letra"><option value="es">Español</option><option value="en">English</option></select></div>
           <div class="box"><label><input type="checkbox" id="guide" checked> <span data-i18n="studio.guide">Melodía guía</span></label><label style="margin-top:8px"><input type="checkbox" id="phones" checked> <span data-i18n="studio.phones">Uso auriculares</span></label></div>
         </div>
         <div class="transport">
           <button class="btn ghost" id="previewBtn" data-i18n="studio.listen">▶ Escuchar base</button>
           <button class="btn primary" id="recBtn" data-i18n="studio.rec">● Grabar mi voz</button>
+          <button class="btn ghost" id="warmBtn" data-i18n="studio.warm">🔥 Calentamiento guiado</button>
         </div>
         <div class="progress"><i id="stProg"></i></div>
         <div class="status" id="stStatus" data-i18n="studio.tip">Consejo: con auriculares tu grabación sale más limpia.</div>
@@ -571,6 +606,7 @@ footer a:hover{color:var(--text)}
           <li data-i18n="plan.f7">Hasta 3 creaciones guardadas</li>
           <li data-i18n="plan.f8">Ranking y tarjeta ADN para compartir</li>
           <li data-i18n="plan.f9">Cuenta gratuita con Mi espacio y favoritos</li>
+          <li data-i18n="plan.f10">Letras completas para leer, copiar y cantar con karaoke</li>
         </ul>
         <a class="btn ghost" href="#scanner" data-i18n="plan.freeCta">Empezar gratis</a>
       </div>
@@ -586,6 +622,7 @@ footer a:hover{color:var(--text)}
           <li data-i18n="plan.p5">Vídeos verticales limpios, sin sello</li>
           <li data-i18n="plan.p6">Hasta 50 creaciones guardadas</li>
           <li data-i18n="plan.p7">Tarjeta ADN con tus 4 medidas vocales</li>
+          <li data-i18n="plan.p10">Canción entera (48 compases) con toda la letra en pantalla</li>
           <li data-i18n="plan.p8">PRO en todos tus dispositivos con tu cuenta</li>
           <li data-i18n="plan.p9">Canal privado de Telegram PRO con la canción del día (muy pronto)</li>
         </ul>
@@ -634,7 +671,7 @@ footer a:hover{color:var(--text)}
     </div>
     <div>
       <h5 data-i18n="foot.nav">Secciones</h5>
-      <ul><li><a href="#scanner" data-i18n="nav.scan">Escáner vocal</a></li><li><a href="#songs" data-i18n="nav.songs">Canciones</a></li><li><a href="#studio" data-i18n="nav.studio">Estudio</a></li><li><a href="#creaciones" data-i18n="nav.lib">Mis creaciones</a></li><li><a href="#ranking" data-i18n="nav.rank">Ranking</a></li><li><a href="#planes" data-i18n="nav.plans">Planes</a></li><li><a href="legal.html" data-i18n="foot.legal">Privacidad y aviso legal</a></li></ul>
+      <ul><li><a href="#scanner" data-i18n="nav.scan">Escáner vocal</a></li><li><a href="#songs" data-i18n="nav.songs">Canciones</a></li><li><a href="#letras" data-i18n="nav.lyrics">Letras</a></li><li><a href="#studio" data-i18n="nav.studio">Estudio</a></li><li><a href="#creaciones" data-i18n="nav.lib">Mis creaciones</a></li><li><a href="#ranking" data-i18n="nav.rank">Ranking</a></li><li><a href="#planes" data-i18n="nav.plans">Planes</a></li><li><a href="legal.html" data-i18n="foot.legal">Privacidad y aviso legal</a></li></ul>
     </div>
     <div>
       <h5 data-i18n="foot.more">Más webs de Community16</h5>
@@ -715,7 +752,7 @@ const I18N = {
   "pro.reportLock":"🔒 Informe vocal completo con PRO","pro.unlock":"Desbloquear PRO",
   "songs.tag":"Módulo 2 · Catálogo propio","songs.title":"Canciones originales","songs.sub":"Nuestro motor compone cada día nuevas canciones con acordes, ritmo, melodía guía y letra. Son 100% originales y puedes usarlas gratis en tus redes.","songs.loading":"Cargando catálogo…","songs.more":"Ver más canciones",
   "studio.tag":"Módulo 3 · Autoafinado y mezcla","studio.title":"Tu estudio de grabación","studio.sub":"Canta encima de la base. Al terminar, afinamos tu voz a la escala de la canción, la ecualizamos, le damos reverberación de estudio y la sincronizamos con el ritmo. Descárgala lista para publicar.",
-  "studio.ready":"Listo","studio.song":"Canción","studio.key":"Tono para tu voz","studio.len":"Duración","studio.short":"Corta (8 compases)","studio.long":"Completa (16 compases)","studio.guide":"Melodía guía","studio.phones":"Uso auriculares",
+  "studio.ready":"Listo","studio.song":"Canción","studio.key":"Tono para tu voz","studio.len":"Duración","studio.short":"Estrofa (8 compases)","studio.long":"Estrofa + estribillo (16 compases)","studio.l4":"Media canción (32 compases)","studio.l6":"⭐ Canción entera (48 compases) · PRO","studio.klang":"Letra en","studio.warm":"🔥 Calentamiento guiado","studio.guide":"Melodía guía","studio.phones":"Uso auriculares",
   "studio.listen":"▶ Escuchar base","studio.rec":"● Grabar mi voz","studio.tip":"Consejo: con auriculares tu grabación sale más limpia.","studio.nolyrics":"Elige una canción para ver la letra.",
   "mix.tag":"Mezcla automática","mix.title":"Tu pista está lista","mix.tune":"Autoafinado","mix.speed":"Naturalidad","mix.reverb":"Reverberación","mix.voice":"Volumen voz","mix.beat":"Volumen base","mix.sync":"Ajuste de sincronía",
   "mix.apply":"Aplicar cambios","mix.raw":"Escuchar voz original","mix.dl":"⬇ Descargar pista (WAV)","mix.save":"💾 Guardar en Mis creaciones","mix.video":"🎬 Vídeo vertical (TikTok/Reels)",
@@ -750,7 +787,7 @@ const I18N = {
   "d.e.pass":"La contraseña no coincide. Prueba otra vez o pulsa «He olvidado mi contraseña».","d.e.user":"Ese correo aún no tiene cuenta. Pulsa «Créala gratis».","d.e.inuse":"Ese correo ya tiene cuenta. Entra con él.","d.e.weak":"Usa una contraseña de al menos 6 caracteres.","d.e.mail":"Revisa el correo: parece que falta algo.","d.e.gen":"Vuelve a intentarlo en un momento.","d.e.popup":"Abriendo Google en esta misma pestaña…",
   "d.favOn":"Añadida a tus favoritos ♥","d.favOff":"Quitada de favoritos","d.favHint":"Crea tu cuenta gratis para guardar tus favoritos en todos tus dispositivos.","d.favEmpty":"Pulsa ♡ en cualquier canción para guardarla aquí.","d.free2":"Gratis",
   "d.ad.users":"Usuarios registrados","d.ad.pro":"Suscriptores PRO","d.ad.mrr":"Ingresos al mes (estimado)","d.ad.songs":"Canciones en catálogo","d.ad.rank":"Voces en el ranking","d.ad.favs":"Favoritos guardados","d.ad.upd":"Datos en tiempo real · {d}",
-  "dl.k":"Hoy en Talento Vocal","d.dlSong":"Canción del día: «{t}» →","d.dlTip":"💡 {t}","d.ad.e4":"Mantenimiento automático (busca y corrige fallos)","d.ad.e5":"Mejora diaria (páginas nuevas para Google)","d.ad.fx":"{n} arreglos hechos solo","d.ad.pg":"{n} páginas · {m} en el mapa de Google","d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
+  "dl.k":"Hoy en Talento Vocal","nav.lyrics":"Letras","ly.tag":"Letras originales","ly.title":"Letras para cantar","ly.sub":"Cada canción trae su letra completa: estrofas, estribillo y puente, en español y en inglés. Elige una, léela, cópiala y cántala en el estudio con la letra en pantalla, como en un karaoke.","ly.all":"Ver todas las letras","ly.search":"Busca por título o por una frase…","ly.copy":"📋 Copiar letra","ly.dl":"⬇ Descargar letra","ly.lic":"Letras originales de Community16 LLC (Talento Vocal). Puedes cantarlas y publicar tu versión en redes mencionando a Talento Vocal.","d.lySing":"🎤 Cantar con esta letra","d.copied":"Letra copiada","d.lyNone":"Ninguna letra coincide. Prueba con otra palabra.","d.lyrBtn":"📝 Letra","lp.v1":"Estrofa 1","lp.ch":"Estribillo","lp.v2":"Estrofa 2","lp.br":"Puente","d.fullPro":"La canción entera con toda la letra es parte de PRO.","d.warmStop":"⏹ Parar calentamiento","d.warmStep":"Calentando · canta «{v}» siguiendo las notas ({n})","d.warmDone":"¡Voz lista! Ya puedes grabar con todo.","d.install":"📲 Instalar app","d.installed":"App instalada","d.share":"📤 Compartir","plan.f10":"Letras completas para leer, copiar y cantar con karaoke","plan.p10":"Canción entera (48 compases) con toda la letra en pantalla","d.dlSong":"Canción del día: «{t}» →","d.dlTip":"💡 {t}","d.ad.e4":"Mantenimiento automático (busca y corrige fallos)","d.ad.e5":"Mejora diaria (páginas nuevas para Google)","d.ad.fx":"{n} arreglos hechos solo","d.ad.pg":"{n} páginas · {m} en el mapa de Google","d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
   "bot.hello":"¡Hola! Soy el asistente de Talento Vocal. ¿En qué te ayudo? Elige un tema o escríbeme tu pregunta.","bot.fallback":"Puedo ayudarte con el escáner, el estudio, las descargas, los planes, tu cuenta y la privacidad. Elige un tema:","bot.go":"Ir allí →",
   "bot.c1":"Escanear mi voz","bot.c2":"Precio de PRO","bot.c3":"Descargar vídeo","bot.c4":"Crear cuenta","bot.c5":"Cancelar suscripción",
   "bot.a.scan":"Pulsa el botón rojo del Escáner y canta 15 segundos: una nota cómoda, luego sube a tu nota más aguda y baja a la más grave. Verás tu puntuación de 0 a 100 y tu tipo de voz.",
@@ -799,7 +836,7 @@ const I18N = {
   "pro.reportLock":"🔒 Full vocal report with PRO","pro.unlock":"Unlock PRO",
   "songs.tag":"Module 2 · Own catalogue","songs.title":"Original songs","songs.sub":"Our engine composes new songs every day with chords, rhythm, guide melody and lyrics. They are 100% original and free to use on your socials.","songs.loading":"Loading catalogue…","songs.more":"Show more songs",
   "studio.tag":"Module 3 · Auto-tune and mix","studio.title":"Your recording studio","studio.sub":"Sing over the beat. When you finish, we tune your voice to the song's scale, EQ it, add studio reverb and sync it to the rhythm. Download it ready to post.",
-  "studio.ready":"Ready","studio.song":"Song","studio.key":"Key for your voice","studio.len":"Length","studio.short":"Short (8 bars)","studio.long":"Full (16 bars)","studio.guide":"Guide melody","studio.phones":"I'm using headphones",
+  "studio.ready":"Ready","studio.song":"Song","studio.key":"Key for your voice","studio.len":"Length","studio.short":"Verse (8 bars)","studio.long":"Verse + chorus (16 bars)","studio.l4":"Half song (32 bars)","studio.l6":"⭐ Full song (48 bars) · PRO","studio.klang":"Lyrics in","studio.warm":"🔥 Guided warm-up","studio.guide":"Guide melody","studio.phones":"I'm using headphones",
   "studio.listen":"▶ Play beat","studio.rec":"● Record my voice","studio.tip":"Tip: headphones give you a cleaner recording.","studio.nolyrics":"Pick a song to see the lyrics.",
   "mix.tag":"Automatic mix","mix.title":"Your track is ready","mix.tune":"Auto-tune","mix.speed":"Naturalness","mix.reverb":"Reverb","mix.voice":"Voice volume","mix.beat":"Beat volume","mix.sync":"Sync adjust",
   "mix.apply":"Apply changes","mix.raw":"Play original voice","mix.dl":"⬇ Download track (WAV)","mix.save":"💾 Save to My creations","mix.video":"🎬 Vertical video (TikTok/Reels)",
@@ -833,7 +870,7 @@ const I18N = {
   "d.e.pass":"The password doesn't match. Try again or tap “I forgot my password”.","d.e.user":"That email has no account yet. Tap “Create one free”.","d.e.inuse":"That email already has an account. Sign in with it.","d.e.weak":"Use a password with at least 6 characters.","d.e.mail":"Check the email address.","d.e.gen":"Please try again in a moment.","d.e.popup":"Opening Google in this tab…",
   "d.favOn":"Added to your favourites ♥","d.favOff":"Removed from favourites","d.favHint":"Create your free account to keep your favourites on all your devices.","d.favEmpty":"Tap ♡ on any song to save it here.","d.free2":"Free",
   "d.ad.users":"Registered users","d.ad.pro":"PRO subscribers","d.ad.mrr":"Monthly revenue (estimate)","d.ad.songs":"Songs in catalogue","d.ad.rank":"Voices in ranking","d.ad.favs":"Saved favourites","d.ad.upd":"Live data · {d}",
-  "dl.k":"Today on Talento Vocal","d.dlSong":"Song of the day: “{t}” →","d.dlTip":"💡 {t}","d.ad.e4":"Automatic maintenance (finds and fixes issues)","d.ad.e5":"Daily improvement (new pages for Google)","d.ad.fx":"{n} fixes done automatically","d.ad.pg":"{n} pages · {m} in the Google sitemap","d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
+  "dl.k":"Today on Talento Vocal","nav.lyrics":"Lyrics","ly.tag":"Original lyrics","ly.title":"Lyrics to sing","ly.sub":"Every song comes with full lyrics: verses, chorus and bridge, in English and Spanish. Pick one, read it, copy it and sing it in the studio with the lyrics on screen, karaoke style.","ly.all":"See all lyrics","ly.search":"Search by title or a line…","ly.copy":"📋 Copy lyrics","ly.dl":"⬇ Download lyrics","ly.lic":"Original lyrics by Community16 LLC (Talento Vocal). You can sing them and post your version on social media crediting Talento Vocal.","d.lySing":"🎤 Sing with these lyrics","d.copied":"Lyrics copied","d.lyNone":"No lyrics match. Try another word.","d.lyrBtn":"📝 Lyrics","lp.v1":"Verse 1","lp.ch":"Chorus","lp.v2":"Verse 2","lp.br":"Bridge","d.fullPro":"The full song with all lyrics is part of PRO.","d.warmStop":"⏹ Stop warm-up","d.warmStep":"Warming up · sing “{v}” with the notes ({n})","d.warmDone":"Voice ready! Time to record.","d.install":"📲 Install app","d.installed":"App installed","d.share":"📤 Share","plan.f10":"Full lyrics to read, copy and sing karaoke style","plan.p10":"Full song (48 bars) with all lyrics on screen","d.dlSong":"Song of the day: “{t}” →","d.dlTip":"💡 {t}","d.ad.e4":"Automatic maintenance (finds and fixes issues)","d.ad.e5":"Daily improvement (new pages for Google)","d.ad.fx":"{n} fixes done automatically","d.ad.pg":"{n} pages · {m} in the Google sitemap","d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
   "bot.hello":"Hi! I'm the Talento Vocal assistant. How can I help? Pick a topic or type your question.","bot.fallback":"I can help with the scanner, studio, downloads, plans, your account and privacy. Pick a topic:","bot.go":"Go there →",
   "bot.c1":"Scan my voice","bot.c2":"PRO price","bot.c3":"Download video","bot.c4":"Create account","bot.c5":"Cancel subscription",
   "bot.a.scan":"Tap the red Scanner button and sing for 15 seconds: a comfortable note, then up to your highest and down to your lowest. You'll get a 0–100 score and your voice type.",
@@ -1013,7 +1050,7 @@ async function loadData(){
   }catch(e){ $("#songList").innerHTML = `<div class="empty">${t("d.loadErr")}</div>`; return; }
   renderAll();
 }
-function renderAll(){ renderDaily(); renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(typeof renderUser === "function" && AUTH !== undefined) renderUser(); if(typeof botChips === "function") botChips(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
+function renderAll(){ renderDaily(); renderLyrics(); renderChips(); renderSongs(); renderStudio(); renderRanking(); renderTelegram(); renderPlan(); if(typeof renderUser === "function" && AUTH !== undefined) renderUser(); if(typeof botChips === "function") botChips(); if(LAST_SCAN && $("#result").classList.contains("show")) showResult(LAST_SCAN, false); }
 
 /* =========================================================
    PLANES: GRATIS / PRO
@@ -1094,8 +1131,9 @@ function renderSongs(){
       <div class="art">${songArt(s)}</div>
       <h3>${esc(s.title[LANG])}</h3>
       <div class="meta">${s.date === today ? `<span class="new">${t("d.new")}</span>` : ""}${ok ? "" : `<span class="pro">PRO</span>`}<span>${esc(s.genre_name[LANG])}</span><span>${s.bpm} BPM</span><span>${keyName(s.tonic, s.mode)}</span><span>${esc(s.progression.join(" – "))}</span></div>
-      <div class="acts"><button class="btn ghost small" data-play="${esc(s.id)}">${playing ? t("d.stop") : t("d.listen")}</button><button class="btn primary small" data-sing="${esc(s.id)}">${ok ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small heart${FAVS.has(s.id) ? " on" : ""}" data-fav="${esc(s.id)}" aria-label="Favorito">${FAVS.has(s.id) ? "♥" : "♡"}</button></div>
+      <div class="acts"><button class="btn ghost small" data-play="${esc(s.id)}">${playing ? t("d.stop") : t("d.listen")}</button><button class="btn primary small" data-sing="${esc(s.id)}">${ok ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small" data-lyr="${esc(s.id)}">${t("d.lyrBtn")}</button><button class="btn ghost small heart${FAVS.has(s.id) ? " on" : ""}" data-fav="${esc(s.id)}" aria-label="Favorito">${FAVS.has(s.id) ? "♥" : "♡"}</button></div>
     </article>`; }).join("");
+  el.querySelectorAll("[data-lyr]").forEach(b => b.onclick = () => openLyrics(b.dataset.lyr));
   $("#moreBtn").style.display = list.length > SHOWN ? "" : "none";
   el.querySelectorAll("[data-play]").forEach(b => b.onclick = () => {
     const s = SONGS.find(x => x.id === b.dataset.play);
@@ -1233,23 +1271,110 @@ function selectSong(id, scroll){
   renderStudio();
   if(scroll){ $("#studio").scrollIntoView({ behavior:"smooth" }); if(LAST_SCAN) $("#stStatus").textContent = t("d.trsug", { n:$("#transpose").value }); }
 }
+/* =========================================================
+   LETRAS COMPLETAS (estrofas, estribillo y puente)
+   ========================================================= */
+const PART_ORDER = ["v1", "ch", "v2", "ch", "br", "ch"];
+let KLANG = null, LYSEL = null, LYLANG = null;
+const kLang = () => KLANG || LANG;
+function songParts(s, loops, lang){
+  if(!s.sheet){ const l = s.lyrics[lang] || s.lyrics.es; return Array.from({ length:loops }, (_, i) => ({ p:i % 2 ? "ch" : "v1", l })); }
+  const map = {}; s.sheet.forEach(x => map[x.p] = x);
+  return PART_ORDER.slice(0, loops).map(p => ({ p, l:(map[p] && (map[p][lang] || map[p].es)) || [] }));
+}
+const sungLines = (s, loops, lang) => songParts(s, loops, lang).flatMap(x => x.l);
+function lyricText(s, lang){
+  return (s.title[lang] || s.title.es) + "\n\n" + songParts(s, 6, lang).map(x => "[" + t("lp." + x.p) + "]\n" + x.l.join("\n")).join("\n\n") + "\n\n© Community16 LLC · Talento Vocal · " + siteHost();
+}
+function renderLyrics(){
+  if(!SONGS.length) return;
+  const q = norm($("#lySearch").value.trim());
+  const list = SONGS.filter(s => !q || norm(s.title.es + " " + s.title.en + " " + sungLines(s, 6, "es").join(" ") + " " + sungLines(s, 6, "en").join(" ")).includes(q));
+  if(!LYSEL || !SONGS.find(s => s.id === LYSEL)) LYSEL = SONGS[0].id;
+  $("#lyList").innerHTML = list.length ? list.map(s => `<button type="button" class="lyitem${s.id === LYSEL ? " on" : ""}" data-ly="${esc(s.id)}"><b>${esc(s.title[LANG])}</b><small>${esc(s.genre_name[LANG])}${s.theme ? " · " + esc(s.theme[LANG]) : ""}</small>${canSing(s) ? "" : `<span class="pro">PRO</span>`}</button>`).join("")
+    : `<div class="empty">${t("d.lyNone")}</div>`;
+  $("#lyList").querySelectorAll("[data-ly]").forEach(b => b.onclick = () => { LYSEL = b.dataset.ly; renderLyrics(); if(innerWidth < 860) $("#lyBody").scrollIntoView({ behavior:"smooth", block:"start" }); });
+  const s = SONGS.find(x => x.id === LYSEL), L = LYLANG || LANG;
+  $("#lyGenre").textContent = s.genre_name[LANG]; $("#lyTitle").textContent = s.title[L] || s.title.es;
+  $("#lyMeta").textContent = `${s.bpm} BPM · ${keyName(s.tonic, s.mode)}${s.theme ? " · " + s.theme[LANG] : ""}`;
+  $$("#lyLang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
+  $("#lyBody").innerHTML = songParts(s, 6, L).map(x => `<span class="pt">${t("lp." + x.p)}</span>` + x.l.map(l => `<p>${esc(l)}</p>`).join("")).join("");
+  $("#lySing").textContent = canSing(s) ? t("d.lySing") : t("d.locked");
+  const f = FAVS.has(s.id); $("#lyFav").textContent = f ? "♥" : "♡"; $("#lyFav").classList.toggle("on", f);
+}
+function openLyrics(id){ LYSEL = id; renderLyrics(); document.getElementById("letras").scrollIntoView({ behavior:"smooth" }); }
+function singLyrics(){
+  const s = SONGS.find(x => x.id === LYSEL); if(!s) return;
+  if(!canSing(s)){ goPlans(t("d.lockedMsg")); return; }
+  KLANG = LYLANG || LANG; $("#kLang").value = KLANG; $("#loops").value = PRO ? "6" : "2";
+  selectSong(s.id, true); renderStudio();
+}
+
+/* Calentamiento vocal guiado (escalas en tu rango) */
+let WARM = null;
+function stopWarm(done){
+  if(!WARM) return; const W = WARM; WARM = null;
+  try{ W.bus.gain.setTargetAtTime(0, ACTX.currentTime, 0.03); setTimeout(() => { try{ W.bus.disconnect(); }catch(e){} }, 250); }catch(e){}
+  clearInterval(W.timer); $("#warmBtn").textContent = t("studio.warm"); $("#stStatus").textContent = done ? t("d.warmDone") : t("studio.tip");
+}
+function warmup(){
+  if(WARM){ stopWarm(false); return; }
+  const c = ctx(); if(!c){ toast(t("d.nosupport")); return; }
+  stopPreview(); if(REC) return;
+  const lo = LAST_SCAN && LAST_SCAN.lo ? Math.round(LAST_SCAN.lo) : 53, hi = LAST_SCAN && LAST_SCAN.hi ? Math.round(LAST_SCAN.hi) : 69;
+  const pat = [0, 2, 4, 5, 7, 5, 4, 2, 0], vowels = LANG === "es" ? ["Mmm", "U", "O", "A", "I"] : ["Mmm", "Oo", "Oh", "Ah", "Ee"], nd = 0.36, gap = 0.9;
+  const bases = []; for(let b = lo + 2; b + 7 <= hi - 1 && bases.length < 8; b++) bases.push(b);
+  if(bases.length < 3) for(let b = lo; bases.length < 5; b++) bases.push(b);
+  const seq = [...bases, ...bases.slice(0, -1).reverse()], bus = c.createGain(); bus.gain.value = 0.5; bus.connect(c.destination);
+  const t0 = c.currentTime + 0.2, stepLen = pat.length * nd + gap, steps = [];
+  seq.forEach((b, si) => { const st = t0 + si * stepLen; steps.push({ at:st, b, v:vowels[si % vowels.length] });
+    pat.forEach((iv, k) => { const tt = st + k * nd, o = c.createOscillator(), g = c.createGain(); o.type = "triangle"; o.frequency.value = mtof(b + iv);
+      g.gain.setValueAtTime(0.0001, tt); g.gain.linearRampToValueAtTime(0.35, tt + 0.03); g.gain.setTargetAtTime(0.0001, tt + nd * 0.8, 0.05);
+      o.connect(g); g.connect(bus); o.start(tt); o.stop(tt + nd + 0.2); }); });
+  const end = t0 + seq.length * stepLen;
+  WARM = { bus, timer:setInterval(() => { if(!WARM) return; const now = c.currentTime;
+    if(now >= end){ stopWarm(true); return; }
+    const s = steps.filter(x => x.at <= now + 0.05).pop() || steps[0];
+    $("#stStatus").textContent = t("d.warmStep", { v:s.v, n:noteName(s.b) + "–" + noteName(s.b + 7) });
+    $("#stProg").style.width = ((now - t0) / (end - t0) * 100) + "%"; }, 200) };
+  $("#warmBtn").textContent = t("d.warmStop");
+}
+
+/* App instalable (funciona como aplicacion en el movil) */
+let INSTALL_EVT = null;
+function initPWA(){
+  if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); INSTALL_EVT = e; $("#installBtn").style.display = ""; });
+  addEventListener("appinstalled", () => { $("#installBtn").style.display = "none"; toast(t("d.installed")); });
+  $("#installBtn").onclick = async () => { if(!INSTALL_EVT) return; INSTALL_EVT.prompt(); try{ await INSTALL_EVT.userChoice; }catch(e){} INSTALL_EVT = null; $("#installBtn").style.display = "none"; };
+}
+
 function renderStudio(){
   $("#stSelect").innerHTML = SONGS.map(s => `<option value="${esc(s.id)}"${CUR && CUR.id === s.id ? " selected" : ""}>${canSing(s) ? "" : "⭐ "}${esc(s.title[LANG])} · ${esc(s.genre_name[LANG])}</option>`).join("");
   if(!CUR) return;
   const tr = +$("#transpose").value;
   $("#stTitle").textContent = CUR.title[LANG];
   $("#stMeta").innerHTML = `<span>${esc(CUR.genre_name[LANG])}</span><span>${CUR.bpm} BPM</span><span>${keyName(CUR.tonic + tr, CUR.mode)}</span><span>${esc(CUR.progression.join(" – "))}</span>`;
-  $("#lyricsBox").innerHTML = CUR.lyrics[LANG].map((l, i) => `<p data-line="${i}">${esc(l)}</p>`).join("");
+  if(!KLANG) $("#kLang").value = LANG;
+  let n = 0; HL = -2;
+  $("#lyricsBox").innerHTML = songParts(CUR, +$("#loops").value, kLang()).map(x => `<span class="pt">${t("lp." + x.p)}</span>` + x.l.map(l => `<p data-line="${n++}">${esc(l)}</p>`).join("")).join("");
+  $("#lyricsBox").scrollTop = 0;
 }
-function highlightLine(i){ $$("#lyricsBox p").forEach(p => p.classList.toggle("on", +p.dataset.line === i)); }
+let HL = -2;
+function highlightLine(i){
+  if(i === HL) return; HL = i; const box = $("#lyricsBox"); let on = null;
+  $$("#lyricsBox p").forEach(p => { const m = +p.dataset.line === i; p.classList.toggle("on", m); if(m) on = p; });
+  if(on) box.scrollTop = on.offsetTop - box.offsetTop - box.clientHeight / 2 + on.offsetHeight; else if(i < 0) box.scrollTop = 0;
+}
 function studioTick(el, r){
   $("#stProg").style.width = (clamp(el / r.duration, 0, 1) * 100) + "%";
-  if(el >= 0 && CUR) highlightLine(Math.floor(Math.floor(el / r.barLen) / 2) % CUR.lyrics[LANG].length);
+  if(el >= 0 && CUR) highlightLine(Math.floor(Math.floor(el / r.barLen) / 2));
 }
 
 let REC = null, TAKE = null;
 async function startRecording(){
-  if(!CUR) return;
+  if(!CUR) return; stopWarm(false);
+  if(+$("#loops").value === 6 && !PRO){ $("#loops").value = "2"; renderStudio(); goPlans(t("d.fullPro")); return; }
   if(REC){ finishRecording(true); return; }
   if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ toast(t("d.nosupport")); return; }
   const c = ctx(); if(!c){ toast(t("d.nosupport")); return; }
@@ -1430,7 +1555,7 @@ async function saveTake(){
   let items; try{ items = await libAll(); }catch(e){ toast(t("d.libNo")); return; }
   if(items.length >= (PRO ? CONFIG.proLib : CONFIG.freeLib)){ if(PRO) toast(t("d.libFull")); else goPlans(t("d.libFull")); return; }
   const s = TAKE.song;
-  TAKE.savedId = await libTx("readwrite", st => st.add({ date:new Date().toISOString(), songId:s.id, title:s.title, bpm:s.bpm, bars:s.bars, loops:TAKE.opts.loops, lyrics:s.lyrics, tonic:s.tonic + TAKE.opts.transpose, mode:s.mode, wav:TAKE.wav, dur:TAKE.dur, pro:PRO }));
+  TAKE.savedId = await libTx("readwrite", st => st.add({ date:new Date().toISOString(), songId:s.id, title:s.title, bpm:s.bpm, bars:s.bars, loops:TAKE.opts.loops, lyrics:s.lyrics, lines:sungLines(s, TAKE.opts.loops, kLang()), tonic:s.tonic + TAKE.opts.transpose, mode:s.mode, wav:TAKE.wav, dur:TAKE.dur, pro:PRO }));
   toast(t("d.libSaved")); renderLib();
 }
 
@@ -1469,7 +1594,7 @@ async function makeVideo(blob, meta, statusEl, btn){
     const rec = new MediaRecorder(stream, { mimeType:mime, videoBitsPerSecond:3500000 }), chunks = [];
     rec.ondataavailable = e => { if(e.data && e.data.size) chunks.push(e.data); };
     const stopped = new Promise(r => rec.onstop = r);
-    const freq = new Uint8Array(an.frequencyBinCount), barLen = 60 / meta.bpm * 4, lines = (meta.lyrics && (meta.lyrics[LANG] || meta.lyrics.es)) || [];
+    const freq = new Uint8Array(an.frequencyBinCount), barLen = 60 / meta.bpm * 4, seqLines = Array.isArray(meta.lines) && meta.lines.length, lines = seqLines ? meta.lines : ((meta.lyrics && (meta.lyrics[LANG] || meta.lyrics.es)) || []);
     const title = (meta.title && (meta.title[LANG] || meta.title.es)) || "", isPro = PRO, host = siteHost();
     const draw = el => {
       const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, "#1a0712"); gr.addColorStop(.55, "#07080b"); gr.addColorStop(1, "#041a1f"); g.fillStyle = gr; g.fillRect(0, 0, W, H);
@@ -1483,8 +1608,9 @@ async function makeVideo(blob, meta, statusEl, btn){
       g.fillStyle = "#8d97a9"; g.font = "600 22px system-ui,sans-serif"; g.fillText(meta.bpm + " BPM", cx, cy + 70);
       const hg = g.createLinearGradient(cx - 150, 0, cx + 150, 0); hg.addColorStop(0, "#ff2e7e"); hg.addColorStop(1, "#22d3ee");
       g.font = "800 34px system-ui,sans-serif"; g.fillStyle = hg; g.fillText("Talento Vocal", cx, 110);
-      if(lines.length){ const li = Math.max(0, Math.floor(el / barLen / 2)) % lines.length;
-        [[-1, "#4b5566", 30, 780], [0, "#ffffff", 40, 850], [1, "#4b5566", 30, 920]].forEach(([o, col, sz, y]) => { g.fillStyle = col; g.font = `${o ? 600 : 800} ${sz}px system-ui,sans-serif`; wrapText(g, lines[(li + o + lines.length) % lines.length], cx, y, 620, sz + 8); }); }
+      if(lines.length){ const raw = Math.max(0, Math.floor(el / barLen / 2)), li = seqLines ? Math.min(raw, lines.length - 1) : raw % lines.length;
+        [[-1, "#4b5566", 30, 780], [0, "#ffffff", 40, 850], [1, "#4b5566", 30, 920]].forEach(([o, col, sz, y]) => { const k = li + o, txt = seqLines ? (lines[k] || "") : lines[(k + lines.length) % lines.length];
+          if(!txt) return; g.fillStyle = col; g.font = `${o ? 600 : 800} ${sz}px system-ui,sans-serif`; wrapText(g, txt, cx, y, 620, sz + 8); }); }
       const fr = Math.min(1, el / buf.duration); g.fillStyle = "#1a202b"; g.fillRect(80, 1100, W - 160, 8); g.fillStyle = hg; g.fillRect(80, 1100, (W - 160) * fr, 8);
       g.fillStyle = "#8d97a9"; g.font = "600 20px system-ui,sans-serif"; g.fillText(t("d.sungBy") + " · " + host, cx, 1160);
       if(!isPro){ g.save(); g.globalAlpha = .22; g.fillStyle = "#ffffff"; g.font = "900 64px system-ui,sans-serif"; g.translate(cx, 640); g.rotate(-0.35); g.fillText("TALENTO VOCAL", 0, 0); g.font = "800 30px system-ui,sans-serif"; g.fillText(t("d.free"), 0, 44); g.restore(); }
@@ -1496,7 +1622,9 @@ async function makeVideo(blob, meta, statusEl, btn){
     cancelAnimationFrame(raf); rec.stop(); await stopped; try{ src.disconnect(); an.disconnect(); }catch(e){}
     const ext = mime.includes("mp4") ? "mp4" : "webm", out = new Blob(chunks, { type:mime.split(";")[0] }), url = URL.createObjectURL(out), name = `talento-vocal-${meta.songId || "video"}.${ext}`;
     const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
-    if(statusEl){ statusEl.innerHTML = ""; const l = document.createElement("a"); l.href = url; l.download = name; l.className = "btn ghost small"; l.textContent = t("d.vidDl"); statusEl.append(t("d.vidDone") + " ", l); }
+    if(statusEl){ statusEl.innerHTML = ""; const l = document.createElement("a"); l.href = url; l.download = name; l.className = "btn ghost small"; l.textContent = t("d.vidDl"); statusEl.append(t("d.vidDone") + " ", l);
+      try{ const file = new File([out], name, { type:out.type }); if(navigator.canShare && navigator.canShare({ files:[file] })){ const sb = document.createElement("button"); sb.className = "btn primary small"; sb.style.marginLeft = "8px"; sb.textContent = t("d.share");
+        sb.onclick = () => navigator.share({ files:[file], title, text:t("d.sungBy") + " · " + siteHost() }).catch(() => {}); statusEl.append(sb); } }catch(e){} }
   }catch(e){ toast(t("d.vidNo")); if(statusEl) statusEl.textContent = ""; }
   VIDBUSY = false; if(btn) btn.disabled = false;
 }
@@ -1583,7 +1711,7 @@ async function saveUser(extra){
 function toggleFav(id){
   const on = !FAVS.has(id); on ? FAVS.add(id) : FAVS.delete(id); saveFavsLocal();
   toast(on ? (USER ? t("d.favOn") : t("d.favOn") + " · " + t("d.favHint")) : t("d.favOff"));
-  renderSongs(); renderSpace(); if(USER) saveUser();
+  renderSongs(); renderSpace(); renderLyrics(); if(USER) saveUser();
 }
 function openAuth(){ if(!AUTH){ toast(t("d.e.gen")); return; } $("#auErr").textContent = ""; setAuthMode("login"); $("#authModal").classList.add("show"); }
 function closeAuth(){ $("#authModal").classList.remove("show"); }
@@ -1726,8 +1854,17 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   $("#remixBtn").onclick = processTake;
   $("#rawBtn").onclick = playRaw;
   $("#saveBtn").onclick = saveTake;
-  $("#videoBtn").onclick = e => { if(TAKE && TAKE.wav) makeVideo(TAKE.wav, { songId:TAKE.song.id, title:TAKE.song.title, bpm:TAKE.song.bpm, lyrics:TAKE.song.lyrics }, $("#videoStatus"), e.currentTarget); };
+  $("#videoBtn").onclick = e => { if(TAKE && TAKE.wav) makeVideo(TAKE.wav, { songId:TAKE.song.id, title:TAKE.song.title, bpm:TAKE.song.bpm, lyrics:TAKE.song.lyrics, lines:sungLines(TAKE.song, TAKE.opts.loops, kLang()) }, $("#videoStatus"), e.currentTarget); };
   $("#proActivate").onclick = () => activatePro($("#proCode").value);
+  $("#lySearch").addEventListener("input", renderLyrics);
+  $$("#lyLang button").forEach(b => b.onclick = () => { LYLANG = b.dataset.l; renderLyrics(); });
+  $("#lySing").onclick = singLyrics; $("#lyFav").onclick = () => LYSEL && toggleFav(LYSEL);
+  $("#lyCopy").onclick = async () => { const s = SONGS.find(x => x.id === LYSEL); if(!s) return; try{ await navigator.clipboard.writeText(lyricText(s, LYLANG || LANG)); toast(t("d.copied")); }catch(e){} };
+  $("#lyDl").onclick = () => { const s = SONGS.find(x => x.id === LYSEL); if(!s) return; const L = LYLANG || LANG, u = URL.createObjectURL(new Blob([lyricText(s, L)], { type:"text/plain;charset=utf-8" })), a = document.createElement("a"); a.href = u; a.download = `letra-${s.id}-${L}.txt`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 3000); };
+  $("#kLang").value = LANG; $("#kLang").onchange = () => { KLANG = $("#kLang").value; renderStudio(); };
+  $("#loops").addEventListener("change", () => { if(+$("#loops").value === 6 && !PRO){ $("#loops").value = "2"; goPlans(t("d.fullPro")); } stopPreview(); renderStudio(); });
+  $("#warmBtn").onclick = warmup;
+  initPWA();
   $("#userBtn").onclick = () => USER ? document.getElementById("espacio").scrollIntoView({ behavior:"smooth" }) : openAuth();
   $("#spLogin").onclick = openAuth; $("#auClose").onclick = closeAuth; $("#authModal").addEventListener("click", e => { if(e.target.id === "authModal") closeAuth(); });
   $("#googleBtn").onclick = googleLogin; $("#auSubmit").onclick = emailAuth; $("#auReset").onclick = resetPass;
@@ -1744,7 +1881,7 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   [["k_tune","o_tune","%"],["k_speed","o_speed","%"],["k_rev","o_rev","%"],["k_voice","o_voice","%"],["k_beat","o_beat","%"],["k_sync","o_sync"," ms"]].forEach(([k, o, u]) => { $("#" + k).oninput = e => $("#" + o).textContent = e.target.value + u; });
   window.addEventListener("resize", sizeScope); sizeScope();
   const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting) $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin:"-45% 0px -50% 0px" });
-  ["scanner","songs","studio","creaciones","ranking","espacio","planes","legal"].forEach(id => io.observe(document.getElementById(id)));
+  ["scanner","songs","letras","studio","creaciones","ranking","espacio","planes","legal"].forEach(id => io.observe(document.getElementById(id)));
   if(CONFIG.cloudflareToken){ const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token:CONFIG.cloudflareToken })); document.body.appendChild(s); }
   applyLang(LANG);
   if(LAST_SCAN) showResult(LAST_SCAN, false);
