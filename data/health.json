@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:45:42Z",
+ "updated": "2026-11-29T22:51:25Z",
  "status": "ok",
  "checks": [
   {
@@ -44,6 +44,11 @@
   },
   {
    "name": "Motor diario Talento Vocal",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Motor de mejora diaria",
    "ok": true,
    "note": ""
   },
