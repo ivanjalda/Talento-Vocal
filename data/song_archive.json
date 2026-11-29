@@ -15,20 +15,86 @@
    "bpm": 73,
    "key": "A#",
    "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
    "lyrics": {
     "es": [
-     "Me sobra el miedo y me falta la calma",
-     "y el reloj se olvida de contar",
-     "Llevo una canción escondida en la garganta",
-     "Canta conmigo hasta que salga el sol"
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
     ],
     "en": [
-     "The streets start shining when you look my way",
-     "and the clock forgets to count",
-     "I light up the city while it's sleeping",
-     "If you're listening, I'll start again"
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Bailamos descalzos sobre la arena",
+      "la luna nos guarda el secreto",
+      "una guitarra, una noche buena",
+      "y el mundo entero en un momento"
+     ],
+     "en": [
+      "We're dancing barefoot on the sand",
+      "the moon is keeping our secret tight",
+      "a guitar playing in your hand",
+      "the whole world fits in one night"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y cuando llegue septiembre",
+      "guardaré este sol en mi piel",
+      "para que el frío no me encuentre",
+      "sin un recuerdo de miel"
+     ],
+     "en": [
+      "And when September comes around",
+      "I'll keep this sunlight on my skin",
+      "so when the cold winds come to town",
+      "I'll have a warm place deep within"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -50,20 +116,86 @@
    "bpm": 77,
    "key": "C#",
    "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Camino descalzo sobre el ruido del día",
-     "aunque el mundo diga que no",
-     "Camino descalzo sobre el ruido del día",
-     "Brilla, brilla, no te apagues hoy"
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
     ],
     "en": [
-     "Too much fear and not enough calm",
-     "even if the world says no",
-     "I open the window and the summer rushes in",
-     "Shine, shine, don't you fade tonight"
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -85,20 +217,86 @@
    "bpm": 98,
    "key": "F",
    "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Las calles brillan cuando vuelves a mirarme",
-     "como un eco que no quiere parar",
-     "Enciendo la luz de esta ciudad dormida",
-     "Canta conmigo hasta que salga el sol"
+     "Un bar pequeño en la esquina",
+     "una canción que no conocía",
+     "tu mirada me ilumina",
+     "y la noche se vuelve mía"
     ],
     "en": [
-     "I light up the city while it's sleeping",
-     "and the clock forgets to count",
-     "I've got a song hiding in my throat",
-     "If you're listening, I'll start again"
+     "A tiny bar around the corner",
+     "a song I'd never heard before",
+     "your eyes light up the darkness",
+     "and the night is mine once more"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Un bar pequeño en la esquina",
+      "una canción que no conocía",
+      "tu mirada me ilumina",
+      "y la noche se vuelve mía"
+     ],
+     "en": [
+      "A tiny bar around the corner",
+      "a song I'd never heard before",
+      "your eyes light up the darkness",
+      "and the night is mine once more"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brilla, ciudad, brilla por mí",
+      "que mi voz se pierda en tu ruido",
+      "brilla, ciudad, que estoy aquí",
+      "con el corazón encendido"
+     ],
+     "en": [
+      "Shine, city, shine for me",
+      "let my voice get lost inside your sound",
+      "shine, city, can't you see",
+      "my heart is burning all around"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -120,20 +318,86 @@
    "bpm": 113,
    "key": "A",
    "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Enciendo la luz de esta ciudad dormida",
-     "dejando atrás lo que pesaba",
-     "Camino descalzo sobre el ruido del día",
-     "Canta conmigo hasta que salga el sol"
+     "Desde la azotea se ve todo",
+     "mil ventanas, mil historias",
+     "la ciudad me abraza a su modo",
+     "y esta noche escribe mi memoria"
     ],
     "en": [
-     "Walking barefoot through the noise of the day",
-     "like an echo that won't fade away",
-     "Walking barefoot through the noise of the day",
-     "Shine, shine, don't you fade tonight"
+     "From the rooftop I see it all",
+     "a thousand windows, thousand lives",
+     "the city holds me, big and tall",
+     "and tonight my story comes alive"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brilla, ciudad, brilla por mí",
+      "que mi voz se pierda en tu ruido",
+      "brilla, ciudad, que estoy aquí",
+      "con el corazón encendido"
+     ],
+     "en": [
+      "Shine, city, shine for me",
+      "let my voice get lost inside your sound",
+      "shine, city, can't you see",
+      "my heart is burning all around"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Luces de neón en el asfalto",
+      "taxis que cruzan sin mirar",
+      "la ciudad respira en lo alto",
+      "y yo me dejo llevar"
+     ],
+     "en": [
+      "Neon lights across the pavement",
+      "taxis passing in a blur",
+      "the city's breathing high above me",
+      "and I let it take me far"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -155,20 +419,86 @@
    "bpm": 80,
    "key": "C",
    "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Hay un latido que no pide permiso",
-     "mientras la noche se vuelve canción",
-     "Llevo una canción escondida en la garganta",
-     "Todo lo que soy cabe en esta canción"
+     "Me miro al espejo sin miedo",
+     "y por fin me sé querer",
+     "ya no busco en otros cielos",
+     "lo que llevo dentro de mi ser"
     ],
     "en": [
-     "I light up the city while it's sleeping",
-     "and every step is beating like a drum",
-     "The streets start shining when you look my way",
-     "Everything I am fits in this song"
+     "I look into the mirror unafraid",
+     "and finally I love what I see",
+     "I'm not searching other skies",
+     "for what was always inside of me"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -190,20 +520,86 @@
    "bpm": 69,
    "key": "F",
    "mode": "major",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Hay un latido que no pide permiso",
-     "y el reloj se olvida de contar",
-     "Abro la ventana y entra todo el verano",
-     "Todo lo que soy cabe en esta canción"
+     "Luces de neón en el asfalto",
+     "taxis que cruzan sin mirar",
+     "la ciudad respira en lo alto",
+     "y yo me dejo llevar"
     ],
     "en": [
-     "I open the window and the summer rushes in",
-     "like an echo that won't fade away",
-     "The streets start shining when you look my way",
-     "If you're listening, I'll start again"
+     "Neon lights across the pavement",
+     "taxis passing in a blur",
+     "the city's breathing high above me",
+     "and I let it take me far"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Luces de neón en el asfalto",
+      "taxis que cruzan sin mirar",
+      "la ciudad respira en lo alto",
+      "y yo me dejo llevar"
+     ],
+     "en": [
+      "Neon lights across the pavement",
+      "taxis passing in a blur",
+      "the city's breathing high above me",
+      "and I let it take me far"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brilla, ciudad, brilla por mí",
+      "que mi voz se pierda en tu ruido",
+      "brilla, ciudad, que estoy aquí",
+      "con el corazón encendido"
+     ],
+     "en": [
+      "Shine, city, shine for me",
+      "let my voice get lost inside your sound",
+      "shine, city, can't you see",
+      "my heart is burning all around"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Un bar pequeño en la esquina",
+      "una canción que no conocía",
+      "tu mirada me ilumina",
+      "y la noche se vuelve mía"
+     ],
+     "en": [
+      "A tiny bar around the corner",
+      "a song I'd never heard before",
+      "your eyes light up the darkness",
+      "and the night is mine once more"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -225,20 +621,86 @@
    "bpm": 77,
    "key": "G#",
    "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Llevo una canción escondida en la garganta",
-     "y el reloj se olvida de contar",
-     "Guardo tu nombre en el bolsillo del abrigo",
-     "Si tú me escuchas, vuelvo a empezar"
+     "Dejé de pedir permiso",
+     "para ocupar mi lugar",
+     "mi voz no es un compromiso",
+     "es mi forma de brillar"
     ],
     "en": [
-     "Too much fear and not enough calm",
-     "and the clock forgets to count",
-     "Too much fear and not enough calm",
-     "If you're listening, I'll start again"
+     "I stopped asking for permission",
+     "to take up space and stand my ground",
+     "my voice is not an imposition",
+     "it's how I shine and make a sound"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -260,20 +722,86 @@
    "bpm": 97,
    "key": "D",
    "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
    "lyrics": {
     "es": [
-     "Abro la ventana y entra todo el verano",
-     "dejando atrás lo que pesaba",
-     "Abro la ventana y entra todo el verano",
-     "Brilla, brilla, no te apagues hoy"
+     "Recorrí mil carreteras",
+     "dormí lejos de mi rincón",
+     "pero ninguna frontera",
+     "me robó este corazón"
     ],
     "en": [
-     "Too much fear and not enough calm",
-     "with my heart at full volume",
-     "I open the window and the summer rushes in",
-     "Shine, shine, don't you fade tonight"
+     "I travelled down a thousand highways",
+     "I slept so far from where I'm from",
+     "but not a single border",
+     "could ever steal my heart, my home"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las fotos en la nevera",
+      "los nombres en la pared",
+      "el tiempo nunca me espera",
+      "pero aquí lo puedo detener"
+     ],
+     "en": [
+      "The photos on the fridge door",
+      "the names carved on the wall",
+      "time never waits for me anymore",
+      "but here it doesn't move at all"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -295,20 +823,86 @@
    "bpm": 77,
    "key": "A#",
    "mode": "major",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Camino descalzo sobre el ruido del día",
-     "con la voz temblando pero firme",
-     "Camino descalzo sobre el ruido del día",
-     "Sube el volumen, que llego yo"
+     "Un bar pequeño en la esquina",
+     "una canción que no conocía",
+     "tu mirada me ilumina",
+     "y la noche se vuelve mía"
     ],
     "en": [
-     "I've got a song hiding in my throat",
-     "and every step is beating like a drum",
-     "Walking barefoot through the noise of the day",
-     "This is my voice, no one can silence it"
+     "A tiny bar around the corner",
+     "a song I'd never heard before",
+     "your eyes light up the darkness",
+     "and the night is mine once more"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Un bar pequeño en la esquina",
+      "una canción que no conocía",
+      "tu mirada me ilumina",
+      "y la noche se vuelve mía"
+     ],
+     "en": [
+      "A tiny bar around the corner",
+      "a song I'd never heard before",
+      "your eyes light up the darkness",
+      "and the night is mine once more"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brilla, ciudad, brilla por mí",
+      "que mi voz se pierda en tu ruido",
+      "brilla, ciudad, que estoy aquí",
+      "con el corazón encendido"
+     ],
+     "en": [
+      "Shine, city, shine for me",
+      "let my voice get lost inside your sound",
+      "shine, city, can't you see",
+      "my heart is burning all around"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -330,20 +924,86 @@
    "bpm": 96,
    "key": "G",
    "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Llevo una canción escondida en la garganta",
-     "con la voz temblando pero firme",
-     "Me sobra el miedo y me falta la calma",
-     "Sube el volumen, que llego yo"
+     "Luces de neón en el asfalto",
+     "taxis que cruzan sin mirar",
+     "la ciudad respira en lo alto",
+     "y yo me dejo llevar"
     ],
     "en": [
-     "I keep your name inside my coat pocket",
-     "with my heart at full volume",
-     "Walking barefoot through the noise of the day",
-     "Sing with me until the sun comes up"
+     "Neon lights across the pavement",
+     "taxis passing in a blur",
+     "the city's breathing high above me",
+     "and I let it take me far"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Luces de neón en el asfalto",
+      "taxis que cruzan sin mirar",
+      "la ciudad respira en lo alto",
+      "y yo me dejo llevar"
+     ],
+     "en": [
+      "Neon lights across the pavement",
+      "taxis passing in a blur",
+      "the city's breathing high above me",
+      "and I let it take me far"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Esta ciudad no duerme",
+      "y yo tampoco quiero dormir",
+      "bajo las luces de la noche",
+      "aprendo por fin a vivir"
+     ],
+     "en": [
+      "This city never sleeps",
+      "and I don't wanna sleep tonight",
+      "under all the city lights",
+      "I'm finally feeling alive"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -365,20 +1025,86 @@
    "bpm": 73,
    "key": "E",
    "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
    "lyrics": {
     "es": [
-     "Me sobra el miedo y me falta la calma",
-     "dejando atrás lo que pesaba",
-     "Enciendo la luz de esta ciudad dormida",
-     "Canta conmigo hasta que salga el sol"
+     "Desde la azotea se ve todo",
+     "mil ventanas, mil historias",
+     "la ciudad me abraza a su modo",
+     "y esta noche escribe mi memoria"
     ],
     "en": [
-     "I open the window and the summer rushes in",
-     "and every step is beating like a drum",
-     "Too much fear and not enough calm",
-     "Sing with me until the sun comes up"
+     "From the rooftop I see it all",
+     "a thousand windows, thousand lives",
+     "the city holds me, big and tall",
+     "and tonight my story comes alive"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brilla, ciudad, brilla por mí",
+      "que mi voz se pierda en tu ruido",
+      "brilla, ciudad, que estoy aquí",
+      "con el corazón encendido"
+     ],
+     "en": [
+      "Shine, city, shine for me",
+      "let my voice get lost inside your sound",
+      "shine, city, can't you see",
+      "my heart is burning all around"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Luces de neón en el asfalto",
+      "taxis que cruzan sin mirar",
+      "la ciudad respira en lo alto",
+      "y yo me dejo llevar"
+     ],
+     "en": [
+      "Neon lights across the pavement",
+      "taxis passing in a blur",
+      "the city's breathing high above me",
+      "and I let it take me far"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -400,20 +1126,86 @@
    "bpm": 109,
    "key": "G#",
    "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
    "lyrics": {
     "es": [
-     "Llevo una canción escondida en la garganta",
-     "aunque el mundo diga que no",
-     "Enciendo la luz de esta ciudad dormida",
-     "Sube el volumen, que llego yo"
+     "Nadie me dice por dónde pisar",
+     "tengo un mapa dibujado en la piel",
+     "si me equivoco, me vuelvo a levantar",
+     "y lo amargo hoy me sabe a miel"
     ],
     "en": [
-     "I light up the city while it's sleeping",
-     "even if the world says no",
-     "Walking barefoot through the noise of the day",
-     "Sing with me until the sun comes up"
+     "No one tells me where to go",
+     "there's a map drawn on my skin",
+     "if I stumble, I rise again",
+     "and the bitter turns to sweet within"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy libre, libre como el mar",
+      "nadie me puede parar",
+      "grito mi nombre al cielo azul",
+      "soy libre, igual que tú"
+     ],
+     "en": [
+      "I'm free, free like the sea",
+      "nobody can stop me",
+      "I shout my name into the sky",
+      "I'm free, and so are you tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -435,20 +1227,86 @@
    "bpm": 69,
    "key": "D",
    "mode": "major",
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
    "lyrics": {
     "es": [
-     "Hay un latido que no pide permiso",
-     "mientras la noche se vuelve canción",
-     "Las calles brillan cuando vuelves a mirarme",
-     "Esta es mi voz, nadie la puede callar"
+     "Guardé en un cajón los errores",
+     "y aprendí a mirarlos de frente",
+     "no hay tormenta sin colores",
+     "ni caída que no te haga fuerte"
     ],
     "en": [
-     "I keep your name inside my coat pocket",
-     "leaving behind what weighed me down",
-     "I've got a song hiding in my throat",
-     "Everything I am fits in this song"
+     "I put my failures in a drawer",
+     "and learned to look them in the eye",
+     "no storm without a rainbow's door",
+     "no fall that doesn't teach to fly"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Guardé en un cajón los errores",
+      "y aprendí a mirarlos de frente",
+      "no hay tormenta sin colores",
+      "ni caída que no te haga fuerte"
+     ],
+     "en": [
+      "I put my failures in a drawer",
+      "and learned to look them in the eye",
+      "no storm without a rainbow's door",
+      "no fall that doesn't teach to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Dame una oportunidad",
+      "y verás quién soy en realidad",
+      "no soy lo que perdí",
+      "soy lo que queda en mí"
+     ],
+     "en": [
+      "Give me one more chance",
+      "and you'll see who I really am",
+      "I'm not what I have lost",
+      "I'm what's left, whatever the cost"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me equivoqué, lo sé muy bien",
+      "perdí el norte y el compás",
+      "pero hoy despierto otra vez",
+      "con ganas de empezar de verdad"
+     ],
+     "en": [
+      "I made mistakes, I know it's true",
+      "I lost my rhythm and my way",
+      "but now I'm waking up brand new",
+      "with the will to start today"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las cicatrices cuentan historias",
+      "de las batallas que gané",
+      "no borraré ninguna memoria",
+      "porque de todas me levanté"
+     ],
+     "en": [
+      "These scars are telling stories",
+      "of every battle that I won",
+      "I won't erase a single memory",
+      "I rose from every single one"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -470,20 +1328,86 @@
    "bpm": 73,
    "key": "A",
    "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
    "lyrics": {
     "es": [
-     "Llevo una canción escondida en la garganta",
-     "aunque el mundo diga que no",
-     "Las calles brillan cuando vuelves a mirarme",
-     "Todo lo que soy cabe en esta canción"
+     "Nadie me dice por dónde pisar",
+     "tengo un mapa dibujado en la piel",
+     "si me equivoco, me vuelvo a levantar",
+     "y lo amargo hoy me sabe a miel"
     ],
     "en": [
-     "The streets start shining when you look my way",
-     "like an echo that won't fade away",
-     "I've got a song hiding in my throat",
-     "Sing with me until the sun comes up"
+     "No one tells me where to go",
+     "there's a map drawn on my skin",
+     "if I stumble, I rise again",
+     "and the bitter turns to sweet within"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -505,20 +1429,86 @@
    "bpm": 85,
    "key": "C",
    "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
    "lyrics": {
     "es": [
-     "Camino descalzo sobre el ruido del día",
-     "y el reloj se olvida de contar",
-     "Las calles brillan cuando vuelves a mirarme",
-     "Canta conmigo hasta que salga el sol"
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
     ],
     "en": [
-     "The streets start shining when you look my way",
-     "while the night turns into a song",
-     "I keep your name inside my coat pocket",
-     "Everything I am fits in this song"
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -540,20 +1530,86 @@
    "bpm": 76,
    "key": "D",
    "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
    "lyrics": {
     "es": [
-     "Hay un latido que no pide permiso",
-     "con el corazón a todo volumen",
-     "Abro la ventana y entra todo el verano",
-     "Si tú me escuchas, vuelvo a empezar"
+     "Dejé en la puerta todo lo que pesa",
+     "las dudas viejas, el qué dirán",
+     "mi corazón ya no pide promesas",
+     "solo un camino y ganas de cantar"
     ],
     "en": [
-     "I open the window and the summer rushes in",
-     "with a shaking but steady voice",
-     "There's a heartbeat that won't ask permission",
-     "This is my voice, no one can silence it"
+     "I left the heavy things outside the door",
+     "the old doubts and what people say",
+     "my heart won't beg for promises anymore",
+     "just one road and a song to play"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -575,20 +1631,86 @@
    "bpm": 81,
    "key": "C",
    "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Camino descalzo sobre el ruido del día",
-     "y cada paso suena como un tambor",
-     "Guardo tu nombre en el bolsillo del abrigo",
-     "Brilla, brilla, no te apagues hoy"
+     "Me miro al espejo sin miedo",
+     "y por fin me sé querer",
+     "ya no busco en otros cielos",
+     "lo que llevo dentro de mi ser"
     ],
     "en": [
-     "The streets start shining when you look my way",
-     "leaving behind what weighed me down",
-     "I've got a song hiding in my throat",
-     "This is my voice, no one can silence it"
+     "I look into the mirror unafraid",
+     "and finally I love what I see",
+     "I'm not searching other skies",
+     "for what was always inside of me"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Mírate bien, eres luz",
+      "no la apagues por nadie",
+      "mírate bien, eres tú",
+      "la canción que nadie más sabe"
+     ],
+     "en": [
+      "Take a look, you are the light",
+      "don't you dim it for anyone",
+      "take a look, you're shining bright",
+      "you're the song that no one else has sung"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -610,20 +1732,86 @@
    "bpm": 119,
    "key": "E",
    "mode": "major",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
    "lyrics": {
     "es": [
-     "Me sobra el miedo y me falta la calma",
-     "como un eco que no quiere parar",
-     "Las calles brillan cuando vuelves a mirarme",
-     "Brilla, brilla, no te apagues hoy"
+     "Recorrí mil carreteras",
+     "dormí lejos de mi rincón",
+     "pero ninguna frontera",
+     "me robó este corazón"
     ],
     "en": [
-     "Too much fear and not enough calm",
-     "with a shaking but steady voice",
-     "I open the window and the summer rushes in",
-     "Everything I am fits in this song"
+     "I travelled down a thousand highways",
+     "I slept so far from where I'm from",
+     "but not a single border",
+     "could ever steal my heart, my home"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -645,20 +1833,86 @@
    "bpm": 121,
    "key": "C",
    "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
    "lyrics": {
     "es": [
-     "Enciendo la luz de esta ciudad dormida",
-     "y cada paso suena como un tambor",
-     "Enciendo la luz de esta ciudad dormida",
-     "Todo lo que soy cabe en esta canción"
+     "Huele a pan recién hecho",
+     "la calle donde aprendí a andar",
+     "llevé el mundo sobre el pecho",
+     "pero hoy vuelvo a mi hogar"
     ],
     "en": [
-     "Walking barefoot through the noise of the day",
-     "like an echo that won't fade away",
-     "There's a heartbeat that won't ask permission",
-     "Shine, shine, don't you fade tonight"
+     "It smells like bread fresh from the oven",
+     "the street where I learned how to walk",
+     "I carried the whole world on my back",
+     "but today I'm finally coming back"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las fotos en la nevera",
+      "los nombres en la pared",
+      "el tiempo nunca me espera",
+      "pero aquí lo puedo detener"
+     ],
+     "en": [
+      "The photos on the fridge door",
+      "the names carved on the wall",
+      "time never waits for me anymore",
+      "but here it doesn't move at all"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -680,20 +1934,86 @@
    "bpm": 85,
    "key": "A#",
    "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Guardo tu nombre en el bolsillo del abrigo",
-     "mientras la noche se vuelve canción",
-     "Enciendo la luz de esta ciudad dormida",
-     "Si tú me escuchas, vuelvo a empezar"
+     "Dejé de pedir permiso",
+     "para ocupar mi lugar",
+     "mi voz no es un compromiso",
+     "es mi forma de brillar"
     ],
     "en": [
-     "Too much fear and not enough calm",
-     "with a shaking but steady voice",
-     "I light up the city while it's sleeping",
-     "This is my voice, no one can silence it"
+     "I stopped asking for permission",
+     "to take up space and stand my ground",
+     "my voice is not an imposition",
+     "it's how I shine and make a sound"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Mírate bien, eres luz",
+      "no la apagues por nadie",
+      "mírate bien, eres tú",
+      "la canción que nadie más sabe"
+     ],
+     "en": [
+      "Take a look, you are the light",
+      "don't you dim it for anyone",
+      "take a look, you're shining bright",
+      "you're the song that no one else has sung"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
@@ -715,20 +2035,86 @@
    "bpm": 105,
    "key": "F#",
    "mode": "minor",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
    "lyrics": {
     "es": [
-     "Llevo una canción escondida en la garganta",
-     "con el corazón a todo volumen",
-     "Enciendo la luz de esta ciudad dormida",
-     "Todo lo que soy cabe en esta canción"
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
     ],
     "en": [
-     "Walking barefoot through the noise of the day",
-     "like an echo that won't fade away",
-     "There's a heartbeat that won't ask permission",
-     "Turn it up, here I come"
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
     ]
    },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
    "license": {
     "owner": "Community16 LLC",
     "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
