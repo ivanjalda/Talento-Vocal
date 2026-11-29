@@ -1,0 +1,85 @@
+{
+ "updated": "2026-11-29T02:02:24Z",
+ "status": "fixed",
+ "checks": [
+  {
+   "name": "Archivo index.html",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Archivo legal.html",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Archivo manifest.json",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Archivo data/generated_songs.json",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Archivo data/vocal_ranking.json",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Archivo data/premium.json",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Catálogo de canciones",
+   "ok": true,
+   "note": "18 canciones"
+  },
+  {
+   "name": "Ranking",
+   "ok": true,
+   "note": "0 voces"
+  },
+  {
+   "name": "Motor diario Talento Vocal",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "Suscriptores PRO (Stripe)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "pages build and deployment",
+   "ok": true,
+   "note": "relanzado"
+  },
+  {
+   "name": "Canciones de hoy",
+   "ok": true,
+   "note": "2026-11-28"
+  },
+  {
+   "name": "Web publicada",
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "fixes": [
+  "«pages build and deployment» había fallado: relanzado automáticamente."
+ ],
+ "attention": [],
+ "history": [
+  {
+   "date": "2026-11-29 02:02",
+   "fixes": [
+    "«pages build and deployment» había fallado: relanzado automáticamente."
+   ],
+   "attention": []
+  }
+ ],
+ "total_fixes": 1
+}

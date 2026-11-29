@@ -1,0 +1,24 @@
+{
+ "updated": "2026-11-29T02:02:27Z",
+ "tip": {
+  "es": "Canta con emoción: la técnica se aprende, la emoción engancha.",
+  "en": "Sing with feeling: technique is learned, emotion hooks people."
+ },
+ "featured": {
+  "id": "20261128-3",
+  "title": {
+   "es": "Latido en mi voz",
+   "en": "Bright Echo"
+  }
+ },
+ "pages": 19,
+ "sitemap_urls": 21,
+ "log": [
+  {
+   "date": "2026-11-29",
+   "new_pages": 18,
+   "pages": 19,
+   "sitemap": 21
+  }
+ ]
+}
