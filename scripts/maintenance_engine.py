@@ -183,7 +183,7 @@ def gh(method, url, body=None):
         return None
 
 
-WATCH = ["Motor diario Talento Vocal", "Suscriptores PRO (Stripe)", "pages build and deployment"]
+WATCH = ["Motor diario Talento Vocal", "Motor de mejora diaria", "Suscriptores PRO (Stripe)", "pages build and deployment"]
 
 
 def heal_workflows(songs):
