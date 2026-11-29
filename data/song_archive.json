@@ -1,6 +1,111 @@
 {
  "songs": [
   {
+   "id": "20261129-3",
+   "date": "2026-11-29",
+   "title": {
+    "es": "Lluvia de cristal",
+    "en": "Bright Tide"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 73,
+   "key": "A#",
+   "mode": "minor",
+   "lyrics": {
+    "es": [
+     "Me sobra el miedo y me falta la calma",
+     "y el reloj se olvida de contar",
+     "Llevo una canción escondida en la garganta",
+     "Canta conmigo hasta que salga el sol"
+    ],
+    "en": [
+     "The streets start shining when you look my way",
+     "and the clock forgets to count",
+     "I light up the city while it's sleeping",
+     "If you're listening, I'll start again"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261129-2",
+   "date": "2026-11-29",
+   "title": {
+    "es": "Horizonte en mi voz",
+    "en": "Northern Horizon"
+   },
+   "genre": "rnb",
+   "genre_name": {
+    "es": "R&B",
+    "en": "R&B"
+   },
+   "bpm": 77,
+   "key": "C#",
+   "mode": "major",
+   "lyrics": {
+    "es": [
+     "Camino descalzo sobre el ruido del día",
+     "aunque el mundo diga que no",
+     "Camino descalzo sobre el ruido del día",
+     "Brilla, brilla, no te apagues hoy"
+    ],
+    "en": [
+     "Too much fear and not enough calm",
+     "even if the world says no",
+     "I open the window and the summer rushes in",
+     "Shine, shine, don't you fade tonight"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261129-1",
+   "date": "2026-11-29",
+   "title": {
+    "es": "Estrella salvaje",
+    "en": "Burning Voice"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 98,
+   "key": "F",
+   "mode": "minor",
+   "lyrics": {
+    "es": [
+     "Las calles brillan cuando vuelves a mirarme",
+     "como un eco que no quiere parar",
+     "Enciendo la luz de esta ciudad dormida",
+     "Canta conmigo hasta que salga el sol"
+    ],
+    "en": [
+     "I light up the city while it's sleeping",
+     "and the clock forgets to count",
+     "I've got a song hiding in my throat",
+     "If you're listening, I'll start again"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261128-3",
    "date": "2026-11-28",
    "title": {
@@ -631,5 +736,5 @@
    }
   }
  ],
- "total": 18
+ "total": 21
 }
