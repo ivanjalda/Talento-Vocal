@@ -1639,7 +1639,7 @@ async function loadAdmin(){
   const eng = $("#adEng"); eng.innerHTML = "…";
   try{
     const runs = (await fetch("https://api.github.com/repos/ivanjalda/Talento-Vocal/actions/runs?per_page=40").then(r => r.json())).workflow_runs || [];
-    const want = [["Motor diario Talento Vocal", "d.ad.e1"], ["Suscriptores PRO (Stripe)", "d.ad.e2"], ["pages-build-deployment", "d.ad.e3"]];
+    const want = [["Motor diario Talento Vocal", "d.ad.e1"], ["Suscriptores PRO (Stripe)", "d.ad.e2"], ["pages build and deployment", "d.ad.e3"]];
     eng.innerHTML = want.map(([name, key]) => { const r = runs.find(x => x.name === name);
       if(!r) return `<div><span>${t(key)}</span><span class="muted">${t("d.ad.none")}</span></div>`;
       const st = r.status !== "completed" ? ["run", t("d.ad.runS")] : r.conclusion === "success" ? ["ok", t("d.ad.okS")] : ["bad", t("d.ad.badS")];
