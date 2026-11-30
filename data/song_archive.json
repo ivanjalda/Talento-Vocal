@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261130-3",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Horizonte en calma",
+    "en": "Endless Light"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 118,
+   "key": "F#",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Recorrí mil carreteras",
+     "dormí lejos de mi rincón",
+     "pero ninguna frontera",
+     "me robó este corazón"
+    ],
+    "en": [
+     "I travelled down a thousand highways",
+     "I slept so far from where I'm from",
+     "but not a single border",
+     "could ever steal my heart, my home"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261130-2",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Horizonte dorado",
+    "en": "Golden Horizon"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 96,
+   "key": "C#",
+   "mode": "minor",
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
+   "lyrics": {
+    "es": [
+     "Guardé en un cajón los errores",
+     "y aprendí a mirarlos de frente",
+     "no hay tormenta sin colores",
+     "ni caída que no te haga fuerte"
+    ],
+    "en": [
+     "I put my failures in a drawer",
+     "and learned to look them in the eye",
+     "no storm without a rainbow's door",
+     "no fall that doesn't teach to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Guardé en un cajón los errores",
+      "y aprendí a mirarlos de frente",
+      "no hay tormenta sin colores",
+      "ni caída que no te haga fuerte"
+     ],
+     "en": [
+      "I put my failures in a drawer",
+      "and learned to look them in the eye",
+      "no storm without a rainbow's door",
+      "no fall that doesn't teach to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Dame una oportunidad",
+      "y verás quién soy en realidad",
+      "no soy lo que perdí",
+      "soy lo que queda en mí"
+     ],
+     "en": [
+      "Give me one more chance",
+      "and you'll see who I really am",
+      "I'm not what I have lost",
+      "I'm what's left, whatever the cost"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me equivoqué, lo sé muy bien",
+      "perdí el norte y el compás",
+      "pero hoy despierto otra vez",
+      "con ganas de empezar de verdad"
+     ],
+     "en": [
+      "I made mistakes, I know it's true",
+      "I lost my rhythm and my way",
+      "but now I'm waking up brand new",
+      "with the will to start today"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las cicatrices cuentan historias",
+      "de las batallas que gané",
+      "no borraré ninguna memoria",
+      "porque de todas me levanté"
+     ],
+     "en": [
+      "These scars are telling stories",
+      "of every battle that I won",
+      "I won't erase a single memory",
+      "I rose from every single one"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261130-1",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Luz de verano",
+    "en": "Wild City"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 93,
+   "key": "A",
+   "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Bailamos descalzos sobre la arena",
+      "la luna nos guarda el secreto",
+      "una guitarra, una noche buena",
+      "y el mundo entero en un momento"
+     ],
+     "en": [
+      "We're dancing barefoot on the sand",
+      "the moon is keeping our secret tight",
+      "a guitar playing in your hand",
+      "the whole world fits in one night"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y cuando llegue septiembre",
+      "guardaré este sol en mi piel",
+      "para que el frío no me encuentre",
+      "sin un recuerdo de miel"
+     ],
+     "en": [
+      "And when September comes around",
+      "I'll keep this sunlight on my skin",
+      "so when the cold winds come to town",
+      "I'll have a warm place deep within"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261129-3",
    "date": "2026-11-29",
    "title": {
@@ -97,8 +400,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -198,8 +501,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -299,8 +602,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -400,8 +703,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -501,8 +804,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -602,8 +905,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -703,8 +1006,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -804,8 +1107,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -905,8 +1208,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1006,8 +1309,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1107,8 +1410,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1208,8 +1511,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1309,8 +1612,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1410,8 +1713,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1511,8 +1814,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1612,8 +1915,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1713,8 +2016,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1814,8 +2117,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -1915,8 +2218,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -2016,8 +2319,8 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   },
   {
@@ -2117,10 +2420,10 @@
    ],
    "license": {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Talento Vocal. Resale or registration by third parties is prohibited."
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
    }
   }
  ],
- "total": 21
+ "total": 24
 }

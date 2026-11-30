@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-30T00:06:59Z",
+ "updated": "2026-11-30T20:13:50Z",
  "tip": {
   "es": "Bebe agua templada antes de cantar: tus cuerdas vocales lo agradecen.",
   "en": "Drink warm water before singing: your vocal cords will thank you."
  },
  "featured": {
-  "id": "20261129-3",
+  "id": "20261130-3",
   "title": {
-   "es": "Lluvia de cristal",
-   "en": "Bright Tide"
+   "es": "Horizonte en calma",
+   "en": "Endless Light"
   }
  },
- "pages": 1022,
- "sitemap_urls": 1024,
+ "pages": 1025,
+ "sitemap_urls": 1027,
  "log": [
   {
    "date": "2026-11-30",
-   "new_pages": 0,
-   "pages": 1022,
-   "sitemap": 1024
+   "new_pages": 3,
+   "pages": 1025,
+   "sitemap": 1027
   },
   {
    "date": "2026-11-29",
@@ -29,10 +29,10 @@
  ],
  "challenge": {
   "week": "2026-W49",
-  "song": "20261129-3",
+  "song": "20261130-3",
   "title": {
-   "es": "Lluvia de cristal",
-   "en": "Bright Tide"
+   "es": "Horizonte en calma",
+   "en": "Endless Light"
   },
   "es": "Canta la canción de la semana un poco más grave que la melodía guía.",
   "en": "Sing this week's song a little lower than the guide melody."
@@ -41,8 +41,8 @@
   {
    "date": "2026-11-30",
    "done": [
-    "kit de redes del día creado («Lluvia de cristal»: post, historia y pin)",
-    "canal de novedades actualizado (21 canciones)",
+    "3 pines nuevos para Pinterest",
+    "canal de novedades actualizado (24 canciones)",
     "nuevo reto de la semana"
    ]
   }
