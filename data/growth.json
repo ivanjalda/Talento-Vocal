@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T16:52:23Z",
+ "updated": "2026-11-30T00:06:59Z",
  "tip": {
-  "es": "Canta con emoción: la técnica se aprende, la emoción engancha.",
-  "en": "Sing with feeling: technique is learned, emotion hooks people."
+  "es": "Bebe agua templada antes de cantar: tus cuerdas vocales lo agradecen.",
+  "en": "Drink warm water before singing: your vocal cords will thank you."
  },
  "featured": {
   "id": "20261129-3",
@@ -11,9 +11,15 @@
    "en": "Bright Tide"
   }
  },
- "pages": 22,
- "sitemap_urls": 24,
+ "pages": 1022,
+ "sitemap_urls": 1024,
  "log": [
+  {
+   "date": "2026-11-30",
+   "new_pages": 0,
+   "pages": 1022,
+   "sitemap": 1024
+  },
   {
    "date": "2026-11-29",
    "new_pages": 21,
@@ -22,38 +28,38 @@
   }
  ],
  "challenge": {
-  "week": "2026-W48",
-  "song": "20261126-1",
+  "week": "2026-W49",
+  "song": "20261129-3",
   "title": {
-   "es": "Estrella dorada",
-   "en": "Crystal Heartbeat"
+   "es": "Lluvia de cristal",
+   "en": "Bright Tide"
   },
-  "es": "Haz el calentamiento guiado y después graba tu mejor toma.",
-  "en": "Do the guided warm-up and then record your best take."
+  "es": "Canta la canción de la semana un poco más grave que la melodía guía.",
+  "en": "Sing this week's song a little lower than the guide melody."
  },
  "improvements": [
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "done": [
     "kit de redes del día creado («Lluvia de cristal»: post, historia y pin)",
-    "21 pines nuevos para Pinterest",
     "canal de novedades actualizado (21 canciones)",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "song": "20261129-3",
-  "url": "https://ivanjalda.github.io/Talento-Vocal/canciones/20261129-3.html",
+  "url": "https://singvoz.com/canciones/20261129-3.html",
   "images": {
-   "post": "https://ivanjalda.github.io/Talento-Vocal/social/2026-11-29-post.png",
-   "story": "https://ivanjalda.github.io/Talento-Vocal/social/2026-11-29-story.png",
-   "pin": "https://ivanjalda.github.io/Talento-Vocal/social/2026-11-29-pin.png"
+   "post": "https://singvoz.com/social/2026-11-30-post.png",
+   "story": "https://singvoz.com/social/2026-11-30-story.png",
+   "pin": "https://singvoz.com/social/2026-11-30-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Lluvia de cristal»\n\n“Verano, verano, quédate aquí”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://ivanjalda.github.io/Talento-Vocal/canciones/20261129-3.html\n\n#TalentoVocal #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Bright Tide”\n\n“Summer, summer, stay right here”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://ivanjalda.github.io/Talento-Vocal/canciones/20261129-3.html\n\n#TalentoVocal #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Lluvia de cristal»\n\n“Verano, verano, quédate aquí”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261129-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Bright Tide”\n\n“Summer, summer, stay right here”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261129-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
- }
+ },
+ "last_weekly_mail": "2026-11-30"
 }
