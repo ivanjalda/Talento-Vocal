@@ -32,6 +32,7 @@ E = html.escape
 FONT = "DejaVu Sans, Liberation Sans, Arial, sans-serif"
 SOCIAL = os.path.join(ROOT, "social")
 KEEP_PINS = 40
+INDEXNOW_KEY = "739b5d4f72ab91de8b4077b37389ebce"  # avisa a Bing (y otros buscadores) de cada pagina nueva
 
 CHALLENGES = [
     ("Canta el estribillo de la canción de la semana y súbelo con #Reto{tag}.", "Sing the chorus of this week's song and post it with #Challenge{tag}."),
@@ -159,6 +160,22 @@ def rss(items):
     return "\n".join(out) + "\n"
 
 
+def indexnow(urls):
+    """Avisa al instante a Bing, Yandex y otros buscadores de las paginas nuevas."""
+    if not urls:
+        return 0
+    host = SITE.split("//")[1].split("/")[0]
+    body = {"host": host, "key": INDEXNOW_KEY, "keyLocation": f"{SITE}{INDEXNOW_KEY}.txt", "urlList": urls[:10000]}
+    try:
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),
+                                     headers={"content-type": "application/json; charset=utf-8"})
+        urllib.request.urlopen(req, timeout=30).read()
+        return len(urls)
+    except Exception as e:  # noqa: BLE001
+        print("IndexNow:", e)
+        return 0
+
+
 def weekly_mail(done, growth):
     key = os.environ.get("BREVO_API_KEY", "").strip()
     if not key or TODAY.weekday() != 0 or growth.get("last_weekly_mail") == TODAY.isoformat():
@@ -234,6 +251,17 @@ def main():
     with open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(rss(pins[:40]))
     done.append(f"canal de novedades actualizado ({min(40, len(pins))} canciones)")
+
+    # 3b) avisar a Bing y otros buscadores de las paginas nuevas
+    sent = set(load(os.path.join(data, "indexnow.json"), {}).get("sent", []))
+    lib = load(os.path.join(data, "library", "index.json"), {}).get("songs", [])
+    all_urls = [SITE, SITE + "canciones/"] + [f"{SITE}canciones/{s['id']}.html" for s in archive] + [f"{SITE}canciones/{s['id']}.html" for s in lib]
+    new_urls = [u for u in all_urls if u not in sent]
+    n = indexnow(new_urls)
+    if n:
+        sent |= set(new_urls)
+        save(os.path.join(data, "indexnow.json"), {"sent": sorted(sent)})
+        done.append(f"{n} páginas avisadas a Bing y otros buscadores")
 
     # 4) reto de la semana
     week = TODAY.isocalendar()
