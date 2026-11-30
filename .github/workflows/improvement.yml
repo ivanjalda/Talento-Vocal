@@ -30,6 +30,9 @@ jobs:
       - name: Herramienta para crear imagenes
         run: sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core > /dev/null || true
 
+      - name: Biblioteca de 1000+ canciones (solo completa lo que falte)
+        run: python scripts/library_engine.py
+
       - name: Paginas nuevas, mapa para Google y novedades de portada
         env:
           SITE_URL: ${{ vars.SITE_URL }}
