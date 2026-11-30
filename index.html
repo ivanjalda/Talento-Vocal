@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Talento Vocal · Descubre el ADN de tu voz</title>
+<title>SingVoz · Descubre el ADN de tu voz</title>
 <meta name="description" content="Escanea tu voz gratis desde el móvil, descubre tu tipo de voz y tu potencial, canta sobre canciones originales libres de derechos y descarga tu pista afinada y mezclada en audio o vídeo para TikTok, Reels y Shorts.">
 <meta name="theme-color" content="#07080b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Canciones nuevas" href="feed.xml">
-<link rel="canonical" href="https://ivanjalda.github.io/Talento-Vocal/">
+<link rel="canonical" href="https://singvoz.com/">
 <link rel="apple-touch-icon" href="logo.png">
-<meta property="og:image" content="https://ivanjalda.github.io/Talento-Vocal/og-image.png">
-<meta property="og:url" content="https://ivanjalda.github.io/Talento-Vocal/">
+<meta property="og:image" content="https://singvoz.com/og-image.png">
+<meta property="og:url" content="https://singvoz.com/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ivanjalda.github.io/Talento-Vocal/#org","name":"Talento Vocal","url":"https://ivanjalda.github.io/Talento-Vocal/","logo":"https://ivanjalda.github.io/Talento-Vocal/logo.png","email":"community16jalda@gmail.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"}}},{"@type":"WebSite","name":"Talento Vocal","url":"https://ivanjalda.github.io/Talento-Vocal/","inLanguage":["es","en"],"publisher":{"@id":"https://ivanjalda.github.io/Talento-Vocal/#org"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://singvoz.com/#org","name":"SingVoz","url":"https://singvoz.com/","logo":"https://singvoz.com/logo.png","email":"community16jalda@gmail.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"}}},{"@type":"WebSite","name":"SingVoz","url":"https://singvoz.com/","inLanguage":["es","en"],"publisher":{"@id":"https://singvoz.com/#org"}}]}
 </script>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Talento Vocal · Descubre el ADN de tu voz">
+<meta property="og:title" content="SingVoz · Descubre el ADN de tu voz">
 <meta property="og:description" content="Escáner vocal gratuito, canciones originales libres de derechos y autoafinado en tu móvil.">
-<meta property="og:site_name" content="Talento Vocal">
+<meta property="og:site_name" content="SingVoz">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Talento Vocal","applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":[{"@type":"Offer","name":"Gratis","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"PRO","price":"2.99","priceCurrency":"EUR"}],"publisher":{"@type":"Organization","name":"Community16 LLC"},"inLanguage":["es","en"]}
+{"@context":"https://schema.org","@type":"WebApplication","name":"SingVoz","applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":[{"@type":"Offer","name":"Gratis","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"PRO","price":"2.99","priceCurrency":"EUR"}],"publisher":{"@type":"Organization","name":"Community16 LLC"},"inLanguage":["es","en"]}
 </script>
 <style>
 .daily{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 22px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.daily .dl-k{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}.daily a{font-weight:700}.daily .dl-tip{color:var(--muted,#9aa4b2);font-size:14px;flex-basis:100%}
@@ -34,6 +34,18 @@
 .lybody{columns:2 280px;column-gap:36px;margin:18px 0}.lybody .pt,.lyrics .pt{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin:14px 0 4px;break-after:avoid}.lybody p{font-size:17px;margin:2px 0;break-inside:avoid}
 .lyrics{justify-content:flex-start!important;max-height:460px;overflow:auto;scroll-behavior:smooth}
 .kit{display:flex;flex-direction:column;gap:10px;margin-top:10px}.kit .imgs{display:flex;gap:8px}.kit .imgs a{flex:1}.kit img{width:100%;border-radius:10px;border:1px solid var(--line)}.kit pre{white-space:pre-wrap;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.5 inherit;max-height:160px;overflow:auto}
+main > section{display:none}main > section.active{display:block;animation:vin .25s ease;min-height:calc(100vh - 150px)}@keyframes vin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#nav a.cur{color:var(--text);background:var(--panel2)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:26px}.tile{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);transition:border-color .2s,transform .2s}.tile:hover{border-color:var(--pink);transform:translateY(-2px)}.tile i{font-style:normal;font-size:24px}.tile small{color:var(--dim);font-size:13px}
+.song{position:relative}.song .acts{flex-wrap:wrap}.song .acts .heart{position:absolute;top:22px;right:22px;padding:6px 10px;background:rgba(7,8,11,.75)}.song .acts .btn{flex:1 1 auto;min-width:0;justify-content:center}.song .acts .heart{flex:0 0 auto}
+.tabs{display:inline-flex;margin:0 0 16px}.libbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}.libbar input,.libbar select,.form input,.form textarea,.form select,#micSel{background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:11px 14px;font:inherit;font-size:16px}.libbar input{flex:1 1 280px}
+.song .first{color:var(--dim);font-size:13px;font-style:italic;margin:4px 0 8px}
+.djgrid{display:grid;grid-template-columns:2fr 1fr;gap:18px}@media(max-width:900px){.djgrid{grid-template-columns:1fr}}.djdeck,.djpads{padding:22px}.djvis canvas{width:100%;height:120px;border-radius:12px;background:#07080b;border:1px solid var(--line);margin:14px 0}
+.pads{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}.pad{all:unset;cursor:pointer;text-align:center;padding:20px 8px;border-radius:14px;border:1px solid var(--line2);background:var(--panel2);font-weight:800;user-select:none;transition:transform .08s,border-color .15s}.pad:active,.pad.hit{transform:scale(.95);border-color:var(--pink);background:linear-gradient(135deg,rgba(255,46,126,.25),rgba(34,211,238,.2))}.pad small{display:block;color:var(--dim);font-weight:600;font-size:11px;margin-top:4px}
+.lbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.lbcard{padding:20px}.lbcard h3{font-size:20px}.lbcard ul{margin:8px 0 12px 18px;color:var(--dim);font-size:14px}.form{display:grid;gap:10px;margin:12px 0}.tipsl{margin:8px 0 0 18px;color:var(--dim);line-height:1.6}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.cgrid .panel{padding:20px}.cgrid h3{font-size:19px;margin-bottom:8px}.ex{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.ex:first-of-type{border-top:0}.ex b{display:block}.ex small{color:var(--dim)}
+.prog{display:flex;align-items:flex-end;gap:6px;height:120px;margin-top:10px}.prog i{flex:1;background:var(--grad);border-radius:6px 6px 0 0;min-height:4px;position:relative}.prog i span{position:absolute;top:-18px;left:0;right:0;text-align:center;font-size:11px;font-style:normal;color:var(--dim)}
+.meter{height:14px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;margin:14px 0 8px}.meter i{display:block;height:100%;width:0;background:var(--grad);transition:width .08s}.micopen{margin-bottom:12px}
 :root{
   --bg:#07080b;--panel:#0e1117;--panel2:#141922;--line:#222a36;--line2:#2d3746;
   --text:#e9eef6;--muted:#8d97a9;--dim:#5d6778;
@@ -319,19 +331,21 @@ footer a:hover{color:var(--text)}
 <body>
 <header>
   <div class="wrap hbar">
-    <a class="logo" href="#top" aria-label="Talento Vocal">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#0f131b"/><path d="M20 10c0 14 24 14 24 22S20 40 20 54" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round"/><path d="M44 10c0 14-24 14-24 22s24 8 24 22" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" opacity=".55"/><g stroke="#e8edf5" stroke-width="3" stroke-linecap="round"><path d="M25 19h14M23 45h18M28 32h8"/></g></svg>
-      <span><b class="grad-text">Talento</b> Vocal</span>
+    <a class="logo" href="#top" aria-label="SingVoz">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e7e"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#0b0e14"/><rect x="24" y="11" width="16" height="26" rx="8" fill="url(#sg)"/><g stroke="#0b0e14" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M27 19h10M27 24h10M27 29h10"/></g><path d="M17 29c0 9 6.7 15 15 15s15-6 15-15" fill="none" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M32 44v8M25 53h14" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M10 24c-2 4-2 8 0 12M54 24c2 4 2 8 0 12" fill="none" stroke="url(#sg)" stroke-width="3" stroke-linecap="round"/><path d="M5 20c-3.5 6-3.5 14 0 20M59 20c3.5 6 3.5 14 0 20" fill="none" stroke="url(#sg)" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg>
+      <span><b class="grad-text">Sing</b>Voz</span>
     </a>
     <nav class="main" id="nav">
+      <a href="#inicio" data-i18n="nav.home">Inicio</a>
       <a href="#scanner" data-i18n="nav.scan">Escáner vocal</a>
       <a href="#songs" data-i18n="nav.songs">Canciones</a>
       <a href="#letras" data-i18n="nav.lyrics">Letras</a>
       <a href="#studio" data-i18n="nav.studio">Estudio</a>
-      <a href="#creaciones" data-i18n="nav.lib">Mis creaciones</a>
+      <a href="#dj" data-i18n="nav.dj">DJ</a>
+      <a href="#coach" data-i18n="nav.coach">Coach vocal</a>
+      <a href="#sellos" data-i18n="nav.labels">Discográficas</a>
       <a href="#ranking" data-i18n="nav.rank">Ranking</a>
       <a href="#planes" data-i18n="nav.plans">Planes</a>
-      <a href="#espacio" data-i18n="nav.space">Mi espacio</a>
       <a href="#legal" data-i18n="nav.faq">Ayuda</a>
     </nav>
     <a class="probtn" id="proBtn" href="#planes">PRO</a>
@@ -344,7 +358,7 @@ footer a:hover{color:var(--text)}
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero" id="inicio">
   <div class="wrap">
     <div>
       <span class="eyebrow"><i class="rec-dot"></i><span data-i18n="hero.eyebrow">Estudio vocal en tu móvil</span></span>
@@ -355,16 +369,28 @@ footer a:hover{color:var(--text)}
         <a class="btn ghost" href="#songs" data-i18n="hero.cta2">Ver canciones del día</a>
         <button class="btn ghost" id="installBtn" style="display:none" data-i18n="d.install">📲 Instalar app</button>
       </div>
-      <div class="daily" id="daily" style="display:none"><span class="dl-k" data-i18n="dl.k">Hoy en Talento Vocal</span><a id="dlSong" href="#songs"></a><span class="dl-tip" id="dlTip"></span><span class="dl-tip" id="dlCh"></span></div>
+      <div class="daily" id="daily" style="display:none"><span class="dl-k" data-i18n="dl.k">Hoy en SingVoz</span><a id="dlSong" href="#songs"></a><span class="dl-tip" id="dlTip"></span><span class="dl-tip" id="dlCh"></span></div>
       <div class="stats">
         <div class="stat"><b id="stSongs">—</b><small data-i18n="hero.s1">canciones originales en catálogo</small></div>
         <div class="stat"><b id="stNew">—</b><small data-i18n="hero.s2">nuevas hoy</small></div>
         <div class="stat"><b id="stPeople">—</b><small data-i18n="hero.s3">voces en el ranking</small></div>
         <div class="stat"><b>100%</b><small data-i18n="hero.s4">privado: tu voz se queda en tu móvil</small></div>
       </div>
+      <div class="tiles">
+        <a class="tile" href="#scanner"><i>🎙️</i><b data-i18n="nav.scan">Escáner vocal</b><small data-i18n="tl.scan">Tu tipo de voz y tu puntuación en 15 segundos</small></a>
+        <a class="tile" href="#songs"><i>🎵</i><b data-i18n="nav.songs">Canciones</b><small data-i18n="tl.songs">Más de 1000 canciones originales</small></a>
+        <a class="tile" href="#letras"><i>📝</i><b data-i18n="nav.lyrics">Letras</b><small data-i18n="tl.lyrics">Letras completas para cantar</small></a>
+        <a class="tile" href="#studio"><i>🎚️</i><b data-i18n="nav.studio">Estudio</b><small data-i18n="tl.studio">Graba, afina y descarga tu canción</small></a>
+        <a class="tile" href="#dj"><i>🎧</i><b data-i18n="nav.dj">DJ</b><small data-i18n="tl.dj">Pon el ritmo y mezcla en directo</small></a>
+        <a class="tile" href="#coach"><i>🩺</i><b data-i18n="nav.coach">Coach vocal</b><small data-i18n="tl.coach">Tu plan diario y el cuidado de tu voz</small></a>
+        <a class="tile" href="#sellos"><i>💿</i><b data-i18n="nav.labels">Discográficas</b><small data-i18n="tl.labels">Prepara y envía tu maqueta</small></a>
+        <a class="tile" href="#creaciones"><i>📁</i><b data-i18n="nav.lib">Mis creaciones</b><small data-i18n="tl.lib">Tus canciones, audios y vídeos</small></a>
+        <a class="tile" href="#ranking"><i>🏆</i><b data-i18n="nav.rank">Ranking</b><small data-i18n="tl.rank">Las mejores voces del mundo</small></a>
+        <a class="tile" href="#espacio"><i>👤</i><b data-i18n="nav.space">Mi espacio</b><small data-i18n="tl.space">Todo lo tuyo, bien ordenado</small></a>
+      </div>
     </div>
     <div class="console" aria-hidden="true">
-      <div class="top"><span>TALENTO VOCAL · MASTER</span><span class="mono">48 kHz · 24 bit</span></div>
+      <div class="top"><span>SINGVOZ · MASTER</span><span class="mono">48 kHz · 24 bit</span></div>
       <div class="eq" id="heroEq"></div>
       <div class="knobs">
         <div class="knob"><div style="--a:-40deg"></div>Pitch</div>
@@ -389,6 +415,7 @@ footer a:hover{color:var(--text)}
         </div>
       </div>
       <div class="panel recbox">
+        <button class="btn ghost small micopen" data-mic data-i18n="mic.btn">🎙️ Micrófono</button>
         <button class="bigrec" id="scanBtn" aria-label="Grabar">
           <svg viewBox="0 0 166 166"><circle cx="83" cy="83" r="79" fill="none" stroke="#1f2633" stroke-width="4"/><circle id="ring" cx="83" cy="83" r="79" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round" stroke-dasharray="496.4" stroke-dashoffset="496.4"/></svg>
         </button>
@@ -444,8 +471,16 @@ footer a:hover{color:var(--text)}
       <div><span class="tag" data-i18n="songs.tag">Módulo 2 · Catálogo propio</span><h2 data-i18n="songs.title">Canciones originales</h2><p data-i18n="songs.sub">Nuestro motor compone cada día nuevas canciones con acordes, ritmo, melodía guía y letra. Son 100% originales y puedes usarlas gratis en tus redes.</p></div>
       <div class="chips" id="genreChips"></div>
     </div>
-    <div class="songs" id="songList"><div class="empty" data-i18n="songs.loading">Cargando catálogo…</div></div>
-    <div class="more"><button class="btn ghost small" id="moreBtn" data-i18n="songs.more">Ver más canciones</button></div>
+    <div class="seg tabs" id="songTabs" role="tablist"><button type="button" data-tab="new" class="on" data-i18n="songs.tabNew">Novedades</button><button type="button" data-tab="lib" data-i18n="songs.tabLib">Biblioteca · 1000+</button></div>
+    <div id="songsNew">
+      <div class="songs" id="songList"><div class="empty" data-i18n="songs.loading">Cargando catálogo…</div></div>
+      <div class="more"><button class="btn ghost small" id="moreBtn" data-i18n="songs.more">Ver más canciones</button></div>
+    </div>
+    <div id="songsLib" style="display:none">
+      <div class="libbar"><input type="search" id="libSearch" placeholder="Busca por título, género o frase…" data-i18n-ph="songs.libSearch" aria-label="Buscar"><select id="libGenre" aria-label="Género"></select><span class="note" id="libInfo"></span></div>
+      <div class="songs" id="libSongs"></div>
+      <div class="more"><button class="btn ghost small" id="libMore" data-i18n="songs.more">Ver más canciones</button></div>
+    </div>
   </div>
 </section>
 
@@ -467,7 +502,7 @@ footer a:hover{color:var(--text)}
           <button class="btn ghost small" id="lyDl" data-i18n="ly.dl">⬇ Descargar letra</button>
           <button class="btn ghost small heart" id="lyFav" aria-label="Favorito">♡</button>
         </div>
-        <p class="note" data-i18n="ly.lic">Letras originales de Community16 LLC (Talento Vocal). Puedes cantarlas y publicar tu versión en redes mencionando a Talento Vocal.</p>
+        <p class="note" data-i18n="ly.lic">Letras originales de Community16 LLC (SingVoz). Puedes cantarlas y publicar tu versión en redes mencionando a SingVoz.</p>
       </div>
     </div>
   </div>
@@ -492,6 +527,7 @@ footer a:hover{color:var(--text)}
           <button class="btn ghost" id="previewBtn" data-i18n="studio.listen">▶ Escuchar base</button>
           <button class="btn primary" id="recBtn" data-i18n="studio.rec">● Grabar mi voz</button>
           <button class="btn ghost" id="warmBtn" data-i18n="studio.warm">🔥 Calentamiento guiado</button>
+          <button class="btn ghost" data-mic data-i18n="mic.btn">🎙️ Micrófono</button>
         </div>
         <div class="progress"><i id="stProg"></i></div>
         <div class="status" id="stStatus" data-i18n="studio.tip">Consejo: con auriculares tu grabación sale más limpia.</div>
@@ -512,15 +548,73 @@ footer a:hover{color:var(--text)}
       <div class="transport">
         <button class="btn ghost small" id="remixBtn" data-i18n="mix.apply">Aplicar cambios</button>
         <button class="btn ghost small" id="rawBtn" data-i18n="mix.raw">Escuchar voz original</button>
-        <a class="btn primary small" id="dlBtn" download="talento-vocal.wav" data-i18n="mix.dl">⬇ Descargar pista (WAV)</a>
+        <a class="btn primary small" id="dlBtn" download="singvoz.wav" data-i18n="mix.dl">⬇ Descargar pista (WAV)</a>
         <button class="btn ghost small" id="saveBtn" data-i18n="mix.save">💾 Guardar en Mis creaciones</button>
         <button class="btn ghost small" id="videoBtn" data-i18n="mix.video">🎬 Vídeo vertical (TikTok/Reels)</button>
       </div>
       <audio id="mixAudio" controls></audio>
       <p class="note" id="videoStatus" style="color:var(--cyan)"></p>
       <p class="note" id="mixInfo"></p>
-      <p class="note" id="tagNote" data-i18n="mix.tagnote">Plan gratis: la pista termina con la firma sonora de Talento Vocal y el vídeo lleva nuestro sello. Con PRO, todo sale limpio.</p>
-      <p class="note" data-i18n="mix.lic">La base y la letra son de Community16 LLC (Talento Vocal). Puedes publicar tu pista gratis en redes sociales mencionando a Talento Vocal.</p>
+      <p class="note" id="tagNote" data-i18n="mix.tagnote">Plan gratis: la pista termina con la firma sonora de SingVoz y el vídeo lleva nuestro sello. Con PRO, todo sale limpio.</p>
+      <p class="note" data-i18n="mix.lic">La base y la letra son de Community16 LLC (SingVoz). Puedes publicar tu pista gratis en redes sociales mencionando a SingVoz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="dj">
+  <div class="wrap">
+    <div class="sh"><div><span class="tag" data-i18n="dj.tag">Modo DJ</span><h2 data-i18n="dj.title">Pon tú el ritmo</h2><p data-i18n="dj.sub">Elige una canción y mézclala en directo como un DJ: cambia el ritmo y la velocidad, mueve el filtro, sube los graves y lanza efectos. Graba tu mezcla y descárgala.</p></div></div>
+    <div class="djgrid">
+      <div class="panel djdeck">
+        <div class="ctrl">
+          <div class="box"><label data-i18n="studio.song">Canción</label><select id="djSong" aria-label="Canción"></select></div>
+          <div class="box"><label data-i18n="dj.beat">Ritmo</label><select id="djBeat" aria-label="Ritmo"></select></div>
+          <div class="box"><label><span data-i18n="dj.tempo">Velocidad</span> <output id="djTempoO">100%</output></label><input type="range" id="djTempo" min="70" max="140" value="100"></div>
+          <div class="box"><label><span data-i18n="dj.filter">Filtro</span> <output id="djFiltO">100%</output></label><input type="range" id="djFilt" min="0" max="100" value="100"></div>
+          <div class="box"><label><span data-i18n="dj.bass">Graves</span> <output id="djBassO">0 dB</output></label><input type="range" id="djBass" min="0" max="12" value="0"></div>
+          <div class="box"><label><input type="checkbox" id="djEcho"> <span data-i18n="dj.echo">Eco</span></label><label style="margin-top:8px"><input type="checkbox" id="djMel" checked> <span data-i18n="dj.melody">Melodía</span></label></div>
+        </div>
+        <div class="djvis"><canvas id="djCv" width="1200" height="160"></canvas></div>
+        <div class="transport"><button class="btn primary" id="djPlay" data-i18n="dj.play">▶ Empezar mezcla</button><button class="btn ghost" id="djRec" data-i18n="dj.rec">● Grabar mi mezcla</button></div>
+        <p class="note" id="djStatus"></p>
+      </div>
+      <div class="panel djpads"><h3 data-i18n="dj.pads">Efectos en directo</h3><div class="pads" id="djPads"></div><p class="note" data-i18n="dj.keys">Atajo: teclas 1 a 8 del teclado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="coach">
+  <div class="wrap">
+    <div class="sh"><div><span class="tag" data-i18n="co.tag">Coach vocal</span><h2 data-i18n="co.title">Tu entrenador de voz</h2><p data-i18n="co.sub">Un plan diario hecho a partir de tu escáner, ejercicios para mejorar tu punto débil, canciones que encajan con tu voz y consejos para cuidar tus cuerdas vocales.</p></div></div>
+    <div id="coachBox"></div>
+  </div>
+</section>
+
+<section class="block" id="sellos">
+  <div class="wrap">
+    <div class="sh"><div><span class="tag" data-i18n="lb.tag">Discográficas y oportunidades</span><h2 data-i18n="lb.title">Buscamos talento en todo el mundo</h2><p data-i18n="lb.sub">Prepara una maqueta profesional con tu mejor grabación y tu dossier de artista, y envíala por correo a quien tú elijas. Las mejores voces de cada semana salen en nuestro escaparate y en nuestras redes.</p></div></div>
+    <div class="lbgrid" id="lbMajors"></div>
+    <div class="space" style="margin-top:18px">
+      <div class="panel" style="padding:22px">
+        <h3 data-i18n="lb.kit">Tu envío</h3>
+        <div class="form">
+          <input type="text" id="lbName" placeholder="Nombre artístico" data-i18n-ph="lb.name" maxlength="40">
+          <input type="email" id="lbEmail" placeholder="Tu correo de contacto" data-i18n-ph="lb.email" maxlength="80">
+          <input type="text" id="lbCity" placeholder="Ciudad y país" data-i18n-ph="lb.city" maxlength="60">
+          <input type="text" id="lbLink" placeholder="Tu Instagram, TikTok o YouTube (opcional)" data-i18n-ph="lb.link" maxlength="120">
+          <textarea id="lbBio" rows="3" placeholder="Cuéntanos quién eres en 2 o 3 frases" data-i18n-ph="lb.bio" maxlength="500"></textarea>
+          <select id="lbTake" aria-label="Grabación"></select>
+          <input type="email" id="lbTo" placeholder="Correo de destino (de la discográfica o del contacto)" data-i18n-ph="lb.to" maxlength="120">
+        </div>
+        <div class="transport"><button class="btn primary" id="lbSend" data-i18n="lb.send">📤 Enviar mi maqueta</button><button class="btn ghost small" id="lbDossier" data-i18n="lb.dossier">📄 Descargar mi dossier</button></div>
+        <p class="note" data-i18n="lb.note">El envío sale desde tu propio correo, con tu grabación adjunta. En el móvil se abre directamente tu app de correo.</p>
+      </div>
+      <div class="panel" style="padding:22px">
+        <h3 data-i18n="lb.tips">Cómo destacar</h3>
+        <ul class="tipsl" id="lbTips"></ul>
+        <h3 style="margin-top:18px" data-i18n="lb.sent">Mis envíos</h3>
+        <div class="eng" id="lbSent"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -534,7 +628,7 @@ footer a:hover{color:var(--text)}
 
 <section class="block" id="ranking">
   <div class="wrap">
-    <div class="sh"><div><span class="tag" data-i18n="rank.tag">Módulo 4 · Talentos descubiertos</span><h2 data-i18n="rank.title">Ranking de voces</h2><p data-i18n="rank.sub">Se actualiza solo cada día. La mejor puntuación de las últimas 24 horas es el Talento Vocal del Día y se anuncia en nuestro canal de Telegram.</p></div><span class="note" id="rankUpd"></span></div>
+    <div class="sh"><div><span class="tag" data-i18n="rank.tag">Módulo 4 · Talentos descubiertos</span><h2 data-i18n="rank.title">Ranking de voces</h2><p data-i18n="rank.sub">Se actualiza solo cada día. La mejor puntuación de las últimas 24 horas es el Talento del Día SingVoz y se anuncia en nuestro canal de Telegram.</p></div><span class="note" id="rankUpd"></span></div>
     <div class="panel talent" id="talentBox"></div>
     <div class="panel" style="margin-top:16px;overflow-x:auto">
       <table><thead><tr><th>#</th><th data-i18n="rank.alias">Alias</th><th data-i18n="rank.voice">Voz</th><th data-i18n="rank.score">Puntuación</th><th data-i18n="rank.date">Fecha</th></tr></thead><tbody id="rankBody"></tbody></table>
@@ -570,9 +664,13 @@ footer a:hover{color:var(--text)}
           <div class="favlist" id="favList"></div>
         </div>
       </div>
+      <div class="space" style="margin-top:18px">
+        <div class="panel"><h3 style="font-size:20px" data-i18n="sp.myTakes">🎤 Mis grabaciones</h3><div class="eng" id="spTakes"></div><a class="btn ghost small" style="margin-top:12px" href="#creaciones" data-i18n="nav.lib">Mis creaciones</a></div>
+        <div class="panel"><h3 style="font-size:20px" data-i18n="sp.myProg">📈 Mi progreso vocal</h3><div class="prog" id="spProg"></div><h3 style="font-size:20px;margin-top:16px" data-i18n="lb.sent">Mis envíos</h3><div class="eng" id="spSent"></div></div>
+      </div>
       <div class="panel admin" id="adminBox" style="display:none">
         <span class="tag" style="color:var(--gold)" data-i18n="ad.tag">Solo para el dueño de la web</span>
-        <h3 data-i18n="ad.title">Panel de control de Talento Vocal</h3>
+        <h3 data-i18n="ad.title">Panel de control de SingVoz</h3>
         <p class="muted" id="adUpd"></p>
         <div class="kv" id="adKpis"></div>
         <div class="space">
@@ -607,8 +705,8 @@ footer a:hover{color:var(--text)}
           <li data-i18n="plan.f2">Escuchar todo el catálogo de canciones</li>
           <li data-i18n="plan.f3">Grabar con las canciones de los últimos 3 días</li>
           <li data-i18n="plan.f4">Autoafinado y mezcla automática</li>
-          <li data-i18n="plan.f5">Descarga con la firma sonora de Talento Vocal</li>
-          <li data-i18n="plan.f6">Vídeo vertical con el sello de Talento Vocal</li>
+          <li data-i18n="plan.f5">Descarga con la firma sonora de SingVoz</li>
+          <li data-i18n="plan.f6">Vídeo vertical con el sello de SingVoz</li>
           <li data-i18n="plan.f7">Hasta 3 creaciones guardadas</li>
           <li data-i18n="plan.f8">Ranking y tarjeta ADN para compartir</li>
           <li data-i18n="plan.f9">Cuenta gratuita con Mi espacio y favoritos</li>
@@ -657,10 +755,10 @@ footer a:hover{color:var(--text)}
     <div style="margin-top:40px">
       <details><summary data-i18n="faq.q1">¿Cómo se calcula mi puntuación?</summary><div class="in"><p data-i18n="faq.a1">Afinación (35%): lo cerca que quedan tus notas sostenidas de la nota exacta. Estabilidad (25%): lo firme que mantienes cada nota. Rango (20%): cuántos semitonos cubres (24 semitonos = máximo). Pureza armónica (20%): lo limpia y periódica que es tu señal de voz. Es una medida técnica orientativa de tu punto de partida.</p></div></details>
       <details><summary data-i18n="faq.q2">¿Dónde se guarda mi voz?</summary><div class="in"><p data-i18n="faq.a2">En tu propio móvil. Tu grabación se procesa dentro de tu navegador y solo se guarda en «Mis creaciones» si tú lo eliges. Si envías tu puntuación al ranking, viajan por Telegram tu alias, tu puntuación y tu tipo de voz.</p></div></details>
-      <details><summary data-i18n="faq.q3">Licencia de las canciones</summary><div class="in"><p data-i18n="faq.a3">Todas las bases, melodías y letras generadas por Talento Vocal son obras originales propiedad de Community16 LLC. Te concedemos una licencia gratuita, mundial y no exclusiva para usarlas en tus publicaciones de redes sociales (TikTok, Instagram Reels, YouTube Shorts, Facebook y similares), mencionando a Talento Vocal. La venta, el registro como obra propia y la distribución en plataformas de música quedan reservados a Community16 LLC. Tu interpretación vocal es tuya.</p></div></details>
+      <details><summary data-i18n="faq.q3">Licencia de las canciones</summary><div class="in"><p data-i18n="faq.a3">Todas las bases, melodías y letras generadas por SingVoz son obras originales propiedad de Community16 LLC. Te concedemos una licencia gratuita, mundial y no exclusiva para usarlas en tus publicaciones de redes sociales (TikTok, Instagram Reels, YouTube Shorts, Facebook y similares), mencionando a SingVoz. La venta, el registro como obra propia y la distribución en plataformas de música quedan reservados a Community16 LLC. Tu interpretación vocal es tuya.</p></div></details>
       <details><summary data-i18n="faq.q7">Suscripción PRO: precio, cancelación y pagos</summary><div class="in"><p data-i18n="faq.a7">PRO cuesta 2,99 € al mes y se renueva cada mes. Puedes cancelarlo cuando quieras desde «Gestionar mi suscripción» y sigues siendo PRO hasta el final del periodo pagado. Los pagos los procesa Stripe, que guarda los datos de tu tarjeta de forma segura (nosotros nunca los vemos). Tras el pago recibes por correo un código personal para activar PRO en cualquier dispositivo; ese correo se envía con Brevo. Como PRO da acceso inmediato a contenido digital, al suscribirte aceptas que el servicio empiece antes de que termine el plazo de desistimiento. Para cualquier consulta sobre un cobro, escríbenos a community16jalda@gmail.com.</p></div></details>
       <details><summary data-i18n="faq.q4">Política de privacidad y cookies</summary><div class="in"><p data-i18n="faq.a4">Esta web funciona sin cookies y sin rastreadores publicitarios. Tu navegador guarda el idioma elegido, tu último resultado (para recomendarte el tono), tu código PRO y tus creaciones. El ranking público muestra alias, puntuación, tipo de voz y fecha; tu identificador de Telegram se guarda como huella cifrada para evitar duplicados. Para borrar tu entrada, escríbenos al correo de contacto. La medición de visitas usa Cloudflare Web Analytics, sin cookies ni datos personales.</p></div></details>
-      <details><summary data-i18n="faq.q5">Aviso legal y términos de uso</summary><div class="in"><p data-i18n="faq.a5">Talento Vocal es propiedad de Community16 LLC, sociedad de Nuevo México (EE. UU.) · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. Los textos legales completos están en la página «Privacidad y aviso legal» del pie de la web.</p></div></details>
+      <details><summary data-i18n="faq.q5">Aviso legal y términos de uso</summary><div class="in"><p data-i18n="faq.a5">SingVoz es propiedad de Community16 LLC, sociedad de Nuevo México (EE. UU.) · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. Los textos legales completos están en la página «Privacidad y aviso legal» del pie de la web.</p></div></details>
       <details><summary data-i18n="faq.q6">Cómo activar el micrófono</summary><div class="in"><p data-i18n="faq.a6">Acepta el permiso de micrófono cuando el navegador te lo pida. En iPhone usa Safari o Chrome actualizados. Para activarlo después, entra en los ajustes del navegador para esta web y recarga la página.</p></div></details>
     </div>
   </div>
@@ -670,7 +768,7 @@ footer a:hover{color:var(--text)}
 <footer>
   <div class="wrap fgrid">
     <div>
-      <a class="logo" href="#top"><span><b class="grad-text">Talento</b> Vocal</span></a>
+      <a class="logo" href="#top"><span><b class="grad-text">Sing</b>Voz</span></a>
       <p style="margin-top:10px" data-i18n="foot.about">Descubrimiento de talento vocal, canciones originales y autoafinado en tu navegador.</p>
       <p style="margin-top:10px" id="tgFoot"></p>
       <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="canciones/">Canciones</a> · <a href="legal.html">Legal</a></p>
@@ -693,9 +791,22 @@ footer a:hover{color:var(--text)}
     </div>
   </div>
 </footer>
+<div class="modal" id="micModal" role="dialog" aria-modal="true" aria-labelledby="micT">
+  <div class="box" style="position:relative">
+    <button class="btn ghost small" id="micClose" aria-label="Cerrar" style="position:absolute;top:12px;right:12px">✕</button>
+    <h3 id="micT" data-i18n="mic.title">Tu micrófono</h3>
+    <p class="muted" data-i18n="mic.sub">Elige el micrófono que quieres usar y pulsa «Probar». Habla o canta: la barra se moverá si te oye.</p>
+    <select id="micSel" aria-label="Micrófono"></select>
+    <div class="meter"><i id="micBar"></i></div>
+    <p class="note" id="micMsg"></p>
+    <label class="note"><input type="checkbox" id="micAgc"> <span data-i18n="mic.agc">Subir el volumen del micrófono automáticamente (útil si te oye bajito)</span></label>
+    <div class="transport"><button class="btn primary" id="micTest" data-i18n="mic.test">▶ Probar micrófono</button></div>
+    <details class="note"><summary data-i18n="mic.help">¿No te oye? Soluciones rápidas</summary><ol id="micHelp"></ol></details>
+  </div>
+</div>
 <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
   <div class="box">
-    <h3 id="authTitle" data-i18n="au.title">Entra en Talento Vocal</h3>
+    <h3 id="authTitle" data-i18n="au.title">Entra en SingVoz</h3>
     <p class="muted" data-i18n="au.sub">Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.</p>
     <button class="btn gbtn" id="googleBtn"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.3 0-9.7-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></svg><span data-i18n="au.google">Continuar con Google</span></button>
     <div class="or" data-i18n="au.or">o con tu correo</div>
@@ -712,7 +823,7 @@ footer a:hover{color:var(--text)}
 
 <div class="bot">
   <div class="botpanel" id="botPanel" role="dialog" aria-label="Asistente">
-    <div class="bothead"><span class="av" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--grad)">🎤</span><div><b data-i18n="bot.name">Asistente de Talento Vocal</b><small data-i18n="bot.sub">Respuestas automáticas al momento</small></div><button id="botClose" aria-label="Cerrar">✕</button></div>
+    <div class="bothead"><span class="av" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--grad)">🎤</span><div><b data-i18n="bot.name">Asistente de SingVoz</b><small data-i18n="bot.sub">Respuestas automáticas al momento</small></div><button id="botClose" aria-label="Cerrar">✕</button></div>
     <div class="botmsgs" id="botMsgs"></div>
     <div class="botchips" id="botChips"></div>
     <form class="botform" id="botForm"><input type="text" id="botIn" placeholder="Escribe tu pregunta…" data-i18n-ph="bot.ph" aria-label="Pregunta"><button class="btn primary small" data-i18n="bot.send">Enviar</button></form>
@@ -762,39 +873,39 @@ const I18N = {
   "studio.listen":"▶ Escuchar base","studio.rec":"● Grabar mi voz","studio.tip":"Consejo: con auriculares tu grabación sale más limpia.","studio.nolyrics":"Elige una canción para ver la letra.",
   "mix.tag":"Mezcla automática","mix.title":"Tu pista está lista","mix.tune":"Autoafinado","mix.speed":"Naturalidad","mix.reverb":"Reverberación","mix.voice":"Volumen voz","mix.beat":"Volumen base","mix.sync":"Ajuste de sincronía",
   "mix.apply":"Aplicar cambios","mix.raw":"Escuchar voz original","mix.dl":"⬇ Descargar pista (WAV)","mix.save":"💾 Guardar en Mis creaciones","mix.video":"🎬 Vídeo vertical (TikTok/Reels)",
-  "mix.tagnote":"Plan gratis: la pista termina con la firma sonora de Talento Vocal y el vídeo lleva nuestro sello. Con PRO, todo sale limpio.",
-  "mix.lic":"La base y la letra son de Community16 LLC (Talento Vocal). Puedes publicar tu pista gratis en redes sociales mencionando a Talento Vocal.",
+  "mix.tagnote":"Plan gratis: la pista termina con la firma sonora de SingVoz y el vídeo lleva nuestro sello. Con PRO, todo sale limpio.",
+  "mix.lic":"La base y la letra son de Community16 LLC (SingVoz). Puedes publicar tu pista gratis en redes sociales mencionando a SingVoz.",
   "lib.tag":"Tus descargas","lib.title":"Mis creaciones","lib.sub":"Todo lo que guardas se queda aquí, en tu propio móvil. Escúchalo, descárgalo en audio o conviértelo en vídeo vertical listo para TikTok, Reels y Shorts.",
-  "rank.tag":"Módulo 4 · Talentos descubiertos","rank.title":"Ranking de voces","rank.sub":"Se actualiza solo cada día. La mejor puntuación de las últimas 24 horas es el Talento Vocal del Día y se anuncia en nuestro canal de Telegram.",
+  "rank.tag":"Módulo 4 · Talentos descubiertos","rank.title":"Ranking de voces","rank.sub":"Se actualiza solo cada día. La mejor puntuación de las últimas 24 horas es el Talento del Día SingVoz y se anuncia en nuestro canal de Telegram.",
   "rank.alias":"Alias","rank.voice":"Voz","rank.score":"Puntuación","rank.date":"Fecha",
   "plan.tag":"Planes","plan.title":"Empieza gratis. Suena profesional con PRO.","plan.sub":"Todo funciona en tu móvil, sin instalar nada. Pasa a PRO cuando quieras y cancela cuando quieras.",
-  "plan.free":"Gratis","plan.forever":" · para siempre","plan.f1":"Escáner vocal con puntuación y tipo de voz","plan.f2":"Escuchar todo el catálogo de canciones","plan.f3":"Grabar con las canciones de los últimos 3 días","plan.f4":"Autoafinado y mezcla automática","plan.f5":"Descarga con la firma sonora de Talento Vocal","plan.f6":"Vídeo vertical con el sello de Talento Vocal","plan.f7":"Hasta 3 creaciones guardadas","plan.f8":"Ranking y tarjeta ADN para compartir","plan.freeCta":"Empezar gratis",
+  "plan.free":"Gratis","plan.forever":" · para siempre","plan.f1":"Escáner vocal con puntuación y tipo de voz","plan.f2":"Escuchar todo el catálogo de canciones","plan.f3":"Grabar con las canciones de los últimos 3 días","plan.f4":"Autoafinado y mezcla automática","plan.f5":"Descarga con la firma sonora de SingVoz","plan.f6":"Vídeo vertical con el sello de SingVoz","plan.f7":"Hasta 3 creaciones guardadas","plan.f8":"Ranking y tarjeta ADN para compartir","plan.freeCta":"Empezar gratis",
   "plan.best":"Para artistas","plan.month":" / mes","plan.p1":"Todo lo del plan gratis","plan.p2":"Informe vocal completo: afinación, estabilidad, rango, pureza y consejo personal","plan.p3":"Catálogo completo: todas las canciones, también las anteriores","plan.p4":"Descargas limpias, sin firma sonora","plan.p5":"Vídeos verticales limpios, sin sello","plan.p6":"Hasta 50 creaciones guardadas","plan.p7":"Tarjeta ADN con tus 4 medidas vocales",
   "plan.buy":"Hazte PRO","plan.secure":"Pago seguro con Stripe · Cancela cuando quieras · Recibes tu código PRO por correo","plan.have":"¿Ya eres PRO?","plan.activate":"Activar","plan.manage":"Gestionar mi suscripción",
   "how.tag":"Cómo funciona","how.title":"De tu voz a tu pista en 3 pasos","how.h1":"1. Escanea","how.p1":"Canta unos segundos. Medimos tu voz con análisis de frecuencia en tiempo real.","how.h2":"2. Elige canción","how.p2":"Escoge una canción del catálogo. Ajustamos el tono a tu rango automáticamente.","how.h3":"3. Graba y publica","how.p3":"Afinamos, mezclamos y sincronizamos. Descarga tu pista o tu vídeo y súbelo a tus redes.",
   "faq.q1":"¿Cómo se calcula mi puntuación?","faq.a1":"Afinación (35%): lo cerca que quedan tus notas sostenidas de la nota exacta. Estabilidad (25%): lo firme que mantienes cada nota. Rango (20%): cuántos semitonos cubres (24 semitonos = máximo). Pureza armónica (20%): lo limpia y periódica que es tu señal de voz. Es una medida técnica orientativa de tu punto de partida.",
   "faq.q2":"¿Dónde se guarda mi voz?","faq.a2":"En tu propio móvil. Tu grabación se procesa dentro de tu navegador y solo se guarda en «Mis creaciones» si tú lo eliges. Si envías tu puntuación al ranking, viajan por Telegram tu alias, tu puntuación y tu tipo de voz.",
-  "faq.q3":"Licencia de las canciones","faq.a3":"Todas las bases, melodías y letras generadas por Talento Vocal son obras originales propiedad de Community16 LLC. Te concedemos una licencia gratuita, mundial y no exclusiva para usarlas en tus publicaciones de redes sociales (TikTok, Instagram Reels, YouTube Shorts, Facebook y similares), mencionando a Talento Vocal. La venta, el registro como obra propia y la distribución en plataformas de música quedan reservados a Community16 LLC. Tu interpretación vocal es tuya.",
+  "faq.q3":"Licencia de las canciones","faq.a3":"Todas las bases, melodías y letras generadas por SingVoz son obras originales propiedad de Community16 LLC. Te concedemos una licencia gratuita, mundial y no exclusiva para usarlas en tus publicaciones de redes sociales (TikTok, Instagram Reels, YouTube Shorts, Facebook y similares), mencionando a SingVoz. La venta, el registro como obra propia y la distribución en plataformas de música quedan reservados a Community16 LLC. Tu interpretación vocal es tuya.",
   "faq.q7":"Suscripción PRO: precio, cancelación y pagos","faq.a7":"PRO cuesta 2,99 € al mes y se renueva cada mes. Puedes cancelarlo cuando quieras desde «Gestionar mi suscripción» y sigues siendo PRO hasta el final del periodo pagado. Los pagos los procesa Stripe, que guarda los datos de tu tarjeta de forma segura (nosotros nunca los vemos). Tras el pago recibes por correo un código personal para activar PRO en cualquier dispositivo; ese correo se envía con Brevo. Como PRO da acceso inmediato a contenido digital, al suscribirte aceptas que el servicio empiece antes de que termine el plazo de desistimiento. Para cualquier consulta sobre un cobro, escríbenos a community16jalda@gmail.com.",
   "faq.q4":"Política de privacidad y cookies","faq.a4":"Esta web funciona sin cookies y sin rastreadores publicitarios. Tu navegador guarda el idioma elegido, tu último resultado (para recomendarte el tono), tu código PRO y tus creaciones. El ranking público muestra alias, puntuación, tipo de voz y fecha; tu identificador de Telegram se guarda como huella cifrada para evitar duplicados. Para borrar tu entrada, escríbenos al correo de contacto. La medición de visitas usa Cloudflare Web Analytics, sin cookies ni datos personales.",
-  "faq.q5":"Aviso legal y términos de uso","faq.a5":"Talento Vocal es propiedad de Community16 LLC, sociedad de Nuevo México (EE. UU.) · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. Los textos legales completos están en la página «Privacidad y aviso legal» del pie de la web.",
+  "faq.q5":"Aviso legal y términos de uso","faq.a5":"SingVoz es propiedad de Community16 LLC, sociedad de Nuevo México (EE. UU.) · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. Los textos legales completos están en la página «Privacidad y aviso legal» del pie de la web.",
   "faq.q6":"Cómo activar el micrófono","faq.a6":"Acepta el permiso de micrófono cuando el navegador te lo pida. En iPhone usa Safari o Chrome actualizados. Para activarlo después, entra en los ajustes del navegador para esta web y recarga la página.",
   "foot.about":"Descubrimiento de talento vocal, canciones originales y autoafinado en tu navegador.","foot.nav":"Secciones","foot.legal":"Privacidad y aviso legal","foot.more":"Más webs de Community16",
   "nav.space":"Mi espacio","plan.f9":"Cuenta gratuita con Mi espacio y favoritos","plan.p8":"PRO en todos tus dispositivos con tu cuenta","plan.p9":"Canal privado de Telegram PRO con la canción del día (muy pronto)",
   "sp.tag":"Tu cuenta","sp.title":"Mi espacio","sp.sub":"Tu perfil, tu plan, tus canciones favoritas y tu último escáner, guardados en tu cuenta y disponibles en cualquier dispositivo.",
   "sp.gTitle":"Crea tu cuenta gratis","sp.gSub":"Guarda tus favoritos, tu evolución vocal y tu plan PRO en todos tus dispositivos. Solo con Google o con tu correo.","sp.gCta":"Entrar o crear cuenta",
   "sp.plan":"Plan","sp.favs":"Favoritos","sp.crea":"Creaciones","sp.scan":"Último escáner","sp.manage":"Ver planes","sp.logout":"Cerrar sesión","sp.favTitle":"♥ Mis canciones favoritas",
-  "ad.tag":"Solo para el dueño de la web","ad.title":"Panel de control de Talento Vocal","ad.engines":"Motores automáticos","ad.top":"Canciones favoritas del público","ad.recent":"Últimos usuarios registrados","ad.refresh":"Actualizar panel",
-  "au.title":"Entra en Talento Vocal","au.sub":"Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.","au.google":"Continuar con Google","au.or":"o con tu correo","au.name":"Tu nombre","au.email":"Correo electrónico","au.pass":"Contraseña (mínimo 6)",
+  "ad.tag":"Solo para el dueño de la web","ad.title":"Panel de control de SingVoz","ad.engines":"Motores automáticos","ad.top":"Canciones favoritas del público","ad.recent":"Últimos usuarios registrados","ad.refresh":"Actualizar panel",
+  "au.title":"Entra en SingVoz","au.sub":"Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.","au.google":"Continuar con Google","au.or":"o con tu correo","au.name":"Tu nombre","au.email":"Correo electrónico","au.pass":"Contraseña (mínimo 6)",
   "au.login":"Entrar","au.toSignup":"¿No tienes cuenta? Créala gratis","au.reset":"He olvidado mi contraseña","au.close":"Cerrar",
-  "bot.name":"Asistente de Talento Vocal","bot.sub":"Respuestas automáticas al momento","bot.ph":"Escribe tu pregunta…","bot.send":"Enviar",
+  "bot.name":"Asistente de SingVoz","bot.sub":"Respuestas automáticas al momento","bot.ph":"Escribe tu pregunta…","bot.send":"Enviar",
   /* dinamicos */
   "d.enter":"Entrar","d.signup":"Crear cuenta","d.toLogin":"¿Ya tienes cuenta? Entra","d.welcome":"¡Bienvenido a tu espacio, {n}!","d.bye":"Sesión cerrada. ¡Hasta pronto!","d.resetSent":"Te hemos enviado un correo para crear una contraseña nueva.","d.needEmail":"Escribe tu correo primero.",
   "d.e.pass":"La contraseña no coincide. Prueba otra vez o pulsa «He olvidado mi contraseña».","d.e.user":"Ese correo aún no tiene cuenta. Pulsa «Créala gratis».","d.e.inuse":"Ese correo ya tiene cuenta. Entra con él.","d.e.weak":"Usa una contraseña de al menos 6 caracteres.","d.e.mail":"Revisa el correo: parece que falta algo.","d.e.gen":"Vuelve a intentarlo en un momento.","d.e.popup":"Abriendo Google en esta misma pestaña…",
   "d.favOn":"Añadida a tus favoritos ♥","d.favOff":"Quitada de favoritos","d.favHint":"Crea tu cuenta gratis para guardar tus favoritos en todos tus dispositivos.","d.favEmpty":"Pulsa ♡ en cualquier canción para guardarla aquí.","d.free2":"Gratis",
   "d.ad.users":"Usuarios registrados","d.ad.pro":"Suscriptores PRO","d.ad.mrr":"Ingresos al mes (estimado)","d.ad.songs":"Canciones en catálogo","d.ad.rank":"Voces en el ranking","d.ad.favs":"Favoritos guardados","d.ad.upd":"Datos en tiempo real · {d}",
-  "dl.k":"Hoy en Talento Vocal","nav.lyrics":"Letras","ly.tag":"Letras originales","ly.title":"Letras para cantar","ly.sub":"Cada canción trae su letra completa: estrofas, estribillo y puente, en español y en inglés. Elige una, léela, cópiala y cántala en el estudio con la letra en pantalla, como en un karaoke.","ly.all":"Ver todas las letras","ly.search":"Busca por título o por una frase…","ly.copy":"📋 Copiar letra","ly.dl":"⬇ Descargar letra","ly.lic":"Letras originales de Community16 LLC (Talento Vocal). Puedes cantarlas y publicar tu versión en redes mencionando a Talento Vocal.","d.lySing":"🎤 Cantar con esta letra","d.copied":"Letra copiada","d.lyNone":"Ninguna letra coincide. Prueba con otra palabra.","d.lyrBtn":"📝 Letra","lp.v1":"Estrofa 1","lp.ch":"Estribillo","lp.v2":"Estrofa 2","lp.br":"Puente","d.fullPro":"La canción entera con toda la letra es parte de PRO.","d.warmStop":"⏹ Parar calentamiento","d.warmStep":"Calentando · canta «{v}» siguiendo las notas ({n})","d.warmDone":"¡Voz lista! Ya puedes grabar con todo.","d.install":"📲 Instalar app","d.installed":"App instalada","d.share":"📤 Compartir","plan.f10":"Letras completas para leer, copiar y cantar con karaoke","plan.p10":"Canción entera (48 compases) con toda la letra en pantalla","d.dlSong":"Canción del día: «{t}» →","d.dlTip":"💡 {t}","d.ad.e4":"Mantenimiento automático (busca y corrige fallos)","d.ad.e6":"Motor de mejora diaria (redes, pines, novedades)","ad.imp":"Mejoras automáticas de los últimos días","ad.kit":"Kit de redes de hoy (listo para publicar)","d.ad.cpES":"Copiar texto ES","d.ad.cpEN":"Copiar texto EN","d.ad.cpOk":"Texto copiado","d.dlCh":"🏆 Reto de la semana: {t}","d.ad.e5":"Mejora diaria (páginas nuevas para Google)","d.ad.fx":"{n} arreglos hechos solo","d.ad.pg":"{n} páginas · {m} en el mapa de Google","d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
-  "bot.hello":"¡Hola! Soy el asistente de Talento Vocal. ¿En qué te ayudo? Elige un tema o escríbeme tu pregunta.","bot.fallback":"Puedo ayudarte con el escáner, el estudio, las descargas, los planes, tu cuenta y la privacidad. Elige un tema:","bot.go":"Ir allí →",
+  "dl.k":"Hoy en SingVoz","bot.a.mic2":"Pulsa «Micrófono» para elegir tu micro y probarlo: verás una barra moverse cuando te oiga. Si está bloqueado, pulsa el candado junto a la dirección y permite el micrófono.","bot.a.dj":"En la sección DJ eliges una canción, cambias el ritmo (house, reguetón, trap…), la velocidad, el filtro y los graves, y lanzas efectos con los botones o las teclas 1 a 8. También puedes grabar tu mezcla.","bot.a.labels":"En Discográficas preparas tu maqueta con tu mejor grabación y tus datos, y la envías desde tu propio correo a quien elijas. También puedes descargar tu dossier de artista.","bot.a.coach":"Tu Coach vocal te da un plan diario según tu escáner, ejercicios para tu punto débil, canciones para tu voz y consejos para cuidar tus cuerdas vocales.","bot.a.lib":"En Canciones → Biblioteca tienes más de 1000 canciones originales con letra para buscar por título, género o frase. Con PRO puedes cantarlas todas.","bot.a.app":"Puedes instalar la web como app en tu móvil: en Android pulsa «Instalar app» o el menú ⋮ → «Instalar aplicación»; en iPhone, Compartir → «Añadir a pantalla de inicio».","nav.home":"Inicio","nav.dj":"DJ","nav.coach":"Coach vocal","nav.labels":"Discográficas","tl.scan":"Tu tipo de voz y tu puntuación en 15 segundos","tl.songs":"Más de 1000 canciones originales","tl.lyrics":"Letras completas para cantar","tl.studio":"Graba, afina y descarga tu canción","tl.dj":"Pon el ritmo y mezcla en directo","tl.coach":"Tu plan diario y el cuidado de tu voz","tl.labels":"Prepara y envía tu maqueta","tl.lib":"Tus canciones, audios y vídeos","tl.rank":"Las mejores voces del mundo","tl.space":"Todo lo tuyo, bien ordenado","songs.tabNew":"Novedades","songs.tabLib":"Biblioteca · 1000+","songs.libSearch":"Busca por título, género o frase…","d.libInfo":"{n} canciones","d.allGenres":"Todos los géneros","d.loadingSong":"Cargando canción…","mic.btn":"🎙️ Micrófono","mic.title":"Tu micrófono","mic.sub":"Elige el micrófono que quieres usar y pulsa «Probar». Habla o canta: la barra se moverá si te oye.","mic.agc":"Subir el volumen del micrófono automáticamente (útil si te oye bajito)","mic.test":"▶ Probar micrófono","mic.help":"¿No te oye? Soluciones rápidas","d.mic.default":"Micrófono predeterminado del sistema","d.mic.n":"Micrófono {n}","d.mic.stop":"⏹ Parar prueba","d.mic.speak":"Habla o canta ahora…","d.mic.ok":"✅ Te oye perfectamente: {name}","d.mic.low":"Te oye muy bajito. Acércate o activa «Subir el volumen automáticamente».","d.mic.denied":"El navegador tiene el micrófono bloqueado para esta web. Pulsa el candado junto a la dirección, permite «Micrófono» y recarga la página.","d.mic.none":"No encontramos ningún micrófono. Conéctalo, espera unos segundos y pulsa «Probar» otra vez.","d.mic.busy":"Otro programa está usando el micrófono (Zoom, Teams, Discord…). Ciérralo y vuelve a probar.","d.mic.saved":"Micrófono guardado","d.mic.h1":"Pulsa el candado 🔒 junto a la dirección de la web y pon «Micrófono: Permitir». Después recarga.","d.mic.h2":"En Windows: Configuración → Privacidad → Micrófono → permite el acceso a las apps de escritorio y a Chrome.","d.mic.h3":"Si es un micro USB o de auriculares, elígelo arriba en la lista: a veces el sistema usa otro por defecto.","d.mic.h4":"Cierra otros programas que usen el micro (Zoom, Teams, Discord, OBS).","d.mic.h5":"En iPhone: Ajustes → Safari → Micrófono → Preguntar o Permitir.","dj.tag":"Modo DJ","dj.title":"Pon tú el ritmo","dj.sub":"Elige una canción y mézclala en directo como un DJ: cambia el ritmo y la velocidad, mueve el filtro, sube los graves y lanza efectos. Graba tu mezcla y descárgala.","dj.beat":"Ritmo","dj.tempo":"Velocidad","dj.filter":"Filtro","dj.bass":"Graves","dj.echo":"Eco","dj.melody":"Melodía","dj.play":"▶ Empezar mezcla","dj.rec":"● Grabar mi mezcla","dj.pads":"Efectos en directo","dj.keys":"Atajo: teclas 1 a 8 del teclado.","d.dj.stop":"⏹ Parar mezcla","d.dj.recStop":"⏹ Terminar grabación","d.dj.playing":"Sonando: {t} · {b} BPM","d.dj.recOn":"Grabando tu mezcla…","d.dj.saved":"Mezcla descargada. ¡Súbela a tus redes!","d.dj.orig":"Original de la canción","co.tag":"Coach vocal","co.title":"Tu entrenador de voz","co.sub":"Un plan diario hecho a partir de tu escáner, ejercicios para mejorar tu punto débil, canciones que encajan con tu voz y consejos para cuidar tus cuerdas vocales.","lb.tag":"Discográficas y oportunidades","lb.title":"Buscamos talento en todo el mundo","lb.sub":"Prepara una maqueta profesional con tu mejor grabación y tu dossier de artista, y envíala por correo a quien tú elijas. Las mejores voces de cada semana salen en nuestro escaparate y en nuestras redes.","lb.kit":"Tu envío","lb.name":"Nombre artístico","lb.email":"Tu correo de contacto","lb.city":"Ciudad y país","lb.link":"Tu Instagram, TikTok o YouTube (opcional)","lb.bio":"Cuéntanos quién eres en 2 o 3 frases","lb.to":"Correo de destino (de la discográfica o del contacto)","lb.send":"📤 Enviar mi maqueta","lb.dossier":"📄 Descargar mi dossier","lb.note":"El envío sale desde tu propio correo, con tu grabación adjunta. En el móvil se abre directamente tu app de correo.","lb.tips":"Cómo destacar","lb.sent":"Mis envíos","d.lb.noTake":"Primero graba una canción en el Estudio y guárdala en Mis creaciones.","d.lb.need":"Escribe tu nombre artístico y tu correo.","d.lb.ok":"¡Listo! Envío preparado en tu correo.","d.lb.none":"Aún no has enviado ninguna maqueta.","d.lb.desk":"Tu grabación se ha descargado: adjúntala en el correo que se acaba de abrir.","sp.myTakes":"🎤 Mis grabaciones","sp.myProg":"📈 Mi progreso vocal","d.sp.noTakes":"Aún no tienes grabaciones. ¡Ve al Estudio y canta tu primera canción!","d.sp.noProg":"Haz el escáner varias veces y aquí verás cómo mejora tu voz.","nav.lyrics":"Letras","ly.tag":"Letras originales","ly.title":"Letras para cantar","ly.sub":"Cada canción trae su letra completa: estrofas, estribillo y puente, en español y en inglés. Elige una, léela, cópiala y cántala en el estudio con la letra en pantalla, como en un karaoke.","ly.all":"Ver todas las letras","ly.search":"Busca por título o por una frase…","ly.copy":"📋 Copiar letra","ly.dl":"⬇ Descargar letra","ly.lic":"Letras originales de Community16 LLC (SingVoz). Puedes cantarlas y publicar tu versión en redes mencionando a SingVoz.","d.lySing":"🎤 Cantar con esta letra","d.copied":"Letra copiada","d.lyNone":"Ninguna letra coincide. Prueba con otra palabra.","d.lyrBtn":"📝 Letra","lp.v1":"Estrofa 1","lp.ch":"Estribillo","lp.v2":"Estrofa 2","lp.br":"Puente","d.fullPro":"La canción entera con toda la letra es parte de PRO.","d.warmStop":"⏹ Parar calentamiento","d.warmStep":"Calentando · canta «{v}» siguiendo las notas ({n})","d.warmDone":"¡Voz lista! Ya puedes grabar con todo.","d.install":"📲 Instalar app","d.installed":"App instalada","d.share":"📤 Compartir","plan.f10":"Letras completas para leer, copiar y cantar con karaoke","plan.p10":"Canción entera (48 compases) con toda la letra en pantalla","d.dlSong":"Canción del día: «{t}» →","d.dlTip":"💡 {t}","d.ad.e4":"Mantenimiento automático (busca y corrige fallos)","d.ad.e6":"Motor de mejora diaria (redes, pines, novedades)","ad.imp":"Mejoras automáticas de los últimos días","ad.kit":"Kit de redes de hoy (listo para publicar)","d.ad.cpES":"Copiar texto ES","d.ad.cpEN":"Copiar texto EN","d.ad.cpOk":"Texto copiado","d.dlCh":"🏆 Reto de la semana: {t}","d.ad.e5":"Mejora diaria (páginas nuevas para Google)","d.ad.fx":"{n} arreglos hechos solo","d.ad.pg":"{n} páginas · {m} en el mapa de Google","d.ad.e1":"Motor diario (canciones, ranking y revisión)","d.ad.e2":"Suscriptores PRO y códigos por correo","d.ad.e3":"Publicación de la web","d.ad.okS":"Funcionando","d.ad.runS":"En marcha","d.ad.badS":"Revisar","d.ad.none":"Aún sin datos",
+  "bot.hello":"¡Hola! Soy el asistente de SingVoz. ¿En qué te ayudo? Elige un tema o escríbeme tu pregunta.","bot.fallback":"Puedo ayudarte con el escáner, el estudio, las descargas, los planes, tu cuenta y la privacidad. Elige un tema:","bot.go":"Ir allí →",
   "bot.c1":"Escanear mi voz","bot.c2":"Precio de PRO","bot.c3":"Descargar vídeo","bot.c4":"Crear cuenta","bot.c5":"Cancelar suscripción",
   "bot.a.scan":"Pulsa el botón rojo del Escáner y canta 15 segundos: una nota cómoda, luego sube a tu nota más aguda y baja a la más grave. Verás tu puntuación de 0 a 100 y tu tipo de voz.",
   "bot.a.studio":"En el Estudio eliges una canción, pulsas «Grabar mi voz» y cantas encima de la base. Al terminar, la web afina tu voz, la mezcla y te la deja lista. Con auriculares sale más limpia.",
@@ -805,8 +916,8 @@ const I18N = {
   "bot.a.account":"Con tu cuenta gratis tienes Mi espacio: favoritos, último escáner y tu plan en todos tus dispositivos. Entra con Google o con tu correo.",
   "bot.a.privacy":"Tu voz se procesa dentro de tu móvil y tus creaciones se guardan en tu dispositivo. Tienes todos los detalles en Privacidad y aviso legal.",
   "bot.a.mic":"Cuando el navegador lo pida, pulsa «Permitir» el micrófono. En iPhone usa Safari o Chrome actualizados. Si lo bloqueaste, actívalo en los ajustes del navegador y recarga la página.",
-  "bot.a.lic":"Las canciones son originales de Talento Vocal y puedes usarlas gratis en tus redes (TikTok, Reels, Shorts…) mencionando a Talento Vocal.",
-  "bot.a.rank":"Tras el escáner escribe tu alias y pulsa «Enviar al ranking». Cada día la mejor voz es el Talento Vocal del Día.",
+  "bot.a.lic":"Las canciones son originales de SingVoz y puedes usarlas gratis en tus redes (TikTok, Reels, Shorts…) mencionando a SingVoz.",
+  "bot.a.rank":"Tras el escáner escribe tu alias y pulsa «Enviar al ranking». Cada día la mejor voz es el Talento del Día SingVoz.",
   "bot.a.contact":"Escríbenos a community16jalda@gmail.com y te respondemos personalmente.",
   "d.listen":"▶ Escuchar","d.stop":"■ Parar","d.sing":"🎤 Cantar esta","d.new":"Nueva hoy","d.all":"Todas","d.locked":"⭐ PRO","d.lockedMsg":"Esta canción es del catálogo completo PRO.",
   "d.major":"mayor","d.minor":"menor","d.micerr":"Activa el permiso de micrófono del navegador para grabar.","d.nosupport":"Para grabar, usa Chrome o Safari actualizados.",
@@ -816,17 +927,17 @@ const I18N = {
   "d.vt.bs":"Bajo","d.vt.br":"Barítono","d.vt.tn":"Tenor","d.vt.ct":"Contralto","d.vt.mz":"Mezzosoprano","d.vt.sp":"Soprano",
   "d.semis":"semitonos","d.countin":"Prepárate… {n}","d.recording":"Grabando · canta ahora","d.processing":"Afinando y mezclando tu voz…","d.done":"¡Listo! Escucha, guarda y descarga tu pista.",
   "d.synced":"Sincronía automática aplicada ({ms} ms).","d.trsug":"Tono ajustado a tu voz: {n} semitonos.",
-  "d.noRank":"El ranking está esperando la primera voz. ¡Haz tu escáner y estrénalo!","d.noTalent":"El Talento Vocal del Día está por descubrir.","d.noTalentSub":"Haz tu escáner, envía tu puntuación y aparecerás aquí en la próxima actualización.",
-  "d.talent":"Talento Vocal del Día","d.updated":"Actualizado: {d}","d.aliasErr":"Escribe un alias de 2 a 14 letras o números (sin espacios).",
+  "d.noRank":"El ranking está esperando la primera voz. ¡Haz tu escáner y estrénalo!","d.noTalent":"El Talento del Día SingVoz está por descubrir.","d.noTalentSub":"Haz tu escáner, envía tu puntuación y aparecerás aquí en la próxima actualización.",
+  "d.talent":"Talento del Día SingVoz","d.updated":"Actualizado: {d}","d.aliasErr":"Escribe un alias de 2 a 14 letras o números (sin espacios).",
   "d.rankSoon":"El envío al ranking se abre muy pronto con nuestro bot de Telegram. Tu resultado queda guardado en este móvil.",
-  "d.shareText":"Mi voz ha sacado {s}/100 en Talento Vocal ({t}). ¿Me superas?","d.copied":"Texto copiado. ¡Pégalo donde quieras!",
+  "d.shareText":"Mi voz ha sacado {s}/100 en SingVoz ({t}). ¿Me superas?","d.copied":"Texto copiado. ¡Pégalo donde quieras!",
   "d.tgJoin":"📣 Únete a nuestro canal de Telegram","d.rawStop":"■ Parar voz original","d.loadErr":"Recarga la página para ver el catálogo.",
   "d.mixinfo":"Duración {d} s · {sr} Hz · estéreo · 16 bits",
-  "d.proOn":"PRO ✓","d.proGet":"Hazte PRO","d.proActive":"✅ PRO activo en este dispositivo. ¡Gracias por apoyar Talento Vocal!","d.proFree":"Estás en el plan gratis. Cuando quieras, pasa a PRO.","d.proBad":"Revisa el código: lo tienes en el correo que te enviamos al suscribirte.","d.proOk":"¡PRO activado! Ya tienes todo desbloqueado.",
+  "d.proOn":"PRO ✓","d.proGet":"Hazte PRO","d.proActive":"✅ PRO activo en este dispositivo. ¡Gracias por apoyar SingVoz!","d.proFree":"Estás en el plan gratis. Cuando quieras, pasa a PRO.","d.proBad":"Revisa el código: lo tienes en el correo que te enviamos al suscribirte.","d.proOk":"¡PRO activado! Ya tienes todo desbloqueado.",
   "d.proSoon":"Las suscripciones PRO abren muy pronto. Mientras tanto, disfruta de todo el plan gratis.","d.paid":"¡Gracias por tu pago! En unos minutos recibirás tu código PRO por correo.",
   "d.libEmpty":"Tu primera creación te está esperando. Graba tu voz en el Estudio y pulsa «Guardar en Mis creaciones».","d.libCount":"{n} de {max} guardadas","d.libFull":"Has completado las creaciones guardadas de tu plan. Con PRO tienes hasta 50.","d.libSaved":"Guardado en Mis creaciones.","d.libNo":"Descarga la pista directamente con el botón de descarga.",
   "d.play":"▶","d.wav":"⬇ Audio","d.vid":"🎬 Vídeo","d.del":"🗑","d.delAsk":"Pulsa otra vez para borrar","d.vidWork":"Creando vídeo… {p}% (deja esta pestaña abierta)","d.vidDone":"Vídeo listo y descargado.","d.vidNo":"Para crear vídeos, usa Chrome actualizado.","d.vidDl":"⬇ Descargar vídeo",
-  "d.cardDone":"Tarjeta descargada. ¡Compártela en tus redes!","d.free":"plan gratis","d.sungBy":"Canción original de Talento Vocal"
+  "d.cardDone":"Tarjeta descargada. ¡Compártela en tus redes!","d.free":"plan gratis","d.sungBy":"Canción original de SingVoz"
  },
  en:{
   "nav.scan":"Vocal scan","nav.songs":"Songs","nav.studio":"Studio","nav.lib":"My creations","nav.rank":"Ranking","nav.plans":"Plans","nav.faq":"Help",
@@ -846,38 +957,38 @@ const I18N = {
   "studio.listen":"▶ Play beat","studio.rec":"● Record my voice","studio.tip":"Tip: headphones give you a cleaner recording.","studio.nolyrics":"Pick a song to see the lyrics.",
   "mix.tag":"Automatic mix","mix.title":"Your track is ready","mix.tune":"Auto-tune","mix.speed":"Naturalness","mix.reverb":"Reverb","mix.voice":"Voice volume","mix.beat":"Beat volume","mix.sync":"Sync adjust",
   "mix.apply":"Apply changes","mix.raw":"Play original voice","mix.dl":"⬇ Download track (WAV)","mix.save":"💾 Save to My creations","mix.video":"🎬 Vertical video (TikTok/Reels)",
-  "mix.tagnote":"Free plan: the track ends with the Talento Vocal sound tag and the video carries our stamp. With PRO, everything comes out clean.",
-  "mix.lic":"The beat and lyrics belong to Community16 LLC (Talento Vocal). You may post your track for free on social media crediting Talento Vocal.",
+  "mix.tagnote":"Free plan: the track ends with the SingVoz sound tag and the video carries our stamp. With PRO, everything comes out clean.",
+  "mix.lic":"The beat and lyrics belong to Community16 LLC (SingVoz). You may post your track for free on social media crediting SingVoz.",
   "lib.tag":"Your downloads","lib.title":"My creations","lib.sub":"Everything you save stays here, on your own phone. Play it, download the audio or turn it into a vertical video ready for TikTok, Reels and Shorts.",
-  "rank.tag":"Module 4 · Discovered talent","rank.title":"Voice ranking","rank.sub":"Updated automatically every day. The best score of the last 24 hours becomes the Vocal Talent of the Day and is announced on our Telegram channel.",
+  "rank.tag":"Module 4 · Discovered talent","rank.title":"Voice ranking","rank.sub":"Updated automatically every day. The best score of the last 24 hours becomes the SingVoz Talent of the Day and is announced on our Telegram channel.",
   "rank.alias":"Nickname","rank.voice":"Voice","rank.score":"Score","rank.date":"Date",
   "plan.tag":"Plans","plan.title":"Start free. Sound professional with PRO.","plan.sub":"Everything runs on your phone, nothing to install. Go PRO whenever you like and cancel any time.",
-  "plan.free":"Free","plan.forever":" · forever","plan.f1":"Vocal scan with score and voice type","plan.f2":"Listen to the whole song catalogue","plan.f3":"Record with songs from the last 3 days","plan.f4":"Auto-tune and automatic mix","plan.f5":"Downloads with the Talento Vocal sound tag","plan.f6":"Vertical video with the Talento Vocal stamp","plan.f7":"Up to 3 saved creations","plan.f8":"Ranking and shareable DNA card","plan.freeCta":"Start free",
+  "plan.free":"Free","plan.forever":" · forever","plan.f1":"Vocal scan with score and voice type","plan.f2":"Listen to the whole song catalogue","plan.f3":"Record with songs from the last 3 days","plan.f4":"Auto-tune and automatic mix","plan.f5":"Downloads with the SingVoz sound tag","plan.f6":"Vertical video with the SingVoz stamp","plan.f7":"Up to 3 saved creations","plan.f8":"Ranking and shareable DNA card","plan.freeCta":"Start free",
   "plan.best":"For artists","plan.month":" / month","plan.p1":"Everything in the free plan","plan.p2":"Full vocal report: pitch, stability, range, purity and personal tip","plan.p3":"Full catalogue: every song, including older ones","plan.p4":"Clean downloads, no sound tag","plan.p5":"Clean vertical videos, no stamp","plan.p6":"Up to 50 saved creations","plan.p7":"DNA card with your 4 vocal measures",
   "plan.buy":"Go PRO","plan.secure":"Secure payment with Stripe · Cancel any time · Your PRO code arrives by email","plan.have":"Already PRO?","plan.activate":"Activate","plan.manage":"Manage my subscription",
   "how.tag":"How it works","how.title":"From your voice to your track in 3 steps","how.h1":"1. Scan","how.p1":"Sing for a few seconds. We measure your voice with real-time frequency analysis.","how.h2":"2. Pick a song","how.p2":"Choose a song from the catalogue. We automatically shift the key to your range.","how.h3":"3. Record and post","how.p3":"We tune, mix and sync. Download your track or video and upload it to your socials.",
   "faq.q1":"How is my score calculated?","faq.a1":"Pitch accuracy (35%): how close your held notes are to the exact note. Stability (25%): how steadily you hold each note. Range (20%): how many semitones you cover (24 semitones = maximum). Harmonic purity (20%): how clean and periodic your voice signal is. It is an approximate technical measure of your starting point.",
   "faq.q2":"Where is my voice kept?","faq.a2":"On your own phone. Your recording is processed inside your browser and is only saved in “My creations” if you choose so. If you send your score to the ranking, your nickname, score and voice type travel via Telegram.",
-  "faq.q3":"Song licence","faq.a3":"All beats, melodies and lyrics generated by Talento Vocal are original works owned by Community16 LLC. We grant you a free, worldwide, non-exclusive licence to use them in your social media posts (TikTok, Instagram Reels, YouTube Shorts, Facebook and similar), crediting Talento Vocal. Sale, registration as your own work and distribution on music platforms are reserved to Community16 LLC. Your vocal performance is yours.",
+  "faq.q3":"Song licence","faq.a3":"All beats, melodies and lyrics generated by SingVoz are original works owned by Community16 LLC. We grant you a free, worldwide, non-exclusive licence to use them in your social media posts (TikTok, Instagram Reels, YouTube Shorts, Facebook and similar), crediting SingVoz. Sale, registration as your own work and distribution on music platforms are reserved to Community16 LLC. Your vocal performance is yours.",
   "faq.q7":"PRO subscription: price, cancellation and payments","faq.a7":"PRO costs €2.99 per month and renews monthly. You can cancel any time from “Manage my subscription” and you stay PRO until the end of the paid period. Payments are processed by Stripe, which keeps your card details secure (we never see them). After paying you receive by email a personal code to activate PRO on any device; that email is sent with Brevo. Because PRO gives immediate access to digital content, by subscribing you agree that the service starts before the withdrawal period ends. For any question about a charge, write to community16jalda@gmail.com.",
   "faq.q4":"Privacy and cookie policy","faq.a4":"This website works without cookies or advertising trackers. Your browser stores your chosen language, your last result (to recommend a key), your PRO code and your creations. The public ranking shows nickname, score, voice type and date; your Telegram ID is stored as an encrypted fingerprint to avoid duplicates. To delete your entry, write to the contact email. Visit measurement uses Cloudflare Web Analytics, with no cookies or personal data.",
-  "faq.q5":"Legal notice and terms of use","faq.a5":"Talento Vocal is owned by Community16 LLC, a New Mexico (USA) company · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. The full legal texts are on the “Privacy and legal notice” page in the site footer.",
+  "faq.q5":"Legal notice and terms of use","faq.a5":"SingVoz is owned by Community16 LLC, a New Mexico (USA) company · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675. The full legal texts are on the “Privacy and legal notice” page in the site footer.",
   "faq.q6":"How to enable the microphone","faq.a6":"Accept the microphone permission when your browser asks. On iPhone use an up-to-date Safari or Chrome. To enable it later, open your browser settings for this site and reload the page.",
   "foot.about":"Vocal talent discovery, original songs and auto-tune in your browser.","foot.nav":"Sections","foot.legal":"Privacy and legal notice","foot.more":"More Community16 websites",
   "nav.space":"My space","plan.f9":"Free account with My space and favourites","plan.p8":"PRO on all your devices with your account","plan.p9":"Private PRO Telegram channel with the song of the day (coming soon)",
   "sp.tag":"Your account","sp.title":"My space","sp.sub":"Your profile, plan, favourite songs and latest scan, saved in your account and available on any device.",
   "sp.gTitle":"Create your free account","sp.gSub":"Keep your favourites, your vocal progress and your PRO plan on all your devices. Just with Google or your email.","sp.gCta":"Sign in or create account",
   "sp.plan":"Plan","sp.favs":"Favourites","sp.crea":"Creations","sp.scan":"Latest scan","sp.manage":"See plans","sp.logout":"Sign out","sp.favTitle":"♥ My favourite songs",
-  "ad.tag":"Owner only","ad.title":"Talento Vocal control panel","ad.engines":"Automatic engines","ad.top":"Audience favourite songs","ad.recent":"Latest registered users","ad.refresh":"Refresh panel",
-  "au.title":"Sign in to Talento Vocal","au.sub":"Your account is free and keeps your space, favourites and plan.","au.google":"Continue with Google","au.or":"or with your email","au.name":"Your name","au.email":"Email","au.pass":"Password (6+ characters)",
+  "ad.tag":"Owner only","ad.title":"SingVoz control panel","ad.engines":"Automatic engines","ad.top":"Audience favourite songs","ad.recent":"Latest registered users","ad.refresh":"Refresh panel",
+  "au.title":"Sign in to SingVoz","au.sub":"Your account is free and keeps your space, favourites and plan.","au.google":"Continue with Google","au.or":"or with your email","au.name":"Your name","au.email":"Email","au.pass":"Password (6+ characters)",
   "au.login":"Sign in","au.toSignup":"No account? Create one free","au.reset":"I forgot my password","au.close":"Close",
-  "bot.name":"Talento Vocal assistant","bot.sub":"Instant automatic answers","bot.ph":"Type your question…","bot.send":"Send",
+  "bot.name":"SingVoz assistant","bot.sub":"Instant automatic answers","bot.ph":"Type your question…","bot.send":"Send",
   "d.enter":"Sign in","d.signup":"Create account","d.toLogin":"Already have an account? Sign in","d.welcome":"Welcome to your space, {n}!","d.bye":"Signed out. See you soon!","d.resetSent":"We've emailed you a link to create a new password.","d.needEmail":"Type your email first.",
   "d.e.pass":"The password doesn't match. Try again or tap “I forgot my password”.","d.e.user":"That email has no account yet. Tap “Create one free”.","d.e.inuse":"That email already has an account. Sign in with it.","d.e.weak":"Use a password with at least 6 characters.","d.e.mail":"Check the email address.","d.e.gen":"Please try again in a moment.","d.e.popup":"Opening Google in this tab…",
   "d.favOn":"Added to your favourites ♥","d.favOff":"Removed from favourites","d.favHint":"Create your free account to keep your favourites on all your devices.","d.favEmpty":"Tap ♡ on any song to save it here.","d.free2":"Free",
   "d.ad.users":"Registered users","d.ad.pro":"PRO subscribers","d.ad.mrr":"Monthly revenue (estimate)","d.ad.songs":"Songs in catalogue","d.ad.rank":"Voices in ranking","d.ad.favs":"Saved favourites","d.ad.upd":"Live data · {d}",
-  "dl.k":"Today on Talento Vocal","nav.lyrics":"Lyrics","ly.tag":"Original lyrics","ly.title":"Lyrics to sing","ly.sub":"Every song comes with full lyrics: verses, chorus and bridge, in English and Spanish. Pick one, read it, copy it and sing it in the studio with the lyrics on screen, karaoke style.","ly.all":"See all lyrics","ly.search":"Search by title or a line…","ly.copy":"📋 Copy lyrics","ly.dl":"⬇ Download lyrics","ly.lic":"Original lyrics by Community16 LLC (Talento Vocal). You can sing them and post your version on social media crediting Talento Vocal.","d.lySing":"🎤 Sing with these lyrics","d.copied":"Lyrics copied","d.lyNone":"No lyrics match. Try another word.","d.lyrBtn":"📝 Lyrics","lp.v1":"Verse 1","lp.ch":"Chorus","lp.v2":"Verse 2","lp.br":"Bridge","d.fullPro":"The full song with all lyrics is part of PRO.","d.warmStop":"⏹ Stop warm-up","d.warmStep":"Warming up · sing “{v}” with the notes ({n})","d.warmDone":"Voice ready! Time to record.","d.install":"📲 Install app","d.installed":"App installed","d.share":"📤 Share","plan.f10":"Full lyrics to read, copy and sing karaoke style","plan.p10":"Full song (48 bars) with all lyrics on screen","d.dlSong":"Song of the day: “{t}” →","d.dlTip":"💡 {t}","d.ad.e4":"Automatic maintenance (finds and fixes issues)","d.ad.e6":"Daily improvement engine (social, pins, news)","ad.imp":"Automatic improvements of the last days","ad.kit":"Today's social kit (ready to post)","d.ad.cpES":"Copy ES text","d.ad.cpEN":"Copy EN text","d.ad.cpOk":"Text copied","d.dlCh":"🏆 Challenge of the week: {t}","d.ad.e5":"Daily improvement (new pages for Google)","d.ad.fx":"{n} fixes done automatically","d.ad.pg":"{n} pages · {m} in the Google sitemap","d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
-  "bot.hello":"Hi! I'm the Talento Vocal assistant. How can I help? Pick a topic or type your question.","bot.fallback":"I can help with the scanner, studio, downloads, plans, your account and privacy. Pick a topic:","bot.go":"Go there →",
+  "dl.k":"Today on SingVoz","bot.a.mic2":"Press “Microphone” to choose your mic and test it: you'll see a bar move when it hears you. If it's blocked, click the padlock next to the address and allow the microphone.","bot.a.dj":"In the DJ section you pick a song, change the beat (house, reggaeton, trap…), the speed, the filter and the bass, and fire effects with the buttons or keys 1 to 8. You can also record your mix.","bot.a.labels":"In Record labels you prepare your demo with your best recording and your details, and send it from your own email to whoever you choose. You can also download your artist dossier.","bot.a.coach":"Your Vocal coach gives you a daily plan from your scan, exercises for your weak spot, songs for your voice and tips to look after your vocal cords.","bot.a.lib":"In Songs → Library you have 1000+ original songs with lyrics to search by title, genre or line. With PRO you can sing them all.","bot.a.app":"You can install the site as an app on your phone: on Android press “Install app” or the ⋮ menu → “Install app”; on iPhone, Share → “Add to Home Screen”.","nav.home":"Home","nav.dj":"DJ","nav.coach":"Vocal coach","nav.labels":"Record labels","tl.scan":"Your voice type and score in 15 seconds","tl.songs":"1000+ original songs","tl.lyrics":"Full lyrics to sing","tl.studio":"Record, tune and download your song","tl.dj":"Set the beat and mix live","tl.coach":"Your daily plan and voice care","tl.labels":"Prepare and send your demo","tl.lib":"Your songs, audio and videos","tl.rank":"The best voices in the world","tl.space":"Everything of yours, well organised","songs.tabNew":"New","songs.tabLib":"Library · 1000+","songs.libSearch":"Search by title, genre or line…","d.libInfo":"{n} songs","d.allGenres":"All genres","d.loadingSong":"Loading song…","mic.btn":"🎙️ Microphone","mic.title":"Your microphone","mic.sub":"Choose the microphone you want to use and press “Test”. Talk or sing: the bar will move if it hears you.","mic.agc":"Boost the microphone volume automatically (useful if it hears you too quietly)","mic.test":"▶ Test microphone","mic.help":"It can't hear you? Quick fixes","d.mic.default":"System default microphone","d.mic.n":"Microphone {n}","d.mic.stop":"⏹ Stop test","d.mic.speak":"Talk or sing now…","d.mic.ok":"✅ It hears you perfectly: {name}","d.mic.low":"It hears you very quietly. Move closer or turn on “Boost the volume automatically”.","d.mic.denied":"Your browser has blocked the microphone for this site. Click the padlock next to the address, allow “Microphone” and reload.","d.mic.none":"No microphone found. Plug it in, wait a few seconds and press “Test” again.","d.mic.busy":"Another program is using the microphone (Zoom, Teams, Discord…). Close it and try again.","d.mic.saved":"Microphone saved","d.mic.h1":"Click the padlock 🔒 next to the site address and set “Microphone: Allow”. Then reload.","d.mic.h2":"On Windows: Settings → Privacy → Microphone → allow access for desktop apps and Chrome.","d.mic.h3":"If it's a USB or headset mic, choose it in the list above: sometimes the system uses another one by default.","d.mic.h4":"Close other programs using the mic (Zoom, Teams, Discord, OBS).","d.mic.h5":"On iPhone: Settings → Safari → Microphone → Ask or Allow.","dj.tag":"DJ mode","dj.title":"You set the beat","dj.sub":"Pick a song and mix it live like a DJ: change the beat and the speed, sweep the filter, boost the bass and fire effects. Record your mix and download it.","dj.beat":"Beat","dj.tempo":"Speed","dj.filter":"Filter","dj.bass":"Bass","dj.echo":"Echo","dj.melody":"Melody","dj.play":"▶ Start mix","dj.rec":"● Record my mix","dj.pads":"Live effects","dj.keys":"Shortcut: keys 1 to 8 on your keyboard.","d.dj.stop":"⏹ Stop mix","d.dj.recStop":"⏹ Finish recording","d.dj.playing":"Playing: {t} · {b} BPM","d.dj.recOn":"Recording your mix…","d.dj.saved":"Mix downloaded. Post it on your socials!","d.dj.orig":"Song's original","co.tag":"Vocal coach","co.title":"Your voice trainer","co.sub":"A daily plan built from your scan, exercises to improve your weak spot, songs that fit your voice and tips to look after your vocal cords.","lb.tag":"Record labels & opportunities","lb.title":"We're looking for talent all over the world","lb.sub":"Prepare a professional demo with your best recording and your artist dossier, and email it to whoever you choose. The best voices each week appear in our showcase and on our socials.","lb.kit":"Your submission","lb.name":"Artist name","lb.email":"Your contact email","lb.city":"City and country","lb.link":"Your Instagram, TikTok or YouTube (optional)","lb.bio":"Tell us who you are in 2 or 3 sentences","lb.to":"Recipient email (label or contact)","lb.send":"📤 Send my demo","lb.dossier":"📄 Download my dossier","lb.note":"It's sent from your own email with your recording attached. On mobile your email app opens directly.","lb.tips":"How to stand out","lb.sent":"My submissions","d.lb.noTake":"First record a song in the Studio and save it in My creations.","d.lb.need":"Write your artist name and your email.","d.lb.ok":"Done! Submission ready in your email.","d.lb.none":"You haven't sent any demos yet.","d.lb.desk":"Your recording has been downloaded: attach it to the email that just opened.","sp.myTakes":"🎤 My recordings","sp.myProg":"📈 My vocal progress","d.sp.noTakes":"No recordings yet. Go to the Studio and sing your first song!","d.sp.noProg":"Scan your voice a few times and you'll see your progress here.","nav.lyrics":"Lyrics","ly.tag":"Original lyrics","ly.title":"Lyrics to sing","ly.sub":"Every song comes with full lyrics: verses, chorus and bridge, in English and Spanish. Pick one, read it, copy it and sing it in the studio with the lyrics on screen, karaoke style.","ly.all":"See all lyrics","ly.search":"Search by title or a line…","ly.copy":"📋 Copy lyrics","ly.dl":"⬇ Download lyrics","ly.lic":"Original lyrics by Community16 LLC (SingVoz). You can sing them and post your version on social media crediting SingVoz.","d.lySing":"🎤 Sing with these lyrics","d.copied":"Lyrics copied","d.lyNone":"No lyrics match. Try another word.","d.lyrBtn":"📝 Lyrics","lp.v1":"Verse 1","lp.ch":"Chorus","lp.v2":"Verse 2","lp.br":"Bridge","d.fullPro":"The full song with all lyrics is part of PRO.","d.warmStop":"⏹ Stop warm-up","d.warmStep":"Warming up · sing “{v}” with the notes ({n})","d.warmDone":"Voice ready! Time to record.","d.install":"📲 Install app","d.installed":"App installed","d.share":"📤 Share","plan.f10":"Full lyrics to read, copy and sing karaoke style","plan.p10":"Full song (48 bars) with all lyrics on screen","d.dlSong":"Song of the day: “{t}” →","d.dlTip":"💡 {t}","d.ad.e4":"Automatic maintenance (finds and fixes issues)","d.ad.e6":"Daily improvement engine (social, pins, news)","ad.imp":"Automatic improvements of the last days","ad.kit":"Today's social kit (ready to post)","d.ad.cpES":"Copy ES text","d.ad.cpEN":"Copy EN text","d.ad.cpOk":"Text copied","d.dlCh":"🏆 Challenge of the week: {t}","d.ad.e5":"Daily improvement (new pages for Google)","d.ad.fx":"{n} fixes done automatically","d.ad.pg":"{n} pages · {m} in the Google sitemap","d.ad.e1":"Daily engine (songs, ranking and review)","d.ad.e2":"PRO subscribers and email codes","d.ad.e3":"Website publishing","d.ad.okS":"Working","d.ad.runS":"Running","d.ad.badS":"Check","d.ad.none":"No data yet",
+  "bot.hello":"Hi! I'm the SingVoz assistant. How can I help? Pick a topic or type your question.","bot.fallback":"I can help with the scanner, studio, downloads, plans, your account and privacy. Pick a topic:","bot.go":"Go there →",
   "bot.c1":"Scan my voice","bot.c2":"PRO price","bot.c3":"Download video","bot.c4":"Create account","bot.c5":"Cancel subscription",
   "bot.a.scan":"Tap the red Scanner button and sing for 15 seconds: a comfortable note, then up to your highest and down to your lowest. You'll get a 0–100 score and your voice type.",
   "bot.a.studio":"In the Studio pick a song, tap “Record my voice” and sing over the beat. When you finish, the site tunes, mixes and prepares your voice. Headphones give a cleaner result.",
@@ -888,8 +999,8 @@ const I18N = {
   "bot.a.account":"With your free account you get My space: favourites, latest scan and your plan on all your devices. Sign in with Google or your email.",
   "bot.a.privacy":"Your voice is processed on your phone and your creations stay on your device. Full details in Privacy and legal notice.",
   "bot.a.mic":"When the browser asks, tap “Allow” for the microphone. On iPhone use an up-to-date Safari or Chrome. If you blocked it, enable it in the browser settings and reload.",
-  "bot.a.lic":"The songs are Talento Vocal originals and you can use them free on your socials (TikTok, Reels, Shorts…) crediting Talento Vocal.",
-  "bot.a.rank":"After the scan, type your nickname and tap “Send to ranking”. Every day the best voice becomes the Vocal Talent of the Day.",
+  "bot.a.lic":"The songs are SingVoz originals and you can use them free on your socials (TikTok, Reels, Shorts…) crediting SingVoz.",
+  "bot.a.rank":"After the scan, type your nickname and tap “Send to ranking”. Every day the best voice becomes the SingVoz Talent of the Day.",
   "bot.a.contact":"Write to community16jalda@gmail.com and we'll reply personally.",
   "d.listen":"▶ Play","d.stop":"■ Stop","d.sing":"🎤 Sing this","d.new":"New today","d.all":"All","d.locked":"⭐ PRO","d.lockedMsg":"This song is part of the full PRO catalogue.",
   "d.major":"major","d.minor":"minor","d.micerr":"Enable your browser's microphone permission to record.","d.nosupport":"To record, use an up-to-date Chrome or Safari.",
@@ -900,16 +1011,16 @@ const I18N = {
   "d.semis":"semitones","d.countin":"Get ready… {n}","d.recording":"Recording · sing now","d.processing":"Tuning and mixing your voice…","d.done":"Done! Listen, save and download your track.",
   "d.synced":"Automatic sync applied ({ms} ms).","d.trsug":"Key adjusted to your voice: {n} semitones.",
   "d.noRank":"The ranking is waiting for its first voice. Do your scan and open it!","d.noTalent":"Today's Vocal Talent is waiting to be discovered.","d.noTalentSub":"Do your scan, send your score and you'll appear here in the next update.",
-  "d.talent":"Vocal Talent of the Day","d.updated":"Updated: {d}","d.aliasErr":"Enter a nickname of 2 to 14 letters or numbers (no spaces).",
+  "d.talent":"SingVoz Talent of the Day","d.updated":"Updated: {d}","d.aliasErr":"Enter a nickname of 2 to 14 letters or numbers (no spaces).",
   "d.rankSoon":"Sending to the ranking opens very soon with our Telegram bot. Your result is saved on this phone.",
-  "d.shareText":"My voice scored {s}/100 on Talento Vocal ({t}). Can you beat me?","d.copied":"Text copied. Paste it anywhere!",
+  "d.shareText":"My voice scored {s}/100 on SingVoz ({t}). Can you beat me?","d.copied":"Text copied. Paste it anywhere!",
   "d.tgJoin":"📣 Join our Telegram channel","d.rawStop":"■ Stop original voice","d.loadErr":"Reload the page to see the catalogue.",
   "d.mixinfo":"Length {d} s · {sr} Hz · stereo · 16-bit",
-  "d.proOn":"PRO ✓","d.proGet":"Go PRO","d.proActive":"✅ PRO active on this device. Thanks for supporting Talento Vocal!","d.proFree":"You're on the free plan. Go PRO whenever you like.","d.proBad":"Check the code: you'll find it in the email we sent when you subscribed.","d.proOk":"PRO activated! Everything is unlocked.",
+  "d.proOn":"PRO ✓","d.proGet":"Go PRO","d.proActive":"✅ PRO active on this device. Thanks for supporting SingVoz!","d.proFree":"You're on the free plan. Go PRO whenever you like.","d.proBad":"Check the code: you'll find it in the email we sent when you subscribed.","d.proOk":"PRO activated! Everything is unlocked.",
   "d.proSoon":"PRO subscriptions open very soon. Meanwhile, enjoy the whole free plan.","d.paid":"Thanks for your payment! Your PRO code will arrive by email in a few minutes.",
   "d.libEmpty":"Your first creation is waiting. Record your voice in the Studio and tap “Save to My creations”.","d.libCount":"{n} of {max} saved","d.libFull":"You've filled your plan's saved creations. PRO gives you up to 50.","d.libSaved":"Saved to My creations.","d.libNo":"Download the track directly with the download button.",
   "d.play":"▶","d.wav":"⬇ Audio","d.vid":"🎬 Video","d.del":"🗑","d.delAsk":"Tap again to delete","d.vidWork":"Creating video… {p}% (keep this tab open)","d.vidDone":"Video ready and downloaded.","d.vidNo":"To create videos, use an up-to-date Chrome.","d.vidDl":"⬇ Download video",
-  "d.cardDone":"Card downloaded. Share it on your socials!","d.free":"free plan","d.sungBy":"Original song by Talento Vocal"
+  "d.cardDone":"Card downloaded. Share it on your socials!","d.free":"free plan","d.sungBy":"Original song by SingVoz"
  }
 };
 let LANG = "es";
@@ -925,7 +1036,7 @@ function applyLang(l){
   $$("[data-i18n]").forEach(el => { const k = el.dataset.i18n; if(I18N[l][k]) el.textContent = I18N[l][k]; });
   $$("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
   $$(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === l));
-  document.title = l === "es" ? "Talento Vocal · Descubre el ADN de tu voz" : "Talento Vocal · Discover your vocal DNA";
+  document.title = l === "es" ? "SingVoz · Descubre el ADN de tu voz" : "SingVoz · Discover your vocal DNA";
   store("tv_lang", l);
   renderAll();
 }
@@ -1080,7 +1191,7 @@ async function activatePro(raw){
   if(await checkPro()){ toast(t("d.proOk")); if(USER) saveUser(); } else { toast(t("d.proBad")); unstore("tv_code"); }
 }
 function freeCutoff(){ if(!SONGS.length) return ""; const d = new Date(SONGS[0].date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (CONFIG.freeDays - 1)); return d.toISOString().slice(0, 10); }
-function canSing(s){ return PRO || s.date >= freeCutoff(); }
+function canSing(s){ return PRO || (!s.lib && s.date >= freeCutoff()); }
 function goPlans(msg){ if(msg) toast(msg); document.getElementById("planes").scrollIntoView({ behavior:"smooth" }); }
 function renderPlan(){
   const b = $("#proBtn"); b.textContent = PRO ? t("d.proOn") : t("d.proGet"); b.classList.toggle("on", PRO);
@@ -1131,7 +1242,7 @@ function songArt(s){
 }
 function renderSongs(){
   const el = $("#songList"); if(!SONGS.length) return;
-  const today = SONGS[0].date, list = SONGS.filter(s => GENRE === "all" || s.genre === GENRE);
+  const today = SONGS[0].date, list = SONGS.filter(s => !s.lib && (GENRE === "all" || s.genre === GENRE));
   el.innerHTML = list.slice(0, SHOWN).map(s => {
     const ok = canSing(s), playing = PREVIEW && PREVIEW.id === s.id;
     return `<article class="panel song${playing ? " playing" : ""}" data-id="${esc(s.id)}">
@@ -1177,12 +1288,11 @@ function drawScope(wave, trail){
       sctx.beginPath(); sctx.moveTo(x1, y(a.m)); sctx.lineTo(x2, y(b.m)); sctx.stroke(); } }
 }
 function setRing(frac){ $("#ring").style.strokeDashoffset = 496.4 * (1 - frac); }
-async function getMic(){ return navigator.mediaDevices.getUserMedia({ audio:{ echoCancellation:false, noiseSuppression:false, autoGainControl:false } }); }
 async function startScan(){
   $("#scanErr").textContent = "";
   if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ $("#scanErr").textContent = t("d.nosupport"); return; }
   const c = ctx(); if(!c){ $("#scanErr").textContent = t("d.nosupport"); return; }
-  let stream; try{ stream = await getMic(); }catch(e){ $("#scanErr").textContent = t("d.micerr"); return; }
+  let stream; try{ stream = await getMic(); }catch(e){ $("#scanErr").textContent = micErr(e); openMic(micErr(e)); return; }
   stopPreview();
   const src = c.createMediaStreamSource(stream), an = c.createAnalyser(); an.fftSize = 2048; src.connect(an);
   SCAN = { stream, an, src, t0:performance.now(), frames:[], trail:[], buf:new Float32Array(2048) };
@@ -1211,7 +1321,7 @@ function stopScan(analyze){
   cancelAnimationFrame(s.raf); s.stream.getTracks().forEach(tr => tr.stop()); try{ s.src.disconnect(); }catch(e){}
   $("#scanBtn").classList.remove("on"); setRing(0); $("#scanTimer").textContent = "0:" + SCAN_SECONDS; $$(".steps span").forEach(x => x.classList.remove("on"));
   $("#scanHint").textContent = t("scan.hint");
-  if(analyze){ const r = analyzeScan(s.frames); if(!r){ $("#scanErr").textContent = t("d.tooshort"); return; } LAST_SCAN = r; store("tv_scan", JSON.stringify(r)); showResult(r, true); renderStudio(); if(USER) saveUser(); renderSpace(); }
+  if(analyze){ const r = analyzeScan(s.frames); if(!r){ $("#scanErr").textContent = t("d.tooshort"); return; } LAST_SCAN = r; store("tv_scan", JSON.stringify(r)); pushScan(r); showResult(r, true); renderStudio(); if(USER) saveUser(); renderSpace(); }
 }
 function analyzeScan(frames){
   if(frames.length < 40) return null;
@@ -1257,7 +1367,7 @@ function sendRanking(){
 async function shareResult(){
   if(!LAST_SCAN) return;
   const text = t("d.shareText", { s:LAST_SCAN.total, t:t("d.vt." + LAST_SCAN.vt) }), url = location.href.split(/[?#]/)[0];
-  if(navigator.share){ try{ await navigator.share({ title:"Talento Vocal", text, url }); }catch(e){} }
+  if(navigator.share){ try{ await navigator.share({ title:"SingVoz", text, url }); }catch(e){} }
   else { try{ await navigator.clipboard.writeText(text + " " + url); toast(t("d.copied")); }catch(e){ toast(text); } }
 }
 
@@ -1279,6 +1389,320 @@ function selectSong(id, scroll){
   if(scroll){ $("#studio").scrollIntoView({ behavior:"smooth" }); if(LAST_SCAN) $("#stStatus").textContent = t("d.trsug", { n:$("#transpose").value }); }
 }
 /* =========================================================
+   NAVEGACION POR PANTALLAS (cada seccion es una pantalla)
+   ========================================================= */
+const VIEWS = ["inicio", "scanner", "songs", "letras", "studio", "dj", "coach", "sellos", "creaciones", "ranking", "espacio", "planes", "legal"];
+let CURVIEW = "";
+const _siv = Element.prototype.scrollIntoView;
+function showView(id, keepScroll){
+  if(!VIEWS.includes(id)) id = "inicio";
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("active", s.id === id));
+  $$("#nav a").forEach(a => a.classList.toggle("cur", a.getAttribute("href") === "#" + id));
+  $("#nav").classList.remove("open");
+  if(CURVIEW !== id){ CURVIEW = id; if(!keepScroll) scrollTo(0, 0);
+    try{ if(id === "espacio") renderSpace(); if(id === "coach") renderCoach(); if(id === "sellos") renderLabels(); if(id === "dj") renderDJ(); if(id === "creaciones") renderLib(); if(id === "songs" && SONGTAB === "lib") renderLibSongs(); }catch(e){} }
+}
+Element.prototype.scrollIntoView = function(o){
+  const sec = this.closest && this.closest("main > section");
+  if(sec && !sec.classList.contains("active")){ showView(sec.id, true); try{ history.replaceState(null, "", "#" + sec.id); }catch(e){} }
+  if(sec === this){ scrollTo({ top:0, behavior:"smooth" }); return; }
+  return _siv.call(this, o);
+};
+function route(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  const el = h && document.getElementById(h), sec = el && el.closest("main > section");
+  showView(sec ? sec.id : "inicio", false);
+  if(el && sec && el !== sec) setTimeout(() => _siv.call(el, { behavior:"smooth", block:"start" }), 40);
+}
+
+/* =========================================================
+   MICROFONO: eleccion, prueba y mensajes claros
+   ========================================================= */
+let MICID = store("tv_mic") || "", MICTEST = null;
+async function getMic(){
+  const base = { echoCancellation:false, noiseSuppression:false, autoGainControl:store("tv_agc") === "1" };
+  if(MICID){
+    try{ return await navigator.mediaDevices.getUserMedia({ audio:{ ...base, deviceId:{ exact:MICID } } }); }
+    catch(e){ if(e.name !== "OverconstrainedError" && e.name !== "NotFoundError") throw e; MICID = ""; unstore("tv_mic"); }
+  }
+  return navigator.mediaDevices.getUserMedia({ audio:base });
+}
+function micErr(e){
+  const n = e && e.name;
+  return t(n === "NotAllowedError" || n === "SecurityError" || n === "PermissionDeniedError" ? "d.mic.denied"
+    : n === "NotFoundError" || n === "OverconstrainedError" || n === "DevicesNotFoundError" ? "d.mic.none"
+    : n === "NotReadableError" || n === "AbortError" || n === "TrackStartError" ? "d.mic.busy" : "d.micerr");
+}
+async function listMics(){
+  const sel = $("#micSel"); if(!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return;
+  try{ const ds = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === "audioinput" && d.deviceId !== "default" && d.deviceId !== "communications");
+    sel.innerHTML = `<option value="">${t("d.mic.default")}</option>` + ds.map((d, i) => `<option value="${esc(d.deviceId)}"${d.deviceId === MICID ? " selected" : ""}>${esc(d.label || t("d.mic.n", { n:i + 1 }))}</option>`).join("");
+  }catch(e){}
+}
+function openMic(msg){
+  $("#micModal").classList.add("show"); $("#micMsg").textContent = msg || ""; $("#micAgc").checked = store("tv_agc") === "1";
+  $("#micHelp").innerHTML = ["d.mic.h1", "d.mic.h2", "d.mic.h3", "d.mic.h4", "d.mic.h5"].map(k => `<li>${t(k)}</li>`).join("");
+  listMics();
+}
+function stopMicTest(){
+  if(!MICTEST) return; const M = MICTEST; MICTEST = null; cancelAnimationFrame(M.raf);
+  try{ M.src.disconnect(); }catch(e){} M.st.getTracks().forEach(tr => tr.stop());
+  $("#micTest").textContent = t("mic.test"); $("#micBar").style.width = "0";
+}
+async function testMic(){
+  if(MICTEST){ stopMicTest(); return; }
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ $("#micMsg").textContent = t("d.nosupport"); return; }
+  const c = ctx(); if(!c){ $("#micMsg").textContent = t("d.nosupport"); return; } try{ await c.resume(); }catch(e){}
+  let st; try{ st = await getMic(); }catch(e){ $("#micMsg").textContent = micErr(e); return; }
+  await listMics();
+  const src = c.createMediaStreamSource(st), an = c.createAnalyser(); an.fftSize = 1024; src.connect(an);
+  const buf = new Float32Array(1024), name = (st.getAudioTracks()[0] || {}).label || ""; let peak = 0, sum = 0, n = 0;
+  MICTEST = { st, src, t0:performance.now() }; $("#micTest").textContent = t("d.mic.stop"); $("#micMsg").textContent = t("d.mic.speak");
+  const loop = () => { if(!MICTEST) return; an.getFloatTimeDomainData(buf); let s = 0; for(const v of buf) s += v * v;
+    const lvl = Math.min(1, Math.sqrt(s / buf.length) * 9); peak = Math.max(peak, lvl); if(lvl > 0.02){ sum += lvl; n++; }
+    $("#micBar").style.width = (lvl * 100) + "%";
+    const el = performance.now() - MICTEST.t0;
+    if(peak > 0.12) $("#micMsg").textContent = t("d.mic.ok", { name });
+    else if(el > 4000 && peak > 0.02) $("#micMsg").textContent = t("d.mic.low");
+    if(el > 15000){ stopMicTest(); return; } MICTEST.raf = requestAnimationFrame(loop); };
+  loop();
+}
+
+/* =========================================================
+   BIBLIOTECA DE 1000+ CANCIONES (se carga por partes)
+   ========================================================= */
+let LIBIDX = null, LIBPAGES = {}, SONGTAB = "new", LIBSHOWN = 24;
+async function loadLibIndex(){ if(LIBIDX) return LIBIDX; try{ LIBIDX = await fetch("data/library/index.json").then(r => r.json()); }catch(e){ LIBIDX = { songs:[] }; } return LIBIDX; }
+async function loadLibSong(id){
+  let s = SONGS.find(x => x.id === id); if(s) return s;
+  const idx = await loadLibIndex(), e = idx.songs.find(x => x.id === id); if(!e) return null;
+  if(!LIBPAGES[e.p]) LIBPAGES[e.p] = fetch(`data/library/page-${String(e.p).padStart(2, "0")}.json`).then(r => r.json());
+  const pg = await LIBPAGES[e.p]; s = (pg.songs || []).find(x => x.id === id); if(!s) return null;
+  s.lib = true; if(!SONGS.find(x => x.id === id)) SONGS.push(s); renderStudio(); return s;
+}
+function setSongTab(tab){
+  SONGTAB = tab; $$("#songTabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  $("#songsNew").style.display = tab === "new" ? "" : "none"; $("#songsLib").style.display = tab === "lib" ? "" : "none"; $("#genreChips").style.display = tab === "new" ? "" : "none";
+  if(tab === "lib") renderLibSongs();
+}
+async function renderLibSongs(){
+  const idx = await loadLibIndex(), sel = $("#libGenre");
+  if(!sel.options.length){ const gs = {}; idx.songs.forEach(s => gs[s.genre] = s.genre_name); sel.innerHTML = `<option value="">${t("d.allGenres")}</option>` + Object.entries(gs).map(([k, v]) => `<option value="${esc(k)}">${esc(v[LANG])}</option>`).join(""); }
+  const q = norm($("#libSearch").value.trim()), g = sel.value;
+  const list = idx.songs.filter(s => (!g || s.genre === g) && (!q || norm(s.title.es + " " + s.title.en + " " + s.genre_name[LANG] + " " + (s.theme ? s.theme[LANG] : "") + " " + s.first.es + " " + s.first.en).includes(q)));
+  $("#libInfo").textContent = t("d.libInfo", { n:list.length });
+  $("#libSongs").innerHTML = list.slice(0, LIBSHOWN).map(s => `<article class="panel song" data-id="${esc(s.id)}">
+      <h3>${esc(s.title[LANG])}</h3><p class="first">“${esc(s.first[LANG])}”</p>
+      <div class="meta">${PRO ? "" : `<span class="pro">PRO</span>`}<span>${esc(s.genre_name[LANG])}</span><span>${s.bpm} BPM</span><span>${keyName(s.tonic, s.mode)}</span>${s.theme ? `<span>${esc(s.theme[LANG])}</span>` : ""}</div>
+      <div class="acts"><button class="btn ghost small" data-lplay="${esc(s.id)}">${t("d.listen")}</button><button class="btn primary small" data-lsing="${esc(s.id)}">${PRO ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small" data-llyr="${esc(s.id)}">${t("d.lyrBtn")}</button><button class="btn ghost small heart${FAVS.has(s.id) ? " on" : ""}" data-lfav="${esc(s.id)}" aria-label="Favorito">${FAVS.has(s.id) ? "♥" : "♡"}</button></div>
+    </article>`).join("") || `<div class="empty">${t("d.lyNone")}</div>`;
+  $("#libMore").style.display = list.length > LIBSHOWN ? "" : "none";
+  const el = $("#libSongs");
+  el.querySelectorAll("[data-lplay]").forEach(b => b.onclick = async () => { if(PREVIEW && PREVIEW.id === b.dataset.lplay){ stopPreview(); b.textContent = t("d.listen"); return; }
+    b.textContent = "…"; const s = await loadLibSong(b.dataset.lplay); if(!s) return; playSong(s, { loops:1, guide:true, transpose:suggestTranspose(s) }); b.textContent = t("d.stop"); });
+  el.querySelectorAll("[data-lsing]").forEach(b => b.onclick = async () => { if(!PRO){ goPlans(t("d.lockedMsg")); return; } const s = await loadLibSong(b.dataset.lsing); if(s) selectSong(s.id, true); });
+  el.querySelectorAll("[data-llyr]").forEach(b => b.onclick = async () => { const s = await loadLibSong(b.dataset.llyr); if(s) openLyrics(s.id); });
+  el.querySelectorAll("[data-lfav]").forEach(b => b.onclick = async () => { await loadLibSong(b.dataset.lfav); toggleFav(b.dataset.lfav); renderLibSongs(); });
+}
+
+/* =========================================================
+   MODO DJ
+   ========================================================= */
+const djPat = s => s.split("").map(x => x === "x" ? 1 : 0);
+const DJ_BEATS = {
+  house:{ n:{ es:"House (4 x 4)", en:"House (four on the floor)" }, kick:djPat("x...x...x...x..."), snare:djPat("....x.......x..."), hat:djPat("..x...x...x...x.") },
+  dembow:{ n:{ es:"Reguetón (dembow)", en:"Reggaeton (dembow)" }, kick:djPat("x...x...x...x..."), snare:djPat("...x..x....x..x."), hat:djPat("x.x.x.x.x.x.x.x.") },
+  trap:{ n:{ es:"Trap", en:"Trap" }, kick:djPat("x......x..x....."), snare:djPat("........x......."), hat:djPat("xxxxxxxxx.xxxxxx") },
+  boombap:{ n:{ es:"Hip-hop clásico", en:"Boom bap hip-hop" }, kick:djPat("x.....x...x....."), snare:djPat("....x.......x..."), hat:djPat("x.x.x.x.x.x.x.x.") },
+  disco:{ n:{ es:"Disco funk", en:"Disco funk" }, kick:djPat("x...x...x...x..."), snare:djPat("....x.......x..."), hat:djPat(".xx..xx..xx..xx.") },
+  afro:{ n:{ es:"Afrobeat", en:"Afrobeat" }, kick:djPat("x..x...x..x....."), snare:djPat("....x..x....x..."), hat:djPat("x.xx.xx.x.xx.xx.") },
+  rock:{ n:{ es:"Rock", en:"Rock" }, kick:djPat("x.......x.x....."), snare:djPat("....x.......x..."), hat:djPat("x.x.x.x.x.x.x.x.") },
+  dnb:{ n:{ es:"Drum and bass", en:"Drum and bass" }, kick:djPat("x.........x....."), snare:djPat("....x.......x..."), hat:djPat("x.x.x.x.x.x.x.x.") }
+};
+let DJ = null, DJSONG = null;
+function djChain(c){
+  const input = c.createGain(), shelf = c.createBiquadFilter(), lp = c.createBiquadFilter(), dly = c.createDelay(1.5), fb = c.createGain(), wet = c.createGain(), master = c.createGain(), an = c.createAnalyser();
+  shelf.type = "lowshelf"; shelf.frequency.value = 110; lp.type = "lowpass"; lp.Q.value = 4; lp.frequency.value = 20000; fb.gain.value = 0.38; wet.gain.value = 0; an.fftSize = 512;
+  input.connect(shelf); shelf.connect(lp); lp.connect(master); lp.connect(dly); dly.connect(fb); fb.connect(dly); dly.connect(wet); wet.connect(master);
+  master.connect(an); an.connect(c.destination);
+  const rec = c.createMediaStreamDestination(); master.connect(rec);
+  return { input, shelf, lp, dly, wet, master, an, rec };
+}
+function renderDJ(){
+  const sel = $("#djSong"), cur = DJSONG ? DJSONG.id : (CUR ? CUR.id : (SONGS[0] && SONGS[0].id));
+  sel.innerHTML = SONGS.map(s => `<option value="${esc(s.id)}"${s.id === cur ? " selected" : ""}>${esc(s.title[LANG])} · ${esc(s.genre_name[LANG])}</option>`).join("");
+  DJSONG = SONGS.find(s => s.id === sel.value) || SONGS[0] || null;
+  const b = $("#djBeat"), bv = b.value || "song";
+  b.innerHTML = `<option value="song">${t("d.dj.orig")}</option>` + Object.entries(DJ_BEATS).map(([k, v]) => `<option value="${k}">${esc(v.n[LANG])}</option>`).join(""); b.value = bv;
+  $("#djPads").innerHTML = DJ_PADS.map((p, i) => `<button type="button" class="pad" data-pad="${i}">${p.i} ${esc(p.n[LANG])}<small>${i + 1}</small></button>`).join("");
+  $("#djPads").querySelectorAll("[data-pad]").forEach(b => b.onpointerdown = e => { e.preventDefault(); firePad(+b.dataset.pad); });
+}
+function djVariant(){
+  const s = DJSONG, b = $("#djBeat").value, bpm = Math.round(s.bpm * (+$("#djTempo").value) / 100);
+  return { ...s, bpm, drums:b === "song" ? s.drums : { kick:DJ_BEATS[b].kick, snare:DJ_BEATS[b].snare, hat:DJ_BEATS[b].hat } };
+}
+function djApply(){
+  if(!DJ) return; const c = ACTX, now = c.currentTime, f = +$("#djFilt").value;
+  DJ.ch.lp.frequency.setTargetAtTime(180 * Math.pow(20000 / 180, f / 100), now, 0.04);
+  DJ.ch.shelf.gain.setTargetAtTime(+$("#djBass").value, now, 0.05);
+  DJ.ch.wet.gain.setTargetAtTime($("#djEcho").checked ? 0.45 : 0, now, 0.05);
+  DJ.ch.dly.delayTime.setTargetAtTime(60 / djVariant().bpm * 0.75, now, 0.05);
+}
+function djLoop(){
+  if(!DJ || !DJ.on) return; const c = ACTX, v = djVariant(), t0 = Math.max(DJ.next || 0, c.currentTime + 0.08);
+  const r = scheduleSong(c, DJ.ch.input, v, t0, { loops:1, guide:$("#djMel").checked }); DJ.parts.push(r.bus); if(DJ.parts.length > 3) DJ.parts.shift();
+  DJ.next = t0 + r.duration; DJ.bpm = v.bpm; clearTimeout(DJ.timer); DJ.timer = setTimeout(djLoop, Math.max(50, (DJ.next - c.currentTime - 0.6) * 1000));
+  $("#djStatus").textContent = (DJ.rec ? t("d.dj.recOn") + " · " : "") + t("d.dj.playing", { t:v.title[LANG], b:v.bpm });
+}
+function djRestart(){ if(!DJ || !DJ.on) return; const c = ACTX; DJ.parts.forEach(b => { try{ b.gain.setTargetAtTime(0, c.currentTime, 0.02); setTimeout(() => { try{ b.disconnect(); }catch(e){} }, 300); }catch(e){} }); DJ.parts = []; DJ.next = 0; djLoop(); }
+function djToggle(){
+  if(DJ && DJ.on){ djStop(); return; }
+  const c = ctx(); if(!c){ toast(t("d.nosupport")); return; } try{ c.resume(); }catch(e){}
+  if(!DJSONG) renderDJ(); if(!DJSONG) return;
+  stopPreview(); if(typeof stopWarm === "function") stopWarm(false);
+  if(!DJ) DJ = { ch:djChain(c), parts:[] };
+  DJ.on = true; DJ.next = 0; djApply(); djLoop(); djDraw(); $("#djPlay").textContent = t("d.dj.stop");
+}
+function djStop(){ if(!DJ) return; if(DJ.rec) djRecToggle(); DJ.on = false; clearTimeout(DJ.timer); djRestartFade(); $("#djPlay").textContent = t("dj.play"); $("#djStatus").textContent = ""; }
+function djRestartFade(){ const c = ACTX; DJ.parts.forEach(b => { try{ b.gain.setTargetAtTime(0, c.currentTime, 0.03); setTimeout(() => { try{ b.disconnect(); }catch(e){} }, 400); }catch(e){} }); DJ.parts = []; }
+function djDraw(){
+  if(!DJ || !DJ.on) return; const cv = $("#djCv"), g = cv.getContext("2d"), a = DJ.ch.an, d = new Uint8Array(a.frequencyBinCount); a.getByteFrequencyData(d);
+  g.clearRect(0, 0, cv.width, cv.height); const n = 96, w = cv.width / n;
+  for(let i = 0; i < n; i++){ const v = d[Math.floor(i / n * d.length * 0.8)] / 255, hgt = 6 + v * (cv.height - 12);
+    g.fillStyle = `hsl(${320 + i / n * 200} 90% ${50 + v * 15}%)`; g.fillRect(i * w + 2, cv.height - hgt, w - 4, hgt); }
+  requestAnimationFrame(djDraw);
+}
+function djRecToggle(){
+  if(!DJ || !DJ.on){ djToggle(); if(!DJ || !DJ.on) return; }
+  if(DJ.rec){ const R = DJ.rec; DJ.rec = null; R.stop(); $("#djRec").textContent = t("dj.rec"); return; }
+  const mimes = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"], mime = window.MediaRecorder && mimes.find(m => { try{ return MediaRecorder.isTypeSupported(m); }catch(e){ return false; } });
+  if(!mime){ toast(t("d.vidNo")); return; }
+  const rec = new MediaRecorder(DJ.ch.rec.stream, { mimeType:mime }), chunks = [];
+  rec.ondataavailable = e => { if(e.data && e.data.size) chunks.push(e.data); };
+  rec.onstop = () => { const blob = new Blob(chunks, { type:mime.split(";")[0] }), u = URL.createObjectURL(blob), a = document.createElement("a");
+    a.href = u; a.download = `mezcla-dj-${(DJSONG && DJSONG.id) || "mix"}.${mime.includes("mp4") ? "m4a" : "webm"}`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 8000); toast(t("d.dj.saved")); };
+  rec.start(500); DJ.rec = rec; $("#djRec").textContent = t("d.dj.recStop"); $("#djStatus").textContent = t("d.dj.recOn");
+}
+const DJ_PADS = [
+  { i:"🥁", n:{ es:"Bombo", en:"Kick" }, f:(c, o, t0) => kick(c, o, t0) },
+  { i:"👏", n:{ es:"Palmada", en:"Clap" }, f:(c, o, t0) => { for(let k = 0; k < 3; k++) snare(c, o, t0 + k * 0.012); } },
+  { i:"🚨", n:{ es:"Sirena", en:"Siren" }, f:(c, o, t0) => { const s = c.createOscillator(), l = c.createOscillator(), lg = c.createGain(), g = c.createGain(); s.type = "sawtooth"; s.frequency.value = 900; l.frequency.value = 5; lg.gain.value = 350; l.connect(lg).connect(s.frequency); g.gain.setValueAtTime(0.12, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 1.6); s.connect(g).connect(o); s.start(t0); l.start(t0); s.stop(t0 + 1.7); l.stop(t0 + 1.7); } },
+  { i:"📯", n:{ es:"Bocina", en:"Air horn" }, f:(c, o, t0) => { [0, 0.18, 0.36].forEach((d, k) => [466, 554, 698].forEach(fq => { const s = c.createOscillator(), g = c.createGain(); s.type = "sawtooth"; s.frequency.value = fq; const tt = t0 + d; g.gain.setValueAtTime(0.0001, tt); g.gain.linearRampToValueAtTime(0.07, tt + 0.02); g.gain.setTargetAtTime(0.0001, tt + (k === 2 ? 0.5 : 0.13), 0.04); s.connect(g).connect(o); s.start(tt); s.stop(tt + (k === 2 ? 0.8 : 0.3)); })); } },
+  { i:"⬆️", n:{ es:"Subida", en:"Riser" }, f:(c, o, t0) => { const s = c.createBufferSource(); s.buffer = noise(c); s.loop = true; const f = c.createBiquadFilter(), g = c.createGain(); f.type = "bandpass"; f.Q.value = 3; f.frequency.setValueAtTime(300, t0); f.frequency.exponentialRampToValueAtTime(8000, t0 + 3); g.gain.setValueAtTime(0.02, t0); g.gain.linearRampToValueAtTime(0.35, t0 + 3); g.gain.linearRampToValueAtTime(0, t0 + 3.1); s.connect(f).connect(g).connect(o); s.start(t0); s.stop(t0 + 3.2); } },
+  { i:"💥", n:{ es:"Caída", en:"Drop" }, f:(c, o, t0) => { const s = c.createOscillator(), g = c.createGain(); s.frequency.setValueAtTime(120, t0); s.frequency.exponentialRampToValueAtTime(32, t0 + 1.1); g.gain.setValueAtTime(0.9, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 1.3); s.connect(g).connect(o); s.start(t0); s.stop(t0 + 1.4); kick(c, o, t0); } },
+  { i:"💿", n:{ es:"Scratch", en:"Scratch" }, f:(c, o, t0) => { const s = c.createBufferSource(); s.buffer = noise(c); const f = c.createBiquadFilter(), g = c.createGain(); f.type = "bandpass"; f.Q.value = 8; [0, 0.08, 0.16, 0.24].forEach((d, k) => { f.frequency.setValueAtTime(k % 2 ? 2400 : 600, t0 + d); f.frequency.exponentialRampToValueAtTime(k % 2 ? 600 : 2400, t0 + d + 0.08); }); g.gain.setValueAtTime(0.5, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.34); s.connect(f).connect(g).connect(o); s.start(t0); s.stop(t0 + 0.36); } },
+  { i:"🔔", n:{ es:"Campana", en:"Bell" }, f:(c, o, t0) => { [1, 2.76, 5.4].forEach((m, k) => { const s = c.createOscillator(), g = c.createGain(); s.frequency.value = 660 * m; g.gain.setValueAtTime(0.18 / (k + 1), t0); g.gain.exponentialRampToValueAtTime(0.0005, t0 + 1.5); s.connect(g).connect(o); s.start(t0); s.stop(t0 + 1.6); }); } }
+];
+function firePad(i){
+  const c = ctx(); if(!c) return; try{ c.resume(); }catch(e){}
+  if(!DJ) DJ = { ch:djChain(c), parts:[] };
+  DJ_PADS[i].f(c, DJ.ch.input, c.currentTime + 0.01);
+  const b = document.querySelector(`[data-pad="${i}"]`); if(b){ b.classList.add("hit"); setTimeout(() => b.classList.remove("hit"), 140); }
+}
+
+/* =========================================================
+   COACH VOCAL (plan diario, ejercicios y cuidado de la voz)
+   ========================================================= */
+const COACH = {
+  es:{ noScan:"Haz primero el escáner de voz (15 segundos) y tu coach preparará tu plan personal.", go:"🎙️ Escanear mi voz", prof:"Tu perfil vocal", plan:"Tu plan de hoy (12 minutos)", weak:"Tu punto a mejorar", songs:"Canciones para tu voz", care:"Cuida tus cuerdas vocales", warn:"Si notas ronquera más de 2 semanas, dolor al hablar o pérdida de voz, consulta con un otorrino o un logopeda.", start:"Empezar", sing:"Cantar",
+    ex:{ warm:["Calentamiento guiado", "Escalas suaves en tu rango", 3], hum:["Tarareo con boca cerrada", "«Mmm» suave notando la vibración en los labios", 2], long:["Notas largas", "Mantén una nota 8 segundos sin que tiemble", 2], siren:["Sirenas", "Desliza la voz de grave a agudo y vuelta, con «u»", 2], tune:["Afinación con melodía guía", "Canta una estrofa siguiendo la melodía guía", 3], range:["Ampliar el rango", "Sube medio tono cada día en el calentamiento, sin forzar", 2], vowel:["Vocales abiertas", "Canta el estribillo solo con la vocal «a»", 2], breath:["Respiración", "Inspira 4 s, aguanta 4 s y suelta el aire en 8 s con «sss»", 2] },
+    weakTxt:[ "Afinación: canta con la melodía guía y escúchate con auriculares. Repite las frases donde te sales de la nota.", "Estabilidad: trabaja notas largas y apoyo del aire. La voz tiembla menos cuando respiras con el abdomen.", "Rango: sube y baja con sirenas suaves cada día. El rango crece poco a poco, nunca forzando.", "Pureza: busca resonancia con el tarareo y relaja la mandíbula. Evita apretar la garganta." ],
+    careL:[ "Bebe agua durante el día; la garganta hidratada canta mejor.", "Calienta siempre antes de cantar y enfría después con tarareos suaves.", "Duerme bien: la voz cansada desafina más.", "Evita gritar, carraspear y hablar mucho en sitios ruidosos.", "Descansa la voz un día a la semana.", "Vapor de agua caliente si la notas seca." ] },
+  en:{ noScan:"First take the voice scan (15 seconds) and your coach will build your personal plan.", go:"🎙️ Scan my voice", prof:"Your vocal profile", plan:"Today's plan (12 minutes)", weak:"Your area to improve", songs:"Songs for your voice", care:"Look after your vocal cords", warn:"If you're hoarse for more than 2 weeks, feel pain when speaking or lose your voice, see an ENT doctor or a speech therapist.", start:"Start", sing:"Sing",
+    ex:{ warm:["Guided warm-up", "Gentle scales in your range", 3], hum:["Closed-mouth humming", "Soft “mmm” feeling the buzz on your lips", 2], long:["Long notes", "Hold a note for 8 seconds without shaking", 2], siren:["Sirens", "Glide your voice from low to high and back on “oo”", 2], tune:["Pitch with the guide melody", "Sing one verse following the guide melody", 3], range:["Grow your range", "Go up a semitone each day in the warm-up, never forcing", 2], vowel:["Open vowels", "Sing the chorus only on the vowel “ah”", 2], breath:["Breathing", "Breathe in 4 s, hold 4 s and release in 8 s on “sss”", 2] },
+    weakTxt:[ "Pitch: sing with the guide melody and listen with headphones. Repeat the lines where you drift off the note.", "Stability: work on long notes and breath support. Your voice shakes less when you breathe from your belly.", "Range: glide up and down with gentle sirens every day. Range grows little by little, never by forcing.", "Purity: find resonance with humming and relax your jaw. Avoid squeezing your throat." ],
+    careL:[ "Drink water through the day; a hydrated throat sings better.", "Always warm up before singing and cool down after with soft humming.", "Sleep well: a tired voice goes off pitch more.", "Avoid shouting, throat clearing and talking a lot in noisy places.", "Rest your voice one day a week.", "Breathe warm steam if your voice feels dry." ] }
+};
+function scanHistory(){ try{ return JSON.parse(store("tv_scans") || "[]"); }catch(e){ return []; } }
+function pushScan(r){ const h = scanHistory(); h.push({ d:r.date || new Date().toISOString().slice(0, 10), t:r.total }); store("tv_scans", JSON.stringify(h.slice(-30))); }
+function renderCoach(){
+  const C = COACH[LANG] || COACH.es, box = $("#coachBox"), r = LAST_SCAN;
+  if(!r){ box.innerHTML = `<div class="panel" style="padding:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><p class="muted" style="max-width:640px">${esc(C.noScan)}</p><a class="btn primary" href="#scanner">${C.go}</a></div>`; return; }
+  const wi = r.s.indexOf(Math.min(...r.s)), keys = [["warm", "hum", "breath"], ["tune", "long", "siren"], ["long", "breath", "hum"], ["siren", "range", "warm"], ["hum", "vowel", "breath"]][wi + 1] || ["warm", "hum", "long"];
+  const plan = ["warm", ...keys.filter(k => k !== "warm")].slice(0, 4);
+  const fit = SONGS.filter(s => !s.lib && canSing(s)).map(s => ({ s, d:Math.abs(suggestTranspose(s)) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  box.innerHTML = `<div class="cgrid">
+    <div class="panel"><h3>${C.prof}</h3><div class="kv"><div><small>${t("res.type")}</small><b>${t("d.vt." + r.vt)}</b></div><div><small>${t("rank.score")}</small><b>${r.total}/100</b></div><div><small>${t("res.range")}</small><b>${noteName(r.lo)}–${noteName(r.hi)}</b></div><div><small>${t("res.m" + (wi + 1))}</small><b>${r.s[wi]}/100</b></div></div>
+      <h3 style="margin-top:16px">${C.weak}</h3><p class="muted">${esc(C.weakTxt[wi])}</p></div>
+    <div class="panel"><h3>${C.plan}</h3>${plan.map(k => { const e = C.ex[k]; return `<div class="ex"><div><b>${esc(e[0])} · ${e[2]} min</b><small>${esc(e[1])}</small></div>${k === "warm" ? `<button class="btn ghost small" data-cwarm>${C.start}</button>` : ""}</div>`; }).join("")}</div>
+    <div class="panel"><h3>${C.songs}</h3>${fit.map(x => `<div class="ex"><div><b>${esc(x.s.title[LANG])}</b><small>${esc(x.s.genre_name[LANG])} · ${x.s.bpm} BPM</small></div><button class="btn primary small" data-csing="${esc(x.s.id)}">${C.sing}</button></div>`).join("")}</div>
+    <div class="panel"><h3>${C.care}</h3><ul class="tipsl">${C.careL.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="note" style="margin-top:10px">⚕️ ${esc(C.warn)}</p></div>
+  </div>`;
+  box.querySelectorAll("[data-cwarm]").forEach(b => b.onclick = () => { document.getElementById("studio").scrollIntoView(); setTimeout(warmup, 300); });
+  box.querySelectorAll("[data-csing]").forEach(b => b.onclick = () => selectSong(b.dataset.csing, true));
+}
+
+/* =========================================================
+   DISCOGRAFICAS: maqueta, dossier y envios
+   ========================================================= */
+const MAJORS = [
+  { n:"Universal Music Group", u:"https://www.universalmusic.com/", l:["Republic Records", "Interscope", "Island", "Def Jam", "Capitol", "Universal Music Latino"] },
+  { n:"Sony Music Entertainment", u:"https://www.sonymusic.com/", l:["Columbia", "RCA", "Epic", "Arista", "Sony Music Latin", "Sony Music España"] },
+  { n:"Warner Music Group", u:"https://www.wmg.com/", l:["Atlantic", "Warner Records", "Elektra", "Parlophone", "Warner Music Latina", "Warner Music Spain"] }
+];
+const LB_TXT = {
+  es:{ how:"Cómo llegar a ellas", howT:"Las grandes discográficas descubren talento sobre todo por recomendación (mánager, productores, A&R) y por artistas que ya destacan en redes. Envía solo por sus canales oficiales.", web:"Web oficial",
+    tips:[ "Envía tu mejor grabación, corta y en la canción que más te favorece.", "Asunto claro: «Maqueta – Nombre – Género – Ciudad».", "Presenta 2 o 3 frases sobre ti y tus redes con más seguidores.", "Publica tu vídeo en TikTok y Reels: es donde hoy buscan voces.", "Revisa en su web oficial si aceptan maquetas y de qué forma.", "Insiste con elegancia: un solo recordatorio pasadas 3 o 4 semanas." ],
+    subj:"Maqueta – {n} – {c}", body:"Hola,\n\nMe llamo {n} y soy cantante ({c}). Os envío mi maqueta grabada en SingVoz con una canción original.\n\nSobre mí: {b}\n\nRedes: {l}\nContacto: {e}\n\nGracias por vuestro tiempo.\n{n}" },
+  en:{ how:"How to reach them", howT:"Major labels mostly discover talent through referrals (managers, producers, A&R) and artists already standing out on social media. Only send through their official channels.", web:"Official website",
+    tips:[ "Send your best recording, short, on the song that suits you most.", "Clear subject: “Demo – Name – Genre – City”.", "Write 2 or 3 sentences about you and your biggest social accounts.", "Post your video on TikTok and Reels: that's where voices are found today.", "Check on their official website whether and how they accept demos.", "Follow up politely: one reminder after 3 or 4 weeks." ],
+    subj:"Demo – {n} – {c}", body:"Hello,\n\nMy name is {n} and I'm a singer ({c}). Please find my demo recorded on SingVoz with an original song.\n\nAbout me: {b}\n\nSocials: {l}\nContact: {e}\n\nThank you for your time.\n{n}" }
+};
+function sentList(){ try{ return JSON.parse(store("tv_sends") || "[]"); }catch(e){ return []; } }
+function sentHtml(){ const l = sentList(); return l.length ? l.slice().reverse().slice(0, 8).map(x => `<div><span><b>${esc(x.to || "—")}</b><br><span class="note">${esc(x.title)} · ${esc(x.d)}</span></span><span class="ok">✓</span></div>`).join("") : `<div><span>${t("d.lb.none")}</span></div>`; }
+async function renderLabels(){
+  const L = LB_TXT[LANG] || LB_TXT.es;
+  $("#lbMajors").innerHTML = MAJORS.map(m => `<div class="panel lbcard"><h3>${esc(m.n)}</h3><ul>${m.l.map(x => `<li>${esc(x)}</li>`).join("")}</ul><a class="btn ghost small" href="${m.u}" target="_blank" rel="noopener">${L.web} ↗</a></div>`).join("")
+    + `<div class="panel lbcard"><h3>${L.how}</h3><p class="muted">${esc(L.howT)}</p></div>`;
+  $("#lbTips").innerHTML = L.tips.map(x => `<li>${esc(x)}</li>`).join("");
+  $("#lbSent").innerHTML = sentHtml();
+  const prof = (() => { try{ return JSON.parse(store("tv_artist") || "{}"); }catch(e){ return {}; } })();
+  ["Name", "Email", "City", "Link", "Bio"].forEach(k => { const el = $("#lb" + k); if(!el.value && prof[k]) el.value = prof[k]; });
+  if(!$("#lbEmail").value && USER && USER.email) $("#lbEmail").value = USER.email;
+  let items = []; try{ items = await libAll(); }catch(e){}
+  $("#lbTake").innerHTML = items.length ? items.slice().reverse().map(it => `<option value="${it.id}">${esc(it.title[LANG] || it.title.es)} · ${new Date(it.date).toLocaleDateString(LANG === "es" ? "es-ES" : "en-US")}</option>`).join("") : `<option value="">${t("d.lb.noTake")}</option>`;
+}
+function artistData(){
+  const d = {}; ["Name", "Email", "City", "Link", "Bio"].forEach(k => d[k] = $("#lb" + k).value.trim()); store("tv_artist", JSON.stringify(d)); return d;
+}
+async function sendDemo(){
+  const d = artistData(), L = LB_TXT[LANG] || LB_TXT.es;
+  if(!d.Name || !d.Email){ toast(t("d.lb.need")); return; }
+  let items = []; try{ items = await libAll(); }catch(e){}
+  const it = items.find(x => String(x.id) === $("#lbTake").value); if(!it){ toast(t("d.lb.noTake")); return; }
+  const fill = s => s.replace(/\{n\}/g, d.Name).replace(/\{c\}/g, d.City || "—").replace(/\{b\}/g, d.Bio || "—").replace(/\{l\}/g, d.Link || "—").replace(/\{e\}/g, d.Email);
+  const subject = fill(L.subj), body = fill(L.body), title = it.title[LANG] || it.title.es, to = $("#lbTo").value.trim();
+  const file = new File([it.wav], `${d.Name.replace(/[^\w-]+/g, "_")}-maqueta.wav`, { type:"audio/wav" });
+  const log = () => { const l = sentList(); l.push({ to, title, d:new Date().toISOString().slice(0, 10) }); store("tv_sends", JSON.stringify(l.slice(-50))); $("#lbSent").innerHTML = sentHtml(); toast(t("d.lb.ok")); };
+  if(navigator.canShare && navigator.canShare({ files:[file] })){
+    try{ await navigator.share({ files:[file], title:subject, text:(to ? to + "\n\n" : "") + body }); log(); return; }catch(e){ if(e && e.name === "AbortError") return; }
+  }
+  const u = URL.createObjectURL(file), a = document.createElement("a"); a.href = u; a.download = file.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 8000);
+  location.href = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  toast(t("d.lb.desk")); log();
+}
+function downloadDossier(){
+  const d = artistData(); if(!d.Name){ toast(t("d.lb.need")); return; }
+  const r = LAST_SCAN, es = LANG === "es";
+  const html = `<!DOCTYPE html><html lang="${LANG}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(d.Name)} · Dossier</title>
+<style>body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#07080b;color:#e8edf5}main{max-width:900px;margin:0 auto;padding:48px 24px}h1{font-size:48px;margin:0;background:linear-gradient(135deg,#ff2e7e,#a855f7,#22d3ee);-webkit-background-clip:text;color:transparent}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0}.k div{background:#141922;border:1px solid #222a36;border-radius:14px;padding:14px}.k small{display:block;color:#9aa4b2}a{color:#22d3ee}footer{color:#9aa4b2;font-size:13px;margin-top:40px}</style></head>
+<body><main><p style="color:#ff2e7e;font-weight:800;letter-spacing:.14em">${es ? "DOSSIER DE ARTISTA" : "ARTIST DOSSIER"}</p><h1>${esc(d.Name)}</h1><p>${esc(d.City)}</p><p>${esc(d.Bio)}</p>
+${r ? `<div class="k"><div><small>${es ? "Tipo de voz" : "Voice type"}</small><b>${t("d.vt." + r.vt)}</b></div><div><small>${es ? "Rango" : "Range"}</small><b>${noteName(r.lo)} – ${noteName(r.hi)}</b></div><div><small>${es ? "Puntuación vocal" : "Vocal score"}</small><b>${r.total}/100</b></div></div>` : ""}
+<p>${es ? "Contacto" : "Contact"}: <a href="mailto:${esc(d.Email)}">${esc(d.Email)}</a>${d.Link ? ` · <a href="${esc(d.Link)}">${esc(d.Link)}</a>` : ""}</p>
+<footer>${es ? "Creado con" : "Made with"} SingVoz · ${siteHost()}</footer></main></body></html>`;
+  const u = URL.createObjectURL(new Blob([html], { type:"text/html" })), a = document.createElement("a"); a.href = u; a.download = `dossier-${d.Name.replace(/[^\w-]+/g, "_")}.html`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 5000);
+}
+
+/* Mi espacio: grabaciones, progreso y envios */
+async function renderSpaceExtra(){
+  let items = []; try{ items = await libAll(); }catch(e){}
+  $("#spTakes").innerHTML = items.length ? items.slice().reverse().slice(0, 6).map(it => `<div><span><b>${esc(it.title[LANG] || it.title.es)}</b><br><span class="note">${new Date(it.date).toLocaleDateString(LANG === "es" ? "es-ES" : "en-US")} · ${Math.round(it.dur)} s</span></span><span>🎤</span></div>`).join("") : `<div><span>${t("d.sp.noTakes")}</span></div>`;
+  const h = scanHistory();
+  $("#spProg").innerHTML = h.length ? h.slice(-12).map(x => `<i style="height:${Math.max(4, x.t)}%" title="${esc(x.d)}"><span>${x.t}</span></i>`).join("") : `<p class="note">${t("d.sp.noProg")}</p>`;
+  $("#spSent").innerHTML = sentHtml();
+}
+
+/* =========================================================
    LETRAS COMPLETAS (estrofas, estribillo y puente)
    ========================================================= */
 const PART_ORDER = ["v1", "ch", "v2", "ch", "br", "ch"];
@@ -1291,7 +1715,7 @@ function songParts(s, loops, lang){
 }
 const sungLines = (s, loops, lang) => songParts(s, loops, lang).flatMap(x => x.l);
 function lyricText(s, lang){
-  return (s.title[lang] || s.title.es) + "\n\n" + songParts(s, 6, lang).map(x => "[" + t("lp." + x.p) + "]\n" + x.l.join("\n")).join("\n\n") + "\n\n© Community16 LLC · Talento Vocal · " + siteHost();
+  return (s.title[lang] || s.title.es) + "\n\n" + songParts(s, 6, lang).map(x => "[" + t("lp." + x.p) + "]\n" + x.l.join("\n")).join("\n\n") + "\n\n© Community16 LLC · SingVoz · " + siteHost();
 }
 function renderLyrics(){
   if(!SONGS.length) return;
@@ -1385,7 +1809,7 @@ async function startRecording(){
   if(REC){ finishRecording(true); return; }
   if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ toast(t("d.nosupport")); return; }
   const c = ctx(); if(!c){ toast(t("d.nosupport")); return; }
-  let stream; try{ stream = await getMic(); }catch(e){ toast(t("d.micerr")); return; }
+  let stream; try{ stream = await getMic(); }catch(e){ toast(micErr(e)); openMic(micErr(e)); return; }
   stopPreview(); $("#mixer").classList.remove("show");
   const sr = c.sampleRate, bs = 4096, src = c.createMediaStreamSource(stream), proc = c.createScriptProcessor(bs, 1, 1), mute = c.createGain(); mute.gain.value = 0;
   const chunks = []; let firstPT = null;
@@ -1546,7 +1970,7 @@ async function renderLib(){
   el.innerHTML = items.map(it => { const u = URL.createObjectURL(it.wav); LIBURLS.push(u);
     const d = new Date(it.date).toLocaleString(LANG === "es" ? "es-ES" : "en-US", { dateStyle:"medium", timeStyle:"short" });
     return `<div class="librow" data-id="${it.id}"><div class="ic">🎤</div><div><h4>${esc(it.title[LANG] || it.title.es)}</h4><div class="note">${d} · ${Math.round(it.dur)} s${it.pro ? " · PRO" : ""}</div></div>
-      <div class="acts"><button class="btn ghost small" data-a="play">${t("d.play")}</button><a class="btn ghost small" href="${u}" download="talento-vocal-${esc(it.songId)}-${it.id}.wav">${t("d.wav")}</a><button class="btn primary small" data-a="vid">${t("d.vid")}</button><button class="btn ghost small" data-a="del" aria-label="Borrar">${t("d.del")}</button></div><div class="vstat"></div></div>`; }).join("");
+      <div class="acts"><button class="btn ghost small" data-a="play">${t("d.play")}</button><a class="btn ghost small" href="${u}" download="singvoz-${esc(it.songId)}-${it.id}.wav">${t("d.wav")}</a><button class="btn primary small" data-a="vid">${t("d.vid")}</button><button class="btn ghost small" data-a="del" aria-label="Borrar">${t("d.del")}</button></div><div class="vstat"></div></div>`; }).join("");
   el.querySelectorAll(".librow").forEach(row => {
     const id = +row.dataset.id, it = items.find(x => x.id === id);
     row.querySelector('[data-a="play"]').onclick = e => { const b = e.currentTarget;
@@ -1614,20 +2038,20 @@ async function makeVideo(blob, meta, statusEl, btn){
       g.textAlign = "center"; g.fillStyle = "#e9eef6"; g.font = "800 40px system-ui,sans-serif"; wrapText(g, title, cx, cy - 6, 280, 46);
       g.fillStyle = "#8d97a9"; g.font = "600 22px system-ui,sans-serif"; g.fillText(meta.bpm + " BPM", cx, cy + 70);
       const hg = g.createLinearGradient(cx - 150, 0, cx + 150, 0); hg.addColorStop(0, "#ff2e7e"); hg.addColorStop(1, "#22d3ee");
-      g.font = "800 34px system-ui,sans-serif"; g.fillStyle = hg; g.fillText("Talento Vocal", cx, 110);
+      g.font = "800 34px system-ui,sans-serif"; g.fillStyle = hg; g.fillText("SingVoz", cx, 110);
       if(lines.length){ const raw = Math.max(0, Math.floor(el / barLen / 2)), li = seqLines ? Math.min(raw, lines.length - 1) : raw % lines.length;
         [[-1, "#4b5566", 30, 780], [0, "#ffffff", 40, 850], [1, "#4b5566", 30, 920]].forEach(([o, col, sz, y]) => { const k = li + o, txt = seqLines ? (lines[k] || "") : lines[(k + lines.length) % lines.length];
           if(!txt) return; g.fillStyle = col; g.font = `${o ? 600 : 800} ${sz}px system-ui,sans-serif`; wrapText(g, txt, cx, y, 620, sz + 8); }); }
       const fr = Math.min(1, el / buf.duration); g.fillStyle = "#1a202b"; g.fillRect(80, 1100, W - 160, 8); g.fillStyle = hg; g.fillRect(80, 1100, (W - 160) * fr, 8);
       g.fillStyle = "#8d97a9"; g.font = "600 20px system-ui,sans-serif"; g.fillText(t("d.sungBy") + " · " + host, cx, 1160);
-      if(!isPro){ g.save(); g.globalAlpha = .22; g.fillStyle = "#ffffff"; g.font = "900 64px system-ui,sans-serif"; g.translate(cx, 640); g.rotate(-0.35); g.fillText("TALENTO VOCAL", 0, 0); g.font = "800 30px system-ui,sans-serif"; g.fillText(t("d.free"), 0, 44); g.restore(); }
+      if(!isPro){ g.save(); g.globalAlpha = .22; g.fillStyle = "#ffffff"; g.font = "900 64px system-ui,sans-serif"; g.translate(cx, 640); g.rotate(-0.35); g.fillText("SINGVOZ", 0, 0); g.font = "800 30px system-ui,sans-serif"; g.fillText(t("d.free"), 0, 44); g.restore(); }
     };
     const t0 = c.currentTime + 0.15; let raf; rec.start(500); src.start(t0);
     await new Promise(resolve => { const loop = () => { const el = c.currentTime - t0; draw(Math.max(0, el));
       if(statusEl) statusEl.textContent = t("d.vidWork", { p:Math.min(100, Math.max(0, Math.round(el / buf.duration * 100))) });
       if(el >= buf.duration + 0.25) return resolve(); raf = requestAnimationFrame(loop); }; loop(); });
     cancelAnimationFrame(raf); rec.stop(); await stopped; try{ src.disconnect(); an.disconnect(); }catch(e){}
-    const ext = mime.includes("mp4") ? "mp4" : "webm", out = new Blob(chunks, { type:mime.split(";")[0] }), url = URL.createObjectURL(out), name = `talento-vocal-${meta.songId || "video"}.${ext}`;
+    const ext = mime.includes("mp4") ? "mp4" : "webm", out = new Blob(chunks, { type:mime.split(";")[0] }), url = URL.createObjectURL(out), name = `singvoz-${meta.songId || "video"}.${ext}`;
     const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
     if(statusEl){ statusEl.innerHTML = ""; const l = document.createElement("a"); l.href = url; l.download = name; l.className = "btn ghost small"; l.textContent = t("d.vidDl"); statusEl.append(t("d.vidDone") + " ", l);
       try{ const file = new File([out], name, { type:out.type }); if(navigator.canShare && navigator.canShare({ files:[file] })){ const sb = document.createElement("button"); sb.className = "btn primary small"; sb.style.marginLeft = "8px"; sb.textContent = t("d.share");
@@ -1648,7 +2072,7 @@ function makeCard(){
     g.strokeStyle = k ? "rgba(34,211,238,.75)" : "rgba(255,46,126,.85)"; g.lineWidth = 8; g.stroke(); }
   for(let y = 140; y <= H - 140; y += 36){ const a = ampAt(y) * 0.45; g.strokeStyle = "rgba(233,238,246,.18)"; g.lineWidth = 4; g.beginPath(); g.moveTo(860 + Math.sin(y / 90) * a, y); g.lineTo(860 + Math.sin(y / 90 + Math.PI) * a, y); g.stroke(); }
   g.textAlign = "left"; const hg = g.createLinearGradient(80, 0, 600, 0); hg.addColorStop(0, "#ff2e7e"); hg.addColorStop(1, "#22d3ee");
-  g.fillStyle = hg; g.font = "800 48px system-ui,sans-serif"; g.fillText("Talento Vocal", 80, 150);
+  g.fillStyle = hg; g.font = "800 48px system-ui,sans-serif"; g.fillText("SingVoz", 80, 150);
   g.fillStyle = "#8d97a9"; g.font = "600 32px system-ui,sans-serif"; g.fillText(LANG === "es" ? "MI ADN VOCAL" : "MY VOCAL DNA", 80, 230);
   g.fillStyle = "#ffffff"; g.font = "900 260px system-ui,sans-serif"; g.fillText(String(r.total), 70, 500);
   g.fillStyle = "#8d97a9"; g.font = "600 36px system-ui,sans-serif"; g.fillText("/100 · " + t(levelKey(r.total)), 86, 570);
@@ -1659,7 +2083,7 @@ function makeCard(){
     if(PRO){ g.fillStyle = hg; g.fillRect(80, y + 18, 560 * r.s[i] / 100, 18); g.fillStyle = "#8d97a9"; g.fillText(r.s[i] + "", 660, y + 38); }
     else { g.fillStyle = "#f5b942"; g.fillText("PRO", 660, y + 38); } });
   g.fillStyle = "#5d6778"; g.font = "600 28px system-ui,sans-serif"; g.fillText((LANG === "es" ? "¿Me superas? " : "Can you beat me? ") + siteHost(), 80, H - 80);
-  cv.toBlob(b => { const u = URL.createObjectURL(b), a = document.createElement("a"); a.href = u; a.download = "mi-adn-vocal-talento-vocal.png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); toast(t("d.cardDone")); }, "image/png");
+  cv.toBlob(b => { const u = URL.createObjectURL(b), a = document.createElement("a"); a.href = u; a.download = "mi-adn-vocal-singvoz.png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); toast(t("d.cardDone")); }, "image/png");
 }
 
 /* =========================================================
@@ -1756,6 +2180,7 @@ async function renderSpace(){
   $("#spPlan").textContent = PRO ? "PRO ✓" : t("d.free2"); $("#spFavN").textContent = FAVS.size;
   $("#spScan").textContent = LAST_SCAN ? `${LAST_SCAN.total}/100 · ${t("d.vt." + LAST_SCAN.vt)}` : "—";
   try{ $("#spCreaN").textContent = (await libAll()).length; }catch(e){ $("#spCreaN").textContent = "—"; }
+  renderSpaceExtra();
   const favs = SONGS.filter(s => FAVS.has(s.id)), el = $("#favList");
   el.innerHTML = favs.length ? favs.map(s => `<div class="fav"><div><b>${esc(s.title[LANG])}</b><div class="note">${esc(s.genre_name[LANG])} · ${s.bpm} BPM</div></div><div class="acts" style="display:flex;gap:6px"><button class="btn ghost small" data-fplay="${esc(s.id)}">${t("d.listen")}</button><button class="btn primary small" data-fsing="${esc(s.id)}">${canSing(s) ? t("d.sing") : t("d.locked")}</button><button class="btn ghost small heart on" data-fav="${esc(s.id)}" aria-label="Favorito">♥</button></div></div>`).join("")
     : `<div class="empty" style="padding:20px">${t("d.favEmpty")}</div>`;
@@ -1807,6 +2232,12 @@ async function loadAdmin(){
    ASISTENTE VIRTUAL (respuestas automaticas)
    ========================================================= */
 const BOT = [
+  { k:["microfono","micro","mic ","no me oye","no oye","not hear","microphone","no graba","no reconoce"], a:"bot.a.mic2", mic:true },
+  { k:[" dj","mezcla","mix","ritmo","beat","efecto","effect"], a:"bot.a.dj", go:"#dj" },
+  { k:["discografica","discográfica","sello","label","maqueta","demo","a&r"], a:"bot.a.labels", go:"#sellos" },
+  { k:["coach","ejercicio","exercise","cuerdas","garganta","ronquera","entrenar","train","cuidar la voz"], a:"bot.a.coach", go:"#coach" },
+  { k:["biblioteca","library","1000","mil canciones","mas canciones","more songs"], a:"bot.a.lib", go:"#songs" },
+  { k:["app","instalar","install","android","iphone","play store","app store"], a:"bot.a.app" },
   { k:["escan","scan","puntu","score","tipo de voz","voice type","potencial","adn","dna","rango","range"], a:"bot.a.scan", go:"#scanner" },
   { k:["grab","record","estudio","studio","cantar","sing","afin","tune","mezcl","mix","base"], a:"bot.a.studio", go:"#studio" },
   { k:["descarg","download","video","tiktok","reels","shorts","guardar","save","creacion","creation","wav","mp4"], a:"bot.a.dl", go:"#creaciones" },
@@ -1821,7 +2252,8 @@ const BOT = [
   { k:["contact","correo","email","mail","humano","human","persona","person","ayuda","help","soporte","support"], a:"bot.a.contact" }
 ];
 const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-function botSay(text, go, auth){
+function botSay(text, go, auth, mic){
+  if(mic){ const m = document.createElement("div"); m.className = "msg b"; m.textContent = text; const a = document.createElement("button"); a.className = "go"; a.textContent = t("mic.btn"); a.onclick = () => openMic(); m.appendChild(document.createElement("br")); m.appendChild(a); $("#botMsgs").appendChild(m); $("#botMsgs").scrollTop = 1e9; return; }
   const m = document.createElement("div"); m.className = "msg b"; m.textContent = text;
   if(go || auth){ const a = document.createElement(auth ? "button" : "a"); a.className = "go"; a.textContent = t("bot.go");
     if(auth) a.onclick = () => { if(USER) document.getElementById("espacio").scrollIntoView({ behavior:"smooth" }); else openAuth(); };
@@ -1833,7 +2265,7 @@ function botUser(text){ const m = document.createElement("div"); m.className = "
 function botAnswer(q){
   const n = norm(q); let best = null, score = 0;
   for(const it of BOT){ const s = it.k.filter(k => n.includes(norm(k))).length; if(s > score){ score = s; best = it; } }
-  setTimeout(() => { if(best) botSay(t(best.a), best.go, best.auth); else { botSay(t("bot.fallback")); } }, 350);
+  setTimeout(() => { if(best) botSay(t(best.a), best.go, best.auth, best.mic); else { botSay(t("bot.fallback")); } }, 350);
 }
 function botChips(){
   const c = [["bot.c1","escanear voz scan"],["bot.c2","precio pro price"],["bot.c3","descargar video download"],["bot.c4","crear cuenta account"],["bot.c5","cancelar cancel"]];
@@ -1876,6 +2308,28 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   $("#kLang").value = LANG; $("#kLang").onchange = () => { KLANG = $("#kLang").value; renderStudio(); };
   $("#loops").addEventListener("change", () => { if(+$("#loops").value === 6 && !PRO){ $("#loops").value = "2"; goPlans(t("d.fullPro")); } stopPreview(); renderStudio(); });
   $("#warmBtn").onclick = warmup;
+  $$("[data-mic]").forEach(b => b.onclick = () => openMic());
+  $("#micClose").onclick = () => { stopMicTest(); $("#micModal").classList.remove("show"); };
+  $("#micModal").addEventListener("click", e => { if(e.target.id === "micModal"){ stopMicTest(); $("#micModal").classList.remove("show"); } });
+  $("#micTest").onclick = testMic;
+  $("#micSel").onchange = () => { MICID = $("#micSel").value; MICID ? store("tv_mic", MICID) : unstore("tv_mic"); stopMicTest(); toast(t("d.mic.saved")); testMic(); };
+  $("#micAgc").onchange = () => { store("tv_agc", $("#micAgc").checked ? "1" : "0"); if(MICTEST){ stopMicTest(); testMic(); } };
+  if(navigator.mediaDevices && navigator.mediaDevices.addEventListener) navigator.mediaDevices.addEventListener("devicechange", listMics);
+  $$("#songTabs button").forEach(b => b.onclick = () => setSongTab(b.dataset.tab));
+  $("#libSearch").addEventListener("input", () => { LIBSHOWN = 24; renderLibSongs(); });
+  $("#libGenre").onchange = () => { LIBSHOWN = 24; renderLibSongs(); };
+  $("#libMore").onclick = () => { LIBSHOWN += 24; renderLibSongs(); };
+  $("#djPlay").onclick = djToggle; $("#djRec").onclick = djRecToggle;
+  $("#djSong").onchange = () => { DJSONG = SONGS.find(s => s.id === $("#djSong").value); djRestart(); };
+  $("#djBeat").onchange = djRestart;
+  $("#djTempo").oninput = () => { $("#djTempoO").textContent = $("#djTempo").value + "%"; };
+  $("#djTempo").onchange = () => { djApply(); djRestart(); };
+  $("#djFilt").oninput = () => { $("#djFiltO").textContent = $("#djFilt").value + "%"; djApply(); };
+  $("#djBass").oninput = () => { $("#djBassO").textContent = $("#djBass").value + " dB"; djApply(); };
+  $("#djEcho").onchange = djApply; $("#djMel").onchange = djRestart;
+  document.addEventListener("keydown", e => { if(CURVIEW !== "dj" || /input|textarea|select/i.test((e.target.tagName || ""))) return; const k = +e.key; if(k >= 1 && k <= DJ_PADS.length) firePad(k - 1); });
+  $("#lbSend").onclick = sendDemo; $("#lbDossier").onclick = downloadDossier;
+  addEventListener("hashchange", route); route();
   initPWA();
   $("#userBtn").onclick = () => USER ? document.getElementById("espacio").scrollIntoView({ behavior:"smooth" }) : openAuth();
   $("#spLogin").onclick = openAuth; $("#auClose").onclick = closeAuth; $("#authModal").addEventListener("click", e => { if(e.target.id === "authModal") closeAuth(); });
@@ -1893,14 +2347,15 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   [["k_tune","o_tune","%"],["k_speed","o_speed","%"],["k_rev","o_rev","%"],["k_voice","o_voice","%"],["k_beat","o_beat","%"],["k_sync","o_sync"," ms"]].forEach(([k, o, u]) => { $("#" + k).oninput = e => $("#" + o).textContent = e.target.value + u; });
   window.addEventListener("resize", sizeScope); sizeScope();
   const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting) $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin:"-45% 0px -50% 0px" });
-  ["scanner","songs","letras","studio","creaciones","ranking","espacio","planes","legal"].forEach(id => io.observe(document.getElementById(id)));
+  [].forEach(id => io.observe(document.getElementById(id)));
   if(CONFIG.cloudflareToken){ const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token:CONFIG.cloudflareToken })); document.body.appendChild(s); }
   applyLang(LANG);
   if(LAST_SCAN) showResult(LAST_SCAN, false);
-  loadData().then(() => {
+  loadData().then(async () => {
     if(qp.get("pro")) activatePro(qp.get("pro")); else checkPro();
     if(qp.get("pago") === "ok") toast(t("d.paid"));
-    const qs = qp.get("song"), qsong = qs && SONGS.find(s => s.id === qs);
+    const qs = qp.get("song"); if(qs && qs.startsWith("lib-")) await loadLibSong(qs);
+    const qsong = qs && SONGS.find(s => s.id === qs);
     if(qsong){ if(canSing(qsong)) selectSong(qsong.id, true); else document.getElementById("songs").scrollIntoView(); }
   });
 }

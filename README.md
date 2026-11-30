@@ -1,4 +1,4 @@
-# Talento Vocal
+# SingVoz
 
 Descubre el ADN de tu voz · *Discover your vocal DNA*
 
@@ -9,7 +9,7 @@ Web bilingüe (español e inglés) de Community16 LLC:
 3. **Estudio**: graba tu voz sobre la base; se afina a la escala de la canción, se ecualiza, se le pone reverberación y se sincroniza.
 4. **Mis creaciones**: todo lo grabado se guarda en el móvil del usuario y se descarga en audio (WAV) o en vídeo vertical para TikTok, Reels y Shorts.
 5. **Planes**: Gratis y PRO (2,99 €/mes con Stripe). El código PRO llega por correo de forma automática.
-6. **Ranking y Talento Vocal del Día**, con aviso diario en Telegram.
+6. **Ranking y Talento del Día SingVoz**, con aviso diario en Telegram.
 
 Todo el sonido se procesa en el navegador del usuario: la voz nunca sale de su dispositivo.
 

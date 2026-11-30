@@ -1,6 +1,6 @@
 {
- "name": "Talento Vocal",
- "short_name": "Talento Vocal",
+ "name": "SingVoz",
+ "short_name": "SingVoz",
  "description": "Escáner vocal, canciones originales con letra, karaoke y autoafinado en tu móvil",
  "start_url": "./",
  "scope": "./",
