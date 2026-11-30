@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Revision automatica diaria.
+SingVoz - Revision automatica diaria.
 
 Comprueba que la web y los datos estan sanos. Si encuentra un fallo,
 termina con error: GitHub marca el proceso en rojo y avisa por correo

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Aviso diario en Telegram (canal en espanol y en ingles).
+SingVoz - Aviso diario en Telegram (canal en espanol y en ingles).
 
 Secretos de GitHub: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ES, TELEGRAM_CHANNEL_EN.
 Variable opcional: SITE_URL. Si falta algo, termina bien sin enviar.
@@ -15,7 +15,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-DEFAULT_URL = "https://ivanjalda.github.io/Talento-Vocal/"
+DEFAULT_URL = "https://singvoz.com/"
 
 
 def load(name):
@@ -31,23 +31,23 @@ def build(lang, songs, ranking, site):
     song = songs["songs"][0] if songs.get("songs") else None
     talent = ranking.get("talent_of_day")
     if lang == "es":
-        out = ["🎙️ <b>Talento Vocal · Resumen del día</b>"]
-        out.append(f"\n🏆 <b>Talento Vocal del Día:</b> {esc(talent['name'])}\nPuntuación: <b>{talent['score']}/100</b> · "
+        out = ["🎙️ <b>SingVoz · Resumen del día</b>"]
+        out.append(f"\n🏆 <b>Talento del Día SingVoz:</b> {esc(talent['name'])}\nPuntuación: <b>{talent['score']}/100</b> · "
                    f"Voz: {esc(talent['voice_name']['es'])}" if talent else
-                   "\n🏆 El Talento Vocal del Día está por descubrir. ¿Serás tú?")
+                   "\n🏆 El Talento del Día SingVoz está por descubrir. ¿Serás tú?")
         if song:
             out.append(f"\n🎵 <b>Base del día:</b> «{esc(song['title']['es'])}»\n{esc(song['genre_name']['es'])} · "
                        f"{song['bpm']} BPM · {song['key']} {'menor' if song['mode'] == 'minor' else 'mayor'}\n"
-                       "Libre de derechos para tus redes (mencionando a Talento Vocal).")
+                       "Libre de derechos para tus redes (mencionando a SingVoz).")
         out.append(f"\n👉 Escanea tu voz gratis: {site}")
     else:
-        out = ["🎙️ <b>Talento Vocal · Daily digest</b>"]
+        out = ["🎙️ <b>SingVoz · Daily digest</b>"]
         out.append(f"\n🏆 <b>Vocal Talent of the Day:</b> {esc(talent['name'])}\nScore: <b>{talent['score']}/100</b> · "
                    f"Voice: {esc(talent['voice_name']['en'])}" if talent else
                    "\n🏆 Today's Vocal Talent is waiting to be discovered. Will it be you?")
         if song:
             out.append(f"\n🎵 <b>Beat of the day:</b> “{esc(song['title']['en'])}”\n{esc(song['genre_name']['en'])} · "
-                       f"{song['bpm']} BPM · {song['key']} {song['mode']}\nRoyalty-free for your socials (credit Talento Vocal).")
+                       f"{song['bpm']} BPM · {song['key']} {song['mode']}\nRoyalty-free for your socials (credit SingVoz).")
         out.append(f"\n👉 Scan your voice for free: {site}?lang=en")
     return "\n".join(out)
 

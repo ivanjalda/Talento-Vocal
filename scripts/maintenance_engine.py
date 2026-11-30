@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Motor de mantenimiento automatico.
+SingVoz - Motor de mantenimiento automatico.
 
 Se ejecuta solo cada pocas horas. Busca fallos y los corrige sin ayuda:
   1. Archivos estropeados (web o datos): vuelve a la ultima version buena.
@@ -26,7 +26,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("GITHUB_REPOSITORY", "ivanjalda/Talento-Vocal")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-SITE = (os.environ.get("SITE_URL") or "https://ivanjalda.github.io/Talento-Vocal/").rstrip("/") + "/"
+SITE = (os.environ.get("SITE_URL") or "https://singvoz.com/").rstrip("/") + "/"
 OWNER = os.environ.get("OWNER_EMAIL", "").strip() or "community16jalda@gmail.com"
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -252,13 +252,13 @@ def send_mail():
     sender = os.environ.get("SENDER_EMAIL", "").strip() or "community16jalda@gmail.com"
     items = "".join(f"<li>✅ {x}</li>" for x in fixes) + "".join(f"<li>👀 {x}</li>" for x in attention)
     html = (f"<div style='font-family:Arial,sans-serif;max-width:600px'>"
-            f"<img src='{SITE}logo.png' width='64' alt='Talento Vocal'>"
-            f"<h2>Mantenimiento automático de Talento Vocal</h2>"
+            f"<img src='{SITE}logo.png' width='64' alt='SingVoz'>"
+            f"<h2>Mantenimiento automático de SingVoz</h2>"
             f"<p>El motor de mantenimiento ha revisado la web y esto es lo que ha hecho:</p><ul>{items}</ul>"
             f"<p>Puedes ver el estado completo en tu panel: <a href='{SITE}#espacio'>Mi espacio</a>.</p>"
-            f"<p style='color:#888'>Community16 · Talento Vocal</p></div>")
-    body = {"sender": {"name": "Talento Vocal", "email": sender}, "to": [{"email": OWNER}],
-            "subject": ("Talento Vocal: " + (f"{len(fixes)} arreglo(s) automático(s)" if fixes else "revisa una cosa")),
+            f"<p style='color:#888'>Community16 · SingVoz</p></div>")
+    body = {"sender": {"name": "SingVoz", "email": sender}, "to": [{"email": OWNER}],
+            "subject": ("SingVoz: " + (f"{len(fixes)} arreglo(s) automático(s)" if fixes else "revisa una cosa")),
             "htmlContent": html}
     try:
         req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=json.dumps(body).encode(),

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Motor del catalogo musical y del ranking.
+SingVoz - Motor del catalogo musical y del ranking.
 
 Solo usa la libreria estandar de Python.
 
@@ -9,7 +9,7 @@ Que hace cada dia:
      y las guarda en data/generated_songs.json.
   2. Si existe el secreto TELEGRAM_BOT_TOKEN, lee las puntuaciones que los
      usuarios han enviado al bot y actualiza data/vocal_ranking.json.
-  3. Elige el "Talento Vocal del Dia" (la mejor puntuacion recibida en las
+  3. Elige el "Talento del Dia SingVoz" (la mejor puntuacion recibida en las
      ultimas 24 horas). Si nadie ha participado, no inventa a nadie.
 """
 
@@ -34,12 +34,12 @@ KEEP_DAYS = 60
 RANKING_SIZE = 100
 LICENSE = {
     "owner": "Community16 LLC",
-    "es": "Base y letra originales propiedad de Community16 LLC (Talento Vocal). "
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). "
           "Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) "
-          "mencionando a Talento Vocal. Prohibida su venta o registro por terceros.",
-    "en": "Original beat and lyrics owned by Community16 LLC (Talento Vocal). "
+          "mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). "
           "Free licence to use it on social media (TikTok, Reels, Shorts, etc.) "
-          "crediting Talento Vocal. Resale or registration by third parties is prohibited.",
+          "crediting SingVoz. Resale or registration by third parties is prohibited.",
 }
 
 NOTE_NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
@@ -459,7 +459,8 @@ def compose_song(day, index, used_titles=()):
 def update_catalog(today):
     data = load_json(SONGS_FILE, {"songs": []})
     songs = [s for s in data.get("songs", []) if s.get("date")]
-    for s in songs:  # canciones antiguas: se les da su letra completa
+    for s in songs:  # canciones antiguas: letra completa y licencia al dia
+        s["license"] = LICENSE
         if "sheet" not in s:
             th = next((i for i, x in enumerate(LYRICS["es"]["theme"]) if x == s.get("theme", {}).get("es")), 0)
             sheet = make_sheet(random.Random(int(hashlib.sha256(("sheet-" + s["id"]).encode()).hexdigest(), 16)), th)
@@ -530,9 +531,9 @@ def read_submissions(token, ranking):
                 ok = True
         if chat_id:
             if ok:
-                txt = ("✅ ¡Puntuación recibida! Aparecerás en el ranking de Talento Vocal en la próxima actualización."
+                txt = ("✅ ¡Puntuación recibida! Aparecerás en el ranking de SingVoz en la próxima actualización."
                        if lang == "es" else
-                       "✅ Score received! You will appear in the Talento Vocal ranking in the next update.")
+                       "✅ Score received! You will appear in the SingVoz ranking in the next update.")
             else:
                 txt = ("🎤 Hola. Para entrar en el ranking, haz tu escáner vocal en la web y pulsa «Enviar al ranking»."
                        if lang == "es" else

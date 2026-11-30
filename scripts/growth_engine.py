@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Motor de mejora y crecimiento diario.
+SingVoz - Motor de mejora y crecimiento diario.
 
 Cada dia, sin ayuda:
   1. Guarda cada cancion nueva en un archivo historico (la web nunca pierde
@@ -21,7 +21,7 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = (os.environ.get("SITE_URL") or "https://ivanjalda.github.io/Talento-Vocal/").rstrip("/") + "/"
+SITE = (os.environ.get("SITE_URL") or "https://singvoz.com/").rstrip("/") + "/"
 TODAY = dt.datetime.now(dt.timezone.utc).date()
 E = html.escape
 
@@ -53,15 +53,13 @@ TIPS = [
     ("Con PRO descargas sin marca de agua y guardas hasta 50 creaciones.", "With PRO you download without watermark and keep up to 50 creations."),
     ("Escucha tu grabación al día siguiente: oirás detalles nuevos.", "Listen to your recording the next day: you'll hear new details."),
     ("Vocaliza con la «u» y la «i» para calentar los agudos.", "Vocalise on 'oo' and 'ee' to warm up high notes."),
-    ("Menciona a Talento Vocal al publicar: así más gente descubre tu voz.", "Tag Talento Vocal when you post: more people discover your voice."),
+    ("Menciona a SingVoz al publicar: así más gente descubre tu voz.", "Tag SingVoz when you post: more people discover your voice."),
     ("No fuerces si te duele la garganta: hoy toca escuchar y aprender.", "Don't push if your throat hurts: today is for listening and learning."),
     ("Canta con emoción: la técnica se aprende, la emoción engancha.", "Sing with feeling: technique is learned, emotion hooks people."),
 ]
 
-LOGO_SVG = ('<svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
-            '<stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>'
-            '<rect width="64" height="64" rx="14" fill="#0b0e14"/><path d="M20 10c0 14 24 14 24 22S20 40 20 54" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/>'
-            '<path d="M44 10c0 14-24 14-24 22s24 8 24 22" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" opacity=".55"/></svg>')
+LOGO_SVG = ('<svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">'
+            '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e7e"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#0b0e14"/><rect x="24" y="11" width="16" height="26" rx="8" fill="url(#sg)"/><g stroke="#0b0e14" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M27 19h10M27 24h10M27 29h10"/></g><path d="M17 29c0 9 6.7 15 15 15s15-6 15-15" fill="none" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M32 44v8M25 53h14" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M10 24c-2 4-2 8 0 12M54 24c2 4 2 8 0 12" fill="none" stroke="url(#sg)" stroke-width="3" stroke-linecap="round"/><path d="M5 20c-3.5 6-3.5 14 0 20M59 20c3.5 6 3.5 14 0 20" fill="none" stroke="url(#sg)" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg>')
 
 CSS = """*{box-sizing:border-box;margin:0;padding:0}body{background:#07080b;color:#e8edf5;font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 a{color:#22d3ee;text-decoration:none}header{position:sticky;top:0;z-index:5;background:rgba(7,8,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid #222a36}
@@ -91,7 +89,7 @@ def page(title, desc, canon, body, ld=None):
 <header><div class="bar"><a class="brand" href="../">{LOGO_SVG}<span>Talento <span class="grad">Vocal</span></span></a><span class="sp"></span>
 <a class="btn" href="./">Canciones</a><a class="btn p" href="../#scanner">🎙️ Escanear mi voz</a></div></header>
 <main>{body}</main>
-<footer><span>© {TODAY.year} Community16 LLC · Talento Vocal</span><span><a href="../legal.html">Aviso legal y privacidad</a> · <a href="../#planes">Planes</a></span></footer>
+<footer><span>© {TODAY.year} Community16 LLC · SingVoz</span><span><a href="../legal.html">Aviso legal y privacidad</a> · <a href="../#planes">Planes</a></span></footer>
 </body></html>
 """
 
@@ -134,7 +132,7 @@ def song_page(s, live_ids, others):
           "genre": g_es, "datePublished": s["date"], "inLanguage": ["es", "en"], "url": canon,
           "composer": {"@type": "Organization", "name": "Community16 LLC", "logo": SITE + "logo.png"},
           "lyrics": {"@type": "CreativeWork", "text": " / ".join(l for x in s.get("sheet", [{"es": s["lyrics"]["es"]}]) for l in x["es"])}}
-    return page(f"{t_es} · Canción original para cantar | Talento Vocal", desc, canon, body, ld)
+    return page(f"{t_es} · Canción original para cantar | SingVoz", desc, canon, body, ld)
 
 
 def main():
@@ -161,7 +159,15 @@ def main():
 
     out = os.path.join(ROOT, "canciones")
     os.makedirs(out, exist_ok=True)
-    allsongs = archive["songs"]
+    lib = []
+    libdir = os.path.join(dpath, "library")
+    if os.path.isdir(libdir):
+        for fn in sorted(os.listdir(libdir)):
+            if fn.startswith("page-"):
+                with open(os.path.join(libdir, fn), encoding="utf-8") as f:
+                    lib += json.load(f).get("songs", [])
+    live_ids |= {s["id"] for s in lib}  # la biblioteca tambien se puede cantar
+    allsongs = archive["songs"] + lib
     for i, s in enumerate(allsongs):
         others = [o for o in (allsongs[max(0, i - 3):i] + allsongs[i + 1:i + 4]) if o["id"] != s["id"]][:6]
         with open(os.path.join(out, f"{s['id']}.html"), "w", encoding="utf-8") as f:
@@ -170,11 +176,11 @@ def main():
     cards = "".join(f'<a href="{E(s["id"])}.html"><b>{E(s["title"]["es"])}</b> · <span class="muted">{E(s["title"]["en"])}</span><br>'
                     f'<small>{E(s.get("genre_name", {}).get("es", ""))} · {s["bpm"]} BPM · {E(s["date"])}</small></a>' for s in allsongs)
     body = (f'<span class="tag">Catálogo</span><h1>Canciones originales <span class="grad">para cantar</span></h1>'
-            f'<p class="muted" style="max-width:820px">{len(allsongs)} canciones originales de Talento Vocal, nuevas cada día. '
+            f'<p class="muted" style="max-width:820px">{len(allsongs)} canciones originales con letra completa, nuevas cada día. '
             f'Elige una, canta sobre ella gratis, afina tu voz y descarga tu vídeo para redes.</p>'
             f'<div class="cta"><a class="btn p" href="../#songs">🎤 Cantar las de hoy</a></div><div class="list">{cards}</div>')
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page("Canciones originales para cantar gratis | Talento Vocal",
+        f.write(page("Canciones originales para cantar gratis | SingVoz",
                      f"Catálogo de {len(allsongs)} canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.",
                      SITE + "canciones/", body))
 

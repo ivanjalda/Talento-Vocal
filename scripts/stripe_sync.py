@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Talento Vocal - Sincronizacion de suscriptores PRO con Stripe.
+SingVoz - Sincronizacion de suscriptores PRO con Stripe.
 
 Cada 15 minutos (GitHub Actions):
   1. Lee en Stripe las suscripciones activas (solo lectura).
@@ -32,9 +32,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREMIUM_FILE = os.path.join(ROOT, "data", "premium.json")
 SENT_FILE = os.path.join(ROOT, "data", "licenses_sent.json")
 ACTIVE = {"active", "trialing", "past_due"}
-# Solo cuentan las suscripciones del producto "Talento Vocal PRO".
+# Solo cuentan las suscripciones del producto "SingVoz PRO".
 # La cuenta de Stripe es compartida con otras webs de Community16 y sus
-# suscriptores nunca deben recibir codigos de Talento Vocal.
+# suscriptores nunca deben recibir codigos de SingVoz.
 PRODUCT_ID = os.environ.get("TV_PRODUCT_ID", "").strip() or "prod_VhZNSWUGwzfCla"
 PRICE_ID = os.environ.get("TV_PRICE_ID", "").strip()
 
@@ -47,7 +47,7 @@ def is_talento_vocal(sub):
         if prod == PRODUCT_ID:
             return True
     return False
-DEFAULT_URL = "https://ivanjalda.github.io/Talento-Vocal/"
+DEFAULT_URL = "https://singvoz.com/"
 
 
 def load(path, default):
@@ -96,7 +96,7 @@ def send_code(brevo_key, sender, email, name, code, site):
     link = f"{site}?pro={code}#planes"
     html = f"""<div style="font-family:Arial,sans-serif;background:#07080b;color:#e9eef6;padding:28px">
 <div style="max-width:560px;margin:auto;background:#0e1117;border:1px solid #222a36;border-radius:16px;padding:28px">
-<h1 style="margin:0 0 6px;font-size:24px">🎙️ Talento Vocal <span style="color:#ff2e7e">PRO</span></h1>
+<h1 style="margin:0 0 6px;font-size:24px">🎙️ SingVoz <span style="color:#ff2e7e">PRO</span></h1>
 <p>¡Gracias por suscribirte! Este es tu código PRO personal:<br>
 <span style="color:#8d97a9">Thank you for subscribing! This is your personal PRO code:</span></p>
 <p style="font-size:26px;font-weight:bold;letter-spacing:2px;background:#141922;border-radius:12px;padding:14px;text-align:center">{code}</p>
@@ -105,9 +105,9 @@ def send_code(brevo_key, sender, email, name, code, site):
 Keep it: it activates PRO on any phone or computer (“Plans” section).</p>
 <p style="color:#5d6778;font-size:12px">Community16 LLC · Albuquerque, NM, USA · community16jalda@gmail.com</p>
 </div></div>"""
-    body = {"sender": {"name": "Talento Vocal", "email": sender},
+    body = {"sender": {"name": "SingVoz", "email": sender},
             "to": [{"email": email, **({"name": name} if name else {})}],
-            "subject": "Tu código PRO de Talento Vocal · Your PRO code", "htmlContent": html}
+            "subject": "Tu código PRO de SingVoz · Your PRO code", "htmlContent": html}
     req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=json.dumps(body).encode(),
                                  headers={"api-key": brevo_key, "content-type": "application/json",
                                           "accept": "application/json"})

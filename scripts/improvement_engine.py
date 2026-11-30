@@ -24,8 +24,8 @@ import subprocess
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = (os.environ.get("SITE_URL") or "https://ivanjalda.github.io/Talento-Vocal/").rstrip("/") + "/"
-BRAND = os.environ.get("BRAND_NAME", "").strip() or "Talento Vocal"
+SITE = (os.environ.get("SITE_URL") or "https://singvoz.com/").rstrip("/") + "/"
+BRAND = os.environ.get("BRAND_NAME", "").strip() or "SingVoz"
 OWNER = os.environ.get("OWNER_EMAIL", "").strip() or "community16jalda@gmail.com"
 TODAY = dt.datetime.now(dt.timezone.utc).date()
 E = html.escape
@@ -44,10 +44,7 @@ CHALLENGES = [
     ("Comparte tu vídeo vertical con la letra en tus historias.", "Share your vertical lyric video in your stories."),
 ]
 
-LOGO = ('<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>'
-        '<rect width="64" height="64" rx="14" fill="#0b0e14"/><path d="M20 10c0 14 24 14 24 22S20 40 20 54" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round"/>'
-        '<path d="M44 10c0 14-24 14-24 22s24 8 24 22" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" opacity=".55"/>'
-        '<g stroke="#e8edf5" stroke-width="3" stroke-linecap="round"><path d="M25 19h14M23 32h18M25 45h14"/></g>')
+LOGO = ('<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e7e"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#0b0e14"/><rect x="24" y="11" width="16" height="26" rx="8" fill="url(#sg)"/><g stroke="#0b0e14" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M27 19h10M27 24h10M27 29h10"/></g><path d="M17 29c0 9 6.7 15 15 15s15-6 15-15" fill="none" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M32 44v8M25 53h14" stroke="#e8edf5" stroke-width="3.2" stroke-linecap="round"/><path d="M10 24c-2 4-2 8 0 12M54 24c2 4 2 8 0 12" fill="none" stroke="url(#sg)" stroke-width="3" stroke-linecap="round"/><path d="M5 20c-3.5 6-3.5 14 0 20M59 20c3.5 6 3.5 14 0 20" fill="none" stroke="url(#sg)" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>')
 
 
 def load(path, default):
