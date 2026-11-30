@@ -1160,7 +1160,7 @@ async function loadData(){
     ]);
     SONGS = s.songs || []; RANK = r;
     const today = SONGS.length ? SONGS[0].date : "";
-    $("#stSongs").textContent = SONGS.length;
+    $("#stSongs").textContent = SONGS.length; loadLibIndex().then(i => { const n = SONGS.filter(s => !s.lib).length + ((i && i.songs) || []).length; $("#stSongs").textContent = n.toLocaleString(LANG === "es" ? "es-ES" : "en-US"); });
     $("#stNew").textContent = SONGS.filter(x => x.date === today).length;
     $("#stPeople").textContent = (r.entries || []).length;
     if(SONGS.length && !CUR) selectSong(SONGS[0].id, false);
