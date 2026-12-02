@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T23:02:57Z",
- "status": "fixed",
+ "updated": "2026-12-02T04:27:03Z",
+ "status": "ok",
  "checks": [
   {
    "name": "Archivo index.html",
@@ -35,7 +35,7 @@
   {
    "name": "Catálogo de canciones",
    "ok": true,
-   "note": "24 canciones"
+   "note": "30 canciones"
   },
   {
    "name": "Ranking",
@@ -65,7 +65,7 @@
   {
    "name": "Canciones de hoy",
    "ok": true,
-   "note": "motor lanzado"
+   "note": "2026-12-02"
   },
   {
    "name": "Web publicada",
@@ -73,9 +73,7 @@
    "note": ""
   }
  ],
- "fixes": [
-  "Hoy no había canciones nuevas: motor de canciones lanzado."
- ],
+ "fixes": [],
  "attention": [],
  "history": [
   {
