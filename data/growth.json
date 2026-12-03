@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-02T06:05:10Z",
+ "updated": "2026-12-03T09:01:03Z",
  "tip": {
-  "es": "Respira con el abdomen, no con los hombros: tendrás más aire y control.",
-  "en": "Breathe from your belly, not your shoulders: more air and control."
+  "es": "Graba con auriculares para que la base no se cuele en tu voz.",
+  "en": "Record with headphones so the beat doesn't leak into your voice."
  },
  "featured": {
-  "id": "20261202-3",
+  "id": "20261203-3",
   "title": {
-   "es": "Lluvia sin miedo",
-   "en": "Crystal City"
+   "es": "Reflejo de cristal",
+   "en": "Crystal Echo"
   }
  },
- "pages": 1031,
- "sitemap_urls": 1033,
+ "pages": 1034,
+ "sitemap_urls": 1036,
  "log": [
+  {
+   "date": "2026-12-03",
+   "new_pages": 3,
+   "pages": 1034,
+   "sitemap": 1036
+  },
   {
    "date": "2026-12-02",
    "new_pages": 6,
@@ -45,25 +51,28 @@
  },
  "improvements": [
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "done": [
-    "canal de novedades actualizado (30 canciones)",
+    "kit de redes del día creado («Reflejo de cristal»: post, historia y pin)",
+    "3 pines nuevos para Pinterest",
+    "canal de novedades actualizado (33 canciones)",
+    "3 páginas avisadas a Bing y otros buscadores",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-02",
-  "song": "20261202-3",
-  "url": "https://singvoz.com/canciones/20261202-3.html",
+  "date": "2026-12-03",
+  "song": "20261203-3",
+  "url": "https://singvoz.com/canciones/20261203-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-02-post.png",
-   "story": "https://singvoz.com/social/2026-12-02-story.png",
-   "pin": "https://singvoz.com/social/2026-12-02-pin.png"
+   "post": "https://singvoz.com/social/2026-12-03-post.png",
+   "story": "https://singvoz.com/social/2026-12-03-story.png",
+   "pin": "https://singvoz.com/social/2026-12-03-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Lluvia sin miedo»\n\n“Esta ciudad no duerme”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261202-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Crystal City”\n\n“This city never sleeps”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261202-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Reflejo de cristal»\n\n“Abre las alas, no mires atrás”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261203-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Crystal Echo”\n\n“Spread your wings, don't look behind”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261203-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
  }
 }

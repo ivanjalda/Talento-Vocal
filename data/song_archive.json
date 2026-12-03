@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261203-3",
+   "date": "2026-12-03",
+   "title": {
+    "es": "Reflejo de cristal",
+    "en": "Crystal Echo"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 86,
+   "key": "F",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Nadie me dice por dónde pisar",
+     "tengo un mapa dibujado en la piel",
+     "si me equivoco, me vuelvo a levantar",
+     "y lo amargo hoy me sabe a miel"
+    ],
+    "en": [
+     "No one tells me where to go",
+     "there's a map drawn on my skin",
+     "if I stumble, I rise again",
+     "and the bitter turns to sweet within"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261203-2",
+   "date": "2026-12-03",
+   "title": {
+    "es": "Marea sin miedo",
+    "en": "Neon Light"
+   },
+   "genre": "rnb",
+   "genre_name": {
+    "es": "R&B",
+    "en": "R&B"
+   },
+   "bpm": 75,
+   "key": "F",
+   "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy libre, libre como el mar",
+      "nadie me puede parar",
+      "grito mi nombre al cielo azul",
+      "soy libre, igual que tú"
+     ],
+     "en": [
+      "I'm free, free like the sea",
+      "nobody can stop me",
+      "I shout my name into the sky",
+      "I'm free, and so are you tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261203-1",
+   "date": "2026-12-03",
+   "title": {
+    "es": "Brillo de verano",
+    "en": "Endless Horizon"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 97,
+   "key": "F",
+   "mode": "minor",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
+    ],
+    "en": [
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Mírate bien, eres luz",
+      "no la apagues por nadie",
+      "mírate bien, eres tú",
+      "la canción que nadie más sabe"
+     ],
+     "en": [
+      "Take a look, you are the light",
+      "don't you dim it for anyone",
+      "take a look, you're shining bright",
+      "you're the song that no one else has sung"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261202-3",
    "date": "2026-12-02",
    "title": {
@@ -3031,5 +3334,5 @@
    }
   }
  ],
- "total": 30
+ "total": 33
 }
