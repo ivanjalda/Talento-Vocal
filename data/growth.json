@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-03T10:35:21Z",
+ "updated": "2026-12-04T15:56:10Z",
  "tip": {
-  "es": "Graba con auriculares para que la base no se cuele en tu voz.",
-  "en": "Record with headphones so the beat doesn't leak into your voice."
+  "es": "Ponte a un palmo del micrófono: ni muy cerca ni muy lejos.",
+  "en": "Stay a hand's width from the mic: not too close, not too far."
  },
  "featured": {
-  "id": "20261203-3",
+  "id": "20261204-3",
   "title": {
-   "es": "Reflejo de cristal",
-   "en": "Crystal Echo"
+   "es": "Horizonte de medianoche",
+   "en": "Crystal Glow"
   }
  },
- "pages": 1034,
- "sitemap_urls": 1036,
+ "pages": 1037,
+ "sitemap_urls": 1039,
  "log": [
+  {
+   "date": "2026-12-04",
+   "new_pages": 3,
+   "pages": 1037,
+   "sitemap": 1039
+  },
   {
    "date": "2026-12-03",
    "new_pages": 3,
@@ -51,25 +57,28 @@
  },
  "improvements": [
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "done": [
-    "canal de novedades actualizado (33 canciones)",
+    "kit de redes del día creado («Horizonte de medianoche»: post, historia y pin)",
+    "3 pines nuevos para Pinterest",
+    "canal de novedades actualizado (36 canciones)",
+    "3 páginas avisadas a Bing y otros buscadores",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-03",
-  "song": "20261203-3",
-  "url": "https://singvoz.com/canciones/20261203-3.html",
+  "date": "2026-12-04",
+  "song": "20261204-3",
+  "url": "https://singvoz.com/canciones/20261204-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-03-post.png",
-   "story": "https://singvoz.com/social/2026-12-03-story.png",
-   "pin": "https://singvoz.com/social/2026-12-03-pin.png"
+   "post": "https://singvoz.com/social/2026-12-04-post.png",
+   "story": "https://singvoz.com/social/2026-12-04-story.png",
+   "pin": "https://singvoz.com/social/2026-12-04-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Reflejo de cristal»\n\n“Abre las alas, no mires atrás”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261203-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Crystal Echo”\n\n“Spread your wings, don't look behind”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261203-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Horizonte de medianoche»\n\n“Soy libre, libre como el mar”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261204-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Crystal Glow”\n\n“I'm free, free like the sea”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261204-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
  }
 }

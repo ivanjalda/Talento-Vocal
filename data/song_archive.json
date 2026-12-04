@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261204-3",
+   "date": "2026-12-04",
+   "title": {
+    "es": "Horizonte de medianoche",
+    "en": "Crystal Glow"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 94,
+   "key": "C",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy libre, libre como el mar",
+      "nadie me puede parar",
+      "grito mi nombre al cielo azul",
+      "soy libre, igual que tú"
+     ],
+     "en": [
+      "I'm free, free like the sea",
+      "nobody can stop me",
+      "I shout my name into the sky",
+      "I'm free, and so are you tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261204-2",
+   "date": "2026-12-04",
+   "title": {
+    "es": "Neón en calma",
+    "en": "Quiet Echo"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 113,
+   "key": "D",
+   "mode": "major",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Hogar, hogar, mi lugar",
+      "donde siempre hay una luz",
+      "hogar, hogar, para descansar",
+      "y ese abrazo eres tú"
+     ],
+     "en": [
+      "Home, home, my place to be",
+      "where a light is always on",
+      "home, home, waiting for me",
+      "in your arms is where I belong"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las fotos en la nevera",
+      "los nombres en la pared",
+      "el tiempo nunca me espera",
+      "pero aquí lo puedo detener"
+     ],
+     "en": [
+      "The photos on the fridge door",
+      "the names carved on the wall",
+      "time never waits for me anymore",
+      "but here it doesn't move at all"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261204-1",
+   "date": "2026-12-04",
+   "title": {
+    "es": "Marea infinita",
+    "en": "Quiet Light"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 120,
+   "key": "F#",
+   "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Nadie me dice por dónde pisar",
+     "tengo un mapa dibujado en la piel",
+     "si me equivoco, me vuelvo a levantar",
+     "y lo amargo hoy me sabe a miel"
+    ],
+    "en": [
+     "No one tells me where to go",
+     "there's a map drawn on my skin",
+     "if I stumble, I rise again",
+     "and the bitter turns to sweet within"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261203-3",
    "date": "2026-12-03",
    "title": {
@@ -3334,5 +3637,5 @@
    }
   }
  ],
- "total": 33
+ "total": 36
 }
