@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261206-3",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Estrella infinita",
+    "en": "Quiet Rain"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 108,
+   "key": "D#",
+   "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
+    ],
+    "en": [
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261206-2",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Latido salvaje",
+    "en": "Midnight Tide"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 126,
+   "key": "B",
+   "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que no se acabe este verano",
+      "que el sol se quede un poco más",
+      "dame la mano, dame la mano",
+      "y vamos juntos hasta el mar"
+     ],
+     "en": [
+      "Don't let this summer fade away",
+      "let the sun stay a little more",
+      "just take my hand, just take my hand",
+      "and run with me down to the shore"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Helado de fresa en tu boca",
+      "postales que nunca enviamos",
+      "el sol de agosto nos provoca",
+      "y en cada ola nos buscamos"
+     ],
+     "en": [
+      "Strawberry ice cream on your lips",
+      "the postcards that we never sent",
+      "the August sun, the lazy trips",
+      "in every wave a day well spent"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Una hoguera en la orilla",
+      "mil estrellas sobre ti",
+      "la vida es tan sencilla",
+      "cuando estamos aquí"
+     ],
+     "en": [
+      "A bonfire burning by the shore",
+      "a thousand stars above your head",
+      "life is easy, nothing more",
+      "with every word that we have said"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261206-1",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Brillo eterno",
+    "en": "Quiet Star"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 122,
+   "key": "A",
+   "mode": "major",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Bailamos descalzos sobre la arena",
+      "la luna nos guarda el secreto",
+      "una guitarra, una noche buena",
+      "y el mundo entero en un momento"
+     ],
+     "en": [
+      "We're dancing barefoot on the sand",
+      "the moon is keeping our secret tight",
+      "a guitar playing in your hand",
+      "the whole world fits in one night"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Una hoguera en la orilla",
+      "mil estrellas sobre ti",
+      "la vida es tan sencilla",
+      "cuando estamos aquí"
+     ],
+     "en": [
+      "A bonfire burning by the shore",
+      "a thousand stars above your head",
+      "life is easy, nothing more",
+      "with every word that we have said"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261205-3",
    "date": "2026-12-05",
    "title": {
@@ -3940,5 +4243,5 @@
    }
   }
  ],
- "total": 39
+ "total": 42
 }

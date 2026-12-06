@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-05T17:26:47Z",
+ "updated": "2026-12-06T16:21:59Z",
  "tip": {
-  "es": "Busca una habitación con cortinas o ropa: suena más limpio que el baño.",
-  "en": "Pick a room with curtains or clothes: it sounds cleaner than a bathroom."
+  "es": "Usa el escáner cada semana y mira cómo sube tu puntuación.",
+  "en": "Use the scanner every week and watch your score grow."
  },
  "featured": {
-  "id": "20261205-3",
+  "id": "20261206-3",
   "title": {
-   "es": "Brillo dorado",
-   "en": "Golden Glow"
+   "es": "Estrella infinita",
+   "en": "Quiet Rain"
   }
  },
- "pages": 1040,
- "sitemap_urls": 1042,
+ "pages": 1043,
+ "sitemap_urls": 1045,
  "log": [
+  {
+   "date": "2026-12-06",
+   "new_pages": 3,
+   "pages": 1043,
+   "sitemap": 1045
+  },
   {
    "date": "2026-12-05",
    "new_pages": 3,
@@ -63,25 +69,28 @@
  },
  "improvements": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "done": [
-    "canal de novedades actualizado (39 canciones)",
+    "kit de redes del día creado («Estrella infinita»: post, historia y pin)",
+    "3 pines nuevos para Pinterest",
+    "canal de novedades actualizado (40 canciones)",
+    "3 páginas avisadas a Bing y otros buscadores",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-05",
-  "song": "20261205-3",
-  "url": "https://singvoz.com/canciones/20261205-3.html",
+  "date": "2026-12-06",
+  "song": "20261206-3",
+  "url": "https://singvoz.com/canciones/20261206-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-05-post.png",
-   "story": "https://singvoz.com/social/2026-12-05-story.png",
-   "pin": "https://singvoz.com/social/2026-12-05-pin.png"
+   "post": "https://singvoz.com/social/2026-12-06-post.png",
+   "story": "https://singvoz.com/social/2026-12-06-story.png",
+   "pin": "https://singvoz.com/social/2026-12-06-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Brillo dorado»\n\n“Yo me quiero, yo me cuido”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261205-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Golden Glow”\n\n“I love me, I take care of me”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261205-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Estrella infinita»\n\n“Yo me quiero, yo me cuido”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261206-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Quiet Rain”\n\n“I love me, I take care of me”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261206-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
  }
 }
