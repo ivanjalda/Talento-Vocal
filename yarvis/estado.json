@@ -1,0 +1,97 @@
+{
+ "negocio": "SingVoz",
+ "repo": "Talento-Vocal",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:24+00:00",
+ "dominio": "singvoz.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": true,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://singvoz.com/"
+ },
+ "canales": {
+  "stripe": true,
+  "meta": false,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": true,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "improvement.yml": [
+   "33 8 * * *"
+  ],
+  "maintenance.yml": [
+   "41 */4 * * *"
+  ],
+  "music_update.yml": [
+   "17 7 * * *"
+  ],
+  "stripe_sync.yml": [
+   "*/15 * * * *"
+  ]
+ },
+ "ejecuciones": {
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:32:12Z",
+   "fallos_recientes": 0
+  },
+  "improvement.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:25:20Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:21:59Z",
+   "fallos_recientes": 0
+  },
+  "music_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:21:45Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [],
+ "pendientes": [
+  {
+   "codigo": "meta",
+   "texto": "Falta publicación automática en Instagram y Facebook"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
