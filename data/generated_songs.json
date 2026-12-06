@@ -1,7 +1,1177 @@
 {
- "updated": "2026-12-05T16:21:04Z",
- "total": 39,
+ "updated": "2026-12-06T13:53:26Z",
+ "total": 42,
  "songs": [
+  {
+   "id": "20261206-3",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Estrella infinita",
+    "en": "Quiet Rain"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "sound": "pad",
+   "bpm": 108,
+   "key": "D#",
+   "mode": "major",
+   "tonic": 63,
+   "bars": 8,
+   "progression": [
+    "I",
+    "vi",
+    "IV",
+    "V"
+   ],
+   "chords": [
+    [
+     51,
+     55,
+     58
+    ],
+    [
+     60,
+     63,
+     67
+    ],
+    [
+     56,
+     60,
+     63
+    ],
+    [
+     58,
+     62,
+     65
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 4,
+     "n": 67
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 8,
+     "l": 2,
+     "n": 70
+    },
+    {
+     "s": 10,
+     "l": 6,
+     "n": 72
+    },
+    {
+     "s": 16,
+     "l": 4,
+     "n": 72
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 70
+    },
+    {
+     "s": 24,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 26,
+     "l": 6,
+     "n": 75
+    },
+    {
+     "s": 32,
+     "l": 4,
+     "n": 75
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 40,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 42,
+     "l": 6,
+     "n": 72
+    },
+    {
+     "s": 48,
+     "l": 3,
+     "n": 70
+    },
+    {
+     "s": 51,
+     "l": 1,
+     "n": 74
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 74
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 74
+    },
+    {
+     "s": 56,
+     "l": 6,
+     "n": 70
+    },
+    {
+     "s": 64,
+     "l": 4,
+     "n": 70
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 70
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 70
+    },
+    {
+     "s": 72,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 74,
+     "l": 6,
+     "n": 75
+    },
+    {
+     "s": 80,
+     "l": 4,
+     "n": 75
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 88,
+     "l": 2,
+     "n": 75
+    },
+    {
+     "s": 90,
+     "l": 6,
+     "n": 75
+    },
+    {
+     "s": 96,
+     "l": 4,
+     "n": 72
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 104,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 106,
+     "l": 6,
+     "n": 74
+    },
+    {
+     "s": 112,
+     "l": 3,
+     "n": 70
+    },
+    {
+     "s": 115,
+     "l": 1,
+     "n": 67
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 70
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 72
+    },
+    {
+     "s": 120,
+     "l": 6,
+     "n": 74
+    }
+   ],
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Yo me quiero, yo me cuido",
+      "yo me elijo una y otra vez",
+      "y si el mundo hace ruido",
+      "yo bailo sobre mis pies"
+     ],
+     "en": [
+      "I love me, I take care of me",
+      "I choose myself again and again",
+      "and if the world gets loud",
+      "I keep on dancing till the end"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
+   "lyrics": {
+    "es": [
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
+    ],
+    "en": [
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261206-2",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Latido salvaje",
+    "en": "Midnight Tide"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "sound": "pluck",
+   "bpm": 126,
+   "key": "B",
+   "mode": "minor",
+   "tonic": 59,
+   "bars": 8,
+   "progression": [
+    "VI",
+    "VII",
+    "i",
+    "i"
+   ],
+   "chords": [
+    [
+     55,
+     59,
+     62
+    ],
+    [
+     57,
+     61,
+     64
+    ],
+    [
+     47,
+     50,
+     54
+    ],
+    [
+     47,
+     50,
+     54
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 3,
+     "n": 62
+    },
+    {
+     "s": 3,
+     "l": 1,
+     "n": 61
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 8,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 16,
+     "l": 3,
+     "n": 62
+    },
+    {
+     "s": 19,
+     "l": 1,
+     "n": 61
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 24,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 32,
+     "l": 3,
+     "n": 59
+    },
+    {
+     "s": 35,
+     "l": 1,
+     "n": 64
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 40,
+     "l": 6,
+     "n": 54
+    },
+    {
+     "s": 48,
+     "l": 3,
+     "n": 54
+    },
+    {
+     "s": 51,
+     "l": 1,
+     "n": 55
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 56,
+     "l": 6,
+     "n": 54
+    },
+    {
+     "s": 64,
+     "l": 3,
+     "n": 55
+    },
+    {
+     "s": 67,
+     "l": 1,
+     "n": 54
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 72,
+     "l": 6,
+     "n": 55
+    },
+    {
+     "s": 80,
+     "l": 3,
+     "n": 55
+    },
+    {
+     "s": 83,
+     "l": 1,
+     "n": 54
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 88,
+     "l": 6,
+     "n": 55
+    },
+    {
+     "s": 96,
+     "l": 3,
+     "n": 54
+    },
+    {
+     "s": 99,
+     "l": 1,
+     "n": 55
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 104,
+     "l": 6,
+     "n": 59
+    },
+    {
+     "s": 112,
+     "l": 3,
+     "n": 59
+    },
+    {
+     "s": 115,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 67
+    },
+    {
+     "s": 120,
+     "l": 6,
+     "n": 62
+    }
+   ],
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que no se acabe este verano",
+      "que el sol se quede un poco más",
+      "dame la mano, dame la mano",
+      "y vamos juntos hasta el mar"
+     ],
+     "en": [
+      "Don't let this summer fade away",
+      "let the sun stay a little more",
+      "just take my hand, just take my hand",
+      "and run with me down to the shore"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Helado de fresa en tu boca",
+      "postales que nunca enviamos",
+      "el sol de agosto nos provoca",
+      "y en cada ola nos buscamos"
+     ],
+     "en": [
+      "Strawberry ice cream on your lips",
+      "the postcards that we never sent",
+      "the August sun, the lazy trips",
+      "in every wave a day well spent"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Una hoguera en la orilla",
+      "mil estrellas sobre ti",
+      "la vida es tan sencilla",
+      "cuando estamos aquí"
+     ],
+     "en": [
+      "A bonfire burning by the shore",
+      "a thousand stars above your head",
+      "life is easy, nothing more",
+      "with every word that we have said"
+     ]
+    }
+   ],
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261206-1",
+   "date": "2026-12-06",
+   "title": {
+    "es": "Brillo eterno",
+    "en": "Quiet Star"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "sound": "pluck",
+   "bpm": 122,
+   "key": "A",
+   "mode": "major",
+   "tonic": 57,
+   "bars": 8,
+   "progression": [
+    "IV",
+    "I",
+    "V",
+    "vi"
+   ],
+   "chords": [
+    [
+     50,
+     54,
+     57
+    ],
+    [
+     45,
+     49,
+     52
+    ],
+    [
+     52,
+     56,
+     59
+    ],
+    [
+     54,
+     57,
+     61
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 3,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 8,
+     "l": 6,
+     "n": 54
+    },
+    {
+     "s": 16,
+     "l": 3,
+     "n": 54
+    },
+    {
+     "s": 19,
+     "l": 1,
+     "n": 54
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 24,
+     "l": 6,
+     "n": 52
+    },
+    {
+     "s": 32,
+     "l": 3,
+     "n": 52
+    },
+    {
+     "s": 35,
+     "l": 1,
+     "n": 56
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 40,
+     "l": 6,
+     "n": 56
+    },
+    {
+     "s": 48,
+     "l": 3,
+     "n": 54
+    },
+    {
+     "s": 51,
+     "l": 1,
+     "n": 52
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 56,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 64,
+     "l": 3,
+     "n": 62
+    },
+    {
+     "s": 67,
+     "l": 1,
+     "n": 61
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 72,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 80,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 83,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 88,
+     "l": 6,
+     "n": 54
+    },
+    {
+     "s": 96,
+     "l": 3,
+     "n": 52
+    },
+    {
+     "s": 99,
+     "l": 1,
+     "n": 52
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 52
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 104,
+     "l": 6,
+     "n": 59
+    },
+    {
+     "s": 112,
+     "l": 3,
+     "n": 54
+    },
+    {
+     "s": 115,
+     "l": 1,
+     "n": 54
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 54
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 120,
+     "l": 6,
+     "n": 57
+    }
+   ],
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Bailamos descalzos sobre la arena",
+      "la luna nos guarda el secreto",
+      "una guitarra, una noche buena",
+      "y el mundo entero en un momento"
+     ],
+     "en": [
+      "We're dancing barefoot on the sand",
+      "the moon is keeping our secret tight",
+      "a guitar playing in your hand",
+      "the whole world fits in one night"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Una hoguera en la orilla",
+      "mil estrellas sobre ti",
+      "la vida es tan sencilla",
+      "cuando estamos aquí"
+     ],
+     "en": [
+      "A bonfire burning by the shore",
+      "a thousand stars above your head",
+      "life is easy, nothing more",
+      "with every word that we have said"
+     ]
+    }
+   ],
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
   {
    "id": "20261205-3",
    "date": "2026-12-05",
