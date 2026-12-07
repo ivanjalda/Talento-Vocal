@@ -939,6 +939,12 @@ const I18N = {
   "bot.a.lic":"Las canciones son originales de SingVoz y puedes usarlas gratis en tus redes (TikTok, Reels, Shorts…) mencionando a SingVoz.",
   "bot.a.rank":"Tras el escáner escribe tu alias y pulsa «Enviar al ranking». Cada día la mejor voz es el Talento del Día SingVoz.",
   "bot.a.contact":"Escríbenos a hola@singvoz.com y te respondemos personalmente.",
+  "bot.a.which":"Si quieres conocer tu voz y cantar las canciones del día, el plan Gratis te basta: escáner, karaoke, DJ y coach vocal. Si quieres las más de 1000 canciones, la canción entera y descargas sin marca para tus redes, PRO es para ti: 2,99 € al mes y cancelas cuando quieras.",
+  "bot.a.start":"Empieza así: 1) haz el Escáner (15 segundos) y descubre tu tipo de voz; 2) elige una canción y cántala en el Estudio; 3) guárdala en Mis creaciones y crea tu vídeo para TikTok o Reels. Todo gratis.",
+  "bot.a.usd":"PRO cuesta 2,99 € al mes. Si pagas desde EE. UU. o con una tarjeta en dólares, tu banco hace el cambio solo y en tu extracto verás el importe en dólares.",
+  "bot.a.free":"Gratis para siempre y sin tarjeta: escáner de voz, karaoke con las canciones del día, DJ, coach vocal y envío de maquetas a discográficas.",
+  "bot.a.refund":"Para cualquier duda con un cobro o una devolución, escríbenos a hola@singvoz.com desde el correo con el que pagaste y lo revisamos personalmente.",
+  "bot.c6":"¿Qué plan me conviene?","bot.c7":"¿Cómo empiezo?",
   "d.listen":"▶ Escuchar","d.stop":"■ Parar","d.sing":"🎤 Cantar esta","d.new":"Nueva hoy","d.all":"Todas","d.locked":"⭐ PRO","d.lockedMsg":"Esta canción es del catálogo completo PRO.",
   "d.major":"mayor","d.minor":"menor","d.micerr":"Activa el permiso de micrófono del navegador para grabar.","d.nosupport":"Para grabar, usa Chrome o Safari actualizados.",
   "d.tooshort":"Acércate un poco más al micrófono y canta de forma continua.","d.listening":"Escuchando…",
@@ -1022,6 +1028,12 @@ const I18N = {
   "bot.a.lic":"The songs are SingVoz originals and you can use them free on your socials (TikTok, Reels, Shorts…) crediting SingVoz.",
   "bot.a.rank":"After the scan, type your nickname and tap “Send to ranking”. Every day the best voice becomes the SingVoz Talent of the Day.",
   "bot.a.contact":"Write to hola@singvoz.com and we'll reply personally.",
+  "bot.a.which":"If you want to discover your voice and sing the songs of the day, the Free plan is all you need: scanner, karaoke, DJ and vocal coach. If you want 1000+ songs, full-length songs and clean downloads for your socials, PRO is for you: €2.99 a month, cancel any time.",
+  "bot.a.start":"Start like this: 1) run the Scanner (15 seconds) to find your voice type; 2) pick a song and sing it in the Studio; 3) save it in My creations and make your TikTok or Reels video. All free.",
+  "bot.a.usd":"PRO is €2.99 a month. If you pay from the US or with a dollar card, your bank converts it automatically and your statement shows the amount in dollars.",
+  "bot.a.free":"Free forever, no card needed: voice scanner, karaoke with the songs of the day, DJ, vocal coach and demo submissions to record labels.",
+  "bot.a.refund":"For any question about a charge or a refund, email hola@singvoz.com from the address you paid with and we'll check it personally.",
+  "bot.c6":"Which plan is right for me?","bot.c7":"How do I start?",
   "d.listen":"▶ Play","d.stop":"■ Stop","d.sing":"🎤 Sing this","d.new":"New today","d.all":"All","d.locked":"⭐ PRO","d.lockedMsg":"This song is part of the full PRO catalogue.",
   "d.major":"major","d.minor":"minor","d.micerr":"Enable your browser's microphone permission to record.","d.nosupport":"To record, use an up-to-date Chrome or Safari.",
   "d.tooshort":"Move a little closer to the mic and sing continuously.","d.listening":"Listening…",
@@ -2262,6 +2274,11 @@ async function loadAdmin(){
    ASISTENTE VIRTUAL (respuestas automaticas)
    ========================================================= */
 const BOT = [
+  { k:["reembols","devolu","devolver","refund","cobrado","me cobr","charged","charge","cargo"], a:"bot.a.refund", team:true },
+  { k:["dolar","dólar","dollar","usd","us$","euro","€","eeuu","ee. uu","estados unidos","united states","miami"], a:"bot.a.usd", go:"#planes" },
+  { k:["que plan","qué plan","cual plan","conviene","merece la pena","vale la pena","which plan","worth it","right for me","diferencia","difference","free or pro","gratis o pro"], a:"bot.a.which", go:"#planes" },
+  { k:["empiezo","empezar","comenzar","como funciona","cómo funciona","primeros pasos","how do i start","get started","how does it work","start"], a:"bot.a.start", go:"#scanner" },
+  { k:["gratis","free","sin pagar","sin tarjeta","no card"], a:"bot.a.free", go:"#scanner" },
   { k:["microfono","micro","mic ","no me oye","no oye","not hear","microphone","no graba","no reconoce"], a:"bot.a.mic2", mic:true },
   { k:[" dj","mezcla","mix","ritmo","beat","efecto","effect"], a:"bot.a.dj", go:"#dj" },
   { k:["discografica","discográfica","sello","label","maqueta","demo","a&r"], a:"bot.a.labels", go:"#sellos" },
@@ -2300,10 +2317,10 @@ function botUser(text){ const m = document.createElement("div"); m.className = "
 function botAnswer(q){
   const n = norm(q); let best = null, score = 0;
   for(const it of BOT){ const s = it.k.filter(k => n.includes(norm(k))).length; if(s > score){ score = s; best = it; } }
-  setTimeout(() => { if(best) botSay(t(best.a), best.go, best.auth, best.mic); else { botSay(t("bot.fallback")); botTeam(q); } }, 350);
+  setTimeout(() => { if(best){ botSay(t(best.a), best.go, best.auth, best.mic); if(best.team) botTeam(q); } else { botSay(t("bot.fallback")); botTeam(q); } }, 350);
 }
 function botChips(){
-  const c = [["bot.c1","escanear voz scan"],["bot.c2","precio pro price"],["bot.c3","descargar video download"],["bot.c4","crear cuenta account"],["bot.c5","cancelar cancel"]];
+  const c = [["bot.c6","que plan which plan"],["bot.c7","como empiezo start"],["bot.c1","escanear voz scan"],["bot.c2","precio pro price"],["bot.c3","descargar video download"],["bot.c4","crear cuenta account"],["bot.c5","cancelar cancel"]];
   $("#botChips").innerHTML = ""; c.forEach(([k, q]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t(k); b.onclick = () => { botUser(t(k)); botAnswer(q); }; $("#botChips").appendChild(b); });
 }
 function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.classList.contains("show") && !$("#botMsgs").children.length){ botSay(t("bot.hello")); } botChips(); if(p.classList.contains("show") && innerWidth > 700) $("#botIn").focus(); }
