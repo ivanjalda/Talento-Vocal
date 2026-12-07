@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-06T17:25:15Z",
+ "updated": "2026-12-07T18:53:48Z",
  "tip": {
-  "es": "Usa el escáner cada semana y mira cómo sube tu puntuación.",
-  "en": "Use the scanner every week and watch your score grow."
+  "es": "Si una canción te queda alta, usa el control de tono del estudio.",
+  "en": "If a song is too high, use the studio key control."
  },
  "featured": {
-  "id": "20261206-3",
+  "id": "20261207-3",
   "title": {
-   "es": "Estrella infinita",
-   "en": "Quiet Rain"
+   "es": "Ciudad de verano",
+   "en": "Golden Echo"
   }
  },
- "pages": 1043,
- "sitemap_urls": 1045,
+ "pages": 1046,
+ "sitemap_urls": 1048,
  "log": [
+  {
+   "date": "2026-12-07",
+   "new_pages": 3,
+   "pages": 1046,
+   "sitemap": 1048
+  },
   {
    "date": "2026-12-06",
    "new_pages": 3,
@@ -58,36 +64,40 @@
   }
  ],
  "challenge": {
-  "week": "2026-W49",
-  "song": "20261130-3",
+  "week": "2026-W50",
+  "song": "20261207-3",
   "title": {
-   "es": "Horizonte en calma",
-   "en": "Endless Light"
+   "es": "Ciudad de verano",
+   "en": "Golden Echo"
   },
-  "es": "Canta la canción de la semana un poco más grave que la melodía guía.",
-  "en": "Sing this week's song a little lower than the guide melody."
+  "es": "Escanea tu voz el lunes y el domingo: ¿cuánto ha subido tu puntuación?",
+  "en": "Scan your voice on Monday and Sunday: how much did your score grow?"
  },
  "improvements": [
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "done": [
+    "kit de redes del día creado («Ciudad de verano»: post, historia y pin)",
+    "3 pines nuevos para Pinterest",
     "canal de novedades actualizado (40 canciones)",
+    "3 páginas avisadas a Bing y otros buscadores",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-06",
-  "song": "20261206-3",
-  "url": "https://singvoz.com/canciones/20261206-3.html",
+  "date": "2026-12-07",
+  "song": "20261207-3",
+  "url": "https://singvoz.com/canciones/20261207-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-06-post.png",
-   "story": "https://singvoz.com/social/2026-12-06-story.png",
-   "pin": "https://singvoz.com/social/2026-12-06-pin.png"
+   "post": "https://singvoz.com/social/2026-12-07-post.png",
+   "story": "https://singvoz.com/social/2026-12-07-story.png",
+   "pin": "https://singvoz.com/social/2026-12-07-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Estrella infinita»\n\n“Yo me quiero, yo me cuido”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261206-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Quiet Rain”\n\n“I love me, I take care of me”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261206-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Ciudad de verano»\n\n“Dame una oportunidad”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261207-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Golden Echo”\n\n“Give me one more chance”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261207-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
- }
+ },
+ "last_weekly_mail": "2026-12-07"
 }

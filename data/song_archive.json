@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261207-3",
+   "date": "2026-12-07",
+   "title": {
+    "es": "Ciudad de verano",
+    "en": "Golden Echo"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 104,
+   "key": "D#",
+   "mode": "minor",
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
+   "lyrics": {
+    "es": [
+     "Me equivoqué, lo sé muy bien",
+     "perdí el norte y el compás",
+     "pero hoy despierto otra vez",
+     "con ganas de empezar de verdad"
+    ],
+    "en": [
+     "I made mistakes, I know it's true",
+     "I lost my rhythm and my way",
+     "but now I'm waking up brand new",
+     "with the will to start today"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me equivoqué, lo sé muy bien",
+      "perdí el norte y el compás",
+      "pero hoy despierto otra vez",
+      "con ganas de empezar de verdad"
+     ],
+     "en": [
+      "I made mistakes, I know it's true",
+      "I lost my rhythm and my way",
+      "but now I'm waking up brand new",
+      "with the will to start today"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Dame una oportunidad",
+      "y verás quién soy en realidad",
+      "no soy lo que perdí",
+      "soy lo que queda en mí"
+     ],
+     "en": [
+      "Give me one more chance",
+      "and you'll see who I really am",
+      "I'm not what I have lost",
+      "I'm what's left, whatever the cost"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Pedí perdón al espejo",
+      "y el espejo me sonrió",
+      "ya no cargo con lo viejo",
+      "la noche oscura ya pasó"
+     ],
+     "en": [
+      "I said I'm sorry to the mirror",
+      "and the mirror smiled at me",
+      "the old weight is getting lighter",
+      "the darkest night has set me free"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Respira, todo va a estar bien",
+      "el sol no pide perdón al salir",
+      "respira, vuelve a nacer",
+      "tienes la vida para seguir"
+     ],
+     "en": [
+      "Breathe in, it's gonna be alright",
+      "the sun won't say sorry when it's rising",
+      "breathe in, you're born tonight",
+      "a whole new life is still arriving"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261207-2",
+   "date": "2026-12-07",
+   "title": {
+    "es": "Luz de medianoche",
+    "en": "Fearless Heartbeat"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 72,
+   "key": "G",
+   "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Huele a sal y a crema de sol",
+     "las calles arden al mediodía",
+     "tu risa suena como el mar",
+     "y el reloj se olvida del día"
+    ],
+    "en": [
+     "It smells like salt and summer sun",
+     "the streets are burning in the noon",
+     "your laugh is like the ocean's song",
+     "and time forgets to end so soon"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Helado de fresa en tu boca",
+      "postales que nunca enviamos",
+      "el sol de agosto nos provoca",
+      "y en cada ola nos buscamos"
+     ],
+     "en": [
+      "Strawberry ice cream on your lips",
+      "the postcards that we never sent",
+      "the August sun, the lazy trips",
+      "in every wave a day well spent"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y cuando llegue septiembre",
+      "guardaré este sol en mi piel",
+      "para que el frío no me encuentre",
+      "sin un recuerdo de miel"
+     ],
+     "en": [
+      "And when September comes around",
+      "I'll keep this sunlight on my skin",
+      "so when the cold winds come to town",
+      "I'll have a warm place deep within"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261207-1",
+   "date": "2026-12-07",
+   "title": {
+    "es": "Marea en calma",
+    "en": "Endless Reflection"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 72,
+   "key": "D",
+   "mode": "major",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261206-3",
    "date": "2026-12-06",
    "title": {
@@ -4243,5 +4546,5 @@
    }
   }
  ],
- "total": 42
+ "total": 45
 }
