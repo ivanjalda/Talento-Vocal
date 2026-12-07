@@ -74,22 +74,39 @@ a{color:#22d3ee;text-decoration:none}header{position:sticky;top:0;z-index:5;back
 .facts small{display:block;color:#9aa4b2;font-size:12px}.facts b{font-size:20px}.lyr p{font-size:18px;margin:4px 0}.lyr .pt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#22d3ee;margin:18px 0 6px}.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
 h2{font-size:22px;margin:0 0 12px}.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .list a{display:block;background:#0e1117;border:1px solid #222a36;border-radius:16px;padding:18px;color:#e8edf5}.list a:hover{border-color:#ff2e7e}
-.list small{color:#9aa4b2}footer{border-top:1px solid #222a36;padding:28px 4vw;color:#9aa4b2;font-size:14px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}"""
+.list small{color:#9aa4b2}.lg{background:none;border:1px solid #2d3746;color:#9aa4b2;border-radius:999px;padding:8px 12px;font-weight:700;cursor:pointer}
+.pro{margin-top:18px;background:linear-gradient(135deg,rgba(255,46,126,.12),rgba(34,211,238,.08));border:1px solid #ff2e7e;border-radius:16px;padding:18px}.pro b{color:#fff}
+.lyrs{display:flex;flex-direction:column}.lyrs h2{margin-top:22px}html[lang=en] .lyrs .le{order:-1}html[lang=en] .lyrs .le h2{margin-top:0}html[lang=es] .lyrs .ls h2{margin-top:0}
+@media(max-width:560px){.bar{padding:0 3vw;gap:6px}.brand{font-size:16px}.brand svg{width:28px;height:28px}.bar .btn{padding:9px 12px;font-size:14px}.bar .hide-s{display:none}.lg{padding:7px 9px}main{padding:32px 4vw 64px}.card{padding:20px}}
+footer{border-top:1px solid #222a36;padding:28px 4vw;color:#9aa4b2;font-size:14px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}"""
 
 
-def page(title, desc, canon, body, ld=None):
+# Idioma de la pagina: ?lang=, el elegido antes en SingVoz (tv_lang) o el del navegador (ingles fuera del espanol),
+# igual que la portada. Cambia los textos marcados con data-en / data-enh y el titulo; la letra sale en los dos idiomas.
+LANG_JS = """(function(){var d=document,q=new URLSearchParams(location.search).get('lang'),s=null;try{s=localStorage.getItem('tv_lang')}catch(e){}
+var L=(q==='en'||q==='es')?q:(s||((navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en'));
+function ap(l){L=l;d.documentElement.lang=l;d.querySelectorAll('[data-en],[data-enh]').forEach(function(e){if(!e.hasAttribute('data-es'))e.setAttribute('data-es',e.hasAttribute('data-enh')?e.innerHTML:e.textContent);
+var v=l==='en'?(e.getAttribute('data-enh')||e.getAttribute('data-en')):e.getAttribute('data-es');if(e.hasAttribute('data-enh'))e.innerHTML=v;else e.textContent=v;});
+var t=d.querySelector('meta[name=title-en]');if(t){if(!d.documentElement.dataset.tes)d.documentElement.dataset.tes=d.title;d.title=l==='en'?t.content:d.documentElement.dataset.tes;}
+d.querySelectorAll('a[href^="../"]').forEach(function(a){var h=a.getAttribute('href').replace(/[?&]lang=(en|es)/,'').replace('?#','#');var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b+(b.indexOf('?')<0?'?':'&')+'lang='+l+x);});
+var g=d.getElementById('lg');if(g)g.textContent=l==='en'?'ES':'EN';}
+var g=d.getElementById('lg');if(g)g.onclick=function(){var n=L==='en'?'es':'en';try{localStorage.setItem('tv_lang',n)}catch(e){}ap(n);};ap(L);})();"""
+
+
+def page(title, desc, canon, body, ld=None, title_en=None):
     ld_tag = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     return f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">{f'<meta name="title-en" content="{E(title_en)}">' if title_en else ""}
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canon}"><meta property="og:image" content="{SITE}og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../logo.png"><meta name="theme-color" content="#07080b">
 <style>{CSS}</style>{ld_tag}</head><body>
-<header><div class="bar"><a class="brand" href="../">{LOGO_SVG}<span>Talento <span class="grad">Vocal</span></span></a><span class="sp"></span>
-<a class="btn" href="./">Canciones</a><a class="btn p" href="../#scanner">🎙️ Escanear mi voz</a></div></header>
+<header><div class="bar"><a class="brand" href="../">{LOGO_SVG}<span>Sing<span class="grad">Voz</span></span></a><span class="sp"></span>
+<a class="btn hide-s" href="./" data-en="Songs">Canciones</a><a class="btn p" href="../#scanner" data-en="🎙️ Scan my voice">🎙️ Escanear mi voz</a><button class="lg" type="button" id="lg" aria-label="English / Español">EN</button></div></header>
 <main>{body}</main>
-<footer><span>© {TODAY.year} Community16 LLC · SingVoz</span><span><a href="../legal.html">Aviso legal y privacidad</a> · <a href="../#planes">Planes</a></span></footer>
+<footer><span>© {TODAY.year} Community16 LLC · SingVoz</span><span><a href="../legal.html" data-en="Legal notice and privacy">Aviso legal y privacidad</a> · <a href="../#planes" data-en="Plans">Planes</a></span></footer>
+<script>{LANG_JS}</script>
 </body></html>
 """
 
@@ -109,30 +126,51 @@ def sheet_html(s, lang):
     return "".join(out)
 
 
-def song_page(s, live_ids, others):
+def song_page(s, free_ids, others):
     t_es, t_en = s["title"]["es"], s["title"]["en"]
     g_es = s.get("genre_name", {}).get("es", "")
+    g_en = s.get("genre_name", {}).get("en", "") or g_es
     mode = "menor" if s.get("mode") == "minor" else "mayor"
-    can = s["id"] in live_ids
-    sing = (f'<a class="btn p" href="../?song={E(s["id"])}#studio">🎤 Cantar esta canción gratis</a>' if can
-            else '<a class="btn p" href="../#songs">🎤 Canta las canciones de hoy</a>')
+    mode_en = "minor" if s.get("mode") == "minor" else "major"
+    free = s["id"] in free_ids
+    # Las canciones de la biblioteca y las de mas de 3 dias son de PRO (canSing() de la portada): no se promete «gratis»
+    sing = (f'<a class="btn p" href="../?song={E(s["id"])}#studio" data-en="🎤 Sing this song for free">🎤 Cantar esta canción gratis</a>' if free
+            else f'<a class="btn p" href="../?song={E(s["id"])}#studio" data-en="🎤 Sing this song with PRO">🎤 Cantar esta canción con PRO</a>')
+    pro = ('<div class="pro"><p data-enh="&lt;b&gt;SingVoz PRO:&lt;/b&gt; sing this song and 1000+ original songs, with clean downloads and videos (no sound tag or stamp) and up to 50 saved creations. Cancel anytime.">'
+           '<b>SingVoz PRO:</b> canta esta canción y más de 1000 canciones originales, con descargas y vídeos limpios (sin firma sonora ni sello) y hasta 50 creaciones guardadas. Cancela cuando quieras.</p>'
+           '<div class="cta" style="margin:14px 0 0"><a class="btn p" href="../#planes" data-en="See PRO →">Ver PRO →</a></div></div>')
     lyr_es, lyr_en = sheet_html(s, "es"), sheet_html(s, "en")
-    more = "".join(f'<a href="{E(o["id"])}.html"><b>{E(o["title"]["es"])}</b><br><small>{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
+    more = "".join(f'<a href="{E(o["id"])}.html"><b data-en="{E(o["title"]["en"])}">{E(o["title"]["es"])}</b><br><small>{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
     canon = f"{SITE}canciones/{s['id']}.html"
-    desc = f"«{t_es}» ({t_en}): canción original con letra completa de {g_es.lower()} a {s['bpm']} BPM en {s.get('key', '')} {mode}. Canta sobre ella gratis, afina tu voz y descarga tu vídeo para TikTok, Reels y Shorts."
-    body = f"""<div class="grid"><div class="card"><span class="tag">Canción original · {E(g_es)}</span>
-<h1>{E(t_es)} <span class="grad">· {E(t_en)}</span></h1><p class="muted">{E(desc)}</p>
-<div class="facts"><div><small>Género</small><b>{E(g_es)}</b></div><div><small>Tempo</small><b>{s['bpm']} BPM</b></div>
-<div><small>Tonalidad</small><b>{E(s.get('key', ''))} {mode}</b></div><div><small>Publicada</small><b>{E(s['date'])}</b></div></div>
-<div class="cta">{sing}<a class="btn" href="../#scanner">Descubre tu tipo de voz</a></div>
-<p class="muted" style="font-size:14px">{E(s['license']['es'])}</p></div>
-<div class="card lyr"><h2>Letra</h2>{lyr_es}<h2 style="margin-top:22px">Lyrics (English)</h2>{lyr_en}</div></div>
-<h2 style="margin:40px 0 14px">Más canciones originales</h2><div class="list">{more}</div>"""
+    desc = f"«{t_es}» ({t_en}): canción original con letra completa de {g_es.lower()} a {s['bpm']} BPM en {s.get('key', '')} {mode}. Canta sobre ella, afina tu voz y descarga tu vídeo para TikTok, Reels y Shorts."
+    desc_en = f"“{t_en}” ({t_es}): original {g_en.lower()} song with full lyrics at {s['bpm']} BPM in {s.get('key', '')} {mode_en}. Sing over it, tune your voice and download your video for TikTok, Reels and Shorts."
+    lic_en = s.get("license", {}).get("en", "")
+    body = f"""<div class="grid"><div class="card"><span class="tag" data-en="Original song · {E(g_en)}">Canción original · {E(g_es)}</span>
+<h1 data-enh="{E(E(t_en))} &lt;span class=&quot;grad&quot;&gt;· {E(E(t_es))}&lt;/span&gt;">{E(t_es)} <span class="grad">· {E(t_en)}</span></h1><p class="muted" data-en="{E(desc_en)}">{E(desc)}</p>
+<div class="facts"><div><small data-en="Genre">Género</small><b data-en="{E(g_en)}">{E(g_es)}</b></div><div><small>Tempo</small><b>{s['bpm']} BPM</b></div>
+<div><small data-en="Key">Tonalidad</small><b data-en="{E(s.get('key', ''))} {mode_en}">{E(s.get('key', ''))} {mode}</b></div><div><small data-en="Published">Publicada</small><b>{E(s['date'])}</b></div></div>
+<div class="cta">{sing}<a class="btn" href="../#scanner" data-en="Find your voice type">Descubre tu tipo de voz</a></div>
+{"" if free else pro}<p class="muted" style="font-size:14px;margin-top:14px"{f' data-en="{E(lic_en)}"' if lic_en else ""}>{E(s['license']['es'])}</p></div>
+<div class="card lyr lyrs"><div class="ls"><h2 data-en="Lyrics (Spanish)">Letra</h2>{lyr_es}</div><div class="le"><h2 data-en="Lyrics">Letra en inglés</h2>{lyr_en}</div></div></div>
+<h2 style="margin:40px 0 14px" data-en="More original songs">Más canciones originales</h2><div class="list">{more}</div>"""
     ld = {"@context": "https://schema.org", "@type": "MusicComposition", "name": t_es, "alternateName": t_en,
           "genre": g_es, "datePublished": s["date"], "inLanguage": ["es", "en"], "url": canon,
           "composer": {"@type": "Organization", "name": "Community16 LLC", "logo": SITE + "logo.png"},
           "lyrics": {"@type": "CreativeWork", "text": " / ".join(l for x in s.get("sheet", [{"es": s["lyrics"]["es"]}]) for l in x["es"])}}
-    return page(f"{t_es} · Canción original para cantar | SingVoz", desc, canon, body, ld)
+    return page(f"{t_es} · Canción original para cantar | SingVoz", desc, canon, body, ld,
+                title_en=f"{t_en} · Original song to sing | SingVoz")
+
+
+FREE_DAYS = 3  # igual que CONFIG.freeDays de la portada
+
+
+def free_song_ids(live):
+    """Canciones que el plan gratis puede cantar hoy: las del catalogo vivo de los ultimos FREE_DAYS dias."""
+    if not live:
+        return set()
+    newest = dt.date.fromisoformat(live[0]["date"])
+    cut = (newest - dt.timedelta(days=FREE_DAYS - 1)).isoformat()
+    return {s["id"] for s in live if not s.get("lib") and s["date"] >= cut}
 
 
 def main():
@@ -140,6 +178,7 @@ def main():
     with open(os.path.join(dpath, "generated_songs.json"), encoding="utf-8") as f:
         live = json.load(f).get("songs", [])
     live_ids = {s["id"] for s in live}
+    free_ids = free_song_ids(live)
 
     ap = os.path.join(dpath, "song_archive.json")
     try:
@@ -171,18 +210,19 @@ def main():
     for i, s in enumerate(allsongs):
         others = [o for o in (allsongs[max(0, i - 3):i] + allsongs[i + 1:i + 4]) if o["id"] != s["id"]][:6]
         with open(os.path.join(out, f"{s['id']}.html"), "w", encoding="utf-8") as f:
-            f.write(song_page(s, live_ids, others))
+            f.write(song_page(s, free_ids, others))
 
-    cards = "".join(f'<a href="{E(s["id"])}.html"><b>{E(s["title"]["es"])}</b> · <span class="muted">{E(s["title"]["en"])}</span><br>'
+    cards = "".join(f'<a href="{E(s["id"])}.html"><b>{E(s["title"]["es"])}</b> · <span class="muted">{E(s["title"]["en"])}</span>{"" if s["id"] in free_ids else " <small>· PRO</small>"}<br>'
                     f'<small>{E(s.get("genre_name", {}).get("es", ""))} · {s["bpm"]} BPM · {E(s["date"])}</small></a>' for s in allsongs)
-    body = (f'<span class="tag">Catálogo</span><h1>Canciones originales <span class="grad">para cantar</span></h1>'
-            f'<p class="muted" style="max-width:820px">{len(allsongs)} canciones originales con letra completa, nuevas cada día. '
-            f'Elige una, canta sobre ella gratis, afina tu voz y descarga tu vídeo para redes.</p>'
-            f'<div class="cta"><a class="btn p" href="../#songs">🎤 Cantar las de hoy</a></div><div class="list">{cards}</div>')
+    body = (f'<span class="tag" data-en="Catalogue">Catálogo</span><h1 data-enh="Original songs &lt;span class=&quot;grad&quot;&gt;to sing&lt;/span&gt;">Canciones originales <span class="grad">para cantar</span></h1>'
+            f'<p class="muted" style="max-width:820px" data-en="{len(allsongs)} original songs with full lyrics, new every day. The songs of the last {FREE_DAYS} days are free; with PRO you sing all of them. Tune your voice and download your video for social media.">'
+            f'{len(allsongs)} canciones originales con letra completa, nuevas cada día. Las de los últimos {FREE_DAYS} días son gratis; con PRO las cantas todas. '
+            f'Afina tu voz y descarga tu vídeo para redes.</p>'
+            f'<div class="cta"><a class="btn p" href="../#songs" data-en="🎤 Sing today\'s songs free">🎤 Cantar las de hoy gratis</a><a class="btn" href="../#planes" data-en="See PRO →">Ver PRO →</a></div><div class="list">{cards}</div>')
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
         f.write(page("Canciones originales para cantar gratis | SingVoz",
                      f"Catálogo de {len(allsongs)} canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.",
-                     SITE + "canciones/", body))
+                     SITE + "canciones/", body, title_en="Original songs to sing for free | SingVoz"))
 
     urls = [(SITE, "daily", "1.0", TODAY.isoformat()), (SITE + "canciones/", "daily", "0.9", TODAY.isoformat()),
             (SITE + "legal.html", "monthly", "0.3", None)]
