@@ -1,0 +1,40 @@
+{
+ "negocio": "SingVoz",
+ "url": "https://singvoz.com",
+ "imagen": "https://singvoz.com/logo.png",
+ "almacen": "ninguno",
+ "etiquetas": "#SingVoz #singing #voz",
+ "idiomas_redes": [
+  "en",
+  "es"
+ ],
+ "formatos": [
+  "imagen"
+ ],
+ "horas_utc": [
+  14,
+  17,
+  20
+ ],
+ "competidores": [
+  "https://www.smule.com/",
+  "https://www.bandlab.com/"
+ ],
+ "ganchos": [
+  {
+   "id": "pregunta",
+   "es": "¿Sabes qué tipo de voz tienes?",
+   "en": "Do you know what type of voice you have?"
+  },
+  {
+   "id": "directo",
+   "es": "Descubre tu voz desde el móvil.",
+   "en": "Discover your voice from your phone."
+  },
+  {
+   "id": "gratis",
+   "es": "Pruébalo gratis.",
+   "en": "Try it free."
+  }
+ ]
+}
