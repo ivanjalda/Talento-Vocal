@@ -2392,7 +2392,7 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
     if(qp.get("pago") === "ok") toast(t("d.paid"));
     const qs = qp.get("song"); if(qs && qs.startsWith("lib-")) await loadLibSong(qs);
     const qsong = qs && SONGS.find(s => s.id === qs);
-    if(qsong){ if(canSing(qsong)) selectSong(qsong.id, true); else document.getElementById("songs").scrollIntoView(); }
+    if(qsong){ if(canSing(qsong)) selectSong(qsong.id, true); else goPlans(LANG === "en" ? "This song is part of PRO: unlock it to sing it" : "Esta canción es de PRO: desbloquéala para cantarla"); }
   });
 }
 </script>
