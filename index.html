@@ -105,7 +105,7 @@ nav.main a:hover,nav.main a.on{color:var(--text);background:var(--panel2)}
 h1{font-size:clamp(38px,6.4vw,84px);line-height:.98;letter-spacing:-.045em;font-weight:850;margin:18px 0}
 .lead{font-size:clamp(16px,1.6vw,20px);color:#c3ccda;max-width:640px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn.try{font-size:1.25rem;padding:18px 32px;border-radius:18px;box-shadow:0 10px 30px rgba(255,64,129,.35)}.trynote{display:block;margin-top:10px;opacity:.8}.want{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.want b{margin-right:4px}.want a{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-weight:600}.want a:hover{border-color:#ff4081}@media(max-width:560px){.btn.try{width:100%;justify-content:center;text-align:center}}
+.btn.try{font-size:1.25rem;padding:18px 32px;border-radius:18px;box-shadow:0 10px 30px rgba(255,64,129,.35)}.trynote{display:block;margin-top:10px;opacity:.8}.want{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.want b{margin-right:4px}.want a{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-weight:600}.want a:hover{border-color:#ff4081}.heardemo{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}.heardemo small{opacity:.75}@media(max-width:560px){.btn.try{width:100%;justify-content:center;text-align:center}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:14px;font-weight:750;font-size:15px;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap;min-height:44px}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px -10px rgba(255,46,126,.6)}
@@ -380,6 +380,7 @@ footer a:hover{color:var(--text)}
       </div>
       <small class="trynote" data-i18n="try.note">Gratis · sin registro · 15 segundos · abre el micrófono al momento</small>
       <div class="want"><b data-i18n="want.q">¿Qué quieres?</b><a href="#coach" data-i18n="want.a">🎯 Cantar mejor</a><a href="#studio" data-i18n="want.b">🎚️ Afinar mi voz</a><a href="#songs" data-i18n="want.c">🎵 Crear mi canción</a></div>
+      <div class="heardemo"><button class="btn ghost" id="heroListen" type="button" data-i18n="hd.play">▶ Escucha la canción de hoy</button><small data-i18n="hd.note">Canción original creada automáticamente por SingVoz · gratis</small></div>
       <div class="offer" id="heroOffer">
         <div><b data-i18n="of.free">Gratis para siempre</b><small data-i18n="of.freeS">Escáner, karaoke, DJ y coach vocal</small></div>
         <div class="pro"><b><span data-i18n="of.pro">PRO</span> · <span class="op">2,99 €</span><span data-i18n="plan.month"> / mes</span></b><small data-i18n="of.proS">1000+ canciones, canción entera y descargas sin marca</small></div>
@@ -885,7 +886,7 @@ const I18N = {
   "nav.scan":"Escáner vocal","nav.songs":"Canciones","nav.studio":"Estudio","nav.lib":"Mis creaciones","nav.rank":"Ranking","nav.plans":"Planes","nav.faq":"Ayuda",
   "hero.eyebrow":"Estudio vocal en tu móvil","hero.t1":"Descubre el","hero.t2":"ADN de tu voz.",
   "hero.lead":"Canta 15 segundos y conoce tu tipo de voz, tu afinación, tu rango y tu puntuación de potencial. Después canta sobre canciones originales libres de derechos y descarga tu pista afinada y mezclada, en audio o en vídeo, lista para TikTok, Reels y Shorts.",
-  "hero.cta":"🎙️ Prueba el escáner ahora","hero.cta2":"Ver canciones del día","try.note":"Gratis · sin registro · 15 segundos · abre el micrófono al momento","want.q":"¿Qué quieres?","want.a":"🎯 Cantar mejor","want.b":"🎚️ Afinar mi voz","want.c":"🎵 Crear mi canción","hero.s1":"canciones originales en catálogo","hero.s2":"nuevas hoy","hero.s3":"voces en el ranking","hero.s3b":"para conocer tu tipo de voz, gratis","hero.s4":"privado: tu voz se queda en tu móvil",
+  "hero.cta":"🎙️ Prueba el escáner ahora","hero.cta2":"Ver canciones del día","try.note":"Gratis · sin registro · 15 segundos · abre el micrófono al momento","want.q":"¿Qué quieres?","want.a":"🎯 Cantar mejor","want.b":"🎚️ Afinar mi voz","want.c":"🎵 Crear mi canción","hd.play":"▶ Escucha la canción de hoy","hd.stop":"■ Parar","hd.note":"Canción original creada automáticamente por SingVoz · gratis","hero.s1":"canciones originales en catálogo","hero.s2":"nuevas hoy","hero.s3":"voces en el ranking","hero.s3b":"para conocer tu tipo de voz, gratis","hero.s4":"privado: tu voz se queda en tu móvil",
   "scan.tag":"Módulo 1 · Detector de talento","scan.title":"Escáner de potencial vocal","scan.sub":"Mide tu frecuencia fundamental, la estabilidad de tu afinación, tu rango y la pureza de tus armónicos. Todo se calcula dentro de tu móvil.",
   "scan.note":"Nota","scan.freq":"Frecuencia","scan.tune":"Afinación","scan.st1":"1 · Nota cómoda","scan.st2":"2 · Sube a lo más agudo","scan.st3":"3 · Baja a lo más grave",
   "scan.hint":"Pulsa el botón rojo, canta una nota cómoda y mantenla, luego sube poco a poco hasta tu nota más aguda y baja hasta la más grave. Mejor en un sitio silencioso.",
@@ -975,7 +976,7 @@ const I18N = {
   "nav.scan":"Vocal scan","nav.songs":"Songs","nav.studio":"Studio","nav.lib":"My creations","nav.rank":"Ranking","nav.plans":"Plans","nav.faq":"Help",
   "hero.eyebrow":"Vocal studio on your phone","hero.t1":"Discover your","hero.t2":"vocal DNA.",
   "hero.lead":"Sing for 15 seconds and find out your voice type, pitch accuracy, range and potential score. Then sing over original royalty-free songs and download your tuned, mixed track as audio or video, ready for TikTok, Reels and Shorts.",
-  "hero.cta":"🎙️ Try the scanner now","hero.cta2":"See today's songs","try.note":"Free · no sign-up · 15 seconds · opens your mic right away","want.q":"What do you want?","want.a":"🎯 Sing better","want.b":"🎚️ Tune my voice","want.c":"🎵 Create my song","hero.s1":"original songs in the catalogue","hero.s2":"new today","hero.s3":"voices in the ranking","hero.s3b":"to find your voice type, free","hero.s4":"private: your voice stays on your phone",
+  "hero.cta":"🎙️ Try the scanner now","hero.cta2":"See today's songs","try.note":"Free · no sign-up · 15 seconds · opens your mic right away","want.q":"What do you want?","want.a":"🎯 Sing better","want.b":"🎚️ Tune my voice","want.c":"🎵 Create my song","hd.play":"▶ Listen to today's song","hd.stop":"■ Stop","hd.note":"Original song made automatically by SingVoz · free","hero.s1":"original songs in the catalogue","hero.s2":"new today","hero.s3":"voices in the ranking","hero.s3b":"to find your voice type, free","hero.s4":"private: your voice stays on your phone",
   "scan.tag":"Module 1 · Talent detector","scan.title":"Vocal potential scanner","scan.sub":"It measures your fundamental frequency, pitch stability, range and harmonic purity. Everything is calculated on your phone.",
   "scan.note":"Note","scan.freq":"Frequency","scan.tune":"Tuning","scan.st1":"1 · Comfortable note","scan.st2":"2 · Go up to your highest","scan.st3":"3 · Go down to your lowest",
   "scan.hint":"Tap the red button, sing a comfortable note and hold it, then slide slowly up to your highest note and down to your lowest. A quiet room works best.",
@@ -2343,6 +2344,7 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   $("#burger").onclick = () => $("#nav").classList.toggle("open");
   $$("#nav a").forEach(a => a.addEventListener("click", () => $("#nav").classList.remove("open")));
   $("#scanBtn").onclick = () => SCAN ? stopScan(true) : startScan();
+  const hl=$("#heroListen"); if(hl) hl.addEventListener("click", () => { const sg=(SONGS||[]).find(x=>!x.lib); if(!sg) return; if(PREVIEW && PREVIEW.id===sg.id){ stopPreview(); hl.textContent=t("hd.play"); return; } const r=playSong(sg,{loops:1,guide:true,transpose:suggestTranspose(sg)}); if(r){ hl.textContent=t("hd.stop"); setTimeout(()=>{ if(!PREVIEW||PREVIEW.id!==sg.id) hl.textContent=t("hd.play"); }, (r.duration+1)*1000); } });
   const ts=$("#tryScan"); if(ts) ts.addEventListener("click", e => { e.preventDefault(); location.hash="#scanner"; setTimeout(()=>{ if(!SCAN) startScan(); }, 60); });
   $("#againBtn").onclick = () => $("#scanner").scrollIntoView({ behavior:"smooth" });
   $("#shareBtn").onclick = shareResult;
