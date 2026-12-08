@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-07T22:05:10Z",
+ "updated": "2026-12-08T15:52:03Z",
  "tip": {
-  "es": "Si una canción te queda alta, usa el control de tono del estudio.",
-  "en": "If a song is too high, use the studio key control."
+  "es": "Canta sonriendo en las partes alegres: se nota en la voz.",
+  "en": "Smile while singing the happy parts: you can hear it."
  },
  "featured": {
-  "id": "20261207-3",
+  "id": "20261208-3",
   "title": {
-   "es": "Ciudad de verano",
-   "en": "Golden Echo"
+   "es": "Horizonte de verano",
+   "en": "Northern Tide"
   }
  },
- "pages": 1046,
- "sitemap_urls": 1048,
+ "pages": 1049,
+ "sitemap_urls": 1051,
  "log": [
+  {
+   "date": "2026-12-08",
+   "new_pages": 3,
+   "pages": 1049,
+   "sitemap": 1051
+  },
   {
    "date": "2026-12-07",
    "new_pages": 3,
@@ -75,26 +81,28 @@
  },
  "improvements": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "done": [
+    "kit de redes del día creado («Horizonte de verano»: post, historia y pin)",
+    "3 pines nuevos para Pinterest",
     "canal de novedades actualizado (40 canciones)",
+    "3 páginas avisadas a Bing y otros buscadores",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-07",
-  "song": "20261207-3",
-  "url": "https://singvoz.com/canciones/20261207-3.html",
+  "date": "2026-12-08",
+  "song": "20261208-3",
+  "url": "https://singvoz.com/canciones/20261208-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-07-post.png",
-   "story": "https://singvoz.com/social/2026-12-07-story.png",
-   "pin": "https://singvoz.com/social/2026-12-07-pin.png"
+   "post": "https://singvoz.com/social/2026-12-08-post.png",
+   "story": "https://singvoz.com/social/2026-12-08-story.png",
+   "pin": "https://singvoz.com/social/2026-12-08-pin.png"
   },
   "caption": {
-   "es": "🎤 Canción del día: «Ciudad de verano»\n\n“Dame una oportunidad”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261207-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
-   "en": "🎤 Song of the day: “Golden Echo”\n\n“Give me one more chance”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261207-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
+   "es": "🎤 Canción del día: «Horizonte de verano»\n\n“Soy suficiente tal como soy”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261208-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
+   "en": "🎤 Song of the day: “Northern Tide”\n\n“I'm enough just as I am”\n\nOriginal song with full lyrics. Sing it for free, tune your voice and make your TikTok & Reels video 👉 https://singvoz.com/canciones/20261208-3.html\n\n#SingVoz #singing #karaoke #singer #vocals #learntosing #originalsong #reels #tiktokmusic"
   }
- },
- "last_weekly_mail": "2026-12-07"
+ }
 }
