@@ -10,6 +10,9 @@
 <link rel="manifest" href="manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Canciones nuevas" href="feed.xml">
 <link rel="canonical" href="https://singvoz.com/">
+<link rel="alternate" hreflang="es" href="https://singvoz.com/">
+<link rel="alternate" hreflang="en" href="https://singvoz.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://singvoz.com/">
 <link rel="apple-touch-icon" href="logo.png">
 <meta property="og:image" content="https://singvoz.com/og-image.png">
 <meta property="og:url" content="https://singvoz.com/">
@@ -2332,8 +2335,8 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   $("#yr").textContent = new Date().getFullYear();
   const eq = $("#heroEq"); for(let i = 0; i < 32; i++){ const b = document.createElement("i"); b.style.animationDelay = (-Math.random() * 1.2) + "s"; b.style.animationDuration = (0.6 + Math.random() * 0.9) + "s"; eq.appendChild(b); }
   const qp = new URLSearchParams(location.search), ql = qp.get("lang");
-  LANG = (ql === "en" || ql === "es") ? ql : (store("tv_lang") || ((navigator.language || "es").toLowerCase().startsWith("es") ? "es" : "en"));
-  $$(".lang button").forEach(b => b.onclick = () => applyLang(b.dataset.lang));
+  const IS_EN = location.pathname.indexOf("/en/") === 0; if(ql === "en" && !IS_EN){ location.replace("/en/" + location.hash); } LANG = IS_EN ? "en" : "es";
+  $(".lang button").forEach(b => b.onclick = () => { const l = b.dataset.lang; if(l === LANG) return; try{ localStorage.setItem("tv_lang", l); }catch(e){} location.href = (l === "en" ? "/en/" : "/") + location.hash; });
   $("#burger").onclick = () => $("#nav").classList.toggle("open");
   $$("#nav a").forEach(a => a.addEventListener("click", () => $("#nav").classList.remove("open")));
   $("#scanBtn").onclick = () => SCAN ? stopScan(true) : startScan();

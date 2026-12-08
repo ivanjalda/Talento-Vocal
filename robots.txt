@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://singvoz.com/sitemap.xml
+Sitemap: https://singvoz.com/sitemap-en.xml
