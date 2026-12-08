@@ -1,0 +1,16 @@
+{
+ "precios_competencia": [
+  {
+   "nombre": "Yousician",
+   "url": "https://yousician.com/lp/singing-us"
+  },
+  {
+   "nombre": "Simply Sing (App Store US)",
+   "url": "https://apps.apple.com/us/app/simply-sing-my-singing-app/id1592900217"
+  },
+  {
+   "nombre": "Smule (App Store US)",
+   "url": "https://apps.apple.com/us/app/smule-sing-duet/id509993510"
+  }
+ ]
+}
