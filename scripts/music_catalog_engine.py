@@ -495,9 +495,16 @@ def read_submissions(token, ranking):
     state = load_json(STATE_FILE, {"offset": 0})
     try:
         res = tg_api(token, "getUpdates", {"offset": state.get("offset", 0), "timeout": 0,
-                                           "allowed_updates": '["message"]'})
+                                           "allowed_updates": '["message", "callback_query"]'})
     except Exception as e:  # noqa: BLE001
         print("Aviso: no se pudo leer Telegram:", e)
+        return 0
+    # Los botones «No publicar» (callback_query) se guardan en data/vetos.json ANTES de confirmar mensajes.
+    try:
+        from c16_vetos import guardar_vetos
+        guardar_vetos(res.get("result", []))
+    except Exception as ex:  # noqa: BLE001
+        print("Aviso: no se pudieron guardar los vetos; no se confirman mensajes:", ex)
         return 0
     added, today = 0, dt.date.today()
     for upd in res.get("result", []):
