@@ -20,6 +20,7 @@ concurrency:
 jobs:
   cuidar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Descargar el repositorio (con historial para recuperar versiones buenas)
         uses: actions/checkout@v4
