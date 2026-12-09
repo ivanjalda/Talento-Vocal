@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T03:40:53+00:00",
+ "actualizado": "2026-12-09T20:41:33+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -33,6 +33,9 @@
   "telegram": true
  },
  "automatizaciones": {
+  "asistente.yml": [
+   "37 5 * * *"
+  ],
   "c16-competencia.yml": [
    "10 7 * * 3"
   ],
@@ -54,6 +57,9 @@
   "maintenance.yml": [
    "41 */4 * * *"
   ],
+  "motores80.yml": [
+   "7 11 * * *"
+  ],
   "music_update.yml": [
    "17 7 * * *"
   ],
@@ -62,14 +68,39 @@
   ]
  },
  "ejecuciones": {
-  "stripe_sync.yml": {
+  "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T02:07:04Z",
+   "fecha": "2026-12-09T19:56:58Z",
+   "fallos_recientes": 0
+  },
+  "music_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T18:21:25Z",
    "fallos_recientes": 0
   },
   "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T02:05:02Z",
+   "fecha": "2026-12-09T18:21:09Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:49:00Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:03:54Z",
+   "fallos_recientes": 0
+  },
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T14:44:59Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T03:41:01Z",
    "fallos_recientes": 0
   },
   "improvement.yml": {
@@ -77,24 +108,9 @@
    "fecha": "2026-12-08T20:46:53Z",
    "fallos_recientes": 0
   },
-  "music_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T19:30:20Z",
-   "fallos_recientes": 0
-  },
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T19:07:49Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T18:54:55Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T18:08:05Z",
    "fallos_recientes": 0
   }
  },
