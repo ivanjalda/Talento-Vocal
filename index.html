@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>/* Visitante de EE. UU.: inglés salvo navegador en español o elección guardada */(function(){try{var p=location.pathname;if(p!=="/"&&p!=="/index.html")return;var q=new URLSearchParams(location.search).get("lang");if(q==="es"){try{localStorage.setItem("tv_lang_pick","es")}catch(e){}return}if(q==="en")return;var s=null;try{s=localStorage.getItem("tv_lang_pick")}catch(e){}if(s==="es")return;var go=function(){location.replace("/en/"+location.hash)};if(s==="en"){go();return}if(/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent||""))return;var ls=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||""];if(!/^es(\b|-|_|$)/i.test(ls[0]||""))go()}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SingVoz · Descubre el ADN de tu voz</title>
 <meta name="description" content="Escanea tu voz gratis desde el móvil, descubre tu tipo de voz y tu potencial, canta sobre canciones originales libres de derechos y descarga tu pista afinada y mezclada en audio o vídeo para TikTok, Reels y Shorts.">
@@ -2340,7 +2341,7 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   const eq = $("#heroEq"); for(let i = 0; i < 32; i++){ const b = document.createElement("i"); b.style.animationDelay = (-Math.random() * 1.2) + "s"; b.style.animationDuration = (0.6 + Math.random() * 0.9) + "s"; eq.appendChild(b); }
   const qp = new URLSearchParams(location.search), ql = qp.get("lang");
   const IS_EN = location.pathname.indexOf("/en/") === 0; if(ql === "en" && !IS_EN){ location.replace("/en/" + location.hash); } LANG = IS_EN ? "en" : "es";
-  $$(".lang button").forEach(b => b.onclick = () => { const l = b.dataset.lang; if(l === LANG) return; try{ localStorage.setItem("tv_lang", l); }catch(e){} location.href = (l === "en" ? "/en/" : "/") + location.hash; });
+  $$(".lang button").forEach(b => b.onclick = () => { const l = b.dataset.lang; if(l === LANG) return; try{ localStorage.setItem("tv_lang", l); localStorage.setItem("tv_lang_pick", l); }catch(e){} location.href = (l === "en" ? "/en/" : "/") + location.hash; });
   $("#burger").onclick = () => $("#nav").classList.toggle("open");
   $$("#nav a").forEach(a => a.addEventListener("click", () => $("#nav").classList.remove("open")));
   $("#scanBtn").onclick = () => SCAN ? stopScan(true) : startScan();
