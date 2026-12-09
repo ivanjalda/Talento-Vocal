@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "community16-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data songs canciones-genero sitemap.xml 2>/dev/null || true
+          git add data songs canciones-genero canciones legal.html guides guias sitemap.xml 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "C16 motores SEO"
             git pull --rebase -q || true
