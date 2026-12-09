@@ -1,14 +1,14 @@
 {
  "fecha": "2026-12-09",
- "segundos": 7.7,
+ "segundos": 6.4,
  "motores_ejecutados": 65,
  "fallos": [],
- "aplicados_total": 4,
+ "aplicados_total": 0,
  "ia_usada": {},
  "motores": {
   "aprendizaje": {
    "ok": true,
-   "resumen": "62 motores puntuados (confianza baja); peores: cro_autoridad_enlaces, cro_cta_paginas, cro_embudo_pasos, cro_precios_coherencia, datos_cambios_dia",
+   "resumen": "62 motores puntuados (confianza baja); peores: cro_autoridad_enlaces, cro_cta_paginas, cro_embudo_pasos, cro_precios_coherencia, datos_ejecuciones",
    "h": 7,
    "a": 1,
    "ap": 0,
@@ -20,7 +20,7 @@
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.07
+   "s": 0.01
   },
   "com_macros": {
    "ok": true,
@@ -28,7 +28,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.03
+   "s": 0.01
   },
   "com_nps": {
    "ok": true,
@@ -36,7 +36,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.01
   },
   "com_resenas": {
    "ok": true,
@@ -44,7 +44,7 @@
    "h": 0,
    "a": 2,
    "ap": 0,
-   "s": 0.06
+   "s": 0.02
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -52,7 +52,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.11
+   "s": 0.13
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -60,7 +60,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.08
+   "s": 0.01
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -68,7 +68,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.07
+   "s": 0.13
   },
   "cro_estacional": {
    "ok": true,
@@ -76,7 +76,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.05
+   "s": 0.01
   },
   "cro_faq_objeciones": {
    "ok": true,
@@ -84,7 +84,7 @@
    "h": 0,
    "a": 4,
    "ap": 0,
-   "s": 0.05
+   "s": 0.03
   },
   "cro_imanes": {
    "ok": true,
@@ -92,7 +92,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "cro_paquetes": {
    "ok": true,
@@ -100,7 +100,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.03
   },
   "cro_precios_coherencia": {
    "ok": true,
@@ -128,11 +128,11 @@
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "1094 paginas: 1093 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "1094 paginas: 0 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.08
+   "s": 0.1
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -140,7 +140,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.89
+   "s": 4.86
   },
   "datos_idiomas": {
    "ok": true,
@@ -148,7 +148,7 @@
    "h": 1050,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.02
   },
   "datos_kpi": {
    "ok": true,
@@ -156,7 +156,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.08
   },
   "datos_presupuesto_minutos": {
    "ok": true,
@@ -164,7 +164,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.84
+   "s": 4.81
   },
   "datos_secretos": {
    "ok": true,
@@ -172,7 +172,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.86
+   "s": 0.59
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -180,7 +180,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.16
   },
   "evolucion": {
    "ok": true,
@@ -200,11 +200,11 @@
   },
   "kw_briefs": {
    "ok": true,
-   "resumen": "sin huecos pendientes: el motor kw_huecos no ha encontrado ninguno",
+   "resumen": "briefs de 5 paginas nuevas (plantilla)",
    "h": 0,
-   "a": 0,
+   "a": 5,
    "ap": 0,
-   "s": 0.0
+   "s": 0.14
   },
   "kw_huecos": {
    "ok": true,
@@ -212,7 +212,7 @@
    "h": 9,
    "a": 9,
    "ap": 0,
-   "s": 0.19
+   "s": 0.2
   },
   "kw_preguntas": {
    "ok": true,
@@ -220,7 +220,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 0.17
+   "s": 0.2
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -244,7 +244,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.25
+   "s": 0.14
   },
   "leg_fuentes": {
    "ok": true,
@@ -268,7 +268,7 @@
    "h": 0,
    "a": 2,
    "ap": 0,
-   "s": 0.02
+   "s": 0.03
   },
   "mail_asuntos": {
    "ok": true,
@@ -276,7 +276,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.01
   },
   "mail_bienvenida": {
    "ok": true,
@@ -292,7 +292,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.07
+   "s": 0.01
   },
   "mail_reactivacion": {
    "ok": true,
@@ -300,7 +300,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "seo_canibalizacion": {
    "ok": true,
@@ -308,7 +308,7 @@
    "h": 78,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.04
   },
   "seo_enlaces_internos": {
    "ok": true,
@@ -316,7 +316,7 @@
    "h": 2,
    "a": 0,
    "ap": 0,
-   "s": 0.48
+   "s": 0.28
   },
   "seo_enlaces_rotos": {
    "ok": true,
@@ -324,39 +324,39 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.68
+   "s": 0.3
   },
   "seo_indexnow": {
    "ok": true,
-   "resumen": "IndexNow no disponible hoy (URLError)",
+   "resumen": "sin clave IndexNow o sin paginas cambiadas hoy (0)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.71
+   "s": 0.02
   },
   "seo_og": {
    "ok": true,
-   "resumen": "1 paginas completadas con Open Graph; quedan 0",
-   "h": 1,
+   "resumen": "0 paginas completadas con Open Graph; quedan 0",
+   "h": 0,
    "a": 0,
-   "ap": 1,
+   "ap": 0,
    "s": 0.0
   },
   "seo_robots": {
    "ok": true,
-   "resumen": "robots.txt revisado y corregido",
+   "resumen": "robots.txt revisado, sin cambios",
    "h": 0,
    "a": 0,
-   "ap": 1,
-   "s": 0.01
+   "ap": 0,
+   "s": 0.0
   },
   "seo_sitemap_huerfanas": {
    "ok": true,
    "resumen": "40 paginas indexables faltaban en los mapas del sitio",
    "h": 40,
    "a": 0,
-   "ap": 2,
-   "s": 0.61
+   "ap": 0,
+   "s": 0.68
   },
   "soc_afiliados": {
    "ok": true,
@@ -364,7 +364,7 @@
    "h": 0,
    "a": 4,
    "ap": 0,
-   "s": 0.08
+   "s": 0.04
   },
   "soc_backlinks": {
    "ok": true,
@@ -372,7 +372,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.02
   },
   "soc_calendario": {
    "ok": true,
@@ -380,7 +380,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.04
+   "s": 0.06
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -388,7 +388,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.08
+   "s": 0.05
   },
   "soc_foros": {
    "ok": true,
@@ -396,7 +396,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.07
+   "s": 0.02
   },
   "soc_ganchos": {
    "ok": true,
@@ -412,7 +412,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.1
+   "s": 0.02
   },
   "soc_instagram": {
    "ok": true,
@@ -420,7 +420,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.12
+   "s": 0.02
   },
   "soc_mercados": {
    "ok": true,
@@ -436,7 +436,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.14
+   "s": 0.04
   },
   "soc_prensa": {
    "ok": true,
@@ -452,7 +452,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.1
+   "s": 0.02
   },
   "soc_telegram_posts": {
    "ok": true,
@@ -460,7 +460,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.17
+   "s": 0.03
   },
   "soc_tiktok": {
    "ok": true,
@@ -468,7 +468,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.06
+   "s": 0.05
   },
   "soc_utm": {
    "ok": true,
@@ -476,7 +476,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.07
+   "s": 0.04
   },
   "voz_canciones_para_redes": {
    "ok": true,
@@ -484,7 +484,7 @@
    "h": 0,
    "a": 12,
    "ap": 0,
-   "s": 0.11
+   "s": 0.01
   },
   "voz_cobertura_generos": {
    "ok": true,
@@ -492,7 +492,7 @@
    "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.05
   },
   "voz_licencia_aviso": {
    "ok": true,
@@ -500,7 +500,7 @@
    "h": 14,
    "a": 1,
    "ap": 0,
-   "s": 0.14
+   "s": 0.05
   },
   "web_ancho_completo": {
    "ok": true,
@@ -508,7 +508,7 @@
    "h": 1094,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.03
   },
   "web_correo_marca": {
    "ok": true,
@@ -516,7 +516,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.06
+   "s": 0.05
   },
   "web_logo_marca": {
    "ok": true,
@@ -524,7 +524,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.48
+   "s": 0.64
   }
  }
 }

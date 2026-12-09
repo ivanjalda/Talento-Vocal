@@ -1,10 +1,6 @@
 {
  "fecha": "2026-12-09",
- "cambios_aceptados": 3,
+ "cambios_aceptados": 0,
  "rechazados": [],
- "archivos": [
-  "legal.html",
-  "robots.txt",
-  "sitemap-motores.xml"
- ]
+ "archivos": []
 }

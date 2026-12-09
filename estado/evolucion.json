@@ -8,10 +8,10 @@
   "reemplazos": [
    {
     "motor": "cro_autoridad_enlaces",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cro_prueba_ab_real",
      "rol": "conversion",
@@ -21,10 +21,10 @@
    },
    {
     "motor": "cro_cta_paginas",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cro_popup_salida",
      "rol": "conversion",
@@ -34,10 +34,10 @@
    },
    {
     "motor": "cro_embudo_pasos",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_titulos_arreglo",
      "rol": "seo",
@@ -47,10 +47,10 @@
    },
    {
     "motor": "cro_precios_coherencia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_migas_schema",
      "rol": "seo",
@@ -59,11 +59,11 @@
     }
    },
    {
-    "motor": "datos_cambios_dia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_ejecuciones",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_embudo_real",
      "rol": "datos",
@@ -72,11 +72,11 @@
     }
    },
    {
-    "motor": "datos_ejecuciones",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_kpi",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_competencia_precios",
      "rol": "datos",
@@ -85,11 +85,11 @@
     }
    },
    {
-    "motor": "datos_kpi",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_presupuesto_minutos",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_paginas_pais_ciudad",
      "rol": "seo",
