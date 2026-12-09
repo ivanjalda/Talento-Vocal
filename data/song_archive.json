@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261209-3",
+   "date": "2026-12-09",
+   "title": {
+    "es": "Brillo de cristal",
+    "en": "Electric City"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 99,
+   "key": "E",
+   "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Dejé en la puerta todo lo que pesa",
+     "las dudas viejas, el qué dirán",
+     "mi corazón ya no pide promesas",
+     "solo un camino y ganas de cantar"
+    ],
+    "en": [
+     "I left the heavy things outside the door",
+     "the old doubts and what people say",
+     "my heart won't beg for promises anymore",
+     "just one road and a song to play"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy libre, libre como el mar",
+      "nadie me puede parar",
+      "grito mi nombre al cielo azul",
+      "soy libre, igual que tú"
+     ],
+     "en": [
+      "I'm free, free like the sea",
+      "nobody can stop me",
+      "I shout my name into the sky",
+      "I'm free, and so are you tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261209-2",
+   "date": "2026-12-09",
+   "title": {
+    "es": "Neón en mi voz",
+    "en": "Wild Light"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 77,
+   "key": "E",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Hogar, hogar, mi lugar",
+      "donde siempre hay una luz",
+      "hogar, hogar, para descansar",
+      "y ese abrazo eres tú"
+     ],
+     "en": [
+      "Home, home, my place to be",
+      "where a light is always on",
+      "home, home, waiting for me",
+      "in your arms is where I belong"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las fotos en la nevera",
+      "los nombres en la pared",
+      "el tiempo nunca me espera",
+      "pero aquí lo puedo detener"
+     ],
+     "en": [
+      "The photos on the fridge door",
+      "the names carved on the wall",
+      "time never waits for me anymore",
+      "but here it doesn't move at all"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261209-1",
+   "date": "2026-12-09",
+   "title": {
+    "es": "Neón de verano",
+    "en": "Quiet Fire"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 100,
+   "key": "C#",
+   "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Me miro al espejo sin miedo",
+     "y por fin me sé querer",
+     "ya no busco en otros cielos",
+     "lo que llevo dentro de mi ser"
+    ],
+    "en": [
+     "I look into the mirror unafraid",
+     "and finally I love what I see",
+     "I'm not searching other skies",
+     "for what was always inside of me"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261208-3",
    "date": "2026-12-08",
    "title": {
@@ -4849,5 +5152,5 @@
    }
   }
  ],
- "total": 48
+ "total": 51
 }
