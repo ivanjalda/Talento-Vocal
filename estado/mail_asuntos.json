@@ -1,0 +1,89 @@
+{
+ "motor": "mail_asuntos",
+ "firma": "— Compas, Email y retencion de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "asuntos": [
+   {
+    "idioma": "es",
+    "asunto": "Textos legales · SingVoz: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales para cantar gratis: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Guías de canto: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales para cantar por género y tema: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales sobre libertad para cantar: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales sobre amor propio para cantar: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales sobre volver a casa para cantar: lo…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales de Pop para cantar: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales sobre noche en la ciudad para cantar:…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Canciones originales de Urbano latino para cantar: lo que…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Singing guides: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original songs to sing by genre and theme: what you need…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original songs about self-love to sing: what you need to…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original songs about coming home to sing: what you need to…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original songs about freedom to sing: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original R&B songs to sing: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original songs about summer to sing: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original Latin urban songs to sing: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original Dance songs to sing: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Original Ballad songs to sing: what you need to know"
+   }
+  ]
+ }
+}

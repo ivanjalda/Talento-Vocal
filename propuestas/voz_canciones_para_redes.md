@@ -1,0 +1,45 @@
+# Canciones nuevas para redes (borrador)
+
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-09
+> Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
+
+- **Brillo de cristal** (Pop, 99 BPM)
+  - ES: «Brillo de cristal»: cancion original de Pop a 99 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Electric City": an original Pop track at 99 BPM to sing over and post without copyright worries.
+- **Neón en mi voz** (Lo-fi, 77 BPM)
+  - ES: «Neón en mi voz»: cancion original de Lo-fi a 77 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Wild Light": an original Lo-fi track at 77 BPM to sing over and post without copyright worries.
+- **Neón de verano** (Pop, 100 BPM)
+  - ES: «Neón de verano»: cancion original de Pop a 100 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Quiet Fire": an original Pop track at 100 BPM to sing over and post without copyright worries.
+- **Horizonte de verano** (Balada, 69 BPM)
+  - ES: «Horizonte de verano»: cancion original de Balada a 69 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Northern Tide": an original Ballad track at 69 BPM to sing over and post without copyright worries.
+- **Eco de cristal** (Urbano latino, 88 BPM)
+  - ES: «Eco de cristal»: cancion original de Urbano latino a 88 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Electric Glow": an original Latin urban track at 88 BPM to sing over and post without copyright worries.
+- **Reflejo eterno** (R&B, 70 BPM)
+  - ES: «Reflejo eterno»: cancion original de R&B a 70 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Burning Horizon": an original R&B track at 70 BPM to sing over and post without copyright worries.
+- **Ciudad de verano** (Pop, 104 BPM)
+  - ES: «Ciudad de verano»: cancion original de Pop a 104 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Golden Echo": an original Pop track at 104 BPM to sing over and post without copyright worries.
+- **Luz de medianoche** (Balada, 72 BPM)
+  - ES: «Luz de medianoche»: cancion original de Balada a 72 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Fearless Heartbeat": an original Ballad track at 72 BPM to sing over and post without copyright worries.
+- **Marea en calma** (Lo-fi, 72 BPM)
+  - ES: «Marea en calma»: cancion original de Lo-fi a 72 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Endless Reflection": an original Lo-fi track at 72 BPM to sing over and post without copyright worries.
+- **Estrella infinita** (Pop, 108 BPM)
+  - ES: «Estrella infinita»: cancion original de Pop a 108 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Quiet Rain": an original Pop track at 108 BPM to sing over and post without copyright worries.
+- **Latido salvaje** (Dance, 126 BPM)
+  - ES: «Latido salvaje»: cancion original de Dance a 126 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Midnight Tide": an original Dance track at 126 BPM to sing over and post without copyright worries.
+- **Brillo eterno** (Dance, 122 BPM)
+  - ES: «Brillo eterno»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Quiet Star": an original Dance track at 122 BPM to sing over and post without copyright worries.
+
+Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
+
+— Estudio, Especialista en canciones de SingVoz

@@ -1,0 +1,12 @@
+{
+ "motor": "leg_paginas_legales",
+ "firma": "— Licencia, Legal y derechos de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_legales_que_faltan": [],
+  "paginas_sin_enlace_legal": 1,
+  "ejemplos": [
+   "legal.html"
+  ]
+ }
+}

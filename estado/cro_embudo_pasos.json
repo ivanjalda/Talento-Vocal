@@ -1,0 +1,12 @@
+{
+ "motor": "cro_embudo_pasos",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_con_llamada_al_alta": 1094,
+  "clics_desde_portada_al_alta": 1,
+  "paginas_alcanzables": 1094,
+  "inalcanzables_desde_portada": 0,
+  "paginas_a_4_o_mas_clics": []
+ }
+}

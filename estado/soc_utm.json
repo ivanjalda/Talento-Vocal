@@ -1,0 +1,460 @@
+{
+ "motor": "soc_utm",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "enlaces": 90,
+  "hoja": [
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/legal.html?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "instagram",
+    "url": "https://singvoz.com/legal.html?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/legal.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/legal.html?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "facebook",
+    "url": "https://singvoz.com/legal.html?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Textos legales · SingVoz",
+    "canal": "telegram",
+    "url": "https://singvoz.com/legal.html?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar gratis",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/guias/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "instagram",
+    "url": "https://singvoz.com/guias/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/guias/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/guias/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "facebook",
+    "url": "https://singvoz.com/guias/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "telegram",
+    "url": "https://singvoz.com/guias/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/guides/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "instagram",
+    "url": "https://singvoz.com/guides/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/guides/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/guides/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "facebook",
+    "url": "https://singvoz.com/guides/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Singing guides: vocal range, voice type, karaoke and more",
+    "canal": "telegram",
+    "url": "https://singvoz.com/guides/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales para cantar por género y tema",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/songs/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "instagram",
+    "url": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/songs/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/songs/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "facebook",
+    "url": "https://singvoz.com/songs/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs to sing by genre and theme",
+    "canal": "telegram",
+    "url": "https://singvoz.com/songs/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre libertad para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre amor propio para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/tema-amor-propio/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "instagram",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "facebook",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about self-love to sing",
+    "canal": "telegram",
+    "url": "https://singvoz.com/songs/theme-self-love/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "instagram",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "facebook",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Original songs about coming home to sing",
+    "canal": "telegram",
+    "url": "https://singvoz.com/songs/theme-coming-home/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre volver a casa para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/tema-volver-a-casa/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Pop para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/pop/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre noche en la ciudad para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "instagram",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "facebook",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Canciones originales sobre verano para cantar",
+    "canal": "telegram",
+    "url": "https://singvoz.com/canciones-genero/tema-verano/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   }
+  ]
+ }
+}

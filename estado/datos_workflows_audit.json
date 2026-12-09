@@ -1,0 +1,26 @@
+{
+ "motor": "datos_workflows_audit",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": 11,
+  "con_avisos": [
+   [
+    "improvement.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "maintenance.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "music_update.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "stripe_sync.yml",
+    "sin timeout-minutes"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "motor": "seo_enlaces_rotos",
+ "firma": "— Armonia, Jefa de SEO de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "rotos": 8,
+  "ejemplos": [
+   [
+    "en/index.html",
+    "canciones/"
+   ],
+   [
+    "en/index.html",
+    "canciones/"
+   ],
+   [
+    "en/index.html",
+    "guias/"
+   ],
+   [
+    "en/index.html",
+    "guides/"
+   ],
+   [
+    "en/index.html",
+    "canciones-genero/"
+   ],
+   [
+    "en/index.html",
+    "songs/"
+   ],
+   [
+    "en/index.html",
+    "legal.html"
+   ],
+   [
+    "en/index.html",
+    "legal.html"
+   ]
+  ]
+ }
+}

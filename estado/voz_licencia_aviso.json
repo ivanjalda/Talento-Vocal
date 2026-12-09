@@ -1,0 +1,24 @@
+{
+ "motor": "voz_licencia_aviso",
+ "firma": "— Estudio, Especialista en canciones de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "canciones_sin_aviso_de_licencia": 14,
+  "ejemplos": [
+   "canciones/index.html",
+   "songs/ballad/index.html",
+   "songs/dance/index.html",
+   "songs/index.html",
+   "songs/latin-urban/index.html",
+   "songs/lo-fi/index.html",
+   "songs/pop/index.html",
+   "songs/rnb/index.html",
+   "songs/theme-city-night/index.html",
+   "songs/theme-coming-home/index.html",
+   "songs/theme-freedom/index.html",
+   "songs/theme-second-chance/index.html",
+   "songs/theme-self-love/index.html",
+   "songs/theme-summer/index.html"
+  ]
+ }
+}

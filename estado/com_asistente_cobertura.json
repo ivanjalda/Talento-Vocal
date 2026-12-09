@@ -1,0 +1,25 @@
+{
+ "motor": "com_asistente_cobertura",
+ "firma": "— Coro, Atencion y comunidad de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "sin_cobertura": 3,
+  "temas": [
+   {
+    "idioma": "es",
+    "tema": "Mar bajo la lluvia · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0669.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Camino sin final · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0379.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Lluvia en la piel · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0532.html"
+   }
+  ]
+ }
+}

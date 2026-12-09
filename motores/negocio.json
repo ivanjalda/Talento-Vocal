@@ -1,0 +1,398 @@
+{
+ "marca": "SingVoz",
+ "equipo": "Diapason",
+ "repo": "ivanjalda/Talento-Vocal",
+ "web": "https://singvoz.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "idioma_base": "es",
+ "dirs_en": "(^|/)(en|songs|guides)(/|$)",
+ "portadas": [
+  "index.html",
+  "en/index.html"
+ ],
+ "correo_marca": "hola@singvoz.com",
+ "correo_confirmado": true,
+ "correos_personales": [
+  "community16jalda@gmail.com"
+ ],
+ "logo_archivo": "logo",
+ "logo_url": "https://singvoz.com/logo.png",
+ "og_imagen": "https://singvoz.com/og-image.png",
+ "audiencia": "cantantes y creadores de contenido para TikTok, Reels y Shorts que buscan canciones originales y herramientas de voz",
+ "propuesta": {
+  "es": "Estudio vocal en el movil: escaner de voz, canciones originales libres de derechos y autoafinado.",
+  "en": "A vocal studio on your phone: voice scanner, original royalty-free songs and auto-tune."
+ },
+ "cta": {
+  "es": "Canta gratis en singvoz.com",
+  "en": "Sing free at singvoz.com"
+ },
+ "cta_destinos": "#planes|premium|stripe\\.com|\\bpro\\b",
+ "canales": [
+  "tiktok",
+  "instagram",
+  "youtube_shorts",
+  "pinterest",
+  "facebook",
+  "telegram"
+ ],
+ "roles": {
+  "seo": {
+   "nombre": "Armonia",
+   "cargo": "Jefa de SEO"
+  },
+  "contenido": {
+   "nombre": "Letra",
+   "cargo": "Editora de guias y canciones"
+  },
+  "conversion": {
+   "nombre": "Estribillo",
+   "cargo": "Jefe de conversion"
+  },
+  "captacion": {
+   "nombre": "Escenario",
+   "cargo": "Captacion y alianzas"
+  },
+  "social": {
+   "nombre": "Eco",
+   "cargo": "Redes sociales"
+  },
+  "email": {
+   "nombre": "Compas",
+   "cargo": "Email y retencion"
+  },
+  "calidad": {
+   "nombre": "Afinador",
+   "cargo": "Calidad tecnica"
+  },
+  "datos": {
+   "nombre": "Partitura",
+   "cargo": "Datos y fiabilidad"
+  },
+  "cumplimiento": {
+   "nombre": "Licencia",
+   "cargo": "Legal y derechos"
+  },
+  "comunidad": {
+   "nombre": "Coro",
+   "cargo": "Atencion y comunidad"
+  },
+  "aprendizaje": {
+   "nombre": "Metronomo",
+   "cargo": "Aprendizaje y evolucion"
+  },
+  "negocio": {
+   "nombre": "Estudio",
+   "cargo": "Especialista en canciones"
+  }
+ },
+ "semillas": {
+  "es": [
+   "karaoke gratis online",
+   "autotune gratis online",
+   "canciones sin copyright para tiktok",
+   "como cantar mejor",
+   "que tipo de voz tengo",
+   "prueba de rango vocal",
+   "como enviar una maqueta a una discografica",
+   "bases musicales libres de derechos",
+   "letras originales para cantar",
+   "musica sin copyright para youtube",
+   "ejercicios de calentamiento vocal",
+   "como cantar afinado"
+  ],
+  "en": [
+   "free online karaoke",
+   "free online autotune",
+   "royalty free songs for tiktok",
+   "how to sing better",
+   "what voice type am i",
+   "vocal range test",
+   "how to send a demo to a record label",
+   "copyright free backing tracks",
+   "original lyrics to sing",
+   "copyright free music for youtube",
+   "vocal warm up exercises",
+   "how to sing in tune"
+  ]
+ },
+ "prohibido_regex": "(?<!no )(?<!not )garantiz(amos|ado)\\s+(el\\s+)?(exito|fama|contrato)|guaranteed\\s+(record|contract|fame|success)|hacerte\\s+famoso\\s+garantizado|garantizado.{0,30}(copyright|derechos)|guaranteed.{0,30}(copyright claim|copyright-free)",
+ "reglas_ia": [
+  "Las canciones son originales generadas por la herramienta y propiedad de Community16 LLC; no prometas fama, contratos ni resultados y no afirmes licencias que la web no ofrezca."
+ ],
+ "colas_redes": [
+  "data/cola_publicaciones.json"
+ ],
+ "paginas_legales": {
+  "legal": "legal\\.html"
+ },
+ "enlaces_legales": {
+  "detectar": "legal\\.html|privacid|privacy|terminos|terms",
+  "aplicar_a": "^(canciones|canciones-genero|songs|guias|guides)/",
+  "por_dia": 100,
+  "es": [
+   [
+    "Aviso legal",
+    "/legal.html"
+   ]
+  ],
+  "en": [
+   [
+    "Legal notice",
+    "/legal.html"
+   ]
+  ]
+ },
+ "backlinks": [
+  "blogs de canto y tecnica vocal",
+  "escuelas de musica",
+  "directorios de herramientas para creadores",
+  "blogs de TikTok y contenido"
+ ],
+ "alianzas": [
+  "profesores de canto online",
+  "creadores de karaoke",
+  "academias de produccion musical",
+  "comunidades de creadores de TikTok"
+ ],
+ "foros": [
+  "r/singing",
+  "r/WeAreTheMusicMakers",
+  "r/NewTubers",
+  "foros de karaoke y canto",
+  "Quora (canto)"
+ ],
+ "mercados": [],
+ "prensa": [
+  "Biblioteca de mas de 1000 canciones originales libres de derechos para creadores"
+ ],
+ "objeciones": [
+  "¿De verdad las canciones se pueden usar sin problemas de copyright?",
+  "¿Que incluye PRO?",
+  "¿Como cancelo?",
+  "¿Puedo usar las canciones en YouTube y TikTok?"
+ ],
+ "estacional": [
+  {
+   "mes": 1,
+   "dia": 2,
+   "es": "Inicio de ano: propositos y planes nuevos",
+   "en": "New year: goals and fresh plans"
+  },
+  {
+   "mes": 3,
+   "dia": 1,
+   "es": "Primavera: temporada alta de planes y viajes",
+   "en": "Spring: peak season for plans and travel"
+  },
+  {
+   "mes": 6,
+   "dia": 1,
+   "es": "Inicio del verano",
+   "en": "Start of summer"
+  },
+  {
+   "mes": 9,
+   "dia": 1,
+   "es": "Vuelta a la rutina de septiembre",
+   "en": "September back-to-routine"
+  },
+  {
+   "mes": 11,
+   "dia": 25,
+   "es": "Viernes negro y fin de ano: campanas y regalos",
+   "en": "Black Friday and year-end season"
+  },
+  {
+   "mes": 12,
+   "dia": 26,
+   "es": "Despues de Navidad: nuevos objetivos de ano",
+   "en": "After Christmas: new-year goals"
+  }
+ ],
+ "kpi": [
+  {
+   "etiqueta": "canciones_creadas_hoy_lote",
+   "archivo": "data/generated_songs.json",
+   "ruta": "total"
+  },
+  {
+   "etiqueta": "paginas_en_sitemap",
+   "archivo": "data/growth.json",
+   "ruta": "sitemap_urls"
+  },
+  {
+   "etiqueta": "suscriptores_pro_detectados",
+   "archivo": "data/premium.json",
+   "ruta": "len:hashes"
+  },
+  {
+   "etiqueta": "participantes_ranking",
+   "archivo": "data/vocal_ranking.json",
+   "ruta": "participants"
+  }
+ ],
+ "ventas_nota": [
+  "PRO (2,99 EUR/mes) ya tiene enlace de pago activo; los suscriptores se sincronizan con Stripe."
+ ],
+ "necesita_dueno": [
+  "Token de Meta para medir viralidad y publicar (hoy en seco, sin alcance medido)."
+ ],
+ "telegram_env": {
+  "token": [
+   "TELEGRAM_BOT_TOKEN"
+  ],
+  "chat": [
+   "TELEGRAM_CHAT_ID"
+  ]
+ },
+ "limite_aplicar": 60,
+ "tope_minutos_dia": 20,
+ "existentes": [
+  {
+   "nombre": "Competencia semanal",
+   "archivo": "scripts/c16_competencia.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Contenido del dia para redes (datos reales)",
+   "archivo": "scripts/c16_contenido.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Analitica y prevision semanal",
+   "archivo": "scripts/c16_prediccion.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Publicacion con aviso y veto de 2 h",
+   "archivo": "scripts/c16_publicar.py",
+   "estado": "en seco hasta tener token"
+  },
+  {
+   "nombre": "Viralidad",
+   "archivo": "scripts/c16_viralidad.py",
+   "estado": "en seco hasta tener token"
+  },
+  {
+   "nombre": "Crecimiento diario (paginas, mapas)",
+   "archivo": "scripts/growth_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mejora diaria",
+   "archivo": "scripts/improvement_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Biblioteca de 1000 canciones",
+   "archivo": "scripts/library_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mantenimiento",
+   "archivo": "scripts/maintenance_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Catalogo musical y ranking",
+   "archivo": "scripts/music_catalog_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Revision diaria de la web",
+   "archivo": "scripts/site_check.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Suscriptores PRO (Stripe)",
+   "archivo": "scripts/stripe_sync.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Aviso diario a Telegram",
+   "archivo": "scripts/telegram_notifier.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Asistente virtual (conocimiento)",
+   "archivo": "asistente/motor.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Director: informa a YARVIS",
+   "archivo": "yarvis/director.py",
+   "estado": "operativo"
+  }
+ ],
+ "motores": [
+  "seo_enlaces_rotos",
+  "seo_canibalizacion",
+  "seo_robots",
+  "seo_sitemap_huerfanas",
+  "seo_indexnow",
+  "seo_og",
+  "seo_enlaces_internos",
+  "web_ancho_completo",
+  "web_logo_marca",
+  "web_correo_marca",
+  "kw_huecos",
+  "kw_briefs",
+  "kw_preguntas",
+  "cro_cta_paginas",
+  "cro_embudo_pasos",
+  "cro_autoridad_enlaces",
+  "cro_precios_coherencia",
+  "cro_prueba_social",
+  "cro_titulares",
+  "cro_faq_objeciones",
+  "cro_imanes",
+  "cro_estacional",
+  "cro_paquetes",
+  "soc_calendario",
+  "soc_calidad_filtro",
+  "soc_pinterest",
+  "soc_tiktok",
+  "soc_instagram",
+  "soc_shorts",
+  "soc_ganchos",
+  "soc_hashtags",
+  "soc_utm",
+  "soc_telegram_posts",
+  "soc_foros",
+  "soc_backlinks",
+  "soc_afiliados",
+  "soc_prensa",
+  "soc_mercados",
+  "mail_bienvenida",
+  "mail_reactivacion",
+  "mail_alta_abandonada",
+  "mail_asuntos",
+  "mail_boletin_semanal",
+  "com_resenas",
+  "com_nps",
+  "com_asistente_cobertura",
+  "com_macros",
+  "datos_kpi",
+  "datos_ejecuciones",
+  "datos_presupuesto_minutos",
+  "datos_workflows_audit",
+  "datos_secretos",
+  "datos_cambios_dia",
+  "datos_idiomas",
+  "leg_frases_prohibidas",
+  "leg_paginas_legales",
+  "leg_avisos_pie",
+  "leg_fuentes",
+  "leg_enlaces_legales",
+  "voz_cobertura_generos",
+  "voz_licencia_aviso",
+  "voz_canciones_para_redes",
+  "aprendizaje",
+  "evolucion",
+  "informe_director"
+ ]
+}

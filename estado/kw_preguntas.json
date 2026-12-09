@@ -1,0 +1,249 @@
+{
+ "motor": "kw_preguntas",
+ "firma": "— Armonia, Jefa de SEO de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "preguntas": [
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona textos legales · singvoz?",
+    "pagina": "https://singvoz.com/legal.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con textos legales · singvoz?",
+    "pagina": "https://singvoz.com/legal.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales para cantar gratis?",
+    "pagina": "https://singvoz.com/canciones/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales para cantar gratis?",
+    "pagina": "https://singvoz.com/canciones/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona guías de canto?",
+    "pagina": "https://singvoz.com/guias/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con guías de canto?",
+    "pagina": "https://singvoz.com/guias/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales para cantar por género y tema?",
+    "pagina": "https://singvoz.com/canciones-genero/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales para cantar por género y tema?",
+    "pagina": "https://singvoz.com/canciones-genero/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales sobre libertad para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-libertad/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales sobre libertad para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-libertad/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales sobre amor propio para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-amor-propio/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales sobre amor propio para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-amor-propio/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales sobre volver a casa para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-volver-a-casa/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales sobre volver a casa para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-volver-a-casa/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales de pop para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/pop/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales de pop para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/pop/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales sobre noche en la ciudad para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales sobre noche en la ciudad para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales de urbano latino para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/urbano-latino/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales de urbano latino para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/urbano-latino/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales sobre verano para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-verano/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales sobre verano para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/tema-verano/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona canciones originales de balada para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/balada/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con canciones originales de balada para cantar?",
+    "pagina": "https://singvoz.com/canciones-genero/balada/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does singing guides work?",
+    "pagina": "https://singvoz.com/guides/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with singing guides?",
+    "pagina": "https://singvoz.com/guides/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs to sing by genre and theme work?",
+    "pagina": "https://singvoz.com/songs/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs to sing by genre and theme?",
+    "pagina": "https://singvoz.com/songs/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about self-love to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-self-love/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about self-love to sing?",
+    "pagina": "https://singvoz.com/songs/theme-self-love/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about coming home to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-coming-home/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about coming home to sing?",
+    "pagina": "https://singvoz.com/songs/theme-coming-home/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about freedom to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-freedom/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about freedom to sing?",
+    "pagina": "https://singvoz.com/songs/theme-freedom/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original r&b songs to sing work?",
+    "pagina": "https://singvoz.com/songs/rnb/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original r&b songs to sing?",
+    "pagina": "https://singvoz.com/songs/rnb/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about summer to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-summer/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about summer to sing?",
+    "pagina": "https://singvoz.com/songs/theme-summer/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original latin urban songs to sing work?",
+    "pagina": "https://singvoz.com/songs/latin-urban/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original latin urban songs to sing?",
+    "pagina": "https://singvoz.com/songs/latin-urban/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original dance songs to sing work?",
+    "pagina": "https://singvoz.com/songs/dance/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original dance songs to sing?",
+    "pagina": "https://singvoz.com/songs/dance/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original ballad songs to sing work?",
+    "pagina": "https://singvoz.com/songs/ballad/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original ballad songs to sing?",
+    "pagina": "https://singvoz.com/songs/ballad/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about city night to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-city-night/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about city night to sing?",
+    "pagina": "https://singvoz.com/songs/theme-city-night/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does original songs about second chance to sing work?",
+    "pagina": "https://singvoz.com/songs/theme-second-chance/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with original songs about second chance to sing?",
+    "pagina": "https://singvoz.com/songs/theme-second-chance/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "motor": "cro_prueba_social",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "cifras_reales": [
+   "1094 paginas publicadas en 2 idiomas",
+   "1049 paginas en la seccion /canciones",
+   "13 paginas en la seccion /canciones-genero",
+   "13 paginas en la seccion /songs",
+   "8 paginas en la seccion /guias",
+   "8 paginas en la seccion /guides"
+  ],
+  "por_idioma": {
+   "es": 1072,
+   "en": 22
+  }
+ }
+}

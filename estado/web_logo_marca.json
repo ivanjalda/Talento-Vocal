@@ -1,0 +1,10 @@
+{
+ "motor": "web_logo_marca",
+ "firma": "— Afinador, Calidad tecnica de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "sin_logo": 0,
+  "sin_nombre_marca": 0,
+  "ejemplos": []
+ }
+}

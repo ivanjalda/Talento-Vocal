@@ -1,0 +1,44 @@
+{
+ "motor": "datos_idiomas",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_por_idioma": {
+   "es": 1072,
+   "en": 22
+  },
+  "sin_version_en_otro_idioma": 1050,
+  "ejemplos": [
+   "canciones/20261126-1.html",
+   "canciones/20261126-10.html",
+   "canciones/20261126-11.html",
+   "canciones/20261126-12.html",
+   "canciones/20261126-2.html",
+   "canciones/20261126-3.html",
+   "canciones/20261126-4.html",
+   "canciones/20261126-5.html",
+   "canciones/20261126-6.html",
+   "canciones/20261126-7.html",
+   "canciones/20261126-8.html",
+   "canciones/20261126-9.html",
+   "canciones/20261127-1.html",
+   "canciones/20261127-2.html",
+   "canciones/20261127-3.html",
+   "canciones/20261128-1.html",
+   "canciones/20261128-2.html",
+   "canciones/20261128-3.html",
+   "canciones/20261129-1.html",
+   "canciones/20261129-2.html",
+   "canciones/20261129-3.html",
+   "canciones/20261130-1.html",
+   "canciones/20261130-2.html",
+   "canciones/20261130-3.html",
+   "canciones/20261201-1.html",
+   "canciones/20261201-2.html",
+   "canciones/20261201-3.html",
+   "canciones/20261202-1.html",
+   "canciones/20261202-2.html",
+   "canciones/20261202-3.html"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "motor": "datos_ejecuciones",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": {
+   "asistente.yml": {
+    "nombre": "Asistente virtual (conocimiento)",
+    "ejecuciones": 1,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 19.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.0
+   },
+   "c16-publicar.yml": {
+    "nombre": "C16 revisar veto y publicar",
+    "ejecuciones": 4,
+    "exitos": 4,
+    "fiabilidad": 1.0,
+    "seg_medio": 17.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.7
+   },
+   "c16-viralidad.yml": {
+    "nombre": "C16 viralidad diaria",
+    "ejecuciones": 1,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 15.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.0
+   },
+   "director-yarvis.yml": {
+    "nombre": "Director (informa a YARVIS)",
+    "ejecuciones": 6,
+    "exitos": 6,
+    "fiabilidad": 1.0,
+    "seg_medio": 15.3,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.6
+   },
+   "improvement.yml": {
+    "nombre": "Motor de mejora diaria",
+    "ejecuciones": 20,
+    "exitos": 20,
+    "fiabilidad": 1.0,
+    "seg_medio": 20.2,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.18
+   },
+   "maintenance.yml": {
+    "nombre": "Mantenimiento y mejora diaria",
+    "ejecuciones": 30,
+    "exitos": 30,
+    "fiabilidad": 1.0,
+    "seg_medio": 20.6,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.97
+   },
+   "music_update.yml": {
+    "nombre": "Motor diario Talento Vocal",
+    "ejecuciones": 20,
+    "exitos": 20,
+    "fiabilidad": 1.0,
+    "seg_medio": 14.2,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.55
+   },
+   "stripe_sync.yml": {
+    "nombre": "Suscriptores PRO (Stripe)",
+    "ejecuciones": 30,
+    "exitos": 30,
+    "fiabilidad": 1.0,
+    "seg_medio": 10.9,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.49
+   }
+  },
+  "con_problemas": []
+ }
+}

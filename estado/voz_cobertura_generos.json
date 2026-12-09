@@ -1,0 +1,13 @@
+{
+ "motor": "voz_cobertura_generos",
+ "firma": "— Estudio, Especialista en canciones de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "generos_en_canciones": 6,
+  "paginas_de_genero": 13,
+  "sin_pagina": [
+   "lofi",
+   "urbano"
+  ]
+ }
+}

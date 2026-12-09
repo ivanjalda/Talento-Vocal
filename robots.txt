@@ -1,4 +1,8 @@
 User-agent: *
+Disallow: /estado/
+Disallow: /propuestas/
+Disallow: /motores/
 Allow: /
 Sitemap: https://singvoz.com/sitemap.xml
 Sitemap: https://singvoz.com/sitemap-en.xml
+Sitemap: https://singvoz.com/sitemap-motores.xml

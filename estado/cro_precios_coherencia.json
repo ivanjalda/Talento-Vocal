@@ -1,0 +1,14 @@
+{
+ "motor": "cro_precios_coherencia",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "precios_oficiales": [
+   2.99
+  ],
+  "precios_en_web": {
+   "2.99": 17
+  },
+  "no_coinciden": {}
+ }
+}
