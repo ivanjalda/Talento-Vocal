@@ -7,10 +7,20 @@
   var CLAVE = "c16_cookies";
   var CFG = window.C16_ANALITICA || {};
   var es = /^es/i.test(document.documentElement.lang || navigator.language || "en");
-  var T = {
-    t: "Usamos una medición anónima de esta web (páginas vistas y clics) para mejorarla. Sin datos personales y sin publicidad de terceros. Tú decides. / We use anonymous measurement of this site (page views and clicks) to improve it. No personal data and no third-party advertising. You decide.",
-    si: "Aceptar / Accept", no: "Rechazar / Reject", ck: "Cookies"
+  /* Aviso en el idioma de la pagina (mas corto en movil y sin mezclar idiomas). */
+  var T = es ? {
+    t: "Usamos una medición anónima de esta web (páginas vistas y clics) para mejorarla. Sin datos personales y sin publicidad de terceros. Tú decides.",
+    si: "Aceptar", no: "Rechazar", ck: "Cookies"
+  } : {
+    t: "We use anonymous measurement of this site (page views and clicks) to improve it. No personal data and no third-party advertising. You decide.",
+    si: "Accept", no: "Reject", ck: "Cookies"
   };
+  /* Mientras se ve el aviso, el boton del asistente sube para no tapar «Rechazar». */
+  function subirChat(h) {
+    var st = document.getElementById("c16-aviso-css");
+    if (!st) { st = document.createElement("style"); st.id = "c16-aviso-css"; document.head.appendChild(st); }
+    st.textContent = h ? "#tb-root,.c16a{bottom:" + (h + 12) + "px !important}" : "";
+  }
   var ULT = {};
   function dia() { return new Date().toISOString().slice(0, 10); }
   function acepto() { try { return localStorage.getItem(CLAVE) === "si"; } catch (e) { return false; } }
@@ -33,7 +43,7 @@
     } catch (e) {}
   }
   function evento(tipo, extra) { var e = { tipo: tipo }; if (extra) { for (var k in extra) e[k] = extra[k]; } enviar(e); }
-  function quitarAviso() { var b = document.getElementById("c16-aviso"); if (b) b.remove(); }
+  function quitarAviso() { var b = document.getElementById("c16-aviso"); if (b) b.remove(); subirChat(0); }
   function elegir(v) {
     try { localStorage.setItem(CLAVE, v); } catch (e) {}
     quitarAviso();
@@ -53,6 +63,8 @@
     }
     b.appendChild(p); b.appendChild(bt(T.si, "si")); b.appendChild(bt(T.no, "no"));
     document.body.appendChild(b);
+    subirChat(b.offsetHeight);
+    window.addEventListener("resize", function () { var a = document.getElementById("c16-aviso"); if (a) subirChat(a.offsetHeight); });
   }
   function boton() {
     if (document.getElementById("c16-ck")) return;
