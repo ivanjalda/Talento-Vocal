@@ -160,8 +160,10 @@ def pagina(lang, titulo, desc, canonical, alterna_en, alterna_es, cuerpo, faq, n
 
 def tabla(lang, canciones):
     t = TXT[lang]
-    filas = "".join("<tr><td>%s</td><td>%s</td><td>%s BPM · %s %s</td></tr>" % (
-        E(c["title"][lang]), E(c["first"][lang]), E(c["bpm"]), E(c["key"]), E(c["mode"])) for c in canciones[:MAX_TITULOS])
+    # Cada titulo enlaza a la ficha de la cancion (letra, estudio para cantarla y PRO) en el idioma de la pagina.
+    filas = "".join("<tr><td><a href=\"%s\">%s</a></td><td>%s</td><td>%s BPM · %s %s</td></tr>" % (
+        E(rel(lang, "canciones/%s.html?lang=%s" % (c["id"], lang))), E(c["title"][lang]), E(c["first"][lang]), E(c["bpm"]), E(c["key"]), E(c["mode"]))
+        for c in canciones[:MAX_TITULOS])
     return "<table><tr><th>%s</th><th>%s</th><th>%s</th></tr>%s</table>" % (t["cols"][0], t["cols"][1], t["cols"][2], filas)
 
 
