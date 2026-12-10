@@ -1,0 +1,14 @@
+{
+ "motor": "mail_borradores_calidad",
+ "firma": "— Compas, Email y retencion de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "revisados": 8,
+  "con_problemas": [
+   "mail_alta_abandonada.md",
+   "mail_bienvenida.md",
+   "mail_boletin_semanal.md",
+   "mail_segmentos.md"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "motor": "datos_embudo_real",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "estado": "sin_datos",
+  "analitica_activa": false,
+  "formato_esperado": {
+   "eventos": {
+    "pagina": 0,
+    "clic_premium": 0,
+    "registro": 0,
+    "pago": 0
+   }
+  }
+ }
+}

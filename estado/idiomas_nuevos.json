@@ -1,0 +1,14 @@
+{
+ "motor": "idiomas_nuevos",
+ "firma": "— Letra, Editora de guias y canciones de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas_por_idioma": {
+   "es": 1075,
+   "en": 22
+  },
+  "paridad_es_en": 0.02,
+  "siguiente_idioma": "pt",
+  "listo_para_tercer_idioma": false
+ }
+}

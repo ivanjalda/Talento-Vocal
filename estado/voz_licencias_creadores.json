@@ -1,0 +1,23 @@
+{
+ "motor": "voz_licencias_creadores",
+ "firma": "— Licencia, Legal y derechos de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas_con_claim": 18,
+  "sin_condiciones": 12,
+  "ejemplos": [
+   "guias/autotune-gratis-online.html",
+   "guias/como-cantar-mejor.html",
+   "guias/como-enviar-maqueta-discografica.html",
+   "guias/karaoke-gratis-online.html",
+   "guias/prueba-rango-vocal.html",
+   "guias/que-tipo-de-voz-tengo.html",
+   "guides/free-online-autotune.html",
+   "guides/free-online-karaoke.html",
+   "guides/how-to-send-a-demo-to-a-record-label.html",
+   "guides/how-to-sing-better.html",
+   "guides/vocal-range-test.html",
+   "guides/voice-type-test.html"
+  ]
+ }
+}

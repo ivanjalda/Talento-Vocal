@@ -1,0 +1,38 @@
+{
+ "motor": "seo_intencion_busqueda",
+ "firma": "— Armonia, Jefa de SEO de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "por_idioma": {
+   "es": {
+    "otra": 923,
+    "local": 144,
+    "compra": 5,
+    "comparar": 1,
+    "aprender": 3
+   },
+   "en": {
+    "otra": 13,
+    "compra": 6,
+    "aprender": 4
+   }
+  },
+  "huecos_comerciales": [
+   [
+    "es",
+    "compra",
+    5
+   ],
+   [
+    "es",
+    "comparar",
+    1
+   ],
+   [
+    "en",
+    "comparar",
+    0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+# Canciones sin pagina propia en ingles
+
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-10
+> Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
+
+Canciones del catalogo: 1051. Paginas en ingles de cancion existentes: 13. Pendientes: 1051.
+
+Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
+
+Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz» (≤60), h1 con el titulo, letra en ingles ya existente en los datos, hreflang con la pagina en espanol y enlace al escaner de voz. Prioridad: las mas recientes y las 40 con mas enlaces.
+
+| Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
+|---|---|---|---|---|
+| 20261209-3 | Electric City | Pop | 99 | songs/electric-city.html |
+| 20261209-2 | Wild Light | Lo-fi | 77 | songs/wild-light.html |
+| 20261209-1 | Quiet Fire | Pop | 100 | songs/quiet-fire.html |
+| 20261208-3 | Northern Tide | Ballad | 69 | songs/northern-tide.html |
+| 20261208-2 | Electric Glow | Latin urban | 88 | songs/electric-glow.html |
+| 20261208-1 | Burning Horizon | R&B | 70 | songs/burning-horizon.html |
+| 20261207-3 | Golden Echo | Pop | 104 | songs/golden-echo.html |
+| 20261207-2 | Fearless Heartbeat | Ballad | 72 | songs/fearless-heartbeat.html |
+| 20261207-1 | Endless Reflection | Lo-fi | 72 | songs/endless-reflection.html |
+| 20261206-3 | Quiet Rain | Pop | 108 | songs/quiet-rain.html |
+| 20261206-2 | Midnight Tide | Dance | 126 | songs/midnight-tide.html |
+| 20261206-1 | Quiet Star | Dance | 122 | songs/quiet-star.html |
+| 20261205-3 | Golden Glow | Lo-fi | 73 | songs/golden-glow.html |
+| 20261205-2 | Golden Star | Pop | 107 | songs/golden-star.html |
+| 20261205-1 | Northern Star | Latin urban | 96 | songs/northern-star.html |
+| 20261204-3 | Crystal Glow | Latin urban | 94 | songs/crystal-glow.html |
+| 20261204-2 | Quiet Echo | Pop | 113 | songs/quiet-echo.html |
+| 20261204-1 | Quiet Light | Dance | 120 | songs/quiet-light.html |
+| 20261203-3 | Crystal Echo | Lo-fi | 86 | songs/crystal-echo.html |
+| 20261203-2 | Neon Light | R&B | 75 | songs/neon-light.html |
+| 20261203-1 | Endless Horizon | Latin urban | 97 | songs/endless-horizon.html |
+| 20261202-3 | Crystal City | Ballad | 68 | songs/crystal-city.html |
+| 20261202-2 | Midnight Glow | Pop | 115 | songs/midnight-glow.html |
+| 20261202-1 | Burning Echo | Pop | 113 | songs/burning-echo.html |
+| 20261201-3 | Bright Voice | Pop | 114 | songs/bright-voice.html |
+| 20261201-2 | Midnight Rain | R&B | 68 | songs/midnight-rain.html |
+| 20261201-1 | Midnight Echo | Ballad | 76 | songs/midnight-echo.html |
+| lib-0001 | Faded Tide | Ballad | 74 | songs/faded-tide.html |
+| lib-0002 | Restless Heartbeat | Pop | 101 | songs/restless-heartbeat.html |
+| lib-0003 | Summer Sunrise | Ballad | 69 | songs/summer-sunrise.html |
+
+— Estudio, Especialista en canciones de SingVoz

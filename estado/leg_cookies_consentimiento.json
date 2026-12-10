@@ -1,0 +1,16 @@
+{
+ "motor": "leg_cookies_consentimiento",
+ "firma": "— Licencia, Legal y derechos de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "reglas": {
+   "acepta y rechaza": true,
+   "no mide si rechaza": true,
+   "boton para cambiar la decision": true,
+   "sin terceros publicitarios": true
+  },
+  "paginas_con_analitica": 2,
+  "portadas_sin_analitica": [],
+  "terceros": 0
+ }
+}

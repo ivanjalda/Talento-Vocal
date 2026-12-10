@@ -1,0 +1,108 @@
+{
+ "motor": "soc_mejor_hora",
+ "firma": "— Eco, Redes sociales de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "medidas": 0,
+  "registradas": 2,
+  "horarios": [
+   {
+    "canal": "tiktok",
+    "idioma": "es",
+    "hora_local": 21,
+    "ciudad": "Madrid",
+    "hora_utc": 20,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "tiktok",
+    "idioma": "en",
+    "hora_local": 21,
+    "ciudad": "Nueva York",
+    "hora_utc": 2,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "instagram",
+    "idioma": "es",
+    "hora_local": 19,
+    "ciudad": "Madrid",
+    "hora_utc": 18,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "instagram",
+    "idioma": "en",
+    "hora_local": 19,
+    "ciudad": "Nueva York",
+    "hora_utc": 0,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "youtube_shorts",
+    "idioma": "es",
+    "hora_local": 19,
+    "ciudad": "Madrid",
+    "hora_utc": 18,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "youtube_shorts",
+    "idioma": "en",
+    "hora_local": 19,
+    "ciudad": "Nueva York",
+    "hora_utc": 0,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "pinterest",
+    "idioma": "es",
+    "hora_local": 14,
+    "ciudad": "Madrid",
+    "hora_utc": 13,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "pinterest",
+    "idioma": "en",
+    "hora_local": 14,
+    "ciudad": "Nueva York",
+    "hora_utc": 19,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "facebook",
+    "idioma": "es",
+    "hora_local": 9,
+    "ciudad": "Madrid",
+    "hora_utc": 8,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "facebook",
+    "idioma": "en",
+    "hora_local": 9,
+    "ciudad": "Nueva York",
+    "hora_utc": 14,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "telegram",
+    "idioma": "es",
+    "hora_local": 13,
+    "ciudad": "Madrid",
+    "hora_utc": 12,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "telegram",
+    "idioma": "en",
+    "hora_local": 13,
+    "ciudad": "Nueva York",
+    "hora_utc": 18,
+    "origen": "partida (sin datos medidos aun)"
+   }
+  ],
+  "mejor_hora_medida": null
+ }
+}

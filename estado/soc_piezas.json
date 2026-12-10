@@ -1,0 +1,284 @@
+{
+ "piezas": {
+  "tiktok|es|https://singvoz.com/legal.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/legal.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Textos legales · SingVoz: lo esencial en 30 segundos"
+  },
+  "instagram|en|https://singvoz.com/songs/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Original songs to sing by genre and theme: the 30-second version"
+  },
+  "youtube_shorts|es|https://singvoz.com/canciones-genero/pop/": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones-genero/pop/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Canciones originales de Pop para cantar"
+  },
+  "pinterest|en|https://singvoz.com/songs/dance/": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/dance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Original Dance songs to sing"
+  },
+  "facebook|es|https://singvoz.com/canciones/lib-0172.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0172.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Neón de neón · Canción original para cantar"
+  },
+  "telegram|en|https://singvoz.com/guides/how-to-sing-better.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/how-to-sing-better.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Before you decide, check this: How to Sing Better"
+  },
+  "tiktok|es|https://singvoz.com/canciones/lib-0006.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0006.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Si te pasa esto, lee: Fuego del sur · Canción original para cantar"
+  },
+  "instagram|en|https://singvoz.com/songs/theme-coming-home/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/theme-coming-home/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Original songs about coming home to sing"
+  },
+  "youtube_shorts|es|https://singvoz.com/canciones/lib-0103.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0103.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Viento de medianoche · Canción original para cantar: lo esencial en 30 segundos"
+  },
+  "pinterest|en|https://singvoz.com/songs/theme-city-night/": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/theme-city-night/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Original songs about city night to sing: the 30-second version"
+  },
+  "facebook|es|https://singvoz.com/canciones/lib-0028.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0028.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Aurora de terciopelo · Canción original para cantar"
+  },
+  "telegram|en|https://singvoz.com/guides/free-online-karaoke.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/free-online-karaoke.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Free Online Karaoke with Lyrics"
+  },
+  "tiktok|es|https://singvoz.com/guias/": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/guias/?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Guías de canto"
+  },
+  "instagram|en|https://singvoz.com/songs/rnb/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/rnb/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Before you decide, check this: Original R&B songs to sing"
+  },
+  "youtube_shorts|es|https://singvoz.com/canciones-genero/urbano-latino/": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Si te pasa esto, lee: Canciones originales de Urbano latino para cantar"
+  },
+  "pinterest|en|https://singvoz.com/guides/vocal-range-test.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/vocal-range-test.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Vocal Range Test Online (Free)"
+  },
+  "facebook|es|https://singvoz.com/canciones/lib-0135.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0135.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Canción del sur · Canción original para cantar: lo esencial en 30 segundos"
+  },
+  "telegram|en|https://singvoz.com/guides/": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Singing guides: the 30-second version"
+  },
+  "tiktok|es|https://singvoz.com/canciones/lib-0200.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0200.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Horizonte infinito · Canción original para cantar"
+  },
+  "instagram|en|https://singvoz.com/songs/latin-urban/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/latin-urban/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Original Latin urban songs to sing"
+  },
+  "youtube_shorts|es|https://singvoz.com/canciones/lib-0046.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0046.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Brillo dorado · Canción original para cantar"
+  },
+  "pinterest|en|https://singvoz.com/guides/royalty-free-songs-for-tiktok.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Royalty-Free Songs to Sing on TikTok, Reels and Shorts"
+  },
+  "facebook|es|https://singvoz.com/canciones/lib-0008.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0008.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Si te pasa esto, lee: Rumbo libre · Canción original para cantar"
+  },
+  "telegram|en|https://singvoz.com/songs/theme-self-love/": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/theme-self-love/?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "If this is you, read: Original songs about self-love to sing"
+  },
+  "tiktok|es|https://singvoz.com/canciones-genero/tema-libertad/": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones-genero/tema-libertad/?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Canciones originales sobre libertad para cantar: lo esencial en 30 segundos"
+  },
+  "instagram|en|https://singvoz.com/songs/ballad/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/ballad/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Original Ballad songs to sing: the 30-second version"
+  },
+  "youtube_shorts|es|https://singvoz.com/canciones-genero/balada/": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones-genero/balada/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Lo que casi nadie te explica: Canciones originales de Balada para cantar"
+  },
+  "pinterest|en|https://singvoz.com/guides/how-to-send-a-demo-to-a-record-label.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/guides/how-to-send-a-demo-to-a-record-label.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "What most people never explain: How to Send a Demo to a Record Label (and Get Noticed)"
+  },
+  "facebook|es|https://singvoz.com/canciones/lib-0033.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "es",
+   "enlace": "https://singvoz.com/canciones/lib-0033.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Antes de decidir, mira esto: Rumbo de cristal · Canción original para cantar"
+  },
+  "telegram|en|https://singvoz.com/songs/theme-freedom/": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://singvoz.com/songs/theme-freedom/?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Original songs about freedom to sing"
+  },
+  "dia|2026-12-09": {
+   "primera_vez": "2026-12-09",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261209-3.html",
+   "gancho": "🎤 Canción del día: «Brillo de cristal»\n\n“Soy libre, libre co"
+  },
+  "dia|2026-12-08": {
+   "primera_vez": "2026-12-08",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261208-3.html",
+   "gancho": "🎤 Canción del día: «Horizonte de verano»\n\n“Soy suficiente ta"
+  },
+  "dia|2026-12-07": {
+   "primera_vez": "2026-12-07",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261207-3.html",
+   "gancho": "🎤 Canción del día: «Ciudad de verano»\n\n“Dame una oportunidad"
+  },
+  "dia|2026-12-06": {
+   "primera_vez": "2026-12-06",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261206-3.html",
+   "gancho": "🎤 Canción del día: «Estrella infinita»\n\n“Yo me quiero, yo me"
+  },
+  "dia|2026-12-05": {
+   "primera_vez": "2026-12-05",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261205-3.html",
+   "gancho": "🎤 Canción del día: «Brillo dorado»\n\n“Yo me quiero, yo me cui"
+  },
+  "dia|2026-12-04": {
+   "primera_vez": "2026-12-04",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261204-3.html",
+   "gancho": "🎤 Canción del día: «Horizonte de medianoche»\n\n“Soy libre, li"
+  },
+  "dia|2026-12-03": {
+   "primera_vez": "2026-12-03",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261203-3.html",
+   "gancho": "🎤 Canción del día: «Reflejo de cristal»\n\n“Abre las alas, no "
+  },
+  "dia|2026-12-02": {
+   "primera_vez": "2026-12-02",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261202-3.html",
+   "gancho": "🎤 Canción del día: «Lluvia sin miedo»\n\n“Esta ciudad no duerm"
+  },
+  "dia|2026-11-30": {
+   "primera_vez": "2026-11-30",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://singvoz.com/canciones/20261129-3.html",
+   "gancho": "🎤 Canción del día: «Lluvia de cristal»\n\n“Verano, verano, qué"
+  },
+  "dia|2026-11-29": {
+   "primera_vez": "2026-11-29",
+   "canal": "varios",
+   "idioma": "es/en",
+   "enlace": "https://ivanjalda.github.io/Talento-Vocal/canciones/20261129-3.html",
+   "gancho": "🎤 Canción del día: «Lluvia de cristal»\n\n“Verano, verano, qué"
+  }
+ }
+}

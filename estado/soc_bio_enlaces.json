@@ -1,0 +1,47 @@
+{
+ "fecha": "2026-12-10",
+ "enlaces": {
+  "tiktok": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=tiktok&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ],
+  "instagram": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ],
+  "youtube_shorts": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=youtube_shorts&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ],
+  "pinterest": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=pinterest&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ],
+  "facebook": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=facebook&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ],
+  "telegram": [
+   {
+    "texto": "Canta gratis en singvoz.com",
+    "url": "https://singvoz.com/#planes?utm_source=telegram&utm_medium=social&utm_campaign=bio",
+    "existe": true
+   }
+  ]
+ }
+}

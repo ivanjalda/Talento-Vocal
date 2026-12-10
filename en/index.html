@@ -1728,7 +1728,7 @@ function downloadDossier(){
 <body><main><p style="color:#ff2e7e;font-weight:800;letter-spacing:.14em">${es ? "DOSSIER DE ARTISTA" : "ARTIST DOSSIER"}</p><h1>${esc(d.Name)}</h1><p>${esc(d.City)}</p><p>${esc(d.Bio)}</p>
 ${r ? `<div class="k"><div><small>${es ? "Tipo de voz" : "Voice type"}</small><b>${t("d.vt." + r.vt)}</b></div><div><small>${es ? "Rango" : "Range"}</small><b>${noteName(r.lo)} – ${noteName(r.hi)}</b></div><div><small>${es ? "Puntuación vocal" : "Vocal score"}</small><b>${r.total}/100</b></div></div>` : ""}
 <p>${es ? "Contacto" : "Contact"}: <a href="mailto:${esc(d.Email)}">${esc(d.Email)}</a>${d.Link ? ` · <a href="${esc(d.Link)}">${esc(d.Link)}</a>` : ""}</p>
-<footer>${es ? "Creado con" : "Made with"} SingVoz · ${siteHost()}</footer></main></body></html>`;
+<footer>${es ? "Creado con" : "Made with"} SingVoz · ${siteHost()}</footer><!--c16:rel--><nav aria-label="You may also like" style="width:100%;padding:18px clamp(16px,3vw,48px)"><h2 style="font-size:1.05rem">You may also like</h2><ul><li><a href="/guides/index.html">Singing guides: vocal range, voice type, karaoke and more</a></li><li><a href="/guides/how-to-sing-better.html">How to Sing Better: A 12-Minute Daily Vocal Routine</a></li><li><a href="/guides/vocal-range-test.html">Vocal Range Test Online (Free): Find Your Lowest and Highest Note</a></li></ul></nav><!--/c16:rel--></main></body></html>`;
   const u = URL.createObjectURL(new Blob([html], { type:"text/html" })), a = document.createElement("a"); a.href = u; a.download = `dossier-${d.Name.replace(/[^\w-]+/g, "_")}.html`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 5000);
 }
 

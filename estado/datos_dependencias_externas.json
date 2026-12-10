@@ -1,0 +1,17 @@
+{
+ "motor": "datos_dependencias_externas",
+ "firma": "— Licencia, Legal y derechos de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "servidores": 1,
+  "sensibles": [],
+  "lista": [
+   [
+    "www.gstatic.com",
+    "otro",
+    2,
+    "script"
+   ]
+  ]
+ }
+}

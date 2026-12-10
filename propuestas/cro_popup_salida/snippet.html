@@ -1,0 +1,10 @@
+<script>/* Aviso de salida (propuesta, no aplicado): escritorio al salir por arriba; movil al subir rapido. Una vez cada 7 dias. */
+(function(){var K='c16_salida',T={"es": "Canta gratis: escanea tu voz y elige entre mas de 1.000 canciones originales.", "en": "Sing free: scan your voice and pick from over 1,000 original songs."},U={"es": "https://singvoz.com/#planes?utm_source=salida&utm_medium=social&utm_campaign=popup", "en": "https://singvoz.com/?lang=en#planes&utm_source=salida&utm_medium=social&utm_campaign=popup"};
+function ya(){try{return Date.now()-Number(localStorage.getItem(K)||0)<6048e5}catch(e){return false}}
+function ver(){if(ya())return;try{localStorage.setItem(K,Date.now())}catch(e){}
+var l=/^es/i.test(document.documentElement.lang)?'es':'en';var d=document.createElement('div');d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
+d.style.cssText='position:fixed;inset:0;z-index:99990;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px';
+d.innerHTML='<div style="background:#fff;color:#111;max-width:420px;width:100%;border-radius:14px;padding:22px;font:16px/1.4 system-ui"><p style="margin:0 0 14px">'+T[l]+'</p><a href="'+U[l]+'" style="display:inline-block;padding:12px 18px;border-radius:10px;background:#111;color:#fff;text-decoration:none">OK</a> <button type="button" style="padding:12px 18px;border-radius:10px;border:1px solid #111;background:#fff">Cerrar / Close</button></div>';
+d.querySelector('button').onclick=function(){d.remove()};document.addEventListener('keydown',function(e){if(e.key==='Escape')d.remove()});document.body.appendChild(d);if(window.c16)window.c16.evento('salida_vista');}
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<8)ver()});
+var y=0,t=0;addEventListener('scroll',function(){var n=scrollY;if(n<y-120&&Date.now()-t>1500&&n>400)ver();y=n;t=Date.now()},{passive:true});})();</script>

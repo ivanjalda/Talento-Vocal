@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Armonia, Jefa de SEO de SingVoz",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "grupos": 78,
+  "grupos": 80,
   "ejemplos": [
    [
     "canción cantar original",
@@ -14,6 +14,17 @@
      "canciones/lib-0135.html",
      "canciones/lib-0619.html",
      "canciones/lib-0747.html"
+    ]
+   ],
+   [
+    "canción cantar neón original",
+    [
+     "canciones/20261209-2.html",
+     "canciones/lib-0051.html",
+     "canciones/lib-0172.html",
+     "canciones/lib-0222.html",
+     "canciones/lib-0228.html",
+     "canciones/lib-0357.html"
     ]
    ],
    [
@@ -36,17 +47,6 @@
      "canciones/lib-0641.html",
      "canciones/lib-0669.html",
      "canciones/lib-0877.html"
-    ]
-   ],
-   [
-    "canción cantar neón original",
-    [
-     "canciones/lib-0051.html",
-     "canciones/lib-0172.html",
-     "canciones/lib-0222.html",
-     "canciones/lib-0228.html",
-     "canciones/lib-0357.html",
-     "canciones/lib-0358.html"
     ]
    ],
    [

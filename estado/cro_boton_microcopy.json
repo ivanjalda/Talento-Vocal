@@ -1,0 +1,27 @@
+{
+ "motor": "cro_boton_microcopy",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "botones_distintos": 177,
+  "genericos": [
+   [
+    "Send",
+    "en",
+    1
+   ],
+   [
+    "Enviar",
+    "es",
+    1
+   ]
+  ],
+  "largos": [
+   [
+    "🎵 Pick a song for my voice",
+    "en",
+    1
+   ]
+  ]
+ }
+}

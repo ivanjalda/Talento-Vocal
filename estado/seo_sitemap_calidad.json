@@ -1,0 +1,17 @@
+{
+ "motor": "seo_sitemap_calidad",
+ "firma": "— Armonia, Jefa de SEO de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "archivos": [
+   "sitemap-en.xml",
+   "sitemap-motores.xml",
+   "sitemap.xml"
+  ],
+  "urls": 1095,
+  "no_existen": 0,
+  "noindex_o_alias": 0,
+  "repetidas": 0,
+  "viejas": 0
+ }
+}

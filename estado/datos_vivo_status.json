@@ -1,0 +1,11 @@
+{
+ "motor": "datos_vivo_status",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "revisadas": 17,
+  "fallan": [],
+  "lentas": [],
+  "media_ms": 216
+ }
+}

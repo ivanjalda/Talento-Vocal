@@ -1,0 +1,110 @@
+{
+ "fecha": "2026-12-10",
+ "experimentos": [
+  {
+   "pagina": "legal.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Textos legales",
+    "Textos legales: empieza gratis hoy",
+    "¿Listo para textos? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Descubre el ADN de tu voz.",
+    "Descubre el ADN de tu voz.: empieza gratis hoy",
+    "¿Listo para descubre? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "canciones/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Canciones originales para cantar",
+    "Canciones originales para cantar: empieza gratis hoy",
+    "¿Listo para canciones? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "guias/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "Guías de canto: empieza gratis hoy",
+    "¿Listo para guías? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "guides/index.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Singing guides: vocal range, voice type, karaoke and more",
+    "Singing guides: start free today",
+    "Ready to singing? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "en/index.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Discover your vocal DNA.",
+    "Discover your vocal DNA.: start free today",
+    "Ready to discover? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "canciones-genero/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Canciones originales para cantar, por género y tema",
+    "Canciones originales para cantar, por género y tema: empieza gratis hoy",
+    "¿Listo para canciones? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "songs/index.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Original songs to sing, by genre and theme",
+    "Original songs to sing, by genre and theme: start free today",
+    "Ready to original? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  }
+ ],
+ "nota": "Plan de pruebas; nada se aplica sin revision. Eventos: window.c16.evento (analitica propia)."
+}

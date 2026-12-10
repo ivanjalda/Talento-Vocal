@@ -1,150 +1,125 @@
 {
  "motor": "evolucion",
  "firma": "— Metronomo, Aprendizaje y evolucion de SingVoz",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "confianza": "baja",
   "reemplazos": [
    {
     "motor": "cro_autoridad_enlaces",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "cro_prueba_ab_real",
-     "rol": "conversion",
-     "ventas": true,
-     "desc": "Reparte variantes de titular y mide cual consigue mas altas con la analitica propia."
-    }
+    "propuesta_reemplazo": null
    },
    {
     "motor": "cro_cta_paginas",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "cro_popup_salida",
-     "rol": "conversion",
-     "ventas": true,
-     "desc": "Propone un aviso de salida que ofrece el iman de captacion mas relevante a cada pagina."
-    }
+    "propuesta_reemplazo": null
    },
    {
     "motor": "cro_embudo_pasos",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_titulos_arreglo",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
-    }
+    "propuesta_reemplazo": null
    },
    {
     "motor": "cro_precios_coherencia",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_migas_schema",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
-    }
+    "propuesta_reemplazo": null
    },
    {
-    "motor": "datos_ejecuciones",
+    "motor": "datos_secretos",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_avisos_pie",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_enlaces_legales",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_frases_prohibidas",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "leg_fuentes",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "soc_calidad_filtro",
+    "puntos": 30.0,
+    "ejecuciones": 3,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "soc_mercados",
     "puntos": 30.0,
     "ejecuciones": 2,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "datos_embudo_real",
-     "rol": "datos",
-     "ventas": true,
-     "desc": "Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos."
-    }
+    "propuesta_reemplazo": null
    },
    {
-    "motor": "datos_kpi",
+    "motor": "web_correo_marca",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "datos_competencia_precios",
-     "rol": "datos",
-     "ventas": true,
-     "desc": "Compara la estructura de planes con los competidores publicos."
-    }
+    "propuesta_reemplazo": null
    },
    {
-    "motor": "datos_presupuesto_minutos",
+    "motor": "web_logo_marca",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_paginas_pais_ciudad",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Crea paginas de aterrizaje nuevas para huecos de busqueda con datos propios de la web."
-    }
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "calidad_contraste",
+    "puntos": 40.0,
+    "ejecuciones": 1,
+    "accion": "ajustar",
+    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "propuesta_reemplazo": null
    }
   ],
-  "nuevos": [
-   {
-    "hueco": "el rol «contenido» tiene solo 1 motores",
-    "propuesta": {
-     "id": "idiomas_nuevos",
-     "rol": "contenido",
-     "ventas": true,
-     "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "soc_mejor_hora",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Aprende el mejor dia y hora de publicacion con los datos de viralidad y ajusta el calendario."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "soc_reciclaje_contenido",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Reutiliza las piezas que mejor funcionaron cada 60 dias con un gancho nuevo."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "soc_videos_cortos_guion_largo",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Convierte las guias mas leidas en guiones de video de 3-5 minutos."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "mail_segmentos",
-     "rol": "email",
-     "ventas": true,
-     "desc": "Propone segmentos de Brevo segun idioma, tema de interes y actividad."
-    }
-   }
-  ],
+  "nuevos": [],
   "nota": "Solo propuestas. Ningun motor se borra ni se cambia solo; Claude y el dueno deciden."
  }
 }

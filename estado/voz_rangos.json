@@ -1,0 +1,5260 @@
+{
+ "fecha": "2026-12-10",
+ "canciones": {
+  "lib-0001": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0002": {
+   "min": "La#3",
+   "max": "Si4",
+   "span": 13
+  },
+  "lib-0003": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0004": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0005": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0006": {
+   "min": "Fa3",
+   "max": "Re4",
+   "span": 9
+  },
+  "lib-0007": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0008": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0009": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0010": {
+   "min": "La3",
+   "max": "Do5",
+   "span": 15
+  },
+  "lib-0011": {
+   "min": "Re#4",
+   "max": "Si4",
+   "span": 8
+  },
+  "lib-0012": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0013": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0014": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0015": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0016": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0017": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0018": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0019": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0020": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0021": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0022": {
+   "min": "Do#4",
+   "max": "Mi5",
+   "span": 15
+  },
+  "lib-0023": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "lib-0024": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0025": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0026": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0027": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0028": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0029": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0030": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0031": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0032": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0033": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0034": {
+   "min": "Re#4",
+   "max": "La#4",
+   "span": 7
+  },
+  "lib-0035": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0036": {
+   "min": "Sol3",
+   "max": "La4",
+   "span": 14
+  },
+  "lib-0037": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0038": {
+   "min": "Do3",
+   "max": "Re#4",
+   "span": 15
+  },
+  "lib-0039": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0040": {
+   "min": "Do3",
+   "max": "Do#4",
+   "span": 13
+  },
+  "lib-0041": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0042": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0043": {
+   "min": "Fa#3",
+   "max": "Do#4",
+   "span": 7
+  },
+  "lib-0044": {
+   "min": "Do3",
+   "max": "Mi4",
+   "span": 16
+  },
+  "lib-0045": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0046": {
+   "min": "Re#3",
+   "max": "Sol4",
+   "span": 16
+  },
+  "lib-0047": {
+   "min": "Sol#3",
+   "max": "La4",
+   "span": 13
+  },
+  "lib-0048": {
+   "min": "Mi3",
+   "max": "Do#4",
+   "span": 9
+  },
+  "lib-0049": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0050": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0051": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "lib-0052": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0053": {
+   "min": "Re#4",
+   "max": "Do5",
+   "span": 9
+  },
+  "lib-0054": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0055": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0056": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0057": {
+   "min": "Fa#3",
+   "max": "Re#4",
+   "span": 9
+  },
+  "lib-0058": {
+   "min": "Do#3",
+   "max": "La3",
+   "span": 8
+  },
+  "lib-0059": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0060": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0061": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0062": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0063": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0064": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0065": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0066": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0067": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0068": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0069": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0070": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0071": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0072": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0073": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0074": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0075": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0076": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0077": {
+   "min": "Fa4",
+   "max": "Do5",
+   "span": 7
+  },
+  "lib-0078": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0079": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0080": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0081": {
+   "min": "Si3",
+   "max": "Sol#4",
+   "span": 9
+  },
+  "lib-0082": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0083": {
+   "min": "Fa#3",
+   "max": "Fa4",
+   "span": 11
+  },
+  "lib-0084": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0085": {
+   "min": "La3",
+   "max": "Do5",
+   "span": 15
+  },
+  "lib-0086": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0087": {
+   "min": "Re4",
+   "max": "Si4",
+   "span": 9
+  },
+  "lib-0088": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0089": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0090": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0091": {
+   "min": "La#3",
+   "max": "Si4",
+   "span": 13
+  },
+  "lib-0092": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0093": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0094": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0095": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0096": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0097": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0098": {
+   "min": "Fa#3",
+   "max": "La4",
+   "span": 15
+  },
+  "lib-0099": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0100": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0101": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0102": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0103": {
+   "min": "Sol4",
+   "max": "Mi5",
+   "span": 9
+  },
+  "lib-0104": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0105": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0106": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0107": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0108": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0109": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0110": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0111": {
+   "min": "Si3",
+   "max": "Sol4",
+   "span": 8
+  },
+  "lib-0112": {
+   "min": "Do#4",
+   "max": "Fa#4",
+   "span": 5
+  },
+  "lib-0113": {
+   "min": "Re#4",
+   "max": "Si4",
+   "span": 8
+  },
+  "lib-0114": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0115": {
+   "min": "Re3",
+   "max": "Re#4",
+   "span": 13
+  },
+  "lib-0116": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0117": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0118": {
+   "min": "Re#3",
+   "max": "Sol4",
+   "span": 16
+  },
+  "lib-0119": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0120": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0121": {
+   "min": "Fa3",
+   "max": "Re4",
+   "span": 9
+  },
+  "lib-0122": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0123": {
+   "min": "Sol#3",
+   "max": "Mi4",
+   "span": 8
+  },
+  "lib-0124": {
+   "min": "Fa3",
+   "max": "Re#4",
+   "span": 10
+  },
+  "lib-0125": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0126": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0127": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0128": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0129": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "lib-0130": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0131": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0132": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0133": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0134": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0135": {
+   "min": "Sol3",
+   "max": "Mi4",
+   "span": 9
+  },
+  "lib-0136": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0137": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0138": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0139": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0140": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0141": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0142": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0143": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0144": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0145": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0146": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0147": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0148": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0149": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0150": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0151": {
+   "min": "Sol#3",
+   "max": "Do5",
+   "span": 16
+  },
+  "lib-0152": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0153": {
+   "min": "Do3",
+   "max": "La3",
+   "span": 9
+  },
+  "lib-0154": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0155": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0156": {
+   "min": "Do#3",
+   "max": "La3",
+   "span": 8
+  },
+  "lib-0157": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0158": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0159": {
+   "min": "Do3",
+   "max": "Re#4",
+   "span": 15
+  },
+  "lib-0160": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0161": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0162": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0163": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0164": {
+   "min": "Re3",
+   "max": "Re#4",
+   "span": 13
+  },
+  "lib-0165": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0166": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0167": {
+   "min": "Do#4",
+   "max": "Si4",
+   "span": 10
+  },
+  "lib-0168": {
+   "min": "Re#3",
+   "max": "Si3",
+   "span": 8
+  },
+  "lib-0169": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0170": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0171": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0172": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0173": {
+   "min": "Re3",
+   "max": "Mi4",
+   "span": 14
+  },
+  "lib-0174": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0175": {
+   "min": "Re#4",
+   "max": "Do5",
+   "span": 9
+  },
+  "lib-0176": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0177": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0178": {
+   "min": "Fa4",
+   "max": "Do#5",
+   "span": 8
+  },
+  "lib-0179": {
+   "min": "Re#3",
+   "max": "Fa#4",
+   "span": 15
+  },
+  "lib-0180": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0181": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "lib-0182": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0183": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0184": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0185": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0186": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0187": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0188": {
+   "min": "Mi3",
+   "max": "Sol#4",
+   "span": 16
+  },
+  "lib-0189": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0190": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0191": {
+   "min": "Fa#3",
+   "max": "Re#4",
+   "span": 9
+  },
+  "lib-0192": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0193": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0194": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0195": {
+   "min": "Do3",
+   "max": "La3",
+   "span": 9
+  },
+  "lib-0196": {
+   "min": "La3",
+   "max": "Mi4",
+   "span": 7
+  },
+  "lib-0197": {
+   "min": "Sol3",
+   "max": "Si4",
+   "span": 16
+  },
+  "lib-0198": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0199": {
+   "min": "Do#4",
+   "max": "Re#5",
+   "span": 14
+  },
+  "lib-0200": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0201": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "lib-0202": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0203": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0204": {
+   "min": "Re#3",
+   "max": "Do4",
+   "span": 9
+  },
+  "lib-0205": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0206": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0207": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0208": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0209": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0210": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0211": {
+   "min": "Do#4",
+   "max": "Re#5",
+   "span": 14
+  },
+  "lib-0212": {
+   "min": "Re#3",
+   "max": "Si3",
+   "span": 8
+  },
+  "lib-0213": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0214": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0215": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0216": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0217": {
+   "min": "Re#4",
+   "max": "La#4",
+   "span": 7
+  },
+  "lib-0218": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0219": {
+   "min": "Mi4",
+   "max": "Do#5",
+   "span": 9
+  },
+  "lib-0220": {
+   "min": "Do4",
+   "max": "Re#5",
+   "span": 15
+  },
+  "lib-0221": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0222": {
+   "min": "Do#3",
+   "max": "La3",
+   "span": 8
+  },
+  "lib-0223": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0224": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0225": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0226": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0227": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0228": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0229": {
+   "min": "Sol3",
+   "max": "Sol#4",
+   "span": 13
+  },
+  "lib-0230": {
+   "min": "Do#4",
+   "max": "Re5",
+   "span": 13
+  },
+  "lib-0231": {
+   "min": "Si3",
+   "max": "Mi4",
+   "span": 5
+  },
+  "lib-0232": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0233": {
+   "min": "Do3",
+   "max": "Do#4",
+   "span": 13
+  },
+  "lib-0234": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0235": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0236": {
+   "min": "Do4",
+   "max": "Do#5",
+   "span": 13
+  },
+  "lib-0237": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0238": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0239": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0240": {
+   "min": "Mi3",
+   "max": "Re#4",
+   "span": 11
+  },
+  "lib-0241": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0242": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0243": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0244": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0245": {
+   "min": "La#3",
+   "max": "Re5",
+   "span": 16
+  },
+  "lib-0246": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0247": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0248": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0249": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0250": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0251": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0252": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0253": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0254": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0255": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0256": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0257": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0258": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0259": {
+   "min": "Sol#3",
+   "max": "Mi4",
+   "span": 8
+  },
+  "lib-0260": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0261": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "lib-0262": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0263": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0264": {
+   "min": "Sol#3",
+   "max": "Do#4",
+   "span": 5
+  },
+  "lib-0265": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0266": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0267": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0268": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0269": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0270": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0271": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0272": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0273": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0274": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0275": {
+   "min": "Sol#3",
+   "max": "Mi4",
+   "span": 8
+  },
+  "lib-0276": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0277": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0278": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0279": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0280": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0281": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0282": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0283": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0284": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0285": {
+   "min": "Sol#3",
+   "max": "Re#4",
+   "span": 7
+  },
+  "lib-0286": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0287": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0288": {
+   "min": "Do4",
+   "max": "Re5",
+   "span": 14
+  },
+  "lib-0289": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0290": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0291": {
+   "min": "Do4",
+   "max": "La4",
+   "span": 9
+  },
+  "lib-0292": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0293": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0294": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0295": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0296": {
+   "min": "Do3",
+   "max": "Mi4",
+   "span": 16
+  },
+  "lib-0297": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0298": {
+   "min": "Re#4",
+   "max": "Do#5",
+   "span": 10
+  },
+  "lib-0299": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0300": {
+   "min": "La3",
+   "max": "Do#5",
+   "span": 16
+  },
+  "lib-0301": {
+   "min": "Sol#3",
+   "max": "Re#4",
+   "span": 7
+  },
+  "lib-0302": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0303": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0304": {
+   "min": "Si3",
+   "max": "Re#5",
+   "span": 16
+  },
+  "lib-0305": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0306": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0307": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0308": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0309": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0310": {
+   "min": "Fa#4",
+   "max": "Mi5",
+   "span": 10
+  },
+  "lib-0311": {
+   "min": "La#3",
+   "max": "Re5",
+   "span": 16
+  },
+  "lib-0312": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0313": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0314": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0315": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0316": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0317": {
+   "min": "Si3",
+   "max": "Sol#4",
+   "span": 9
+  },
+  "lib-0318": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0319": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0320": {
+   "min": "Mi3",
+   "max": "Do#4",
+   "span": 9
+  },
+  "lib-0321": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0322": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0323": {
+   "min": "Mi3",
+   "max": "Do#4",
+   "span": 9
+  },
+  "lib-0324": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0325": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0326": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0327": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0328": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0329": {
+   "min": "Do#4",
+   "max": "Si4",
+   "span": 10
+  },
+  "lib-0330": {
+   "min": "Fa4",
+   "max": "Do#5",
+   "span": 8
+  },
+  "lib-0331": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0332": {
+   "min": "Do4",
+   "max": "Sol#4",
+   "span": 8
+  },
+  "lib-0333": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0334": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0335": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0336": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0337": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0338": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0339": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0340": {
+   "min": "Fa3",
+   "max": "La4",
+   "span": 16
+  },
+  "lib-0341": {
+   "min": "Do4",
+   "max": "Re#5",
+   "span": 15
+  },
+  "lib-0342": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0343": {
+   "min": "Re3",
+   "max": "Re#4",
+   "span": 13
+  },
+  "lib-0344": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0345": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "lib-0346": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0347": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0348": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0349": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0350": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0351": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0352": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0353": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0354": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0355": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0356": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0357": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0358": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "lib-0359": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0360": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0361": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0362": {
+   "min": "Re#3",
+   "max": "Do4",
+   "span": 9
+  },
+  "lib-0363": {
+   "min": "Do#3",
+   "max": "Do#4",
+   "span": 12
+  },
+  "lib-0364": {
+   "min": "Re#3",
+   "max": "Fa#4",
+   "span": 15
+  },
+  "lib-0365": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0366": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0367": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0368": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0369": {
+   "min": "Do3",
+   "max": "Do#4",
+   "span": 13
+  },
+  "lib-0370": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0371": {
+   "min": "Fa#3",
+   "max": "La4",
+   "span": 15
+  },
+  "lib-0372": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0373": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0374": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0375": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0376": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0377": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0378": {
+   "min": "La#3",
+   "max": "Re5",
+   "span": 16
+  },
+  "lib-0379": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0380": {
+   "min": "Fa3",
+   "max": "Fa#4",
+   "span": 13
+  },
+  "lib-0381": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0382": {
+   "min": "Do#3",
+   "max": "Fa4",
+   "span": 16
+  },
+  "lib-0383": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0384": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0385": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0386": {
+   "min": "Sol4",
+   "max": "Mi5",
+   "span": 9
+  },
+  "lib-0387": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0388": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0389": {
+   "min": "Sol3",
+   "max": "Sol#4",
+   "span": 13
+  },
+  "lib-0390": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0391": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0392": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0393": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0394": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0395": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0396": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0397": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0398": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0399": {
+   "min": "Do4",
+   "max": "Sol#4",
+   "span": 8
+  },
+  "lib-0400": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0401": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0402": {
+   "min": "Do#4",
+   "max": "Si4",
+   "span": 10
+  },
+  "lib-0403": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0404": {
+   "min": "Do3",
+   "max": "Re4",
+   "span": 14
+  },
+  "lib-0405": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0406": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0407": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0408": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0409": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0410": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0411": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0412": {
+   "min": "Do#4",
+   "max": "Re5",
+   "span": 13
+  },
+  "lib-0413": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0414": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0415": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0416": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0417": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0418": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0419": {
+   "min": "Fa#4",
+   "max": "Re5",
+   "span": 8
+  },
+  "lib-0420": {
+   "min": "Do#4",
+   "max": "Mi5",
+   "span": 15
+  },
+  "lib-0421": {
+   "min": "Fa#3",
+   "max": "Re#4",
+   "span": 9
+  },
+  "lib-0422": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0423": {
+   "min": "Do#4",
+   "max": "Mi5",
+   "span": 15
+  },
+  "lib-0424": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0425": {
+   "min": "Sol3",
+   "max": "Sol#4",
+   "span": 13
+  },
+  "lib-0426": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0427": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0428": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0429": {
+   "min": "Do4",
+   "max": "Sol#4",
+   "span": 8
+  },
+  "lib-0430": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0431": {
+   "min": "Re3",
+   "max": "Fa#4",
+   "span": 16
+  },
+  "lib-0432": {
+   "min": "Re4",
+   "max": "Do#5",
+   "span": 11
+  },
+  "lib-0433": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0434": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0435": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0436": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0437": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0438": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0439": {
+   "min": "Sol#3",
+   "max": "La4",
+   "span": 13
+  },
+  "lib-0440": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0441": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0442": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0443": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0444": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0445": {
+   "min": "Fa3",
+   "max": "Re#4",
+   "span": 10
+  },
+  "lib-0446": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0447": {
+   "min": "Sol3",
+   "max": "La4",
+   "span": 14
+  },
+  "lib-0448": {
+   "min": "Fa#3",
+   "max": "Mi4",
+   "span": 10
+  },
+  "lib-0449": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0450": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0451": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0452": {
+   "min": "Sol#3",
+   "max": "Mi4",
+   "span": 8
+  },
+  "lib-0453": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0454": {
+   "min": "Sol#3",
+   "max": "Do5",
+   "span": 16
+  },
+  "lib-0455": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0456": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0457": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0458": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0459": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0460": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0461": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0462": {
+   "min": "La3",
+   "max": "Do#5",
+   "span": 16
+  },
+  "lib-0463": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0464": {
+   "min": "Fa3",
+   "max": "La4",
+   "span": 16
+  },
+  "lib-0465": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0466": {
+   "min": "Do#3",
+   "max": "Re4",
+   "span": 13
+  },
+  "lib-0467": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0468": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0469": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0470": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0471": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0472": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0473": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0474": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0475": {
+   "min": "Do#3",
+   "max": "Re#4",
+   "span": 14
+  },
+  "lib-0476": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0477": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0478": {
+   "min": "Sol#3",
+   "max": "Do5",
+   "span": 16
+  },
+  "lib-0479": {
+   "min": "Re#4",
+   "max": "Mi5",
+   "span": 13
+  },
+  "lib-0480": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "lib-0481": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0482": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0483": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0484": {
+   "min": "Mi3",
+   "max": "La3",
+   "span": 5
+  },
+  "lib-0485": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0486": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0487": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0488": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0489": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0490": {
+   "min": "Do#3",
+   "max": "Fa4",
+   "span": 16
+  },
+  "lib-0491": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0492": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0493": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0494": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0495": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0496": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0497": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0498": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0499": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0500": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0501": {
+   "min": "Do#3",
+   "max": "Do#4",
+   "span": 12
+  },
+  "lib-0502": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0503": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0504": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0505": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0506": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0507": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0508": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0509": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0510": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0511": {
+   "min": "La#3",
+   "max": "Do#5",
+   "span": 15
+  },
+  "lib-0512": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0513": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0514": {
+   "min": "Fa#3",
+   "max": "Re#4",
+   "span": 9
+  },
+  "lib-0515": {
+   "min": "Do3",
+   "max": "Re4",
+   "span": 14
+  },
+  "lib-0516": {
+   "min": "Do4",
+   "max": "Sol4",
+   "span": 7
+  },
+  "lib-0517": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0518": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0519": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0520": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0521": {
+   "min": "Fa#4",
+   "max": "Re#5",
+   "span": 9
+  },
+  "lib-0522": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0523": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0524": {
+   "min": "Sol4",
+   "max": "Re#5",
+   "span": 8
+  },
+  "lib-0525": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0526": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0527": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0528": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0529": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0530": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0531": {
+   "min": "La3",
+   "max": "Do5",
+   "span": 15
+  },
+  "lib-0532": {
+   "min": "Do3",
+   "max": "Re4",
+   "span": 14
+  },
+  "lib-0533": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0534": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0535": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0536": {
+   "min": "Sol4",
+   "max": "Mi5",
+   "span": 9
+  },
+  "lib-0537": {
+   "min": "Re4",
+   "max": "Si4",
+   "span": 9
+  },
+  "lib-0538": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0539": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0540": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0541": {
+   "min": "Sol3",
+   "max": "Re4",
+   "span": 7
+  },
+  "lib-0542": {
+   "min": "Do4",
+   "max": "Re5",
+   "span": 14
+  },
+  "lib-0543": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0544": {
+   "min": "Re#4",
+   "max": "Si4",
+   "span": 8
+  },
+  "lib-0545": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0546": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0547": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0548": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0549": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0550": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0551": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0552": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0553": {
+   "min": "Re4",
+   "max": "Re#5",
+   "span": 13
+  },
+  "lib-0554": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0555": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0556": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0557": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0558": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0559": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0560": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0561": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0562": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0563": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0564": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0565": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0566": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0567": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0568": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0569": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0570": {
+   "min": "Do3",
+   "max": "Re#4",
+   "span": 15
+  },
+  "lib-0571": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0572": {
+   "min": "Do#3",
+   "max": "Sol#3",
+   "span": 7
+  },
+  "lib-0573": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0574": {
+   "min": "Mi4",
+   "max": "Do#5",
+   "span": 9
+  },
+  "lib-0575": {
+   "min": "Re#4",
+   "max": "Mi5",
+   "span": 13
+  },
+  "lib-0576": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0577": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0578": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0579": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0580": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0581": {
+   "min": "Fa#3",
+   "max": "Re4",
+   "span": 8
+  },
+  "lib-0582": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0583": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0584": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0585": {
+   "min": "Fa#4",
+   "max": "Re#5",
+   "span": 9
+  },
+  "lib-0586": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0587": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0588": {
+   "min": "La#3",
+   "max": "Do#5",
+   "span": 15
+  },
+  "lib-0589": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0590": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0591": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0592": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0593": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0594": {
+   "min": "Re#4",
+   "max": "Mi5",
+   "span": 13
+  },
+  "lib-0595": {
+   "min": "Sol#3",
+   "max": "Do5",
+   "span": 16
+  },
+  "lib-0596": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0597": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0598": {
+   "min": "Mi3",
+   "max": "Sol#4",
+   "span": 16
+  },
+  "lib-0599": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0600": {
+   "min": "La#3",
+   "max": "Si4",
+   "span": 13
+  },
+  "lib-0601": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0602": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0603": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0604": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0605": {
+   "min": "Do4",
+   "max": "Sol#4",
+   "span": 8
+  },
+  "lib-0606": {
+   "min": "Do#3",
+   "max": "Do#4",
+   "span": 12
+  },
+  "lib-0607": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0608": {
+   "min": "Do#3",
+   "max": "La3",
+   "span": 8
+  },
+  "lib-0609": {
+   "min": "Do4",
+   "max": "Re5",
+   "span": 14
+  },
+  "lib-0610": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0611": {
+   "min": "Sol#3",
+   "max": "Mi4",
+   "span": 8
+  },
+  "lib-0612": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0613": {
+   "min": "Si3",
+   "max": "Do5",
+   "span": 13
+  },
+  "lib-0614": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0615": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0616": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0617": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0618": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0619": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0620": {
+   "min": "Mi3",
+   "max": "Sol#4",
+   "span": 16
+  },
+  "lib-0621": {
+   "min": "Re#3",
+   "max": "Sol4",
+   "span": 16
+  },
+  "lib-0622": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0623": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0624": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0625": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0626": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0627": {
+   "min": "Do#3",
+   "max": "Fa4",
+   "span": 16
+  },
+  "lib-0628": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "lib-0629": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0630": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0631": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0632": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0633": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0634": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0635": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0636": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0637": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0638": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0639": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "lib-0640": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0641": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0642": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0643": {
+   "min": "Fa4",
+   "max": "Do#5",
+   "span": 8
+  },
+  "lib-0644": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0645": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0646": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0647": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0648": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0649": {
+   "min": "Fa#3",
+   "max": "Re4",
+   "span": 8
+  },
+  "lib-0650": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0651": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0652": {
+   "min": "Si3",
+   "max": "Re#5",
+   "span": 16
+  },
+  "lib-0653": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0654": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0655": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0656": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0657": {
+   "min": "Sol3",
+   "max": "Re#4",
+   "span": 8
+  },
+  "lib-0658": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0659": {
+   "min": "Fa#4",
+   "max": "Mi5",
+   "span": 10
+  },
+  "lib-0660": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0661": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0662": {
+   "min": "Fa4",
+   "max": "Do#5",
+   "span": 8
+  },
+  "lib-0663": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0664": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0665": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0666": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0667": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0668": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0669": {
+   "min": "La#3",
+   "max": "Do#5",
+   "span": 15
+  },
+  "lib-0670": {
+   "min": "Si3",
+   "max": "Sol4",
+   "span": 8
+  },
+  "lib-0671": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0672": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0673": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0674": {
+   "min": "Re#3",
+   "max": "Fa#4",
+   "span": 15
+  },
+  "lib-0675": {
+   "min": "Sol3",
+   "max": "Sol#4",
+   "span": 13
+  },
+  "lib-0676": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0677": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0678": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0679": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0680": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0681": {
+   "min": "Sol4",
+   "max": "Re#5",
+   "span": 8
+  },
+  "lib-0682": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0683": {
+   "min": "Do#3",
+   "max": "Do#4",
+   "span": 12
+  },
+  "lib-0684": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0685": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0686": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "lib-0687": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0688": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0689": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0690": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0691": {
+   "min": "Si3",
+   "max": "La#4",
+   "span": 11
+  },
+  "lib-0692": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0693": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0694": {
+   "min": "Re4",
+   "max": "Si4",
+   "span": 9
+  },
+  "lib-0695": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0696": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0697": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0698": {
+   "min": "La#3",
+   "max": "Si4",
+   "span": 13
+  },
+  "lib-0699": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0700": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0701": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0702": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0703": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0704": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0705": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0706": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0707": {
+   "min": "Mi3",
+   "max": "Sol#4",
+   "span": 16
+  },
+  "lib-0708": {
+   "min": "Fa#4",
+   "max": "Mi5",
+   "span": 10
+  },
+  "lib-0709": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0710": {
+   "min": "Re#4",
+   "max": "Do5",
+   "span": 9
+  },
+  "lib-0711": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0712": {
+   "min": "Fa#4",
+   "max": "Mi5",
+   "span": 10
+  },
+  "lib-0713": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0714": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0715": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0716": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0717": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "lib-0718": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0719": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0720": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0721": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0722": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0723": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0724": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0725": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0726": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0727": {
+   "min": "Fa3",
+   "max": "Mi4",
+   "span": 11
+  },
+  "lib-0728": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0729": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0730": {
+   "min": "Re#3",
+   "max": "Do4",
+   "span": 9
+  },
+  "lib-0731": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0732": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0733": {
+   "min": "Fa#3",
+   "max": "Re4",
+   "span": 8
+  },
+  "lib-0734": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0735": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0736": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0737": {
+   "min": "Re#4",
+   "max": "Si4",
+   "span": 8
+  },
+  "lib-0738": {
+   "min": "Fa4",
+   "max": "Si4",
+   "span": 6
+  },
+  "lib-0739": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0740": {
+   "min": "Fa4",
+   "max": "Re5",
+   "span": 9
+  },
+  "lib-0741": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0742": {
+   "min": "Sol3",
+   "max": "Sol#4",
+   "span": 13
+  },
+  "lib-0743": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0744": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "lib-0745": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0746": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0747": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0748": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0749": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0750": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0751": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0752": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0753": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "lib-0754": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0755": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0756": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0757": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0758": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0759": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0760": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0761": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0762": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0763": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0764": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0765": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0766": {
+   "min": "Sol3",
+   "max": "La4",
+   "span": 14
+  },
+  "lib-0767": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0768": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0769": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0770": {
+   "min": "Sol#4",
+   "max": "Mi5",
+   "span": 8
+  },
+  "lib-0771": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0772": {
+   "min": "La#3",
+   "max": "Do#5",
+   "span": 15
+  },
+  "lib-0773": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0774": {
+   "min": "Do4",
+   "max": "Sol#4",
+   "span": 8
+  },
+  "lib-0775": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0776": {
+   "min": "Do#3",
+   "max": "Re4",
+   "span": 13
+  },
+  "lib-0777": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0778": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0779": {
+   "min": "Do#3",
+   "max": "Re4",
+   "span": 13
+  },
+  "lib-0780": {
+   "min": "Re#4",
+   "max": "Do#5",
+   "span": 10
+  },
+  "lib-0781": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0782": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0783": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0784": {
+   "min": "Do3",
+   "max": "Re#4",
+   "span": 15
+  },
+  "lib-0785": {
+   "min": "Re3",
+   "max": "Si3",
+   "span": 9
+  },
+  "lib-0786": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0787": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0788": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0789": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0790": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0791": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0792": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0793": {
+   "min": "Mi3",
+   "max": "Mi4",
+   "span": 12
+  },
+  "lib-0794": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "lib-0795": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0796": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0797": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "lib-0798": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0799": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0800": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0801": {
+   "min": "Re4",
+   "max": "Re#5",
+   "span": 13
+  },
+  "lib-0802": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0803": {
+   "min": "Si3",
+   "max": "Sol#4",
+   "span": 9
+  },
+  "lib-0804": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0805": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0806": {
+   "min": "Re#3",
+   "max": "Si3",
+   "span": 8
+  },
+  "lib-0807": {
+   "min": "Fa#4",
+   "max": "Re5",
+   "span": 8
+  },
+  "lib-0808": {
+   "min": "Re3",
+   "max": "Do4",
+   "span": 10
+  },
+  "lib-0809": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0810": {
+   "min": "Re3",
+   "max": "Si3",
+   "span": 9
+  },
+  "lib-0811": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0812": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0813": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0814": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0815": {
+   "min": "Re3",
+   "max": "Mi4",
+   "span": 14
+  },
+  "lib-0816": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0817": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0818": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0819": {
+   "min": "Si3",
+   "max": "Sol4",
+   "span": 8
+  },
+  "lib-0820": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0821": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0822": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0823": {
+   "min": "Do#4",
+   "max": "Do#5",
+   "span": 12
+  },
+  "lib-0824": {
+   "min": "Fa#4",
+   "max": "Mi5",
+   "span": 10
+  },
+  "lib-0825": {
+   "min": "Do#4",
+   "max": "Mi5",
+   "span": 15
+  },
+  "lib-0826": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0827": {
+   "min": "Re4",
+   "max": "Do#5",
+   "span": 11
+  },
+  "lib-0828": {
+   "min": "La3",
+   "max": "Do5",
+   "span": 15
+  },
+  "lib-0829": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0830": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0831": {
+   "min": "Re#3",
+   "max": "Do4",
+   "span": 9
+  },
+  "lib-0832": {
+   "min": "Do#3",
+   "max": "Mi4",
+   "span": 15
+  },
+  "lib-0833": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0834": {
+   "min": "Re#4",
+   "max": "Si4",
+   "span": 8
+  },
+  "lib-0835": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0836": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0837": {
+   "min": "Fa3",
+   "max": "Re#4",
+   "span": 10
+  },
+  "lib-0838": {
+   "min": "Si3",
+   "max": "Si4",
+   "span": 12
+  },
+  "lib-0839": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0840": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0841": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0842": {
+   "min": "Re#3",
+   "max": "Do4",
+   "span": 9
+  },
+  "lib-0843": {
+   "min": "La3",
+   "max": "Fa#4",
+   "span": 9
+  },
+  "lib-0844": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0845": {
+   "min": "Sol4",
+   "max": "Mi5",
+   "span": 9
+  },
+  "lib-0846": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0847": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0848": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0849": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0850": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0851": {
+   "min": "Fa3",
+   "max": "Fa#4",
+   "span": 13
+  },
+  "lib-0852": {
+   "min": "Mi3",
+   "max": "Fa#4",
+   "span": 14
+  },
+  "lib-0853": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0854": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0855": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0856": {
+   "min": "Sol4",
+   "max": "Do5",
+   "span": 5
+  },
+  "lib-0857": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0858": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0859": {
+   "min": "La3",
+   "max": "Re5",
+   "span": 17
+  },
+  "lib-0860": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0861": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0862": {
+   "min": "Do4",
+   "max": "La#4",
+   "span": 10
+  },
+  "lib-0863": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0864": {
+   "min": "Fa#3",
+   "max": "La4",
+   "span": 15
+  },
+  "lib-0865": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0866": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0867": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0868": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0869": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0870": {
+   "min": "Sol4",
+   "max": "Re5",
+   "span": 7
+  },
+  "lib-0871": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0872": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0873": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0874": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0875": {
+   "min": "La#3",
+   "max": "Fa#4",
+   "span": 8
+  },
+  "lib-0876": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "lib-0877": {
+   "min": "Re3",
+   "max": "Fa4",
+   "span": 15
+  },
+  "lib-0878": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0879": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "lib-0880": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0881": {
+   "min": "Re4",
+   "max": "Do5",
+   "span": 10
+  },
+  "lib-0882": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0883": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0884": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "lib-0885": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0886": {
+   "min": "Re3",
+   "max": "Si3",
+   "span": 9
+  },
+  "lib-0887": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0888": {
+   "min": "Sol4",
+   "max": "Re#5",
+   "span": 8
+  },
+  "lib-0889": {
+   "min": "Re3",
+   "max": "Mi4",
+   "span": 14
+  },
+  "lib-0890": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0891": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0892": {
+   "min": "Do#4",
+   "max": "La4",
+   "span": 8
+  },
+  "lib-0893": {
+   "min": "Re4",
+   "max": "Re#5",
+   "span": 13
+  },
+  "lib-0894": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0895": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0896": {
+   "min": "Fa3",
+   "max": "Do#4",
+   "span": 8
+  },
+  "lib-0897": {
+   "min": "Fa#3",
+   "max": "Do#4",
+   "span": 7
+  },
+  "lib-0898": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "lib-0899": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "lib-0900": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "lib-0901": {
+   "min": "Fa#4",
+   "max": "Re5",
+   "span": 8
+  },
+  "lib-0902": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0903": {
+   "min": "Mi3",
+   "max": "Fa4",
+   "span": 13
+  },
+  "lib-0904": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "lib-0905": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0906": {
+   "min": "La3",
+   "max": "Do#5",
+   "span": 16
+  },
+  "lib-0907": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0908": {
+   "min": "La3",
+   "max": "Si4",
+   "span": 14
+  },
+  "lib-0909": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "lib-0910": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0911": {
+   "min": "Re3",
+   "max": "Fa#4",
+   "span": 16
+  },
+  "lib-0912": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0913": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0914": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0915": {
+   "min": "Fa#3",
+   "max": "Re4",
+   "span": 8
+  },
+  "lib-0916": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0917": {
+   "min": "Do#3",
+   "max": "Si3",
+   "span": 10
+  },
+  "lib-0918": {
+   "min": "Fa3",
+   "max": "Re#4",
+   "span": 10
+  },
+  "lib-0919": {
+   "min": "Do4",
+   "max": "Do5",
+   "span": 12
+  },
+  "lib-0920": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0921": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "lib-0922": {
+   "min": "Re#3",
+   "max": "Mi4",
+   "span": 13
+  },
+  "lib-0923": {
+   "min": "Sol3",
+   "max": "Si4",
+   "span": 16
+  },
+  "lib-0924": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0925": {
+   "min": "Sol#3",
+   "max": "Do5",
+   "span": 16
+  },
+  "lib-0926": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0927": {
+   "min": "Fa3",
+   "max": "Sol#4",
+   "span": 15
+  },
+  "lib-0928": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0929": {
+   "min": "Mi3",
+   "max": "Si3",
+   "span": 7
+  },
+  "lib-0930": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0931": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0932": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0933": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0934": {
+   "min": "Re3",
+   "max": "Sol4",
+   "span": 17
+  },
+  "lib-0935": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0936": {
+   "min": "Re4",
+   "max": "Re5",
+   "span": 12
+  },
+  "lib-0937": {
+   "min": "Do#3",
+   "max": "La#3",
+   "span": 9
+  },
+  "lib-0938": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "lib-0939": {
+   "min": "Si3",
+   "max": "Fa#4",
+   "span": 7
+  },
+  "lib-0940": {
+   "min": "Fa#3",
+   "max": "La4",
+   "span": 15
+  },
+  "lib-0941": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0942": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0943": {
+   "min": "Sol#3",
+   "max": "La#4",
+   "span": 14
+  },
+  "lib-0944": {
+   "min": "Fa#3",
+   "max": "Sol#4",
+   "span": 14
+  },
+  "lib-0945": {
+   "min": "Re3",
+   "max": "La#3",
+   "span": 8
+  },
+  "lib-0946": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0947": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0948": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0949": {
+   "min": "Si3",
+   "max": "La4",
+   "span": 10
+  },
+  "lib-0950": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0951": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "lib-0952": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "lib-0953": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0954": {
+   "min": "La#3",
+   "max": "Fa4",
+   "span": 7
+  },
+  "lib-0955": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "lib-0956": {
+   "min": "Do4",
+   "max": "Do#5",
+   "span": 13
+  },
+  "lib-0957": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "lib-0958": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "lib-0959": {
+   "min": "Fa#3",
+   "max": "Re#4",
+   "span": 9
+  },
+  "lib-0960": {
+   "min": "Mi3",
+   "max": "Sol4",
+   "span": 15
+  },
+  "lib-0961": {
+   "min": "La#3",
+   "max": "Sol4",
+   "span": 9
+  },
+  "lib-0962": {
+   "min": "La3",
+   "max": "Do5",
+   "span": 15
+  },
+  "lib-0963": {
+   "min": "Sol3",
+   "max": "Do#4",
+   "span": 6
+  },
+  "lib-0964": {
+   "min": "Mi4",
+   "max": "Do#5",
+   "span": 9
+  },
+  "lib-0965": {
+   "min": "La#3",
+   "max": "Re#4",
+   "span": 5
+  },
+  "lib-0966": {
+   "min": "Mi4",
+   "max": "Mi5",
+   "span": 12
+  },
+  "lib-0967": {
+   "min": "Fa3",
+   "max": "Sol4",
+   "span": 14
+  },
+  "lib-0968": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0969": {
+   "min": "Mi4",
+   "max": "Do#5",
+   "span": 9
+  },
+  "lib-0970": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "lib-0971": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "lib-0972": {
+   "min": "Sol#3",
+   "max": "Do#5",
+   "span": 17
+  },
+  "lib-0973": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0974": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0975": {
+   "min": "La#3",
+   "max": "Do5",
+   "span": 14
+  },
+  "lib-0976": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "lib-0977": {
+   "min": "Mi3",
+   "max": "Do#4",
+   "span": 9
+  },
+  "lib-0978": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "lib-0979": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "lib-0980": {
+   "min": "Do#3",
+   "max": "Fa#4",
+   "span": 17
+  },
+  "lib-0981": {
+   "min": "Re#4",
+   "max": "Re#5",
+   "span": 12
+  },
+  "lib-0982": {
+   "min": "Mi4",
+   "max": "Re5",
+   "span": 10
+  },
+  "lib-0983": {
+   "min": "Do3",
+   "max": "Do4",
+   "span": 12
+  },
+  "lib-0984": {
+   "min": "La#3",
+   "max": "Re#5",
+   "span": 17
+  },
+  "lib-0985": {
+   "min": "Sol3",
+   "max": "Sol4",
+   "span": 12
+  },
+  "lib-0986": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "lib-0987": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "lib-0988": {
+   "min": "Do#4",
+   "max": "Re#5",
+   "span": 14
+  },
+  "lib-0989": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "lib-0990": {
+   "min": "Do#4",
+   "max": "Si4",
+   "span": 10
+  },
+  "lib-0991": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "lib-0992": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "lib-0993": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "lib-0994": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "lib-0995": {
+   "min": "La3",
+   "max": "La4",
+   "span": 12
+  },
+  "lib-0996": {
+   "min": "Fa3",
+   "max": "La4",
+   "span": 16
+  },
+  "lib-0997": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-0998": {
+   "min": "Re3",
+   "max": "Mi4",
+   "span": 14
+  },
+  "lib-0999": {
+   "min": "Fa#3",
+   "max": "Si4",
+   "span": 17
+  },
+  "lib-1000": {
+   "min": "Do3",
+   "max": "La#3",
+   "span": 10
+  },
+  "20261209-3": {
+   "min": "Re#4",
+   "max": "Mi5",
+   "span": 13
+  },
+  "20261209-2": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "20261209-1": {
+   "min": "Sol#3",
+   "max": "Sol#4",
+   "span": 12
+  },
+  "20261208-3": {
+   "min": "Fa3",
+   "max": "La#4",
+   "span": 17
+  },
+  "20261208-2": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "20261208-1": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "20261207-3": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "20261207-2": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "20261207-1": {
+   "min": "La3",
+   "max": "Sol4",
+   "span": 10
+  },
+  "20261206-3": {
+   "min": "Fa4",
+   "max": "Re#5",
+   "span": 10
+  },
+  "20261206-2": {
+   "min": "Fa#3",
+   "max": "Sol4",
+   "span": 13
+  },
+  "20261206-1": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "20261205-3": {
+   "min": "Si3",
+   "max": "Mi5",
+   "span": 17
+  },
+  "20261205-2": {
+   "min": "Re#3",
+   "max": "Do#4",
+   "span": 10
+  },
+  "20261205-1": {
+   "min": "Re4",
+   "max": "Mi5",
+   "span": 14
+  },
+  "20261204-3": {
+   "min": "Re#4",
+   "max": "Do5",
+   "span": 9
+  },
+  "20261204-2": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "20261204-1": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  },
+  "20261203-3": {
+   "min": "Do3",
+   "max": "Sol#3",
+   "span": 8
+  },
+  "20261203-2": {
+   "min": "Sol3",
+   "max": "Fa4",
+   "span": 10
+  },
+  "20261203-1": {
+   "min": "Re#3",
+   "max": "Re#4",
+   "span": 12
+  },
+  "20261202-3": {
+   "min": "Sol#3",
+   "max": "Si4",
+   "span": 15
+  },
+  "20261202-2": {
+   "min": "Sol3",
+   "max": "Do5",
+   "span": 17
+  },
+  "20261202-1": {
+   "min": "Re#3",
+   "max": "Sol#4",
+   "span": 17
+  },
+  "20261201-3": {
+   "min": "Sol3",
+   "max": "Re#4",
+   "span": 8
+  },
+  "20261201-2": {
+   "min": "Mi3",
+   "max": "La4",
+   "span": 17
+  },
+  "20261201-1": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "20261130-3": {
+   "min": "Fa#3",
+   "max": "Fa#4",
+   "span": 12
+  },
+  "20261130-2": {
+   "min": "Re#4",
+   "max": "Do#5",
+   "span": 10
+  },
+  "20261130-1": {
+   "min": "Mi3",
+   "max": "Do4",
+   "span": 8
+  },
+  "20261129-3": {
+   "min": "La#3",
+   "max": "La#4",
+   "span": 12
+  },
+  "20261129-2": {
+   "min": "Sol#3",
+   "max": "Fa4",
+   "span": 9
+  },
+  "20261129-1": {
+   "min": "Do3",
+   "max": "Fa4",
+   "span": 17
+  },
+  "20261128-3": {
+   "min": "Mi4",
+   "max": "La4",
+   "span": 5
+  },
+  "20261128-2": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "20261128-1": {
+   "min": "Do3",
+   "max": "Mi4",
+   "span": 16
+  },
+  "20261127-3": {
+   "min": "Re#3",
+   "max": "Fa4",
+   "span": 14
+  },
+  "20261127-2": {
+   "min": "La3",
+   "max": "Fa4",
+   "span": 8
+  },
+  "20261127-1": {
+   "min": "Fa3",
+   "max": "Fa4",
+   "span": 12
+  },
+  "20261126-9": {
+   "min": "Re3",
+   "max": "Re4",
+   "span": 12
+  },
+  "20261126-8": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "20261126-7": {
+   "min": "La#3",
+   "max": "Sol#4",
+   "span": 10
+  },
+  "20261126-6": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "20261126-5": {
+   "min": "Mi3",
+   "max": "Re4",
+   "span": 10
+  },
+  "20261126-4": {
+   "min": "Sol3",
+   "max": "La#4",
+   "span": 15
+  },
+  "20261126-3": {
+   "min": "Si3",
+   "max": "Re5",
+   "span": 15
+  },
+  "20261126-2": {
+   "min": "Mi4",
+   "max": "Do5",
+   "span": 8
+  },
+  "20261126-12": {
+   "min": "Si3",
+   "max": "Do#5",
+   "span": 14
+  },
+  "20261126-11": {
+   "min": "Sol3",
+   "max": "Re#4",
+   "span": 8
+  },
+  "20261126-10": {
+   "min": "La3",
+   "max": "La#4",
+   "span": 13
+  },
+  "20261126-1": {
+   "min": "Sol#3",
+   "max": "Fa#4",
+   "span": 10
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "motor": "voz_paginas_en_huecos",
+ "firma": "— Estudio, Especialista en canciones de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "canciones": 1051,
+  "sin_pagina_en": 1051,
+  "primeras": [
+   "songs/electric-city.html",
+   "songs/wild-light.html",
+   "songs/quiet-fire.html",
+   "songs/northern-tide.html",
+   "songs/electric-glow.html",
+   "songs/burning-horizon.html",
+   "songs/golden-echo.html",
+   "songs/fearless-heartbeat.html",
+   "songs/endless-reflection.html",
+   "songs/quiet-rain.html"
+  ]
+ }
+}

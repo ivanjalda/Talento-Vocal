@@ -1,0 +1,5 @@
+<script>/* Prueba A/B (propuesta): se activa solo con consentimiento y reparte por hash estable */
+(function(){try{if(localStorage.getItem('c16_cookies')!=='si')return;var k='c16_ab',v=localStorage.getItem(k);
+if(!v){v=String(Math.floor(Math.random()*2));localStorage.setItem(k,v)}
+var h=document.querySelector('h1[data-ab]');if(h&&h.dataset['v'+v]){h.textContent=h.dataset['v'+v]}
+if(window.c16)window.c16.evento('ab_vista',{variante:'v'+v});}catch(e){}})();</script>

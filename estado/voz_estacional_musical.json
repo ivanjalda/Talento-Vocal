@@ -1,0 +1,38 @@
+{
+ "motor": "voz_estacional_musical",
+ "firma": "— Estudio, Especialista en canciones de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "proximas": [
+   [
+    "2026-12-01",
+    "Navidad y fin de ano",
+    "Christmas and New Year",
+    0
+   ],
+   [
+    "2027-01-01",
+    "Ano nuevo, propositos",
+    "New year, resolutions",
+    156
+   ],
+   [
+    "2027-02-01",
+    "San Valentin / amor",
+    "Valentine's / love",
+    0
+   ],
+   [
+    "2027-03-15",
+    "Primavera y renovacion",
+    "Spring and renewal",
+    0
+   ]
+  ],
+  "temas_sin_cubrir": [
+   "navidad",
+   "san valentin",
+   "primavera"
+  ]
+ }
+}

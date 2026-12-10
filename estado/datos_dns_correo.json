@@ -1,0 +1,22 @@
+{
+ "motor": "datos_dns_correo",
+ "firma": "— Licencia, Legal y derechos de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "dominio": "singvoz.com",
+  "comprobaciones": {
+   "SPF": true,
+   "SPF incluye Brevo": false,
+   "DMARC": false,
+   "DKIM (mail._domainkey)": false,
+   "Codigo de Brevo": false,
+   "MX (recibe correo)": true
+  },
+  "faltan": [
+   "SPF incluye Brevo",
+   "DMARC",
+   "DKIM (mail._domainkey)",
+   "Codigo de Brevo"
+  ]
+ }
+}

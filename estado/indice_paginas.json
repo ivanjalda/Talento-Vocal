@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-09",
- "total": 1094,
+ "actualizado": "2026-12-10",
+ "total": 1097,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
   "canciones-genero/dance/index.html": "2026-12-09",
@@ -1095,7 +1095,10 @@
   "songs/theme-freedom/index.html": "2026-12-09",
   "songs/theme-second-chance/index.html": "2026-12-09",
   "songs/theme-self-love/index.html": "2026-12-09",
-  "songs/theme-summer/index.html": "2026-12-09"
+  "songs/theme-summer/index.html": "2026-12-09",
+  "canciones/20261209-1.html": "2026-12-10",
+  "canciones/20261209-2.html": "2026-12-10",
+  "canciones/20261209-3.html": "2026-12-10"
  },
  "hash": {
   "canciones-genero/balada/index.html": "6dcedf91",
@@ -1150,16 +1153,19 @@
   "canciones/20261205-1.html": "2a92dbaa",
   "canciones/20261205-2.html": "34ace963",
   "canciones/20261205-3.html": "8b8d5bae",
-  "canciones/20261206-1.html": "6c675b09",
-  "canciones/20261206-2.html": "0842f7f1",
-  "canciones/20261206-3.html": "28f500e6",
+  "canciones/20261206-1.html": "7555aeeb",
+  "canciones/20261206-2.html": "66d67761",
+  "canciones/20261206-3.html": "c6beedb5",
   "canciones/20261207-1.html": "f404ffe0",
   "canciones/20261207-2.html": "f9a84629",
   "canciones/20261207-3.html": "c9c78645",
-  "canciones/20261208-1.html": "dbf4eb74",
-  "canciones/20261208-2.html": "268dffcb",
-  "canciones/20261208-3.html": "cdc8a46a",
-  "canciones/index.html": "6a4b66d4",
+  "canciones/20261208-1.html": "aac60cb7",
+  "canciones/20261208-2.html": "d70949e9",
+  "canciones/20261208-3.html": "88c0a824",
+  "canciones/20261209-1.html": "9cae5ad9",
+  "canciones/20261209-2.html": "78a0b860",
+  "canciones/20261209-3.html": "59099f93",
+  "canciones/index.html": "8ef4315e",
   "canciones/lib-0001.html": "b2c1156a",
   "canciones/lib-0002.html": "6bc9f4f8",
   "canciones/lib-0003.html": "3e4c1e38",
@@ -2160,7 +2166,7 @@
   "canciones/lib-0998.html": "1463c0da",
   "canciones/lib-0999.html": "28204de8",
   "canciones/lib-1000.html": "8f02f93a",
-  "en/index.html": "e97ab6a0",
+  "en/index.html": "c6a6a71d",
   "guias/autotune-gratis-online.html": "0a63db30",
   "guias/canciones-sin-copyright-para-tiktok.html": "b866ed24",
   "guias/como-cantar-mejor.html": "0958e2de",
@@ -2177,7 +2183,7 @@
   "guides/royalty-free-songs-for-tiktok.html": "0ed096f6",
   "guides/vocal-range-test.html": "2561d516",
   "guides/voice-type-test.html": "876573f7",
-  "index.html": "4ee09d69",
+  "index.html": "bd93a080",
   "legal.html": "7f3d32fe",
   "songs/ballad/index.html": "d62ad869",
   "songs/dance/index.html": "f2565555",
@@ -2193,7 +2199,15 @@
   "songs/theme-self-love/index.html": "915e5b34",
   "songs/theme-summer/index.html": "e5610505"
  },
- "nuevas_hoy": [],
+ "nuevas_hoy": [
+  "canciones/20261209-1.html",
+  "canciones/20261209-2.html",
+  "canciones/20261209-3.html"
+ ],
  "borradas_hoy": [],
- "nuevas_7d": []
+ "nuevas_7d": [
+  "canciones/20261209-1.html",
+  "canciones/20261209-2.html",
+  "canciones/20261209-3.html"
+ ]
 }

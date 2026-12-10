@@ -1,0 +1,37 @@
+{
+ "motor": "cro_landings_canal",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "canales": 6,
+  "sin_pagina_propia": [
+   "pinterest"
+  ],
+  "enlaces": [
+   [
+    "tiktok",
+    "https://singvoz.com/guias/canciones-sin-copyright-para-tiktok.html?utm_source=tiktok&utm_medium=social&utm_campaign=landing"
+   ],
+   [
+    "instagram",
+    "https://singvoz.com/en/?utm_source=instagram&utm_medium=social&utm_campaign=landing"
+   ],
+   [
+    "youtube_shorts",
+    "https://singvoz.com/guias/canciones-sin-copyright-para-tiktok.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=landing"
+   ],
+   [
+    "pinterest",
+    "https://singvoz.com/#planes?utm_source=pinterest&utm_medium=social&utm_campaign=landing"
+   ],
+   [
+    "facebook",
+    "https://singvoz.com/canciones-genero/balada/?utm_source=facebook&utm_medium=social&utm_campaign=landing"
+   ],
+   [
+    "telegram",
+    "https://singvoz.com/en/?utm_source=telegram&utm_medium=social&utm_campaign=landing"
+   ]
+  ]
+ }
+}

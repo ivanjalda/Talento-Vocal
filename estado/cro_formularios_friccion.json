@@ -1,0 +1,11 @@
+{
+ "motor": "cro_formularios_friccion",
+ "firma": "— Estribillo, Jefe de conversion de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "formularios": 2,
+  "con_mas_de_4_campos": 0,
+  "piden_telefono": 0,
+  "sin_aviso_privacidad": 2
+ }
+}

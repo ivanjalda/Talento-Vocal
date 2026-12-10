@@ -1,0 +1,6312 @@
+{
+ "obras": {
+  "lib-0001": {
+   "huella": "9b4b7c71e4b91de0fb5dc12012f538d2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento a contraluz",
+   "completa": true
+  },
+  "lib-0002": {
+   "huella": "b3dc442088dbab1062c817f797bf9870",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo infinito",
+   "completa": true
+  },
+  "lib-0003": {
+   "huella": "90bcb1306c689a5e8330fd8626c32264",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de papel",
+   "completa": true
+  },
+  "lib-0004": {
+   "huella": "220e187e1a293082586ce095168f392b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de verano",
+   "completa": true
+  },
+  "lib-0005": {
+   "huella": "997c3a2d3b788ed390796fe2fedba86e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido sin frenos",
+   "completa": true
+  },
+  "lib-0006": {
+   "huella": "e547c14dd6011660f4bd64959e2582b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego del sur",
+   "completa": true
+  },
+  "lib-0007": {
+   "huella": "f85a42de00ea71e5618cfc9476fd3956",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo sin miedo",
+   "completa": true
+  },
+  "lib-0008": {
+   "huella": "d9a3a2606b8a12cfb794f55981721673",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo libre",
+   "completa": true
+  },
+  "lib-0009": {
+   "huella": "2520d4d7dcee82e84cb56a029cfa2268",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo encendido",
+   "completa": true
+  },
+  "lib-0010": {
+   "huella": "e09ee10308e06d13045710710727d7a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna del sur",
+   "completa": true
+  },
+  "lib-0011": {
+   "huella": "2d0a4d5f6dfce8f9741ec6dfbd71fc20",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz infinita",
+   "completa": true
+  },
+  "lib-0012": {
+   "huella": "5ef905a52cc570b99b944440bb411bb6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella al amanecer",
+   "completa": true
+  },
+  "lib-0013": {
+   "huella": "c6f70f59a7efbeaf4392e2bb7f3c5a7a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego encendido",
+   "completa": true
+  },
+  "lib-0014": {
+   "huella": "8499b42ebf220866dde785f725a1e580",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio en la piel",
+   "completa": true
+  },
+  "lib-0015": {
+   "huella": "c1854e7050b17775da03b648123e8e0f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora infinita",
+   "completa": true
+  },
+  "lib-0016": {
+   "huella": "d1420c7184c4d7b531e90d397e2216c9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino en el aire",
+   "completa": true
+  },
+  "lib-0017": {
+   "huella": "65a20197bcc7156ce7318df997e86cb1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de verano",
+   "completa": true
+  },
+  "lib-0018": {
+   "huella": "d4db686d713fa8df0486353b6daa617c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de fuego",
+   "completa": true
+  },
+  "lib-0019": {
+   "huella": "493029b16d5e77ee9b7ca496d3913f75",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de terciopelo",
+   "completa": true
+  },
+  "lib-0020": {
+   "huella": "c0545a5f51fb82a86e056674e81abf71",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de neón",
+   "completa": true
+  },
+  "lib-0021": {
+   "huella": "a0addd2ec9543e7f65047542df94c350",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción bajo la lluvia",
+   "completa": true
+  },
+  "lib-0022": {
+   "huella": "2fef7cdb7ab0814b0ac845727e9e1b48",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella sin frenos",
+   "completa": true
+  },
+  "lib-0023": {
+   "huella": "5aa2d69301c3cc01822ece8e2fc31202",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de verano",
+   "completa": true
+  },
+  "lib-0024": {
+   "huella": "c87b1a9789294131900f4546ee64abe4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora en la piel",
+   "completa": true
+  },
+  "lib-0025": {
+   "huella": "e57be045192b7fc47d4a7797fb3a8b63",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño en mi voz",
+   "completa": true
+  },
+  "lib-0026": {
+   "huella": "6df1bc2e0e55ecfa3419a6cce5548bc7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción libre",
+   "completa": true
+  },
+  "lib-0027": {
+   "huella": "ae1b6ca393a3e0eac85789162d611239",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta libre",
+   "completa": true
+  },
+  "lib-0028": {
+   "huella": "1b76bab18a4b6d17ab6b12c5929c62c0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de terciopelo",
+   "completa": true
+  },
+  "lib-0029": {
+   "huella": "7aca1b922d853504e817c23d38bb768a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de plata",
+   "completa": true
+  },
+  "lib-0030": {
+   "huella": "619f0f5088ff235b6e83b25c30c46bb8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de plata",
+   "completa": true
+  },
+  "lib-0031": {
+   "huella": "6a5cc8e1a59f2ea5e6f7a82e0a0506ca",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz del sur",
+   "completa": true
+  },
+  "lib-0032": {
+   "huella": "c62ad611b1d77adf4e617100d7f35dc7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino libre",
+   "completa": true
+  },
+  "lib-0033": {
+   "huella": "45745a9393ce98d9dc47c8f21e3ee9d0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de cristal",
+   "completa": true
+  },
+  "lib-0034": {
+   "huella": "ff432e78bf6949c3da0785ffe2f6df46",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio en mi voz",
+   "completa": true
+  },
+  "lib-0035": {
+   "huella": "dae4e23214f04e7cd6242b24daaf7a29",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de medianoche",
+   "completa": true
+  },
+  "lib-0036": {
+   "huella": "8d309015db620f687526becd7a591fa5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa brillante",
+   "completa": true
+  },
+  "lib-0037": {
+   "huella": "ebd8609486d5def00835eb50feb9da69",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de papel",
+   "completa": true
+  },
+  "lib-0038": {
+   "huella": "186cd4e63a13774c90692884f3a60a77",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo encendido",
+   "completa": true
+  },
+  "lib-0039": {
+   "huella": "0c29cf18e9bf816fb06e988d7890ccf5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino salvaje",
+   "completa": true
+  },
+  "lib-0040": {
+   "huella": "8f2daf02d3683598c06e33f36efdd32e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta bajo la lluvia",
+   "completa": true
+  },
+  "lib-0041": {
+   "huella": "2454bc9f24448bc9496ef2d5d0bec43b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche dorada",
+   "completa": true
+  },
+  "lib-0042": {
+   "huella": "90d2f724168095cb769f76f9b278292c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle al amanecer",
+   "completa": true
+  },
+  "lib-0043": {
+   "huella": "2994423f83cf51e80d9a3f54950a630c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera dorada",
+   "completa": true
+  },
+  "lib-0044": {
+   "huella": "7c88c0a3bc3f79a88db97f044c6bd4b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa a contraluz",
+   "completa": true
+  },
+  "lib-0045": {
+   "huella": "fad3b9db409841dd119d5fed7b7c43c1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano a contraluz",
+   "completa": true
+  },
+  "lib-0046": {
+   "huella": "68dca1a7a1a24a1e6ad9606051be7d43",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo dorado",
+   "completa": true
+  },
+  "lib-0047": {
+   "huella": "5f5240db80b4513eaea7a0b84e618b12",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada brillante",
+   "completa": true
+  },
+  "lib-0048": {
+   "huella": "d8312ceb3535d59528efa744e89a18a7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea infinita",
+   "completa": true
+  },
+  "lib-0049": {
+   "huella": "cf7deb139fa2fd0442efb5299dda0d52",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz encendida",
+   "completa": true
+  },
+  "lib-0050": {
+   "huella": "376c362311ed58eaac5e486b55daf8e7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de medianoche",
+   "completa": true
+  },
+  "lib-0051": {
+   "huella": "47e26b152d5466355313abe7a0dca375",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de neón",
+   "completa": true
+  },
+  "lib-0052": {
+   "huella": "6baef0b9678eb0e246a7cf5b9a7d9c38",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de invierno",
+   "completa": true
+  },
+  "lib-0053": {
+   "huella": "718c6fa384d7e24ddcca9bca6abcef4c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia dorada",
+   "completa": true
+  },
+  "lib-0054": {
+   "huella": "0fe51e42c4992d7f36f0fcf035136c2b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón sin frenos",
+   "completa": true
+  },
+  "lib-0055": {
+   "huella": "d848a4386b60aa8c4b35354015b2a64c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de verano",
+   "completa": true
+  },
+  "lib-0056": {
+   "huella": "16b95ba5ca0c0bd5c3d802d1fc35085f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante sin miedo",
+   "completa": true
+  },
+  "lib-0057": {
+   "huella": "0df7847925131534ac7c49b513a745e5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella perdida",
+   "completa": true
+  },
+  "lib-0058": {
+   "huella": "d83a9faf4fb8f2b09f255604e242d366",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera al amanecer",
+   "completa": true
+  },
+  "lib-0059": {
+   "huella": "49a76f2872f4795ebc191c6665cf592d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama eterna",
+   "completa": true
+  },
+  "lib-0060": {
+   "huella": "12a36af80d5b66d468320540b1571bed",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de terciopelo",
+   "completa": true
+  },
+  "lib-0061": {
+   "huella": "17f4dc8f85806895bbccb453608c3a94",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto a contraluz",
+   "completa": true
+  },
+  "lib-0062": {
+   "huella": "a26da48840a0dea3e178ccac574a7b27",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo al amanecer",
+   "completa": true
+  },
+  "lib-0063": {
+   "huella": "6aff857b8f25a5a95ace17ae2b646442",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea brillante",
+   "completa": true
+  },
+  "lib-0064": {
+   "huella": "74159a2477388426bb541bcb5332cf08",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón en la piel",
+   "completa": true
+  },
+  "lib-0065": {
+   "huella": "f47808bed19997e5370173bd2c1d1904",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción encendida",
+   "completa": true
+  },
+  "lib-0066": {
+   "huella": "39a227112ed2354865d5d8e7def8e2ad",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada a contraluz",
+   "completa": true
+  },
+  "lib-0067": {
+   "huella": "38f9f7f71b1f49219914d32a1d44f769",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa eterna",
+   "completa": true
+  },
+  "lib-0068": {
+   "huella": "780ef9078b5064c133cebe31ba21487a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama infinita",
+   "completa": true
+  },
+  "lib-0069": {
+   "huella": "528cc20d5885899be1f5d232eb6669dc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella en la piel",
+   "completa": true
+  },
+  "lib-0070": {
+   "huella": "68572cc0b3712d7a62102fe0dae9d55f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo salvaje",
+   "completa": true
+  },
+  "lib-0071": {
+   "huella": "fc75bbf6d790495f49ad279cb012cb3c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte en el aire",
+   "completa": true
+  },
+  "lib-0072": {
+   "huella": "26c28b35cacf09637db3a2fd029b11a9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo sin frenos",
+   "completa": true
+  },
+  "lib-0073": {
+   "huella": "b75761272465c771afc288b574fb46d1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco encendido",
+   "completa": true
+  },
+  "lib-0074": {
+   "huella": "320b00691ba5ac0a44ab10204289d9d3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama libre",
+   "completa": true
+  },
+  "lib-0075": {
+   "huella": "00b182438fbb843b51e1800c67e23632",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia del sur",
+   "completa": true
+  },
+  "lib-0076": {
+   "huella": "c49a03222125f1260d3d61e70a5b328e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz en el aire",
+   "completa": true
+  },
+  "lib-0077": {
+   "huella": "354d8ce1bc8be9c6f73e219883567b5c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto dorado",
+   "completa": true
+  },
+  "lib-0078": {
+   "huella": "77a4ac19a254738740bf54c60209f6b0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de neón",
+   "completa": true
+  },
+  "lib-0079": {
+   "huella": "b830f6d28193be03906b3380bfd36a81",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo libre",
+   "completa": true
+  },
+  "lib-0080": {
+   "huella": "97e794f7777e9d71a0426dfeee0c4d10",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama sincera",
+   "completa": true
+  },
+  "lib-0081": {
+   "huella": "9f407877000f7410605b83abda82bf90",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino del sur",
+   "completa": true
+  },
+  "lib-0082": {
+   "huella": "b31a858f632ffee24043f0c7efc50c24",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino a contraluz",
+   "completa": true
+  },
+  "lib-0083": {
+   "huella": "8cfb4623d8e5049fa42c77389bddf50d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de medianoche",
+   "completa": true
+  },
+  "lib-0084": {
+   "huella": "f1d1ebfe2187ad7bd4f4dab9c09a2a03",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea a contraluz",
+   "completa": true
+  },
+  "lib-0085": {
+   "huella": "547265934479b8c6c88c7ee9e2709c9d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad del sur",
+   "completa": true
+  },
+  "lib-0086": {
+   "huella": "2fedc4c83711cd6ffeaf8a3dadf0b770",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino brillante",
+   "completa": true
+  },
+  "lib-0087": {
+   "huella": "e52fce76cda9651bd21bbef6b924b68c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano nuevo",
+   "completa": true
+  },
+  "lib-0088": {
+   "huella": "08e87182f13b4a0a1eed395aa4d358bf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de papel",
+   "completa": true
+  },
+  "lib-0089": {
+   "huella": "38bcce0e529f827b77f5372de22471c3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco en mi voz",
+   "completa": true
+  },
+  "lib-0090": {
+   "huella": "48894f2ddf3347d0f0df096b2211809e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de cristal",
+   "completa": true
+  },
+  "lib-0091": {
+   "huella": "53689cd63e4df81c3efe1d9292a883b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de medianoche",
+   "completa": true
+  },
+  "lib-0092": {
+   "huella": "47878dfedad0a300df0d0c6a178771b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora perdida",
+   "completa": true
+  },
+  "lib-0093": {
+   "huella": "0f2dc6d6f2147bd0feaea768fb7264e1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de plata",
+   "completa": true
+  },
+  "lib-0094": {
+   "huella": "46d3fdaa25e20b979a727e3b81be77b3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño encendido",
+   "completa": true
+  },
+  "lib-0095": {
+   "huella": "1046d07aad3f74ad4f4853611ca49e86",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada eterna",
+   "completa": true
+  },
+  "lib-0096": {
+   "huella": "ca270510432d658af33b87d8b7a944a1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de invierno",
+   "completa": true
+  },
+  "lib-0097": {
+   "huella": "12b49ee25f7834a2e0772700699c12e9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento encendido",
+   "completa": true
+  },
+  "lib-0098": {
+   "huella": "89a3b65645a4d65da729f1f910b6acd8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de fuego",
+   "completa": true
+  },
+  "lib-0099": {
+   "huella": "54a0c94a219fc7e4922d60fa985b2ce8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo del sur",
+   "completa": true
+  },
+  "lib-0100": {
+   "huella": "32f0f111bb0ffc7f30f3f5316229437e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de plata",
+   "completa": true
+  },
+  "lib-0101": {
+   "huella": "6882354e415fdec43196a685511dc3a3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte bajo la lluvia",
+   "completa": true
+  },
+  "lib-0102": {
+   "huella": "cf2c0ef4a8d2d13013248fea5bf843ae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo encendido",
+   "completa": true
+  },
+  "lib-0103": {
+   "huella": "f8b518c24f48735bca3ecefe9bf6bbaf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de medianoche",
+   "completa": true
+  },
+  "lib-0104": {
+   "huella": "be7f3870d10e4cd5caced025dc824ab5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego sincero",
+   "completa": true
+  },
+  "lib-0105": {
+   "huella": "2cfae3f7dfc48ca4e6284edfcd49e1d8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio brillante",
+   "completa": true
+  },
+  "lib-0106": {
+   "huella": "5b94f334cb8f89c3295f05b82335f3c4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna bajo la lluvia",
+   "completa": true
+  },
+  "lib-0107": {
+   "huella": "78317c6b68410f4963f75ce618d5c95c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad nueva",
+   "completa": true
+  },
+  "lib-0108": {
+   "huella": "943cd00328a7b981ea58f82878061e4a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de verano",
+   "completa": true
+  },
+  "lib-0109": {
+   "huella": "92a9b7876e9c9b6a5c992e280c0a9d99",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido sin miedo",
+   "completa": true
+  },
+  "lib-0110": {
+   "huella": "ea99bf74a400902bafef97c760088cc1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta en mi voz",
+   "completa": true
+  },
+  "lib-0111": {
+   "huella": "78814b485431af7bb04df5cb270bf15b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo perdido",
+   "completa": true
+  },
+  "lib-0112": {
+   "huella": "63158a270b4370804a3202b772edb7bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto en el aire",
+   "completa": true
+  },
+  "lib-0113": {
+   "huella": "55b31eb5ee9257c9423b0074fb1092c4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de plata",
+   "completa": true
+  },
+  "lib-0114": {
+   "huella": "7c5460f5ac341e00305f1ec52dfc278c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido encendido",
+   "completa": true
+  },
+  "lib-0115": {
+   "huella": "ab2636ae9da8f78f98bacf8303f3ffc9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia perdida",
+   "completa": true
+  },
+  "lib-0116": {
+   "huella": "54f56cb9507622d5e64a6fc7d1d881a3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción sin miedo",
+   "completa": true
+  },
+  "lib-0117": {
+   "huella": "b271d167bb6b0b1f1ea36c4f5636ae7d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño en el aire",
+   "completa": true
+  },
+  "lib-0118": {
+   "huella": "2bab07e1fc088594b48d2670ec0f87d7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta eterna",
+   "completa": true
+  },
+  "lib-0119": {
+   "huella": "244f895d64a4879eee18c155b7e5cb6c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo sin final",
+   "completa": true
+  },
+  "lib-0120": {
+   "huella": "79aa1dc551846c5b850d91c5969aba75",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola sin miedo",
+   "completa": true
+  },
+  "lib-0121": {
+   "huella": "d6dda4f1b0d279919a942c59fe054b3a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino sin miedo",
+   "completa": true
+  },
+  "lib-0122": {
+   "huella": "d4f040623c5c18b40268ad4daea90c3a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama al amanecer",
+   "completa": true
+  },
+  "lib-0123": {
+   "huella": "4e6f50823bba6b31c2a0a2957f99eefa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama a contraluz",
+   "completa": true
+  },
+  "lib-0124": {
+   "huella": "a127c790105eee825e0c628d8b037867",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella eterna",
+   "completa": true
+  },
+  "lib-0125": {
+   "huella": "80b603542864c20b11d96d4f2e8cb0af",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo en calma",
+   "completa": true
+  },
+  "lib-0126": {
+   "huella": "816a1bf6646eb6d8c92f5df31090aa14",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta infinita",
+   "completa": true
+  },
+  "lib-0127": {
+   "huella": "92c9cc4ac204801b978089b4fad32292",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo libre",
+   "completa": true
+  },
+  "lib-0128": {
+   "huella": "b64d34ef0f34b202a874925a185d3e09",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte eterno",
+   "completa": true
+  },
+  "lib-0129": {
+   "huella": "23697ec55d7c15c48118cedefb878e4c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de terciopelo",
+   "completa": true
+  },
+  "lib-0130": {
+   "huella": "32aafd9e764ea8255ac03f0a3219035b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad salvaje",
+   "completa": true
+  },
+  "lib-0131": {
+   "huella": "91b675bcf8485c7f958abe2e5855f04b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón brillante",
+   "completa": true
+  },
+  "lib-0132": {
+   "huella": "ac6669561e6ca35ceb8d83f25ae85da2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino dorado",
+   "completa": true
+  },
+  "lib-0133": {
+   "huella": "1ca94fc01e7d66b17feb924533b0186b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella dorada",
+   "completa": true
+  },
+  "lib-0134": {
+   "huella": "5991a41d3be3213da75338473b3745e1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de medianoche",
+   "completa": true
+  },
+  "lib-0135": {
+   "huella": "17753ee897647d05ee594f7fbdf3a858",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción del sur",
+   "completa": true
+  },
+  "lib-0136": {
+   "huella": "2584f8623ccd9ecbfdb900fca7cbb5f4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción en calma",
+   "completa": true
+  },
+  "lib-0137": {
+   "huella": "5dbfc1f35e6c6dfa20c7337d81477162",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella en la piel",
+   "completa": true
+  },
+  "lib-0138": {
+   "huella": "4af733c8cfa3cf3afd92a5017001e11f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche en la piel",
+   "completa": true
+  },
+  "lib-0139": {
+   "huella": "7fe9c5b7903863451a8c4ea40f9cfb34",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo al amanecer",
+   "completa": true
+  },
+  "lib-0140": {
+   "huella": "e4a9b9e33bb3cd80f81c11cf81368319",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de cristal",
+   "completa": true
+  },
+  "lib-0141": {
+   "huella": "3525d9848f61d0c9b803f935cf555f09",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo de medianoche",
+   "completa": true
+  },
+  "lib-0142": {
+   "huella": "2e9e2dccdd54d023544001c359153a47",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora salvaje",
+   "completa": true
+  },
+  "lib-0143": {
+   "huella": "6a31cb88e33ec966b84234d081bdea06",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de plata",
+   "completa": true
+  },
+  "lib-0144": {
+   "huella": "561859c8283f847a4cd768e0b8c966d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de fuego",
+   "completa": true
+  },
+  "lib-0145": {
+   "huella": "7b0635162932818459cc9690e6d34ed5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido brillante",
+   "completa": true
+  },
+  "lib-0146": {
+   "huella": "3680114a6163fa316f44cea74ebf6400",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento sin miedo",
+   "completa": true
+  },
+  "lib-0147": {
+   "huella": "3e53c426ba449f6ce9e7dab56dd03269",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego nuevo",
+   "completa": true
+  },
+  "lib-0148": {
+   "huella": "f3e70f080f8a6a50f89f89bf714b2b86",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante a contraluz",
+   "completa": true
+  },
+  "lib-0149": {
+   "huella": "1f96f7bbdeb2e49c6baa7c52afa7eccb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad brillante",
+   "completa": true
+  },
+  "lib-0150": {
+   "huella": "c9ab1906892f396040904f065505cd31",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz bajo la lluvia",
+   "completa": true
+  },
+  "lib-0151": {
+   "huella": "c86c89f8483e44c4ce449cdb78aa0cf6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino brillante",
+   "completa": true
+  },
+  "lib-0152": {
+   "huella": "99b69312df819919f7c535fb6aaa86fb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar en la piel",
+   "completa": true
+  },
+  "lib-0153": {
+   "huella": "cd8c55665c082fc05cebcb52b2a701c0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta brillante",
+   "completa": true
+  },
+  "lib-0154": {
+   "huella": "21ff7e3ae7f645e7318873d4b4ef70f6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de cristal",
+   "completa": true
+  },
+  "lib-0155": {
+   "huella": "c3f3165b3f4e8087dab761cb61de2060",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón en calma",
+   "completa": true
+  },
+  "lib-0156": {
+   "huella": "4974815d3ed84dcf467253b197b30c6d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de neón",
+   "completa": true
+  },
+  "lib-0157": {
+   "huella": "be1e72e8b9373efe74f2f497a49b7b94",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de papel",
+   "completa": true
+  },
+  "lib-0158": {
+   "huella": "611856bce846b5f2a405444e9a3f8d12",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso sin frenos",
+   "completa": true
+  },
+  "lib-0159": {
+   "huella": "99d734f0f4135901b65a4add50a03ecf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama en calma",
+   "completa": true
+  },
+  "lib-0160": {
+   "huella": "4930d9f57501f93d6d060ddd0a549d8b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche sincera",
+   "completa": true
+  },
+  "lib-0161": {
+   "huella": "cad95b75bb89028eb743cbb263f0dfa0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo dorado",
+   "completa": true
+  },
+  "lib-0162": {
+   "huella": "163e6a22991c69abe662424eec5cde67",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo sin miedo",
+   "completa": true
+  },
+  "lib-0163": {
+   "huella": "25dfb07314f2a16933ec3edd3b8f8899",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de invierno",
+   "completa": true
+  },
+  "lib-0164": {
+   "huella": "8b4779b47cc86ab8e8f34b6717a04436",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón eterno",
+   "completa": true
+  },
+  "lib-0165": {
+   "huella": "7de7ae4c2e25531da02641810c0a83b1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta perdida",
+   "completa": true
+  },
+  "lib-0166": {
+   "huella": "69ee92d396b48158f08b976fe28f05c4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino sin frenos",
+   "completa": true
+  },
+  "lib-0167": {
+   "huella": "11befb9d55c4370b2ef85d0f1c273a50",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna dorada",
+   "completa": true
+  },
+  "lib-0168": {
+   "huella": "44e1c8ac18b2cbb3e92aaef41eeef7fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna sincera",
+   "completa": true
+  },
+  "lib-0169": {
+   "huella": "c0609a7db38744d40b0dafe8ba2fe3fe",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de papel",
+   "completa": true
+  },
+  "lib-0170": {
+   "huella": "777f97981d97b7aa7d1db0c412656ea1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo sin frenos",
+   "completa": true
+  },
+  "lib-0171": {
+   "huella": "06286e9aa9fa696120dcf4bcc8cd0415",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano eterno",
+   "completa": true
+  },
+  "lib-0172": {
+   "huella": "49e26ebbfe98231b241de5392293f314",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de neón",
+   "completa": true
+  },
+  "lib-0173": {
+   "huella": "1cba30c728b9caabb6b7ebb7991b0186",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo a contraluz",
+   "completa": true
+  },
+  "lib-0174": {
+   "huella": "907156d52172299f4e7bd1b685d2734d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio del sur",
+   "completa": true
+  },
+  "lib-0175": {
+   "huella": "114c114a6b493dd9ea24e1e32732f717",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de fuego",
+   "completa": true
+  },
+  "lib-0176": {
+   "huella": "9ffcfdce08fd4fe60e0350163df03679",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino en calma",
+   "completa": true
+  },
+  "lib-0177": {
+   "huella": "70726e50b3d473d31971f29eac990f4f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de terciopelo",
+   "completa": true
+  },
+  "lib-0178": {
+   "huella": "1b5a661fbb860bd9dae3921b7f4dc99b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo encendido",
+   "completa": true
+  },
+  "lib-0179": {
+   "huella": "0adaecbd6062146093cc961997944594",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de fuego",
+   "completa": true
+  },
+  "lib-0180": {
+   "huella": "c15615157f2897c40451805a9553352c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de terciopelo",
+   "completa": true
+  },
+  "lib-0181": {
+   "huella": "1f09b86838d045157fa3de2ef5ef90c3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de cristal",
+   "completa": true
+  },
+  "lib-0182": {
+   "huella": "86ceef86e4b815975a2d326bfb222746",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta dorada",
+   "completa": true
+  },
+  "lib-0183": {
+   "huella": "36cb582fca508f6ddfa4ce34119088ba",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora dorada",
+   "completa": true
+  },
+  "lib-0184": {
+   "huella": "d985687d9fd0bacc9bc61234b384eeb2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso eterno",
+   "completa": true
+  },
+  "lib-0185": {
+   "huella": "e65eb71f6b82a72f7ebbfb494ec72b33",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle perdida",
+   "completa": true
+  },
+  "lib-0186": {
+   "huella": "17dda0040cb1c36f4c8937d68975174c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano de cristal",
+   "completa": true
+  },
+  "lib-0187": {
+   "huella": "b060563fdf5fe6a61229a633046ea6d4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella en calma",
+   "completa": true
+  },
+  "lib-0188": {
+   "huella": "9b692728d501526e67006a771e7ee59a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche infinita",
+   "completa": true
+  },
+  "lib-0189": {
+   "huella": "eb974b1c89fa49ddaa2848c1a9d9cb02",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción sin final",
+   "completa": true
+  },
+  "lib-0190": {
+   "huella": "0ab3702cf4fafa173095b2c07aa0a1e5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo en la piel",
+   "completa": true
+  },
+  "lib-0191": {
+   "huella": "02066a353a096abed50630a73e292e25",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta al amanecer",
+   "completa": true
+  },
+  "lib-0192": {
+   "huella": "372ea695765519580be70ae366da625b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano dorado",
+   "completa": true
+  },
+  "lib-0193": {
+   "huella": "bfe76f4bbbd78126a367ef85ae1a46aa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de plata",
+   "completa": true
+  },
+  "lib-0194": {
+   "huella": "a29d8152539c6e40aeb356dca45b43e6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola en la piel",
+   "completa": true
+  },
+  "lib-0195": {
+   "huella": "371aebda24ebc133a00467bdcaadcbc6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de terciopelo",
+   "completa": true
+  },
+  "lib-0196": {
+   "huella": "5cfe151f2ef40d6b173af4907b356e01",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño nuevo",
+   "completa": true
+  },
+  "lib-0197": {
+   "huella": "5704564c6565a377e896b8f712872adc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama encendida",
+   "completa": true
+  },
+  "lib-0198": {
+   "huella": "0b7d67d4d6d322751f401c7e5cc74054",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de fuego",
+   "completa": true
+  },
+  "lib-0199": {
+   "huella": "f31105d0e8cc60dedcd15e450a4d5a2a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de papel",
+   "completa": true
+  },
+  "lib-0200": {
+   "huella": "e68f2f3019033bfc92c8ddb83f017d51",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte infinito",
+   "completa": true
+  },
+  "lib-0201": {
+   "huella": "dae0ad1ee93d1f0be11e364e5edc350c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de neón",
+   "completa": true
+  },
+  "lib-0202": {
+   "huella": "dcbdd2abcc68e00d1babdb062f65cb66",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño sincero",
+   "completa": true
+  },
+  "lib-0203": {
+   "huella": "860a7ec658a6eec22e850c4ad3043cf6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de fuego",
+   "completa": true
+  },
+  "lib-0204": {
+   "huella": "12353d961b3a67505959c6b3a16095d2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de verano",
+   "completa": true
+  },
+  "lib-0205": {
+   "huella": "9a7f15ceb67768fa2306a7d919316f6e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama sin miedo",
+   "completa": true
+  },
+  "lib-0206": {
+   "huella": "fa3f5c1f86900674429e55132119bd92",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de papel",
+   "completa": true
+  },
+  "lib-0207": {
+   "huella": "2caa69788be445c9fcc35a32ac799124",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella sin miedo",
+   "completa": true
+  },
+  "lib-0208": {
+   "huella": "525a23677b8467749ade4afe2d6f4d65",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera a contraluz",
+   "completa": true
+  },
+  "lib-0209": {
+   "huella": "ed079c23847386d99e257c2cfb24d1e9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna a contraluz",
+   "completa": true
+  },
+  "lib-0210": {
+   "huella": "0c4d28d06f989951e70cfcf6225dec79",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de invierno",
+   "completa": true
+  },
+  "lib-0211": {
+   "huella": "b3c0dfa2ab6c3ab399b38c830e2b263e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta sin final",
+   "completa": true
+  },
+  "lib-0212": {
+   "huella": "6a37124e7cb1f43fb4cdc5c1c04ee29c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino bajo la lluvia",
+   "completa": true
+  },
+  "lib-0213": {
+   "huella": "db05100ef76b2b5259fc0d0c5a993e3f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de fuego",
+   "completa": true
+  },
+  "lib-0214": {
+   "huella": "9cc152794073cf0c3222455febbb4bce",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera eterna",
+   "completa": true
+  },
+  "lib-0215": {
+   "huella": "d6e6a9197ac5538d6c8f5db7008e5ff7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de terciopelo",
+   "completa": true
+  },
+  "lib-0216": {
+   "huella": "6ae5e5af2ad8669a9d052eba5dba1c0a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola a contraluz",
+   "completa": true
+  },
+  "lib-0217": {
+   "huella": "ae5f831d18599f139de8d5ef58561ecd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de neón",
+   "completa": true
+  },
+  "lib-0218": {
+   "huella": "4c8f5d92b217387c94934c6b878ef608",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama dorada",
+   "completa": true
+  },
+  "lib-0219": {
+   "huella": "bf7acd8fc62760351e18cfc4bf1290eb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella perdida",
+   "completa": true
+  },
+  "lib-0220": {
+   "huella": "223595086ba1d31a50e36a28a081f205",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera infinita",
+   "completa": true
+  },
+  "lib-0221": {
+   "huella": "dc42824052a600350da6807e09adfddf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella brillante",
+   "completa": true
+  },
+  "lib-0222": {
+   "huella": "d29ef389a5207e033c5078fc99865ecc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón en mi voz",
+   "completa": true
+  },
+  "lib-0223": {
+   "huella": "5ea2add858e3a8d6db009be6819dfa3b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche eterna",
+   "completa": true
+  },
+  "lib-0224": {
+   "huella": "4d4c1d217cb63afc9c2e08407de39760",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante al amanecer",
+   "completa": true
+  },
+  "lib-0225": {
+   "huella": "0109886095f75d687ca5abd6d8dd1cda",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta en el aire",
+   "completa": true
+  },
+  "lib-0226": {
+   "huella": "eb1d73305d060f7b2911e7e1bd48dfb0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia nueva",
+   "completa": true
+  },
+  "lib-0227": {
+   "huella": "ab66fe3962f8876071953293babe11d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de medianoche",
+   "completa": true
+  },
+  "lib-0228": {
+   "huella": "2b510b68b847304f2a76693b62f1a378",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de neón",
+   "completa": true
+  },
+  "lib-0229": {
+   "huella": "c12bfd77a7540c7be15bac32965d3d21",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo de fuego",
+   "completa": true
+  },
+  "lib-0230": {
+   "huella": "acf565da7df992a2235f41d1568eae9f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella en calma",
+   "completa": true
+  },
+  "lib-0231": {
+   "huella": "2bb8e120a56120ffb761899d91f55ab4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea sincera",
+   "completa": true
+  },
+  "lib-0232": {
+   "huella": "2e7acbbd73230bdcd414d1843cefbb3a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte en la piel",
+   "completa": true
+  },
+  "lib-0233": {
+   "huella": "03fe4d02ee486d4e429b10ce83809807",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle a contraluz",
+   "completa": true
+  },
+  "lib-0234": {
+   "huella": "8bf8bb07ae8d00f833dfa29a9aa4d86a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de medianoche",
+   "completa": true
+  },
+  "lib-0235": {
+   "huella": "5f2b7503d6be70fcf77a1fbe2a9c0665",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de cristal",
+   "completa": true
+  },
+  "lib-0236": {
+   "huella": "9fb9e0f0552bd60b62782ca5f547b795",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción sincera",
+   "completa": true
+  },
+  "lib-0237": {
+   "huella": "56f57d606646f4e33c370a20122c811a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo en el aire",
+   "completa": true
+  },
+  "lib-0238": {
+   "huella": "86a449add4f0a78c4217a25e2ecfdcb1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo sin final",
+   "completa": true
+  },
+  "lib-0239": {
+   "huella": "37a2f9e496435c9a2cf7f369e666ec79",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de medianoche",
+   "completa": true
+  },
+  "lib-0240": {
+   "huella": "4c93cb4b973853876fb2ff80b1a99ddd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de terciopelo",
+   "completa": true
+  },
+  "lib-0241": {
+   "huella": "a158c806482061904fb161a4edb4a0db",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de plata",
+   "completa": true
+  },
+  "lib-0242": {
+   "huella": "72e592428a234dd14049b070bcf69114",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de plata",
+   "completa": true
+  },
+  "lib-0243": {
+   "huella": "4fc22c3ccaece9103fbd3aec12ffe925",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella libre",
+   "completa": true
+  },
+  "lib-0244": {
+   "huella": "7d2a246bf533f0adec3ffcfea1a36129",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo sincero",
+   "completa": true
+  },
+  "lib-0245": {
+   "huella": "c5df35754020cbbff1a3275433fc20a0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta libre",
+   "completa": true
+  },
+  "lib-0246": {
+   "huella": "4bbae285e3d214f65379fe45cc65b054",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino sincero",
+   "completa": true
+  },
+  "lib-0247": {
+   "huella": "30a27368f7845916df8ef2dfcfd0ffd5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto brillante",
+   "completa": true
+  },
+  "lib-0248": {
+   "huella": "77240e88b417f81bd7ab92c9e865b1de",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola bajo la lluvia",
+   "completa": true
+  },
+  "lib-0249": {
+   "huella": "d279f0de58ac726b2844b3abab9d1ca6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia salvaje",
+   "completa": true
+  },
+  "lib-0250": {
+   "huella": "954d11b2588d446f6b0f3aa9fc4e1d22",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo brillante",
+   "completa": true
+  },
+  "lib-0251": {
+   "huella": "e532509ba25e5c2e66f2fbbeb727c9ea",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de papel",
+   "completa": true
+  },
+  "lib-0252": {
+   "huella": "1f874fbb643a848e3e6aaf4021e0ed9f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso sin final",
+   "completa": true
+  },
+  "lib-0253": {
+   "huella": "39207cafeabb1ac80d0971b84964317b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño en calma",
+   "completa": true
+  },
+  "lib-0254": {
+   "huella": "d0287a28fe11c393636a3ccb466bc727",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta eterna",
+   "completa": true
+  },
+  "lib-0255": {
+   "huella": "5003445495cfebfadabfa2ce613b330a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido sin final",
+   "completa": true
+  },
+  "lib-0256": {
+   "huella": "3a92a0eb7ccdbbd285951122612f3f39",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido eterno",
+   "completa": true
+  },
+  "lib-0257": {
+   "huella": "c27cdb0776cd850242d9d24424c71f71",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso perdido",
+   "completa": true
+  },
+  "lib-0258": {
+   "huella": "3fcf48e78d323f6cf3a992dbc8461aa6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción perdida",
+   "completa": true
+  },
+  "lib-0259": {
+   "huella": "06c49a9cf7c23b5baeb026d88322816e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de terciopelo",
+   "completa": true
+  },
+  "lib-0260": {
+   "huella": "f39207a4314644d606dc3870cc7a6c5c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de verano",
+   "completa": true
+  },
+  "lib-0261": {
+   "huella": "6f4b38ac7142d689f10cd72f0ecbed53",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de terciopelo",
+   "completa": true
+  },
+  "lib-0262": {
+   "huella": "467f49d4df1c5e49f3ea1236b32dc13a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera en calma",
+   "completa": true
+  },
+  "lib-0263": {
+   "huella": "c0fff1e2d9d6e689cf4ce98587fb4b3a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera perdida",
+   "completa": true
+  },
+  "lib-0264": {
+   "huella": "d6e13e8d4fa9e2fdccf238822b87210f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de fuego",
+   "completa": true
+  },
+  "lib-0265": {
+   "huella": "062026d398e0d743cf3ae608854a7d9c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo en el aire",
+   "completa": true
+  },
+  "lib-0266": {
+   "huella": "45166e3afdff0b3dabdc291fc18e9112",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora a contraluz",
+   "completa": true
+  },
+  "lib-0267": {
+   "huella": "a1b73b0517b0f87768913bcc9cde32cf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea dorada",
+   "completa": true
+  },
+  "lib-0268": {
+   "huella": "69c4e87eade9a5418826e5fbb4b590b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de neón",
+   "completa": true
+  },
+  "lib-0269": {
+   "huella": "27b96b389b3aac53b7a1584305512d58",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia sin miedo",
+   "completa": true
+  },
+  "lib-0270": {
+   "huella": "7c1d6c180ad361827415f19532061ca4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea nueva",
+   "completa": true
+  },
+  "lib-0271": {
+   "huella": "1eac6b489dc750a959b334528a9a70dd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo del sur",
+   "completa": true
+  },
+  "lib-0272": {
+   "huella": "0af9f17e0f75f452e0191e40ca4a2ff2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar sin miedo",
+   "completa": true
+  },
+  "lib-0273": {
+   "huella": "0de405c4f48dbfd0efef2ab76172154c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de neón",
+   "completa": true
+  },
+  "lib-0274": {
+   "huella": "cea0f7828cd9f49712c5b9fc0c6e068c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea sin final",
+   "completa": true
+  },
+  "lib-0275": {
+   "huella": "e2e1f84eaa400e14d3a1e5f86baccd75",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción salvaje",
+   "completa": true
+  },
+  "lib-0276": {
+   "huella": "200afcd91d0383c25d3edf20e0862626",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de verano",
+   "completa": true
+  },
+  "lib-0277": {
+   "huella": "957466c2a5fb2d4f3874c7975e6449aa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de neón",
+   "completa": true
+  },
+  "lib-0278": {
+   "huella": "430c511e7a3ddc72cc225a4da547c381",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento sin final",
+   "completa": true
+  },
+  "lib-0279": {
+   "huella": "83ce272720adad221ff7ee790f0a89d5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de cristal",
+   "completa": true
+  },
+  "lib-0280": {
+   "huella": "ca43a83021b514617e72c71b6dfed6b7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante infinito",
+   "completa": true
+  },
+  "lib-0281": {
+   "huella": "c27c61d57ddce7f646bc959bbde9efed",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa en la piel",
+   "completa": true
+  },
+  "lib-0282": {
+   "huella": "1f379dd082680509165ed457124b382a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo sin miedo",
+   "completa": true
+  },
+  "lib-0283": {
+   "huella": "99a4e9a0f6e2f43f202d34cbeba4c14a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón bajo la lluvia",
+   "completa": true
+  },
+  "lib-0284": {
+   "huella": "12189e75721b2525884cdf11ee0f3bd5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola en el aire",
+   "completa": true
+  },
+  "lib-0285": {
+   "huella": "8d7857e9ee99d11580e123d02683eaed",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia a contraluz",
+   "completa": true
+  },
+  "lib-0286": {
+   "huella": "bb41adaf717e3788a64dce379c727a6b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche a contraluz",
+   "completa": true
+  },
+  "lib-0287": {
+   "huella": "5402f0057ae29bfeabf17e911166c8da",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa en el aire",
+   "completa": true
+  },
+  "lib-0288": {
+   "huella": "13e2f047d840c8eb3bd3716ce7523e45",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea del sur",
+   "completa": true
+  },
+  "lib-0289": {
+   "huella": "f9203795a9f3f559e376cf487b2f6bd4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de fuego",
+   "completa": true
+  },
+  "lib-0290": {
+   "huella": "8e7dbe4ec4e798092080c111b31014df",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera salvaje",
+   "completa": true
+  },
+  "lib-0291": {
+   "huella": "110c4d347b7dae88e84269e024a8484c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora libre",
+   "completa": true
+  },
+  "lib-0292": {
+   "huella": "db691240c4aa403c559e7177020193a6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo a contraluz",
+   "completa": true
+  },
+  "lib-0293": {
+   "huella": "bb257cbcd1576602ef0da7972120e983",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera en mi voz",
+   "completa": true
+  },
+  "lib-0294": {
+   "huella": "5eed7b7affed91a5fba79e37c69bd282",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino en mi voz",
+   "completa": true
+  },
+  "lib-0295": {
+   "huella": "f688a7823de502225c4a4be50fcf00ae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento salvaje",
+   "completa": true
+  },
+  "lib-0296": {
+   "huella": "c2a01fbf9909e409c7a327415117e6c5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo libre",
+   "completa": true
+  },
+  "lib-0297": {
+   "huella": "4e4137046e9e5aa6257c56d26d58bed4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna en el aire",
+   "completa": true
+  },
+  "lib-0298": {
+   "huella": "9987f57321ec38c0b16969dd1ddefc11",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano de invierno",
+   "completa": true
+  },
+  "lib-0299": {
+   "huella": "620f85526a300c8494844647df1641d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa infinita",
+   "completa": true
+  },
+  "lib-0300": {
+   "huella": "dad1d7f70e430b4bcaea120ef7820357",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso a contraluz",
+   "completa": true
+  },
+  "lib-0301": {
+   "huella": "43ad4f77be6b577d3b9cf31a5b4cc9ce",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño perdido",
+   "completa": true
+  },
+  "lib-0302": {
+   "huella": "a3d6527b6208071b0b27c018bd2e5c87",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama en mi voz",
+   "completa": true
+  },
+  "lib-0303": {
+   "huella": "87181708f934f1ff4c08885ba2859dae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea perdida",
+   "completa": true
+  },
+  "lib-0304": {
+   "huella": "1c76c68e24aab93ce4f3a588816f4c8c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de terciopelo",
+   "completa": true
+  },
+  "lib-0305": {
+   "huella": "f8912dd6a80d472dabd5b2e6c579299f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción a contraluz",
+   "completa": true
+  },
+  "lib-0306": {
+   "huella": "48264f420dbe55e4f2e62dcfdb05f7de",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle dorada",
+   "completa": true
+  },
+  "lib-0307": {
+   "huella": "84a0baf6093a9ce37b2a271485463b07",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de invierno",
+   "completa": true
+  },
+  "lib-0308": {
+   "huella": "d62eb97e323cb79bd994754f0b68181e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo sin miedo",
+   "completa": true
+  },
+  "lib-0309": {
+   "huella": "39578478ac19057486f1ae12caded679",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad sin frenos",
+   "completa": true
+  },
+  "lib-0310": {
+   "huella": "5e0d398c39c645774a1b099b5bfd95a0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna infinita",
+   "completa": true
+  },
+  "lib-0311": {
+   "huella": "47f75d94bea3724a7e18c92c4da50c4c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de cristal",
+   "completa": true
+  },
+  "lib-0312": {
+   "huella": "80f3ecb7b80a6c7a5cad8a2b1bdbd73b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego en mi voz",
+   "completa": true
+  },
+  "lib-0313": {
+   "huella": "76d80283a4abdab556e7bcb88e000e7a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego a contraluz",
+   "completa": true
+  },
+  "lib-0314": {
+   "huella": "06c4a013afe9fba803324e517b5b392f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de medianoche",
+   "completa": true
+  },
+  "lib-0315": {
+   "huella": "ba75bd63fbb800faac4884a628e12588",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de terciopelo",
+   "completa": true
+  },
+  "lib-0316": {
+   "huella": "5c4e9ab68679fb87b98b9ce31fcb17f9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea encendida",
+   "completa": true
+  },
+  "lib-0317": {
+   "huella": "f5429772aa31f661d95884e38eeda6b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna en calma",
+   "completa": true
+  },
+  "lib-0318": {
+   "huella": "7f1bd497b5b96fcb739b194b68bdfc32",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta a contraluz",
+   "completa": true
+  },
+  "lib-0319": {
+   "huella": "766be36bc7782e7d9366a2cf4874a1d0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de fuego",
+   "completa": true
+  },
+  "lib-0320": {
+   "huella": "82470d5b5ebbcdb4d9b478cc1f8b9f8e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido perdido",
+   "completa": true
+  },
+  "lib-0321": {
+   "huella": "5dae079d6056894b520b4983aaaddd76",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de terciopelo",
+   "completa": true
+  },
+  "lib-0322": {
+   "huella": "7cc9770567d47fea27222a6d3113089f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte salvaje",
+   "completa": true
+  },
+  "lib-0323": {
+   "huella": "7514eb4a31e3b07a2ea0bfb492b8ee5c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle sin miedo",
+   "completa": true
+  },
+  "lib-0324": {
+   "huella": "4a9a15fca86fa1ccfce6b6f80337e7d2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso en la piel",
+   "completa": true
+  },
+  "lib-0325": {
+   "huella": "1e008c5049f92f3e6e04b07ab4387967",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar brillante",
+   "completa": true
+  },
+  "lib-0326": {
+   "huella": "56464328ddcf31761431b6166cc64004",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada en mi voz",
+   "completa": true
+  },
+  "lib-0327": {
+   "huella": "07852d8bc8f14b987d0c95fe9ad85423",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa encendida",
+   "completa": true
+  },
+  "lib-0328": {
+   "huella": "9ec96a1aee19b9e3762397cffb23e5b0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar sin final",
+   "completa": true
+  },
+  "lib-0329": {
+   "huella": "c893ee6aea744f9c086162bb94357042",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano en la piel",
+   "completa": true
+  },
+  "lib-0330": {
+   "huella": "a0b9d3d2b9a8cecd942918f120db3bc8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz eterna",
+   "completa": true
+  },
+  "lib-0331": {
+   "huella": "7b4b20fcf1a39cd6b3803c47e2b0bd62",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo de papel",
+   "completa": true
+  },
+  "lib-0332": {
+   "huella": "820ca1f0df4d9b3210f0d49cade2f4f3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella encendida",
+   "completa": true
+  },
+  "lib-0333": {
+   "huella": "f43634ebba153a0dcb91c4b2f302a722",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta al amanecer",
+   "completa": true
+  },
+  "lib-0334": {
+   "huella": "699a5fedaf2680414eb638a5d3d4d71d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora nueva",
+   "completa": true
+  },
+  "lib-0335": {
+   "huella": "1483aac06e3f4b20251e1b3ff0730d02",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo de cristal",
+   "completa": true
+  },
+  "lib-0336": {
+   "huella": "cbb19e64caa9278ba9dfb3bbbd341f71",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante libre",
+   "completa": true
+  },
+  "lib-0337": {
+   "huella": "760b8040446df3300532582720dcc4d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de verano",
+   "completa": true
+  },
+  "lib-0338": {
+   "huella": "406247f639c0f27216c3067096d2aa3b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de medianoche",
+   "completa": true
+  },
+  "lib-0339": {
+   "huella": "6307af4959a4a2688a46967a405a5822",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de medianoche",
+   "completa": true
+  },
+  "lib-0340": {
+   "huella": "3281ee8000731bb3e7321b9f41b2cd53",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada sincera",
+   "completa": true
+  },
+  "lib-0341": {
+   "huella": "8cb69cf5b890f7b7b1a86f4972d4a304",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta sin miedo",
+   "completa": true
+  },
+  "lib-0342": {
+   "huella": "85e66c2b63d7bafee83e73389150d427",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego sin miedo",
+   "completa": true
+  },
+  "lib-0343": {
+   "huella": "dca91bb36dde64a39020303d5254c7ee",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0344": {
+   "huella": "48c1a5af2e8dd772a5b4d19a84d7102f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de invierno",
+   "completa": true
+  },
+  "lib-0345": {
+   "huella": "535edb39beedd5e256dac5eddaf00c38",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio perdido",
+   "completa": true
+  },
+  "lib-0346": {
+   "huella": "02a5d550ace2dabd6808991a4236fc25",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de plata",
+   "completa": true
+  },
+  "lib-0347": {
+   "huella": "f42d6d1829dcc17a8c373f42aefaf73d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto perdido",
+   "completa": true
+  },
+  "lib-0348": {
+   "huella": "cf6dc9814c663495eb233bc0760715c8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna sin miedo",
+   "completa": true
+  },
+  "lib-0349": {
+   "huella": "f6e2ca3ce7082f7493aae6046cb40c80",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de invierno",
+   "completa": true
+  },
+  "lib-0350": {
+   "huella": "696d188cc892b0da9e04c954a6073b07",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar infinito",
+   "completa": true
+  },
+  "lib-0351": {
+   "huella": "4a00498d94097ee2edbb9a3def73227a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de papel",
+   "completa": true
+  },
+  "lib-0352": {
+   "huella": "d630c5a4b5390b328e778f43f7dd5a01",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo brillante",
+   "completa": true
+  },
+  "lib-0353": {
+   "huella": "fa8a3cdd2a670a418a0bfdac2cee238b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella en el aire",
+   "completa": true
+  },
+  "lib-0354": {
+   "huella": "8d5d65ee4bfcee09c44788431c6bb3fd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama en la piel",
+   "completa": true
+  },
+  "lib-0355": {
+   "huella": "a62cf1d1186f3d16a5bc978e8bc8f8fb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón en el aire",
+   "completa": true
+  },
+  "lib-0356": {
+   "huella": "7a662e8a3f08663e4cf5ed7c2b3fd59b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche sin miedo",
+   "completa": true
+  },
+  "lib-0357": {
+   "huella": "3ca7ab5f81fd6d098e12665159aaacdf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón del sur",
+   "completa": true
+  },
+  "lib-0358": {
+   "huella": "21498196a5e3f93da40597765613b391",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de neón",
+   "completa": true
+  },
+  "lib-0359": {
+   "huella": "c20cbfaed41ec59548538b9194dff4b9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera en el aire",
+   "completa": true
+  },
+  "lib-0360": {
+   "huella": "9d9d3f7eacbd9749453861bd132cfc2c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola eterna",
+   "completa": true
+  },
+  "lib-0361": {
+   "huella": "d2876b125eb9181bdc93f7d44aee5230",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo encendido",
+   "completa": true
+  },
+  "lib-0362": {
+   "huella": "388eaeba158cf261d2684f5aff305477",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de neón",
+   "completa": true
+  },
+  "lib-0363": {
+   "huella": "4787f2af20569f27c48e38fe4bda6abc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de cristal",
+   "completa": true
+  },
+  "lib-0364": {
+   "huella": "366d16b12b7819283d885e06a638a961",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón encendido",
+   "completa": true
+  },
+  "lib-0365": {
+   "huella": "362a666a1df07788c1d80b55c47b6192",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano de terciopelo",
+   "completa": true
+  },
+  "lib-0366": {
+   "huella": "23d4a19cf8cab8e586d4613cd0563bfd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón al amanecer",
+   "completa": true
+  },
+  "lib-0367": {
+   "huella": "858884c2d11ebf4469094c8646214b08",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa sin final",
+   "completa": true
+  },
+  "lib-0368": {
+   "huella": "00aebbc8317637a27ac9b295cf3b861a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de plata",
+   "completa": true
+  },
+  "lib-0369": {
+   "huella": "6a8a66c2b3eabadf358e5d5255e58b9a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de terciopelo",
+   "completa": true
+  },
+  "lib-0370": {
+   "huella": "41ba2b9c987e9073917e49b6e0087044",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de invierno",
+   "completa": true
+  },
+  "lib-0371": {
+   "huella": "5ce6294164111abeca70b35f753db542",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de invierno",
+   "completa": true
+  },
+  "lib-0372": {
+   "huella": "0fa4ef125c2ffea7b6739b83459c9d98",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego brillante",
+   "completa": true
+  },
+  "lib-0373": {
+   "huella": "220817074b5f48c6c9d3a55253c3003b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo a contraluz",
+   "completa": true
+  },
+  "lib-0374": {
+   "huella": "09498f0823e5df86da1e9962bc62e585",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de plata",
+   "completa": true
+  },
+  "lib-0375": {
+   "huella": "60597fbd937a8920794999a8744d259a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso en el aire",
+   "completa": true
+  },
+  "lib-0376": {
+   "huella": "65f5e52c401ece440d2298d43c9daeac",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño del sur",
+   "completa": true
+  },
+  "lib-0377": {
+   "huella": "aad04759ba682f0458d591c4a0fd3457",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de verano",
+   "completa": true
+  },
+  "lib-0378": {
+   "huella": "913708a519d8655174e2d03d565b02e8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora en mi voz",
+   "completa": true
+  },
+  "lib-0379": {
+   "huella": "1311507aca991bf1524c79357061f9fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino sin final",
+   "completa": true
+  },
+  "lib-0380": {
+   "huella": "52be08cbbd484d7d67b0350e54f8c2bb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de verano",
+   "completa": true
+  },
+  "lib-0381": {
+   "huella": "189d4cd358a746a0cc82a5a6ddfb10c8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de invierno",
+   "completa": true
+  },
+  "lib-0382": {
+   "huella": "f07f1e5514f8fe68e7b6be57945cd0a3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco en calma",
+   "completa": true
+  },
+  "lib-0383": {
+   "huella": "cc97a548e1f2828ef3dd144017bc3a07",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de invierno",
+   "completa": true
+  },
+  "lib-0384": {
+   "huella": "910c069a21dd7b8884e1da81aa6f26f6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella sin miedo",
+   "completa": true
+  },
+  "lib-0385": {
+   "huella": "a3469f53b969a7aca98b9a6b4c31b94d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de papel",
+   "completa": true
+  },
+  "lib-0386": {
+   "huella": "598455c221658ad70b50c5db0eb42fed",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino al amanecer",
+   "completa": true
+  },
+  "lib-0387": {
+   "huella": "ee66d9ced808e74913f50cbc26dd8364",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de cristal",
+   "completa": true
+  },
+  "lib-0388": {
+   "huella": "990cefea96851cb02a9305dc5ce6ff29",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso infinito",
+   "completa": true
+  },
+  "lib-0389": {
+   "huella": "d3b7980bec367084f6c1598cc45fc1fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de fuego",
+   "completa": true
+  },
+  "lib-0390": {
+   "huella": "f0a28cc7b77c9eaf7fa75d67a759a679",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo de cristal",
+   "completa": true
+  },
+  "lib-0391": {
+   "huella": "2027b8d8202e2c52873807d4a12dce0f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna nueva",
+   "completa": true
+  },
+  "lib-0392": {
+   "huella": "fc727dc977b57f3a377df49bb92cb6ae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz sin final",
+   "completa": true
+  },
+  "lib-0393": {
+   "huella": "ec3a399c254512206a79572048a28fa5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad en mi voz",
+   "completa": true
+  },
+  "lib-0394": {
+   "huella": "b61c9cf6cbc9502ac17df227f8580480",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso en calma",
+   "completa": true
+  },
+  "lib-0395": {
+   "huella": "428c24c86788844fd07e8b8526c5d99c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de medianoche",
+   "completa": true
+  },
+  "lib-0396": {
+   "huella": "2635052e83952e98dc4f42b734da6325",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo en mi voz",
+   "completa": true
+  },
+  "lib-0397": {
+   "huella": "5953ca7eb773fab00ea5cacf20617403",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar sincero",
+   "completa": true
+  },
+  "lib-0398": {
+   "huella": "caaa8017f6fd68abcbec4f02b7c5817a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar en el aire",
+   "completa": true
+  },
+  "lib-0399": {
+   "huella": "11c9bd186dbda73f34fa2ffdea702b75",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón salvaje",
+   "completa": true
+  },
+  "lib-0400": {
+   "huella": "d1084a168cfa4b074402d4c9468df791",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido en el aire",
+   "completa": true
+  },
+  "lib-0401": {
+   "huella": "9ec8ac18492741e4fb7242c326187f0b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte sin final",
+   "completa": true
+  },
+  "lib-0402": {
+   "huella": "922e8080334d654ddef67f353b9a35e0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo eterno",
+   "completa": true
+  },
+  "lib-0403": {
+   "huella": "61619018b9624eb348642d6226a00770",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino a contraluz",
+   "completa": true
+  },
+  "lib-0404": {
+   "huella": "cfb3281d21ff53ecd811c07e889a1979",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta en el aire",
+   "completa": true
+  },
+  "lib-0405": {
+   "huella": "6cbeaac75a9bdb2aa5a8ed6c56530cba",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de terciopelo",
+   "completa": true
+  },
+  "lib-0406": {
+   "huella": "bbf9cace787f5ba8330f6000c4dc97d8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz a contraluz",
+   "completa": true
+  },
+  "lib-0407": {
+   "huella": "2970e26fcf07e79763c73aeb1433e89d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo al amanecer",
+   "completa": true
+  },
+  "lib-0408": {
+   "huella": "82718a8607f9457d72634550abd5b25e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de fuego",
+   "completa": true
+  },
+  "lib-0409": {
+   "huella": "e915a59ceb4657c41c837ad227c3592b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de verano",
+   "completa": true
+  },
+  "lib-0410": {
+   "huella": "8147174137433bb82ee2a07f46f2fd60",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad infinita",
+   "completa": true
+  },
+  "lib-0411": {
+   "huella": "1e4b8a3b8c703e8a32da0afc46c33b1c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido en calma",
+   "completa": true
+  },
+  "lib-0412": {
+   "huella": "39673f9dadfc6a0a727ff2318153e7ac",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo eterno",
+   "completa": true
+  },
+  "lib-0413": {
+   "huella": "dc2461b99397af036b6f80f19c1365a4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano al amanecer",
+   "completa": true
+  },
+  "lib-0414": {
+   "huella": "3c69650c77eb075274f3d8a5f0e711f3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar salvaje",
+   "completa": true
+  },
+  "lib-0415": {
+   "huella": "afe7b96a687c089573730fac30ee69b5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento dorado",
+   "completa": true
+  },
+  "lib-0416": {
+   "huella": "596b3add08263e1a9b523328cd50b199",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de papel",
+   "completa": true
+  },
+  "lib-0417": {
+   "huella": "d2b3d6b3426dc502ed30132b8ad14a3d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de invierno",
+   "completa": true
+  },
+  "lib-0418": {
+   "huella": "3f48bef4709661c2b8641fecb68bb4f5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle infinita",
+   "completa": true
+  },
+  "lib-0419": {
+   "huella": "6607127103ef276a6fb1dd41e6111208",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de neón",
+   "completa": true
+  },
+  "lib-0420": {
+   "huella": "be8c034399607a51b50e99421a8330df",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso en mi voz",
+   "completa": true
+  },
+  "lib-0421": {
+   "huella": "ca26d06553becfd61e753ee1a84a2003",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte perdido",
+   "completa": true
+  },
+  "lib-0422": {
+   "huella": "e5d21644b9658b62296e8f967f382fff",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo en mi voz",
+   "completa": true
+  },
+  "lib-0423": {
+   "huella": "0d960c3d20f071e6a79f84a3c4cff2b2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de fuego",
+   "completa": true
+  },
+  "lib-0424": {
+   "huella": "d50c93cfc2a14fd2a499dd047ed3319b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón sin frenos",
+   "completa": true
+  },
+  "lib-0425": {
+   "huella": "038a13f635aa1e38e6d83334a86eacb4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella sincera",
+   "completa": true
+  },
+  "lib-0426": {
+   "huella": "fa31a450eb37294059f2f6c7021aee35",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa sin miedo",
+   "completa": true
+  },
+  "lib-0427": {
+   "huella": "e0e01046b50f7c42c5300b9a446b1e2a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0428": {
+   "huella": "ed1a924b7491c18b1e61d22f5d13243f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad sin final",
+   "completa": true
+  },
+  "lib-0429": {
+   "huella": "e014cf9d982173be800c5a7b7a1a79f2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción sin frenos",
+   "completa": true
+  },
+  "lib-0430": {
+   "huella": "3c8acb4e8b3687406222f7e528b3e13d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio infinito",
+   "completa": true
+  },
+  "lib-0431": {
+   "huella": "bcff44397e74f541a7dfa9605a9ab150",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera libre",
+   "completa": true
+  },
+  "lib-0432": {
+   "huella": "5720f83c0b8e71630e0c1272840c8a93",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera sincera",
+   "completa": true
+  },
+  "lib-0433": {
+   "huella": "f1da267d39dd5ace3a8b087991cbe06a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo en mi voz",
+   "completa": true
+  },
+  "lib-0434": {
+   "huella": "688fb0d8b33154452c1af9c4ca3edddf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco salvaje",
+   "completa": true
+  },
+  "lib-0435": {
+   "huella": "1cce07b76a90b1c96bec624990b074f2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo al amanecer",
+   "completa": true
+  },
+  "lib-0436": {
+   "huella": "922a9120dfa905ec0408d35914b6a3f7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo brillante",
+   "completa": true
+  },
+  "lib-0437": {
+   "huella": "f9d324102426a17da297f2c2d6b73614",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo en la piel",
+   "completa": true
+  },
+  "lib-0438": {
+   "huella": "892e6b26f071148832bf9ae17e69934a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino dorado",
+   "completa": true
+  },
+  "lib-0439": {
+   "huella": "499bbb053f2eeaac31f6de6ee926630a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano perdido",
+   "completa": true
+  },
+  "lib-0440": {
+   "huella": "8cb4e79124412bf285ed2825aa84b7f9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido infinito",
+   "completa": true
+  },
+  "lib-0441": {
+   "huella": "4e21f19fd872de95558ef060e32ab5c3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de invierno",
+   "completa": true
+  },
+  "lib-0442": {
+   "huella": "2f93d2e9d04aefc8ecda8fad17bd29e9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte nuevo",
+   "completa": true
+  },
+  "lib-0443": {
+   "huella": "7580a85ba292e7875021b1bd1462e917",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche del sur",
+   "completa": true
+  },
+  "lib-0444": {
+   "huella": "e8cf625e69cbf982c1272953c11d62ff",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de medianoche",
+   "completa": true
+  },
+  "lib-0445": {
+   "huella": "ac937575ed28362dc4559da048ab10d4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de medianoche",
+   "completa": true
+  },
+  "lib-0446": {
+   "huella": "a8391f2441b87981f8370d11327a856f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de invierno",
+   "completa": true
+  },
+  "lib-0447": {
+   "huella": "8a31c9b6c38c0f32daf6a422543e0f8e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de cristal",
+   "completa": true
+  },
+  "lib-0448": {
+   "huella": "38b112cf9a0f2603f26a46d693bc79fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de terciopelo",
+   "completa": true
+  },
+  "lib-0449": {
+   "huella": "dcbf55131912c2838769432369ae8e75",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón dorado",
+   "completa": true
+  },
+  "lib-0450": {
+   "huella": "6b2dd4c1987a8db1ff77e4cff4c868bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo sincero",
+   "completa": true
+  },
+  "lib-0451": {
+   "huella": "873531c47333092c6755c237c3c54e84",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo del sur",
+   "completa": true
+  },
+  "lib-0452": {
+   "huella": "7dd547ef3ceac5ccde4d01583d82981e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo eterno",
+   "completa": true
+  },
+  "lib-0453": {
+   "huella": "d605f204581baf1ca074cb0894208091",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche en calma",
+   "completa": true
+  },
+  "lib-0454": {
+   "huella": "09333588560cde977d2427162ece3e5a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella nueva",
+   "completa": true
+  },
+  "lib-0455": {
+   "huella": "e9a5715477b31c256319e6e18a61b3f7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle eterna",
+   "completa": true
+  },
+  "lib-0456": {
+   "huella": "29fe9de4d91f7099459b5b3709e57709",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto bajo la lluvia",
+   "completa": true
+  },
+  "lib-0457": {
+   "huella": "a1e585e3c93dae2c2732104745ab1e2a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón perdido",
+   "completa": true
+  },
+  "lib-0458": {
+   "huella": "12b505cbbb104290d205d4989166bfec",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante sin final",
+   "completa": true
+  },
+  "lib-0459": {
+   "huella": "8f9a8491d05d09f6fb0090b64831226e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón sin final",
+   "completa": true
+  },
+  "lib-0460": {
+   "huella": "72fe4c48e5be931dc738371760b3fabb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano en calma",
+   "completa": true
+  },
+  "lib-0461": {
+   "huella": "fa3261df57a5190c07c5508f5ee9a2d8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada libre",
+   "completa": true
+  },
+  "lib-0462": {
+   "huella": "710fd49cfb4fbc536bc9bd871c46d59b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño libre",
+   "completa": true
+  },
+  "lib-0463": {
+   "huella": "456f02b260f66a7a5bc501a68d0d0028",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano salvaje",
+   "completa": true
+  },
+  "lib-0464": {
+   "huella": "caa012dc20d50764a2d6a4cc676ba041",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento del sur",
+   "completa": true
+  },
+  "lib-0465": {
+   "huella": "704dc3e7fcaa9d9ed0736f6b421195a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento libre",
+   "completa": true
+  },
+  "lib-0466": {
+   "huella": "7fc059f5334a65cc76836f6f221b8f88",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle bajo la lluvia",
+   "completa": true
+  },
+  "lib-0467": {
+   "huella": "1ababb9307fe1ad51006987e5fe0740f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche libre",
+   "completa": true
+  },
+  "lib-0468": {
+   "huella": "e90f679420ac2dda220b96c7f74444d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco nuevo",
+   "completa": true
+  },
+  "lib-0469": {
+   "huella": "cdc175d43162ae6effb34c8aff4be24a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia sin frenos",
+   "completa": true
+  },
+  "lib-0470": {
+   "huella": "b27dac5aa52aa794cc43618d5da5ae64",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo de terciopelo",
+   "completa": true
+  },
+  "lib-0471": {
+   "huella": "c9006c27c9070c2cd9cc2073b691959d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de invierno",
+   "completa": true
+  },
+  "lib-0472": {
+   "huella": "26e33ec158d4fa9b1c6e33593fcf9a1f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de terciopelo",
+   "completa": true
+  },
+  "lib-0473": {
+   "huella": "241bd2e5f4bc448f956bffd2c0572e48",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad dorada",
+   "completa": true
+  },
+  "lib-0474": {
+   "huella": "4613db8abf95f77bd040652681ad632d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo encendido",
+   "completa": true
+  },
+  "lib-0475": {
+   "huella": "95455c53a8aa9c6682fb7cc2b3e11cd8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa dorada",
+   "completa": true
+  },
+  "lib-0476": {
+   "huella": "5fbaf59dc1c73c4e2d49451a1c2e02be",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo de papel",
+   "completa": true
+  },
+  "lib-0477": {
+   "huella": "42112eacbc726bfe168763c5b631d50d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento nuevo",
+   "completa": true
+  },
+  "lib-0478": {
+   "huella": "aacbff6a3bbb37c961d7d6a2ccfa4792",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella infinita",
+   "completa": true
+  },
+  "lib-0479": {
+   "huella": "01ee89846d47c722807b1aa2cb8a7d5b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle en calma",
+   "completa": true
+  },
+  "lib-0480": {
+   "huella": "7384474beabeb1715ade00aedaca01db",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de verano",
+   "completa": true
+  },
+  "lib-0481": {
+   "huella": "2333426d3016a2a6584e0208e7302709",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de medianoche",
+   "completa": true
+  },
+  "lib-0482": {
+   "huella": "c617b90131735c645a49f1e160cf0fa3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento perdido",
+   "completa": true
+  },
+  "lib-0483": {
+   "huella": "cd55f878c77b83bca17ec325cbc29717",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola sin frenos",
+   "completa": true
+  },
+  "lib-0484": {
+   "huella": "243b55ef2e0ed25a577552b82ea3f488",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella sincera",
+   "completa": true
+  },
+  "lib-0485": {
+   "huella": "3cd12288344b2b5ec3db41e7e88041f7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta infinita",
+   "completa": true
+  },
+  "lib-0486": {
+   "huella": "110092ab2defc6bb35b7c894307c513f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna sin final",
+   "completa": true
+  },
+  "lib-0487": {
+   "huella": "597c31e9c3f1b051752d387acda36c76",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de cristal",
+   "completa": true
+  },
+  "lib-0488": {
+   "huella": "a0d337cbca122b2c23021cf93da53b0e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de papel",
+   "completa": true
+  },
+  "lib-0489": {
+   "huella": "b88a38681443c6203984a03c2c96f7fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella a contraluz",
+   "completa": true
+  },
+  "lib-0490": {
+   "huella": "2f88080ec10180ecfc3b912cfde43a12",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada sin final",
+   "completa": true
+  },
+  "lib-0491": {
+   "huella": "891f0f4085a8c80de962c731b534ebfd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño salvaje",
+   "completa": true
+  },
+  "lib-0492": {
+   "huella": "15fc7145c8809dc87384a9fb0c2ba98d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche en mi voz",
+   "completa": true
+  },
+  "lib-0493": {
+   "huella": "fd044e1aec36217df9f6766fefa2cd31",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella del sur",
+   "completa": true
+  },
+  "lib-0494": {
+   "huella": "a9017f2afac524885685d42e2535abfa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo sincero",
+   "completa": true
+  },
+  "lib-0495": {
+   "huella": "1c6c43c10aa7e598c419ae624a657dc7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón en el aire",
+   "completa": true
+  },
+  "lib-0496": {
+   "huella": "7b8cf5bc97f2768af25c4f82aaa509b9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego libre",
+   "completa": true
+  },
+  "lib-0497": {
+   "huella": "e0f25990915369bfac05c592fd29fa4d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de verano",
+   "completa": true
+  },
+  "lib-0498": {
+   "huella": "bfe1813681ac5a3c33d389867c62d368",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea en el aire",
+   "completa": true
+  },
+  "lib-0499": {
+   "huella": "d2bd3eb96c71de775a9e05224cc2d644",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño al amanecer",
+   "completa": true
+  },
+  "lib-0500": {
+   "huella": "98a4b8c2598b7c9806dac84ffd625978",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte dorado",
+   "completa": true
+  },
+  "lib-0501": {
+   "huella": "a342d6789ffffe7ebe64946adcac3608",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón sin miedo",
+   "completa": true
+  },
+  "lib-0502": {
+   "huella": "fa2a56e23f94b5521bdab65fdb4e9b98",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego en la piel",
+   "completa": true
+  },
+  "lib-0503": {
+   "huella": "e1b0bd70e44cdd05256769c2765257df",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle nueva",
+   "completa": true
+  },
+  "lib-0504": {
+   "huella": "b5f3e8a944b57089222e22ca8570747e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche sin final",
+   "completa": true
+  },
+  "lib-0505": {
+   "huella": "2a1371911de47e5e89d3fb2980af601d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella sin frenos",
+   "completa": true
+  },
+  "lib-0506": {
+   "huella": "f88827e5e2888d89403541d2bf8b368f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo en la piel",
+   "completa": true
+  },
+  "lib-0507": {
+   "huella": "8c2b83897e3d8af1a0b0dd61d075f5a8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de papel",
+   "completa": true
+  },
+  "lib-0508": {
+   "huella": "bc486b4c7769b75c36c061c3e9d909b9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de terciopelo",
+   "completa": true
+  },
+  "lib-0509": {
+   "huella": "747c45c5b8faf7b32cac93c260ec09a0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea en mi voz",
+   "completa": true
+  },
+  "lib-0510": {
+   "huella": "c42c7cf50254d57014d61c324a6d7a9c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego en calma",
+   "completa": true
+  },
+  "lib-0511": {
+   "huella": "1f7377b2eab0300b024dcb3cd15325dc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar nuevo",
+   "completa": true
+  },
+  "lib-0512": {
+   "huella": "c9979358694f8ee77d384aa29bb31c21",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta sincera",
+   "completa": true
+  },
+  "lib-0513": {
+   "huella": "c84fd136a2a4af1106ae761027ff9d44",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de cristal",
+   "completa": true
+  },
+  "lib-0514": {
+   "huella": "0d0badf758076a7c318813578a4eb730",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de cristal",
+   "completa": true
+  },
+  "lib-0515": {
+   "huella": "f180e5efefee850a5ad79b11f5a12076",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido sincero",
+   "completa": true
+  },
+  "lib-0516": {
+   "huella": "8d354fbc3a1ebb93e23c9158b000745b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de terciopelo",
+   "completa": true
+  },
+  "lib-0517": {
+   "huella": "3e57c08824af7e03b6145179f4db8228",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante sincero",
+   "completa": true
+  },
+  "lib-0518": {
+   "huella": "937f40520ae2e9d13b34a884fa5e8b37",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de medianoche",
+   "completa": true
+  },
+  "lib-0519": {
+   "huella": "1f18e6e7f50e21bad3f86a2ee41c8c7e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella en mi voz",
+   "completa": true
+  },
+  "lib-0520": {
+   "huella": "46e9f0ef057790b519677e497c12b072",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle en mi voz",
+   "completa": true
+  },
+  "lib-0521": {
+   "huella": "5828c843f887ffa8f6e62bacaaa2e7e8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de verano",
+   "completa": true
+  },
+  "lib-0522": {
+   "huella": "151d3580011716cac8c59b51704d746c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto en calma",
+   "completa": true
+  },
+  "lib-0523": {
+   "huella": "e5be0b0438ef5707e883bf28b0d0fabd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido bajo la lluvia",
+   "completa": true
+  },
+  "lib-0524": {
+   "huella": "8fde78d54c72f57f0a6260525519b4ae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de plata",
+   "completa": true
+  },
+  "lib-0525": {
+   "huella": "1bc95113e67257cf1bbcd5dcf4516a26",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar a contraluz",
+   "completa": true
+  },
+  "lib-0526": {
+   "huella": "daae06347b06c52009776fe9da2c16fe",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo perdido",
+   "completa": true
+  },
+  "lib-0527": {
+   "huella": "7c7c04aecabc7241e29bc1226e360beb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo eterno",
+   "completa": true
+  },
+  "lib-0528": {
+   "huella": "5a7f58608b709334724f70dc474e8e15",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de neón",
+   "completa": true
+  },
+  "lib-0529": {
+   "huella": "d944eb40279d5289c8d961222c0d10ba",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de neón",
+   "completa": true
+  },
+  "lib-0530": {
+   "huella": "dd3f67e4c16a5ca8ba1edcb3167e02f4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo perdido",
+   "completa": true
+  },
+  "lib-0531": {
+   "huella": "bad569bfff1c14b36ee0bf6caca2a4d8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de invierno",
+   "completa": true
+  },
+  "lib-0532": {
+   "huella": "c3afa351e19f4fa84120a5025c6e7e81",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia en la piel",
+   "completa": true
+  },
+  "lib-0533": {
+   "huella": "5dd6e5b4ec1a3279d718e1201b18223e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta del sur",
+   "completa": true
+  },
+  "lib-0534": {
+   "huella": "54c3561b08c4ad72431bb591384a42bf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera en la piel",
+   "completa": true
+  },
+  "lib-0535": {
+   "huella": "d222c49cc0d3d4c5c248e7cc5198c3f0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo de fuego",
+   "completa": true
+  },
+  "lib-0536": {
+   "huella": "8f9983b7dcd8f284181e39c95a10dcd1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama del sur",
+   "completa": true
+  },
+  "lib-0537": {
+   "huella": "32c4e45013b3e31ee098041741b6ee57",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de papel",
+   "completa": true
+  },
+  "lib-0538": {
+   "huella": "a35713cb956a9b4520da5eaf5ab7af4b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo perdido",
+   "completa": true
+  },
+  "lib-0539": {
+   "huella": "2c087f7b862f767ddc3a4d4881c48867",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella salvaje",
+   "completa": true
+  },
+  "lib-0540": {
+   "huella": "b8eb06bbfe118a897f5df162889879eb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama bajo la lluvia",
+   "completa": true
+  },
+  "lib-0541": {
+   "huella": "ec96c2650aa5590b12e30fc604506f3a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de plata",
+   "completa": true
+  },
+  "lib-0542": {
+   "huella": "7bf027f7458c1be3e21e62e965a43625",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola salvaje",
+   "completa": true
+  },
+  "lib-0543": {
+   "huella": "90606729c74e790e0a1dae8558dd2407",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo sin final",
+   "completa": true
+  },
+  "lib-0544": {
+   "huella": "a2b031a309f7bbe07b77cdd7609bd335",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de medianoche",
+   "completa": true
+  },
+  "lib-0545": {
+   "huella": "53318f4f5f42937811edb452c25e8dac",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia al amanecer",
+   "completa": true
+  },
+  "lib-0546": {
+   "huella": "fddc6ef25fe294953c53fbc121309fcf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de plata",
+   "completa": true
+  },
+  "lib-0547": {
+   "huella": "4caff722eaa057bb09b8392e15e45f96",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de cristal",
+   "completa": true
+  },
+  "lib-0548": {
+   "huella": "5a75ba207dfae38965ef1675b30b0ebc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna al amanecer",
+   "completa": true
+  },
+  "lib-0549": {
+   "huella": "925c803113ccbe51143cbb4091218980",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo libre",
+   "completa": true
+  },
+  "lib-0550": {
+   "huella": "a78f4f40553105ed241fbc4d0348d28a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de terciopelo",
+   "completa": true
+  },
+  "lib-0551": {
+   "huella": "80da8fa2f7f55705cb756d4914e6acf0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo eterno",
+   "completa": true
+  },
+  "lib-0552": {
+   "huella": "74224dd8a4eac260b240f3354b8719a9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo dorado",
+   "completa": true
+  },
+  "lib-0553": {
+   "huella": "30118718d608b665cdfe453fc0354e02",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo salvaje",
+   "completa": true
+  },
+  "lib-0554": {
+   "huella": "e7dc378c2979b620d52d3f208b1c04b4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola libre",
+   "completa": true
+  },
+  "lib-0555": {
+   "huella": "064328324d5dfe8a6d8bc1508614c1de",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna libre",
+   "completa": true
+  },
+  "lib-0556": {
+   "huella": "c21726d6b48accbe1d699808e3539b88",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio en calma",
+   "completa": true
+  },
+  "lib-0557": {
+   "huella": "296b3486e831976aa26d52cce6559f46",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de terciopelo",
+   "completa": true
+  },
+  "lib-0558": {
+   "huella": "9154dc9fc1adb3a4a8f5557b4711db4a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón del sur",
+   "completa": true
+  },
+  "lib-0559": {
+   "huella": "ed32529f328da681100552fc978fb4ef",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de fuego",
+   "completa": true
+  },
+  "lib-0560": {
+   "huella": "87ea4786bab3850dcb4ff4f1ef5688db",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco en la piel",
+   "completa": true
+  },
+  "lib-0561": {
+   "huella": "e4852e9005a5fa83c99ee24ddd92c7cc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de invierno",
+   "completa": true
+  },
+  "lib-0562": {
+   "huella": "267aac34f0e77f7beca19f26f9f9bf9c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0563": {
+   "huella": "451133c2d0997d62a55359c3960c6742",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar perdido",
+   "completa": true
+  },
+  "lib-0564": {
+   "huella": "1e80495f1ffe8af993f1ad8a1f3e741f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de plata",
+   "completa": true
+  },
+  "lib-0565": {
+   "huella": "aafa517f7f63eae716156f4c91841313",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido nuevo",
+   "completa": true
+  },
+  "lib-0566": {
+   "huella": "481a8370f3fa6663ee196910835863b0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano sin frenos",
+   "completa": true
+  },
+  "lib-0567": {
+   "huella": "87157010e0f2fe0956a4a1661406daa0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento infinito",
+   "completa": true
+  },
+  "lib-0568": {
+   "huella": "f4ab8b45e26204882a25932ec90e865c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora en calma",
+   "completa": true
+  },
+  "lib-0569": {
+   "huella": "d2c57a44742cc61d0c3a43853c17ff8c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo eterno",
+   "completa": true
+  },
+  "lib-0570": {
+   "huella": "b2d8b34fadbdfc3a4bda4335d83d3f8c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano sincero",
+   "completa": true
+  },
+  "lib-0571": {
+   "huella": "424773b68852ca2093531accc2f3f681",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de plata",
+   "completa": true
+  },
+  "lib-0572": {
+   "huella": "bacddf0ed177ad4e77d9984aad0778aa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón en la piel",
+   "completa": true
+  },
+  "lib-0573": {
+   "huella": "8ef4a76f966b27d18f574a7059794e16",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego sin frenos",
+   "completa": true
+  },
+  "lib-0574": {
+   "huella": "9b56604b4bdc0c030d641bb2bed1ff6c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto encendido",
+   "completa": true
+  },
+  "lib-0575": {
+   "huella": "dc3359b92739cbb5ac1e143db2795a87",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de verano",
+   "completa": true
+  },
+  "lib-0576": {
+   "huella": "e96cf71a337ce16419724b17d56bec05",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo en mi voz",
+   "completa": true
+  },
+  "lib-0577": {
+   "huella": "0cc0d76f16d9475acd8ba079c4b80e58",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de cristal",
+   "completa": true
+  },
+  "lib-0578": {
+   "huella": "7b336379d5a92950e21c69d6b069400d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar al amanecer",
+   "completa": true
+  },
+  "lib-0579": {
+   "huella": "6716c22d5396c2e0736ee0ad1e5e7cd5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante salvaje",
+   "completa": true
+  },
+  "lib-0580": {
+   "huella": "f87d5c99908cadd6267b50f47052e562",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de verano",
+   "completa": true
+  },
+  "lib-0581": {
+   "huella": "d489665f8a5298ff872fb02d083adbdb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada del sur",
+   "completa": true
+  },
+  "lib-0582": {
+   "huella": "0dad58e1295594dd7c17074dc8944055",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo en calma",
+   "completa": true
+  },
+  "lib-0583": {
+   "huella": "04a41b147b8e597bce9d8746aa3b6ee3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola en calma",
+   "completa": true
+  },
+  "lib-0584": {
+   "huella": "706f46d562860e1f336a796fc455a46b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto sin final",
+   "completa": true
+  },
+  "lib-0585": {
+   "huella": "1d5be12bf347cbde9a1bf2cf0d9bfd78",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón sincero",
+   "completa": true
+  },
+  "lib-0586": {
+   "huella": "814022e12e343e85f8c878c04f837f7e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama sin frenos",
+   "completa": true
+  },
+  "lib-0587": {
+   "huella": "923c21a0acec1e033afc0f200ed7d17b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte libre",
+   "completa": true
+  },
+  "lib-0588": {
+   "huella": "a97740e8df2bde38eac3ae006d30f822",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano infinito",
+   "completa": true
+  },
+  "lib-0589": {
+   "huella": "c7800f532ca8a013281e6eb6fe1587f3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de cristal",
+   "completa": true
+  },
+  "lib-0590": {
+   "huella": "199636ab0bbee4a8b6e19811e3ed9c80",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo infinito",
+   "completa": true
+  },
+  "lib-0591": {
+   "huella": "8f1d949cde3763550fb79914d77758d2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo en calma",
+   "completa": true
+  },
+  "lib-0592": {
+   "huella": "a4b4349d95d353c3fe97014265eae472",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de terciopelo",
+   "completa": true
+  },
+  "lib-0593": {
+   "huella": "f2f48c6367e319650f90e17757242e78",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio encendido",
+   "completa": true
+  },
+  "lib-0594": {
+   "huella": "bc5b80bbad9fc8daba1fe968d87c9499",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón a contraluz",
+   "completa": true
+  },
+  "lib-0595": {
+   "huella": "71748abe2fa148a49d8ccc04dfbe5789",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de fuego",
+   "completa": true
+  },
+  "lib-0596": {
+   "huella": "9a26c768bd5fd4fa84ed23eea246b990",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción eterna",
+   "completa": true
+  },
+  "lib-0597": {
+   "huella": "5e4eaee9a6899e2fcf6716cd1b9fbe80",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de cristal",
+   "completa": true
+  },
+  "lib-0598": {
+   "huella": "b60d7a8f4a35fbc0f5a024b7dda9c327",
+   "primera_vez": "2026-12-10",
+   "titulo": "Verano brillante",
+   "completa": true
+  },
+  "lib-0599": {
+   "huella": "83e3e239ea743e3d06d4a351006fa22a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio dorado",
+   "completa": true
+  },
+  "lib-0600": {
+   "huella": "879eec26cd60e3f41b11c137bb4eea09",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada perdida",
+   "completa": true
+  },
+  "lib-0601": {
+   "huella": "812ec461a83060710f546115053af257",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad en la piel",
+   "completa": true
+  },
+  "lib-0602": {
+   "huella": "10a57ead19b38d6c4221b25e266e9c32",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta perdida",
+   "completa": true
+  },
+  "lib-0603": {
+   "huella": "c5522f7d7a2fd8fec996cd7d65699c21",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad eterna",
+   "completa": true
+  },
+  "lib-0604": {
+   "huella": "29d4470c1b97a301a5f0b691f46aaeb3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso salvaje",
+   "completa": true
+  },
+  "lib-0605": {
+   "huella": "af629243bfb727f0f83590d0486221e4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino libre",
+   "completa": true
+  },
+  "lib-0606": {
+   "huella": "f546e44e88636c1bcd51afa4e814c730",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola dorada",
+   "completa": true
+  },
+  "lib-0607": {
+   "huella": "dcc3a56e57fda6bc5ef389252d72ceb8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa sin frenos",
+   "completa": true
+  },
+  "lib-0608": {
+   "huella": "c5a9be9f3f8d3c221375794064153b4b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola nueva",
+   "completa": true
+  },
+  "lib-0609": {
+   "huella": "806a063445841196a45e449c9382fe06",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz sin miedo",
+   "completa": true
+  },
+  "lib-0610": {
+   "huella": "69c78b00c6c4f735fe02ab0234a5ba1d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de plata",
+   "completa": true
+  },
+  "lib-0611": {
+   "huella": "8b33a5335d496c673149adb92f7db3c3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo de verano",
+   "completa": true
+  },
+  "lib-0612": {
+   "huella": "5bf12e4a34f6e6ef003fe6caafcad515",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna sin frenos",
+   "completa": true
+  },
+  "lib-0613": {
+   "huella": "4a1a2bab1266f61a27e9145e7622c6c9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle del sur",
+   "completa": true
+  },
+  "lib-0614": {
+   "huella": "4d55eb5d124ba209d5e4327ae7847189",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino infinito",
+   "completa": true
+  },
+  "lib-0615": {
+   "huella": "0aed8a19a38974d99fe9ca940346f345",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola brillante",
+   "completa": true
+  },
+  "lib-0616": {
+   "huella": "e96c6d4609acf33439966f65d6e428bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea en calma",
+   "completa": true
+  },
+  "lib-0617": {
+   "huella": "b91e2162b94f565f3b0034e030db9173",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de papel",
+   "completa": true
+  },
+  "lib-0618": {
+   "huella": "7a2ec30ec95932a39da37b9b8002e812",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de verano",
+   "completa": true
+  },
+  "lib-0619": {
+   "huella": "5f338560ed47efed2d8ced3ce9b88e23",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción en mi voz",
+   "completa": true
+  },
+  "lib-0620": {
+   "huella": "f25e1bec9184a6b82f5fd0073dfe2012",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de verano",
+   "completa": true
+  },
+  "lib-0621": {
+   "huella": "ec369b5bc234877b5193d9e3b477289f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora sin miedo",
+   "completa": true
+  },
+  "lib-0622": {
+   "huella": "245d5639926d8cf5cb15fd05158b3f7f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de verano",
+   "completa": true
+  },
+  "lib-0623": {
+   "huella": "498e9d5075a1b17c30698d58f3c5a2bb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad sincera",
+   "completa": true
+  },
+  "lib-0624": {
+   "huella": "2d1bead8f9b4c68e565326ffc8c9bffc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo dorado",
+   "completa": true
+  },
+  "lib-0625": {
+   "huella": "6a210d1e21c04534d00005018b9ec314",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de invierno",
+   "completa": true
+  },
+  "lib-0626": {
+   "huella": "1164d3aac01e36c6dede67603b107c18",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón brillante",
+   "completa": true
+  },
+  "lib-0627": {
+   "huella": "60b9a74c873b5bdcf8857cbb1da6f6a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle salvaje",
+   "completa": true
+  },
+  "lib-0628": {
+   "huella": "0f1b20d7e083425fe0ffdd8e0189f1e8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso del sur",
+   "completa": true
+  },
+  "lib-0629": {
+   "huella": "6ab02b40b882c262783dae990a9558c0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de papel",
+   "completa": true
+  },
+  "lib-0630": {
+   "huella": "c0c5b9aa85542444dd65f8369db70a7d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta sin final",
+   "completa": true
+  },
+  "lib-0631": {
+   "huella": "8c37e99f5ecff0ef0e5779ac3664a3ab",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco libre",
+   "completa": true
+  },
+  "lib-0632": {
+   "huella": "7d449efdf1d1c33acfd40c048c8c203b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo sin miedo",
+   "completa": true
+  },
+  "lib-0633": {
+   "huella": "0bc0414db4d063a78d9587ff2928eb95",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de medianoche",
+   "completa": true
+  },
+  "lib-0634": {
+   "huella": "7bace72ed02765b74aabf955263ffa78",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino encendido",
+   "completa": true
+  },
+  "lib-0635": {
+   "huella": "7ac8d61eb7fa8e085b4b343157fd71d5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella sin final",
+   "completa": true
+  },
+  "lib-0636": {
+   "huella": "6cccc04440241857a0f52d6c74b17f9e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa nueva",
+   "completa": true
+  },
+  "lib-0637": {
+   "huella": "3b1ae4762b4b4aac5c72da21a7373396",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche brillante",
+   "completa": true
+  },
+  "lib-0638": {
+   "huella": "c36a16b464e0081cc29583e962e56887",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso libre",
+   "completa": true
+  },
+  "lib-0639": {
+   "huella": "2b42e9f11b03beec8b141caffb67cfc6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento en calma",
+   "completa": true
+  },
+  "lib-0640": {
+   "huella": "cf419bafef9f9d666440f7e043b39237",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de papel",
+   "completa": true
+  },
+  "lib-0641": {
+   "huella": "7933cd9199a66ef50f1962a6eb8ebbfb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco bajo la lluvia",
+   "completa": true
+  },
+  "lib-0642": {
+   "huella": "9252da6a6fee8bd4363b570d8f565368",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada infinita",
+   "completa": true
+  },
+  "lib-0643": {
+   "huella": "7009c83212ffd9d0eca32cef3de6ca13",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino eterno",
+   "completa": true
+  },
+  "lib-0644": {
+   "huella": "0a567087cf8c684d29caeecd47e05418",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia sincera",
+   "completa": true
+  },
+  "lib-0645": {
+   "huella": "aaa824f2492539c9fa7cf46072439723",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo del sur",
+   "completa": true
+  },
+  "lib-0646": {
+   "huella": "a85772a745a561fbbd10b504e1b534a2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella encendida",
+   "completa": true
+  },
+  "lib-0647": {
+   "huella": "c793de122b84996134c20d11a862d6e9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de neón",
+   "completa": true
+  },
+  "lib-0648": {
+   "huella": "df5c0bff5c319b3d2fa54e5ec69b28c4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante brillante",
+   "completa": true
+  },
+  "lib-0649": {
+   "huella": "ef2ea8f0e2b58d448f255452663fb390",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera brillante",
+   "completa": true
+  },
+  "lib-0650": {
+   "huella": "b7e929e78a29a369fc2327eb42e2e67d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo dorado",
+   "completa": true
+  },
+  "lib-0651": {
+   "huella": "7ad4f5a8fd40e492431a308e1f166d78",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino nuevo",
+   "completa": true
+  },
+  "lib-0652": {
+   "huella": "0a78df083de34f52baae3aab9106017d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño dorado",
+   "completa": true
+  },
+  "lib-0653": {
+   "huella": "f45dedc3df2c4b668e251998ee77f117",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de papel",
+   "completa": true
+  },
+  "lib-0654": {
+   "huella": "e7a3b88ea842b7cae9ea31d65e92dc8b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola sin final",
+   "completa": true
+  },
+  "lib-0655": {
+   "huella": "b100e415de2af4802b4a192a59aa5ad9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de neón",
+   "completa": true
+  },
+  "lib-0656": {
+   "huella": "80abebdbad5402494714ca74432a5ef1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino infinito",
+   "completa": true
+  },
+  "lib-0657": {
+   "huella": "86765fb20ef3c4f64e9f9526bd888c19",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño sin miedo",
+   "completa": true
+  },
+  "lib-0658": {
+   "huella": "a153079883e609d0e92b3d3ac1251715",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola al amanecer",
+   "completa": true
+  },
+  "lib-0659": {
+   "huella": "c38083892783630f8cd78ce6497e01c4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa salvaje",
+   "completa": true
+  },
+  "lib-0660": {
+   "huella": "d292840936494415a9ec0c534a11e225",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de fuego",
+   "completa": true
+  },
+  "lib-0661": {
+   "huella": "10b7d52e4d0ec82d5ce25f08a14e08e7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo a contraluz",
+   "completa": true
+  },
+  "lib-0662": {
+   "huella": "652ed3a87abae70efe3a01d7b4d4c15a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna brillante",
+   "completa": true
+  },
+  "lib-0663": {
+   "huella": "ca02110ab528e9647ab8cd2e96f78a32",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de verano",
+   "completa": true
+  },
+  "lib-0664": {
+   "huella": "60b551bfe9d5b0232967fb5d93bb65e1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola encendida",
+   "completa": true
+  },
+  "lib-0665": {
+   "huella": "6b932b1fd12eb2b191173836d092f71b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella a contraluz",
+   "completa": true
+  },
+  "lib-0666": {
+   "huella": "834065184c122b68102a5933c9b01815",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de medianoche",
+   "completa": true
+  },
+  "lib-0667": {
+   "huella": "be61157e92753a19f4a76d9657515887",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo en calma",
+   "completa": true
+  },
+  "lib-0668": {
+   "huella": "7ab43b5607bfc28a1c58a9a97ac5aed3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea en la piel",
+   "completa": true
+  },
+  "lib-0669": {
+   "huella": "367133b9a174b20f19aa023d71c703f0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar bajo la lluvia",
+   "completa": true
+  },
+  "lib-0670": {
+   "huella": "748012da13d9044c95ab04753045bcc8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de verano",
+   "completa": true
+  },
+  "lib-0671": {
+   "huella": "43279316b261d041a9a3453b486c5bd8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta sin frenos",
+   "completa": true
+  },
+  "lib-0672": {
+   "huella": "8116d205c26231c2dfaf5fe0a26ce257",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de cristal",
+   "completa": true
+  },
+  "lib-0673": {
+   "huella": "1f8db685a29977c2a3fdc2f3c7ec4dcf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto salvaje",
+   "completa": true
+  },
+  "lib-0674": {
+   "huella": "87090eadeeee0ea4632cb01a487874cb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de medianoche",
+   "completa": true
+  },
+  "lib-0675": {
+   "huella": "f446219a1c6ee1c473fd332b3499b38d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de medianoche",
+   "completa": true
+  },
+  "lib-0676": {
+   "huella": "110a356b834cc14d1b90a4e139a279b3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada dorada",
+   "completa": true
+  },
+  "lib-0677": {
+   "huella": "07012edb7167d3aa3d0c97eafe1a7d5b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora sincera",
+   "completa": true
+  },
+  "lib-0678": {
+   "huella": "45cd2f2bf54b25456f78b71def3489c1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino de verano",
+   "completa": true
+  },
+  "lib-0679": {
+   "huella": "98940896a47ab0ea91a5c6f26ded7226",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón libre",
+   "completa": true
+  },
+  "lib-0680": {
+   "huella": "3e3a9c230a27d8b80ef2ebc221a045c7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de cristal",
+   "completa": true
+  },
+  "lib-0681": {
+   "huella": "c68e612b4af40b56d36cc330bdb8c926",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de fuego",
+   "completa": true
+  },
+  "lib-0682": {
+   "huella": "9c89cb2d143e50bec2ffc954d797f3bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de fuego",
+   "completa": true
+  },
+  "lib-0683": {
+   "huella": "9f1248902fd42dff0881238f3f4a35bd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de cristal",
+   "completa": true
+  },
+  "lib-0684": {
+   "huella": "d8b84cb5a7b13d14159f5ccb82a822ef",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de fuego",
+   "completa": true
+  },
+  "lib-0685": {
+   "huella": "c1708dfee89e994bc0459afb1b5b4c34",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto sin frenos",
+   "completa": true
+  },
+  "lib-0686": {
+   "huella": "ff83843bf133ca62e869e42c52782008",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada bajo la lluvia",
+   "completa": true
+  },
+  "lib-0687": {
+   "huella": "116a4f4cf8d0a2832bcfe581a7f66325",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de medianoche",
+   "completa": true
+  },
+  "lib-0688": {
+   "huella": "f355689c158e98fda5154d424ef87211",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de verano",
+   "completa": true
+  },
+  "lib-0689": {
+   "huella": "afaccce68d15a07073cb0ca95e41be80",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella en el aire",
+   "completa": true
+  },
+  "lib-0690": {
+   "huella": "6b738fb883cd49131dcb71988af407f7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de plata",
+   "completa": true
+  },
+  "lib-0691": {
+   "huella": "7db53c67ff7977e562e0ad62e128861e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera nueva",
+   "completa": true
+  },
+  "lib-0692": {
+   "huella": "b6fa22171532d03d2547f15fec24078b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta en la piel",
+   "completa": true
+  },
+  "lib-0693": {
+   "huella": "57e90e31d0d8bdfcf6514d92fee67521",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0694": {
+   "huella": "03d730c902e38bab33ff7b685c0ef2a2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de papel",
+   "completa": true
+  },
+  "lib-0695": {
+   "huella": "e90063dcff97882ca9218594ab616a09",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de cristal",
+   "completa": true
+  },
+  "lib-0696": {
+   "huella": "0f07939151d9c1062e0979bd4be50e94",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz perdida",
+   "completa": true
+  },
+  "lib-0697": {
+   "huella": "7aff6720b826269170d1db1d9b7e36cd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche encendida",
+   "completa": true
+  },
+  "lib-0698": {
+   "huella": "5a811e1bc15f5afc1a439efc0f6e1653",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo del sur",
+   "completa": true
+  },
+  "lib-0699": {
+   "huella": "edd1bdf7837a5109ee81c0e9047b3bb3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna en la piel",
+   "completa": true
+  },
+  "lib-0700": {
+   "huella": "1c749bc50b89947bc52902027ebcbf9a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso dorado",
+   "completa": true
+  },
+  "lib-0701": {
+   "huella": "a0955c90084b64fdfe81d003a8b42b3e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo sincero",
+   "completa": true
+  },
+  "lib-0702": {
+   "huella": "257d330082a65fb7f797f275af838b24",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón libre",
+   "completa": true
+  },
+  "lib-0703": {
+   "huella": "4964b0027b292b4219ef37600285ba31",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo infinito",
+   "completa": true
+  },
+  "lib-0704": {
+   "huella": "8bf9c7ec0404dc6e85dfcdd481360727",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido libre",
+   "completa": true
+  },
+  "lib-0705": {
+   "huella": "718f15b010ff8ef4dec8cfcfc9c5a9b5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo al amanecer",
+   "completa": true
+  },
+  "lib-0706": {
+   "huella": "906c8b4433ecdf018ecc3961919cb39d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de papel",
+   "completa": true
+  },
+  "lib-0707": {
+   "huella": "26e51fb6d2b30c65493ddd4d53997d97",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino en calma",
+   "completa": true
+  },
+  "lib-0708": {
+   "huella": "3aacaac8ed33fde820f3c647536fd6a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada sin frenos",
+   "completa": true
+  },
+  "lib-0709": {
+   "huella": "eb172f28eeb2b353f90d542b32908bd8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de plata",
+   "completa": true
+  },
+  "lib-0710": {
+   "huella": "c46b72b1049856859b5a3fc92e5204a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo brillante",
+   "completa": true
+  },
+  "lib-0711": {
+   "huella": "00b1c9913e6b7c04a5b155af98ae6fcd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle sin frenos",
+   "completa": true
+  },
+  "lib-0712": {
+   "huella": "ec11c7037575c8c66d5dc4eb3abe7150",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo nuevo",
+   "completa": true
+  },
+  "lib-0713": {
+   "huella": "1119dea8b9d76da637c1679b79859eab",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta nueva",
+   "completa": true
+  },
+  "lib-0714": {
+   "huella": "d5853f95da5513fcbee6e552385fcccb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de fuego",
+   "completa": true
+  },
+  "lib-0715": {
+   "huella": "f6872df88c53dd5213cba352315ae8ac",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar encendido",
+   "completa": true
+  },
+  "lib-0716": {
+   "huella": "d7f30f7dae7e9d407f2c921fe71e2b5b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora eterna",
+   "completa": true
+  },
+  "lib-0717": {
+   "huella": "570a7f56c44dfd83a3cf1d9ab4ffe09e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de medianoche",
+   "completa": true
+  },
+  "lib-0718": {
+   "huella": "a0c326970f951df2d515f28c2fe85908",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de neón",
+   "completa": true
+  },
+  "lib-0719": {
+   "huella": "120d323ef300a8faf7cb3fb65dadbeee",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de plata",
+   "completa": true
+  },
+  "lib-0720": {
+   "huella": "9d2d05282c0b1f354d2febdf10c35aa8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de cristal",
+   "completa": true
+  },
+  "lib-0721": {
+   "huella": "20072973ea5a1713d2a19373afb96086",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto eterno",
+   "completa": true
+  },
+  "lib-0722": {
+   "huella": "7921da4b0a3576393dd39f8422858806",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna eterna",
+   "completa": true
+  },
+  "lib-0723": {
+   "huella": "c11ec5a183c5d04386364365968f0995",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso bajo la lluvia",
+   "completa": true
+  },
+  "lib-0724": {
+   "huella": "488205b3a86ce6edeeba8737d89c5024",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco perdido",
+   "completa": true
+  },
+  "lib-0725": {
+   "huella": "050fe833f0ee1e874141255dcf91ccf6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de invierno",
+   "completa": true
+  },
+  "lib-0726": {
+   "huella": "00e7fe212ba4a9e1fc4aba23ead577d7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa libre",
+   "completa": true
+  },
+  "lib-0727": {
+   "huella": "d5fe1cb2f38022e1b5205c1ed0b901e2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia en mi voz",
+   "completa": true
+  },
+  "lib-0728": {
+   "huella": "fe9d2c648faa69fe9020aeacba5c56a9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo en la piel",
+   "completa": true
+  },
+  "lib-0729": {
+   "huella": "fdc4e07b6bfff737b9e62a0585d91fef",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz nueva",
+   "completa": true
+  },
+  "lib-0730": {
+   "huella": "8116d7ef855bdd3c6b3657cffcd3d572",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna salvaje",
+   "completa": true
+  },
+  "lib-0731": {
+   "huella": "de227c3286a1122040c03c023bfd6bfb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad perdida",
+   "completa": true
+  },
+  "lib-0732": {
+   "huella": "3e2e737ad69f8e4ae34a88d876ac3d7c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de plata",
+   "completa": true
+  },
+  "lib-0733": {
+   "huella": "fa655d3baa373f19b820892f722a6081",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo en el aire",
+   "completa": true
+  },
+  "lib-0734": {
+   "huella": "bf0a215e665ce67c2141959cbf169446",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa en calma",
+   "completa": true
+  },
+  "lib-0735": {
+   "huella": "0a667c50f34a2dac1e92225cf3d70318",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón a contraluz",
+   "completa": true
+  },
+  "lib-0736": {
+   "huella": "9d8fbc901c77b38f506d20b1a3cafdd8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño sin frenos",
+   "completa": true
+  },
+  "lib-0737": {
+   "huella": "0df965fb22797f3a4c3c9aedb3c94893",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino encendido",
+   "completa": true
+  },
+  "lib-0738": {
+   "huella": "0c21641bc6d6393cdd1b53451231098e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de verano",
+   "completa": true
+  },
+  "lib-0739": {
+   "huella": "80fcedc9df95053ce43ef0e009683e54",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de plata",
+   "completa": true
+  },
+  "lib-0740": {
+   "huella": "706fa51bb16ba8b06fb195c489eddff6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción en el aire",
+   "completa": true
+  },
+  "lib-0741": {
+   "huella": "037e9cf7ddc34e420cde47f1ce08253a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino sin miedo",
+   "completa": true
+  },
+  "lib-0742": {
+   "huella": "8ae332c76446ae28772b98e946f7f797",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte al amanecer",
+   "completa": true
+  },
+  "lib-0743": {
+   "huella": "c52e444b7388874d8fee1f72de699784",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de terciopelo",
+   "completa": true
+  },
+  "lib-0744": {
+   "huella": "4be957aa8a608db0f71a84793503e91d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego en el aire",
+   "completa": true
+  },
+  "lib-0745": {
+   "huella": "579cf94c267dee187defe3d9057d5c78",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de fuego",
+   "completa": true
+  },
+  "lib-0746": {
+   "huella": "ec375671028b7110be15b29bf6b14c51",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola infinita",
+   "completa": true
+  },
+  "lib-0747": {
+   "huella": "e415cc49a2897dc75ada5ba67f9f32de",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco del sur",
+   "completa": true
+  },
+  "lib-0748": {
+   "huella": "6349e01ee0b962e55725aa02fbb07eda",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella eterna",
+   "completa": true
+  },
+  "lib-0749": {
+   "huella": "f325bd24cf17dcd3ed678b68c95dcc08",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte sin frenos",
+   "completa": true
+  },
+  "lib-0750": {
+   "huella": "c0b876448a8a2b31cc9bb4d3ea02666b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante perdido",
+   "completa": true
+  },
+  "lib-0751": {
+   "huella": "5bf14a4e1a8848f11d25f8f93f6b4ca3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de invierno",
+   "completa": true
+  },
+  "lib-0752": {
+   "huella": "a8ab137f665ba286eb59a76042425f18",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte a contraluz",
+   "completa": true
+  },
+  "lib-0753": {
+   "huella": "c39e2073ef86a26aa69f9e7ee815757d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de medianoche",
+   "completa": true
+  },
+  "lib-0754": {
+   "huella": "623c551d2bb6675711d95ef424924cd1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de medianoche",
+   "completa": true
+  },
+  "lib-0755": {
+   "huella": "51fa4ac2434b43ea315be0cfe26b7f0f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta de verano",
+   "completa": true
+  },
+  "lib-0756": {
+   "huella": "28e98db00d2e88e9712d3d0a8e4c4633",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción dorada",
+   "completa": true
+  },
+  "lib-0757": {
+   "huella": "f190c5cf40bed887aea16b9a4f847cbc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de invierno",
+   "completa": true
+  },
+  "lib-0758": {
+   "huella": "11126cb7ae1778768708186da0012b11",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola sincera",
+   "completa": true
+  },
+  "lib-0759": {
+   "huella": "4ab1d1d6f6a14d3a6da0b09be0f7ba1f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco brillante",
+   "completa": true
+  },
+  "lib-0760": {
+   "huella": "91d484aa4d73cb5b8d93e5deff40e475",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de invierno",
+   "completa": true
+  },
+  "lib-0761": {
+   "huella": "c500207f7253e2eba26cee3ca9204a83",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio en el aire",
+   "completa": true
+  },
+  "lib-0762": {
+   "huella": "08b51d567667fef530887f2bdb66727c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de papel",
+   "completa": true
+  },
+  "lib-0763": {
+   "huella": "7bff917b94352eb39a3769c0e7fb7ff4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso sincero",
+   "completa": true
+  },
+  "lib-0764": {
+   "huella": "137919d13fe1010ba69d4790a33e8d41",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón encendido",
+   "completa": true
+  },
+  "lib-0765": {
+   "huella": "c8b8b356bf0774c274f8293d5af4692e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia brillante",
+   "completa": true
+  },
+  "lib-0766": {
+   "huella": "65d7b8a3d7fba83f7cd764d33774503c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo perdido",
+   "completa": true
+  },
+  "lib-0767": {
+   "huella": "661b9f9f4fba85fda457076475f381ba",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz en la piel",
+   "completa": true
+  },
+  "lib-0768": {
+   "huella": "0fe9c16ba9956e09a7226562b0ba558c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora sin final",
+   "completa": true
+  },
+  "lib-0769": {
+   "huella": "f16098b8abfd5b94e501597e2e571bac",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento brillante",
+   "completa": true
+  },
+  "lib-0770": {
+   "huella": "757e0ebdae5bba118ad35a99762d640b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta a contraluz",
+   "completa": true
+  },
+  "lib-0771": {
+   "huella": "6ec533ee96687c2969eca6dae8f5dcb4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino sincero",
+   "completa": true
+  },
+  "lib-0772": {
+   "huella": "b6953aa2513d61fbd043d5161d511c89",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de invierno",
+   "completa": true
+  },
+  "lib-0773": {
+   "huella": "b7dca2e8555ed0ff699b55d66f097abc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo nuevo",
+   "completa": true
+  },
+  "lib-0774": {
+   "huella": "3c08992ca436e62641c317c25f7cd03a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón al amanecer",
+   "completa": true
+  },
+  "lib-0775": {
+   "huella": "5c2ecd52b8d62c64462a5996a232796a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de papel",
+   "completa": true
+  },
+  "lib-0776": {
+   "huella": "44cbec888c93310f5065a17faecf4896",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de terciopelo",
+   "completa": true
+  },
+  "lib-0777": {
+   "huella": "3e7b78df574c64765ad7f29576d378ee",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera encendida",
+   "completa": true
+  },
+  "lib-0778": {
+   "huella": "d503e050d8e396ed3be907a11632b933",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de verano",
+   "completa": true
+  },
+  "lib-0779": {
+   "huella": "fc5730afa35ee3644897531b3ec1748f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino nuevo",
+   "completa": true
+  },
+  "lib-0780": {
+   "huella": "d1accc938f21825f31b68d96cbebb28d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad al amanecer",
+   "completa": true
+  },
+  "lib-0781": {
+   "huella": "72d96914c8314388b64ee2cc8b68a215",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante eterno",
+   "completa": true
+  },
+  "lib-0782": {
+   "huella": "8c5c3f7ed65f01dfbe4808b0fe85903e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle encendida",
+   "completa": true
+  },
+  "lib-0783": {
+   "huella": "528757c8a76710911025a52693b09234",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa al amanecer",
+   "completa": true
+  },
+  "lib-0784": {
+   "huella": "edcc3afd741aecccdbb4e9534417191c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento eterno",
+   "completa": true
+  },
+  "lib-0785": {
+   "huella": "abd66bdf40b715077bfe991eb86b6640",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de neón",
+   "completa": true
+  },
+  "lib-0786": {
+   "huella": "c2a363407c21d6e6dcc0571383742b0d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento sincero",
+   "completa": true
+  },
+  "lib-0787": {
+   "huella": "1c7871547246ed2c4a7f5dc108776a0b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de terciopelo",
+   "completa": true
+  },
+  "lib-0788": {
+   "huella": "b02ffd0b91f8333950dd597ea871b4a1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz en calma",
+   "completa": true
+  },
+  "lib-0789": {
+   "huella": "b9249e9401ec48ea6a4425c67af10a0a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo sin frenos",
+   "completa": true
+  },
+  "lib-0790": {
+   "huella": "9a6a47154de4b97e2e50e96c9d86d93f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo en calma",
+   "completa": true
+  },
+  "lib-0791": {
+   "huella": "7b9423d94f11efddac007c39a2ad0240",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna encendida",
+   "completa": true
+  },
+  "lib-0792": {
+   "huella": "042b19bea436fb9658a496a06536f706",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio libre",
+   "completa": true
+  },
+  "lib-0793": {
+   "huella": "9b13153ad8684f20475ae0173d49e6b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de terciopelo",
+   "completa": true
+  },
+  "lib-0794": {
+   "huella": "b82259b5300df5f48b27fc8a8000f5dd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento al amanecer",
+   "completa": true
+  },
+  "lib-0795": {
+   "huella": "0f11cd0e83903f2369eb424663ff96b5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de neón",
+   "completa": true
+  },
+  "lib-0796": {
+   "huella": "4a2c5a3319adc04085f0883197c2e139",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio bajo la lluvia",
+   "completa": true
+  },
+  "lib-0797": {
+   "huella": "301c3db9e5414c9dbf52c7d55091a3ba",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte en calma",
+   "completa": true
+  },
+  "lib-0798": {
+   "huella": "5177002ef8b012b8637ec6d585ccf7d5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de invierno",
+   "completa": true
+  },
+  "lib-0799": {
+   "huella": "38e0c82f3deaa6efd00837bc819eda6f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de terciopelo",
+   "completa": true
+  },
+  "lib-0800": {
+   "huella": "5b6dadfd1dcf283b606529cdcde14184",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de papel",
+   "completa": true
+  },
+  "lib-0801": {
+   "huella": "982d197e92fab777b4c0c65513f31199",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino en la piel",
+   "completa": true
+  },
+  "lib-0802": {
+   "huella": "b464fc13f366a41a40f0d91c1dc2b6a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera sin final",
+   "completa": true
+  },
+  "lib-0803": {
+   "huella": "6cedb9acba38d5f9ca75a9e9c4adf1a5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio de neón",
+   "completa": true
+  },
+  "lib-0804": {
+   "huella": "25061ab7fe1ac4e33012b02dff94cb2f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco dorado",
+   "completa": true
+  },
+  "lib-0805": {
+   "huella": "8f57da06aa482332912393a59d70a372",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de neón",
+   "completa": true
+  },
+  "lib-0806": {
+   "huella": "2f284df61b2f6a8d2370cdf66d30b115",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco a contraluz",
+   "completa": true
+  },
+  "lib-0807": {
+   "huella": "0a9ab7bfe31f14b27f972b2853845d09",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta del sur",
+   "completa": true
+  },
+  "lib-0808": {
+   "huella": "f0835c4ae3e644695409d6005c2bd266",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo nuevo",
+   "completa": true
+  },
+  "lib-0809": {
+   "huella": "399cce85c5e6b81c91a1dafbe5d8e78d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo nuevo",
+   "completa": true
+  },
+  "lib-0810": {
+   "huella": "275ad60e76f96a74e289e6f6a9191152",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo sin final",
+   "completa": true
+  },
+  "lib-0811": {
+   "huella": "11018a295d097bdd024ceb6fee53f662",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de plata",
+   "completa": true
+  },
+  "lib-0812": {
+   "huella": "a4ae9887de305b3fe4368632c4a09cad",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño eterno",
+   "completa": true
+  },
+  "lib-0813": {
+   "huella": "ec9a3fd1779029ffc448d271f40196d6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta sincera",
+   "completa": true
+  },
+  "lib-0814": {
+   "huella": "28721ce87a4cb70a5be879daeba20032",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino perdido",
+   "completa": true
+  },
+  "lib-0815": {
+   "huella": "37e4ac5ea3a8d8356a071051fb02482d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de medianoche",
+   "completa": true
+  },
+  "lib-0816": {
+   "huella": "7eff61b66f5b24d29a4e124a4fa7e104",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo en el aire",
+   "completa": true
+  },
+  "lib-0817": {
+   "huella": "eeaafcb5c1e1bce9c5e6befb1ffd9def",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz sincera",
+   "completa": true
+  },
+  "lib-0818": {
+   "huella": "b4f23810073ab4a3980a89f3736bde9f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo en la piel",
+   "completa": true
+  },
+  "lib-0819": {
+   "huella": "f79d0f3523a78050fcc7c8424562524b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio sin frenos",
+   "completa": true
+  },
+  "lib-0820": {
+   "huella": "93c938fedd649fe3536bafc3f0202668",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola perdida",
+   "completa": true
+  },
+  "lib-0821": {
+   "huella": "958d41991f7bfde643a3ad9e8a5b90f0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de papel",
+   "completa": true
+  },
+  "lib-0822": {
+   "huella": "0c209047edfe117bb31a835ff16b4887",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella infinita",
+   "completa": true
+  },
+  "lib-0823": {
+   "huella": "47fb2c785fe3fc7309be56d6088c2fd4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio sincero",
+   "completa": true
+  },
+  "lib-0824": {
+   "huella": "94f40dbd3ba9316010bde921df7d5c5b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de invierno",
+   "completa": true
+  },
+  "lib-0825": {
+   "huella": "91637c3e621a7d3f2fc60cf5edc0a2f9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada al amanecer",
+   "completa": true
+  },
+  "lib-0826": {
+   "huella": "20eb64ff32ade2eeb4b2c3793982452c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante dorado",
+   "completa": true
+  },
+  "lib-0827": {
+   "huella": "239ac5b35f2cca714ba50fa9996bb5b7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino del sur",
+   "completa": true
+  },
+  "lib-0828": {
+   "huella": "ba74d5629d3f0c01a7ce1b358275c59c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella bajo la lluvia",
+   "completa": true
+  },
+  "lib-0829": {
+   "huella": "eb18e23bd581f1f5879cb2135a103ded",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante en la piel",
+   "completa": true
+  },
+  "lib-0830": {
+   "huella": "569348530a181f1ef1df3ceb8a66d7db",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de verano",
+   "completa": true
+  },
+  "lib-0831": {
+   "huella": "9cd33450e7e6b516fbe8f4f5ba8bba55",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella brillante",
+   "completa": true
+  },
+  "lib-0832": {
+   "huella": "ac95a39683bef370ade2a42627ffe67b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de neón",
+   "completa": true
+  },
+  "lib-0833": {
+   "huella": "ddc0e6499a693d2b0069cfb53b0e939d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte del sur",
+   "completa": true
+  },
+  "lib-0834": {
+   "huella": "e3e3892446ff240a9d64e12011db6819",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo sin frenos",
+   "completa": true
+  },
+  "lib-0835": {
+   "huella": "32e9951fb588467e6e663bc338c51abb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo de terciopelo",
+   "completa": true
+  },
+  "lib-0836": {
+   "huella": "e9e67f2e4e4fc08a45be55c4e7e24899",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo infinito",
+   "completa": true
+  },
+  "lib-0837": {
+   "huella": "918aa5b1cbbfea3be77ab1af2298a105",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento en mi voz",
+   "completa": true
+  },
+  "lib-0838": {
+   "huella": "49e9391f1c0d9a9041c3448a9a78a677",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola en mi voz",
+   "completa": true
+  },
+  "lib-0839": {
+   "huella": "67c855b837919cc4e82ec21859c3a064",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño sin final",
+   "completa": true
+  },
+  "lib-0840": {
+   "huella": "2f76bebb18b02dbc6bbafcbda0a17d0f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de terciopelo",
+   "completa": true
+  },
+  "lib-0841": {
+   "huella": "117bae581447963e0dc77714796322bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo sincero",
+   "completa": true
+  },
+  "lib-0842": {
+   "huella": "2e5d3991be455335b63f86035c19e3e4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de invierno",
+   "completa": true
+  },
+  "lib-0843": {
+   "huella": "ac72ca15646b5fd56462d3d2273eb31f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante sin frenos",
+   "completa": true
+  },
+  "lib-0844": {
+   "huella": "545c6eb6ef07625d0b090e98cbe7bf9d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de neón",
+   "completa": true
+  },
+  "lib-0845": {
+   "huella": "c0b0eb3934ea44a17cdc5a202d1e7328",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de neón",
+   "completa": true
+  },
+  "lib-0846": {
+   "huella": "cbd620757547564411f87b8102ff7358",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia en el aire",
+   "completa": true
+  },
+  "lib-0847": {
+   "huella": "0ccefa879f637c8cf34b72b3e5b7e9a8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de medianoche",
+   "completa": true
+  },
+  "lib-0848": {
+   "huella": "056b332b0a8d58b46ce23473d6d341a0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto libre",
+   "completa": true
+  },
+  "lib-0849": {
+   "huella": "4a3a24197f9245af2397b3da197ee7c0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de fuego",
+   "completa": true
+  },
+  "lib-0850": {
+   "huella": "b08f59f0aaa4bd21e6a6c41db9aa1c0c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo en calma",
+   "completa": true
+  },
+  "lib-0851": {
+   "huella": "cdffbeca8ee9bb01e44e99d79b9c58b0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar en mi voz",
+   "completa": true
+  },
+  "lib-0852": {
+   "huella": "e2868e0c000e50602cde899ffe8dd7d0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de invierno",
+   "completa": true
+  },
+  "lib-0853": {
+   "huella": "f82508b2177cc98cd8e09ff286698278",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento en el aire",
+   "completa": true
+  },
+  "lib-0854": {
+   "huella": "05ce63f6f9e46b0c0b699d1121d01f1d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera del sur",
+   "completa": true
+  },
+  "lib-0855": {
+   "huella": "ea603aa0a25cd9dc56c9bb3a51c94f56",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora de verano",
+   "completa": true
+  },
+  "lib-0856": {
+   "huella": "4870bceae19e97191dbaced7fd08b8f9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de verano",
+   "completa": true
+  },
+  "lib-0857": {
+   "huella": "76c6a616f101a5fcaa3ab49b19a1b5a8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de verano",
+   "completa": true
+  },
+  "lib-0858": {
+   "huella": "486bf32b1701840734b4964cb3d8af0f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido al amanecer",
+   "completa": true
+  },
+  "lib-0859": {
+   "huella": "e8f1becd0b36d608788387fb38756a95",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo infinito",
+   "completa": true
+  },
+  "lib-0860": {
+   "huella": "6ebd4304629d1e6f567ff71ed8eb3a59",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo nuevo",
+   "completa": true
+  },
+  "lib-0861": {
+   "huella": "a35cec8a824a21b9c280d58db394cdae",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia libre",
+   "completa": true
+  },
+  "lib-0862": {
+   "huella": "4d12a13b6edbb3b5b11d41d1083dd1b5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de neón",
+   "completa": true
+  },
+  "lib-0863": {
+   "huella": "9528da8a36bcb062b5ac2959f9cf0238",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño infinito",
+   "completa": true
+  },
+  "lib-0864": {
+   "huella": "2676c85b7f9845a2a75a543844738c5c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama de neón",
+   "completa": true
+  },
+  "lib-0865": {
+   "huella": "fa10c6963f0b368272f451bb684dc7f9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso al amanecer",
+   "completa": true
+  },
+  "lib-0866": {
+   "huella": "ba75e457d8b5891fd3df8d90b42b227b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de fuego",
+   "completa": true
+  },
+  "lib-0867": {
+   "huella": "358f23fc788ec6c238dc665eadfbc2b2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo brillante",
+   "completa": true
+  },
+  "lib-0868": {
+   "huella": "f99d2e23c8345396155b6e989ea1d745",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de cristal",
+   "completa": true
+  },
+  "lib-0869": {
+   "huella": "557f08f18009de0914d8afc4a4d36925",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo de papel",
+   "completa": true
+  },
+  "lib-0870": {
+   "huella": "83cd916f03718679f19f744b9a027202",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea libre",
+   "completa": true
+  },
+  "lib-0871": {
+   "huella": "11f1ba94650ec7d2454d69e84298b25e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto al amanecer",
+   "completa": true
+  },
+  "lib-0872": {
+   "huella": "f72ba9c9338fc27fbb2b780c55352033",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón salvaje",
+   "completa": true
+  },
+  "lib-0873": {
+   "huella": "7465869bc269399985d70ab5e2559b71",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de medianoche",
+   "completa": true
+  },
+  "lib-0874": {
+   "huella": "3a4561d812e88fc708677b3e133c2002",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción nueva",
+   "completa": true
+  },
+  "lib-0875": {
+   "huella": "880e774b4fb04c48cdb83ea92ed85ade",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta salvaje",
+   "completa": true
+  },
+  "lib-0876": {
+   "huella": "d956f7d2ae319782be63bb7071a38b12",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de plata",
+   "completa": true
+  },
+  "lib-0877": {
+   "huella": "af5f00cb47f530bfa5659a1c482374e2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia bajo la lluvia",
+   "completa": true
+  },
+  "lib-0878": {
+   "huella": "869a45833a08321dbfb69b08fd38a274",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luna de neón",
+   "completa": true
+  },
+  "lib-0879": {
+   "huella": "2b73b58b20642465c4c36694f1ef410e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de cristal",
+   "completa": true
+  },
+  "lib-0880": {
+   "huella": "049e272bd4ae82c905f08381fad89f6a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de invierno",
+   "completa": true
+  },
+  "lib-0881": {
+   "huella": "489c06ef6265338aeeb04e73405befe1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta sin miedo",
+   "completa": true
+  },
+  "lib-0882": {
+   "huella": "77e9a876dc24de38aab51e1644d29e2f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de neón",
+   "completa": true
+  },
+  "lib-0883": {
+   "huella": "3e767f6ce46811406793e3f35a0fb2d5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de cristal",
+   "completa": true
+  },
+  "lib-0884": {
+   "huella": "d1177f36c842a3a1c057ddae58028647",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido en la piel",
+   "completa": true
+  },
+  "lib-0885": {
+   "huella": "1d30c06bcf871cc68d1b45b289302911",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de fuego",
+   "completa": true
+  },
+  "lib-0886": {
+   "huella": "a57c32e265bf0ee730e8db3fccbb4989",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de fuego",
+   "completa": true
+  },
+  "lib-0887": {
+   "huella": "149cf88d4ce174f7f29ec8cd304c3400",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo nuevo",
+   "completa": true
+  },
+  "lib-0888": {
+   "huella": "83aa2a05af7f2653a68a1516509d9325",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de plata",
+   "completa": true
+  },
+  "lib-0889": {
+   "huella": "9e84bfd00d9ec745b3aa37cd176171c6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa del sur",
+   "completa": true
+  },
+  "lib-0890": {
+   "huella": "1e3ab9f012e7f9b7956ee4f4d6a1fe7b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de medianoche",
+   "completa": true
+  },
+  "lib-0891": {
+   "huella": "6319706270153c41aaf1c2b18faec47d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz sin frenos",
+   "completa": true
+  },
+  "lib-0892": {
+   "huella": "c1d5e5bbf8cf9ed7d9d8397ffedab26c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada en calma",
+   "completa": true
+  },
+  "lib-0893": {
+   "huella": "f43e1631e8f13011648cd006ab52c937",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante en el aire",
+   "completa": true
+  },
+  "lib-0894": {
+   "huella": "5bf6e420903a84b4aed44409583a411e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta de terciopelo",
+   "completa": true
+  },
+  "lib-0895": {
+   "huella": "b4cd583d36e123d8895a5013bbd90139",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad libre",
+   "completa": true
+  },
+  "lib-0896": {
+   "huella": "e1a6486671f58d32ab0cc503e5b45855",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz libre",
+   "completa": true
+  },
+  "lib-0897": {
+   "huella": "55375c16ff04133191d6eef225bec76d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta dorada",
+   "completa": true
+  },
+  "lib-0898": {
+   "huella": "1ce36d486716ecb68f5ed86ade7d89f5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz en mi voz",
+   "completa": true
+  },
+  "lib-0899": {
+   "huella": "a93bda446ab0a9abd5cf3fd1c7b3ee74",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte sincero",
+   "completa": true
+  },
+  "lib-0900": {
+   "huella": "394fab1d381ca103382c2bcb1d4ae92d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia encendida",
+   "completa": true
+  },
+  "lib-0901": {
+   "huella": "e762b44d6eb5555d2a0b661c8e170ade",
+   "primera_vez": "2026-12-10",
+   "titulo": "Puerta encendida",
+   "completa": true
+  },
+  "lib-0902": {
+   "huella": "151dfbdeaed6487f2afbbc4d685fb7bf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón infinito",
+   "completa": true
+  },
+  "lib-0903": {
+   "huella": "90d332967c4a8531648c7660bfd4d6e5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada en la piel",
+   "completa": true
+  },
+  "lib-0904": {
+   "huella": "ecdba8c460405f524d2fb6a23abf045c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio sin miedo",
+   "completa": true
+  },
+  "lib-0905": {
+   "huella": "3c26b0a5b6987c9b5241df16d8ffc902",
+   "primera_vez": "2026-12-10",
+   "titulo": "Camino al amanecer",
+   "completa": true
+  },
+  "lib-0906": {
+   "huella": "c7256f4739fc3e66e36bda57525a0a8c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de papel",
+   "completa": true
+  },
+  "lib-0907": {
+   "huella": "b8a782e9133c97cb9f9faf051eb74500",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de fuego",
+   "completa": true
+  },
+  "lib-0908": {
+   "huella": "3a9600a74a2b193968270c416cd9d3fb",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo dorado",
+   "completa": true
+  },
+  "lib-0909": {
+   "huella": "6a47243471909a3b30b98bcf1a406067",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción al amanecer",
+   "completa": true
+  },
+  "lib-0910": {
+   "huella": "3cce2682a7d21d817469b54f75ba86fc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo sin frenos",
+   "completa": true
+  },
+  "lib-0911": {
+   "huella": "f4c33a71c29135ca2a4c6ce4a8ed6464",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad en el aire",
+   "completa": true
+  },
+  "lib-0912": {
+   "huella": "ae369bac42565ae8ea0737bf9a3b1a1b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio a contraluz",
+   "completa": true
+  },
+  "lib-0913": {
+   "huella": "4f06a858dae384bc18eaa62f5ef97278",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de plata",
+   "completa": true
+  },
+  "lib-0914": {
+   "huella": "def3e4dc526b1a18f77cfe8ac257a5c1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz brillante",
+   "completa": true
+  },
+  "lib-0915": {
+   "huella": "70ceba1af446bf46d9a1ee3ed4628852",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama nueva",
+   "completa": true
+  },
+  "lib-0916": {
+   "huella": "02b93da3611de442a5a030442a52223e",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción brillante",
+   "completa": true
+  },
+  "lib-0917": {
+   "huella": "7991b2d699a3253e8bae380bda5f241b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Rumbo sincero",
+   "completa": true
+  },
+  "lib-0918": {
+   "huella": "39186d437fd27fb253f3d1201c4af34c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón de fuego",
+   "completa": true
+  },
+  "lib-0919": {
+   "huella": "f9ed5fd31094d87efe582e1ede2ca880",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento sin frenos",
+   "completa": true
+  },
+  "lib-0920": {
+   "huella": "dd719d4b00f68f6ab4e86cfd4ffcbd08",
+   "primera_vez": "2026-12-10",
+   "titulo": "Promesa de medianoche",
+   "completa": true
+  },
+  "lib-0921": {
+   "huella": "a96e9d6e18253b667c76b17675f2b166",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino sin frenos",
+   "completa": true
+  },
+  "lib-0922": {
+   "huella": "5108f5376c22a78bf8af6227420b960f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada sin miedo",
+   "completa": true
+  },
+  "lib-0923": {
+   "huella": "2f502b36b6613b28446435ba069e6419",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche de invierno",
+   "completa": true
+  },
+  "lib-0924": {
+   "huella": "d442077de367807afa8dc17f8b70c908",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada nueva",
+   "completa": true
+  },
+  "lib-0925": {
+   "huella": "5e4de9b8f2dcd03c8ac20de3880560bc",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de invierno",
+   "completa": true
+  },
+  "lib-0926": {
+   "huella": "6ad6baced501391ed8cac1ee0de22804",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora sin frenos",
+   "completa": true
+  },
+  "lib-0927": {
+   "huella": "04db4c6d5bb64fbcd45b9aa007d44acf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora del sur",
+   "completa": true
+  },
+  "lib-0928": {
+   "huella": "652a8b72cdf5ad9e113a3b5e020397e0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte encendido",
+   "completa": true
+  },
+  "lib-0929": {
+   "huella": "66d7dcd2c6f9f71a44863d435269cc8f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de cristal",
+   "completa": true
+  },
+  "lib-0930": {
+   "huella": "fb57faf0fdbf4920ca8c88367b42201a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo libre",
+   "completa": true
+  },
+  "lib-0931": {
+   "huella": "79cd7165da543eeecb31f629d3a58aec",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0932": {
+   "huella": "cf268bedf25d831a731fd10ba3f4a950",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de plata",
+   "completa": true
+  },
+  "lib-0933": {
+   "huella": "19e2af836ecc6ecbf54e74ac2283ae39",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco sin frenos",
+   "completa": true
+  },
+  "lib-0934": {
+   "huella": "4e98cb385f82e6bcff7f66dfd127e271",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo del sur",
+   "completa": true
+  },
+  "lib-0935": {
+   "huella": "91470f2e81993120aa74782703ca39e3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle en el aire",
+   "completa": true
+  },
+  "lib-0936": {
+   "huella": "f1b58ea31eeb8d9baddfae925469593b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz al amanecer",
+   "completa": true
+  },
+  "lib-0937": {
+   "huella": "40bd900c51f987970a3bb9c785fe543c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Huella de fuego",
+   "completa": true
+  },
+  "lib-0938": {
+   "huella": "34fd81312bad5a6c7b812bd132d2957f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de medianoche",
+   "completa": true
+  },
+  "lib-0939": {
+   "huella": "b2a360a7e881d3416890650a39ad3744",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea salvaje",
+   "completa": true
+  },
+  "lib-0940": {
+   "huella": "a36a0c917d4a1bcb559b860cc96e3a08",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño de plata",
+   "completa": true
+  },
+  "lib-0941": {
+   "huella": "ba34de449f5eab3ff341d62ae268c54b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de invierno",
+   "completa": true
+  },
+  "lib-0942": {
+   "huella": "4442ac439a791a320e2b386b60af2bda",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad sin miedo",
+   "completa": true
+  },
+  "lib-0943": {
+   "huella": "c7a0bf3962117d205f4967267c727f41",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante en calma",
+   "completa": true
+  },
+  "lib-0944": {
+   "huella": "34c601947bc28137dbd609f2206aace0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón sin miedo",
+   "completa": true
+  },
+  "lib-0945": {
+   "huella": "dde945a4c6508de059615ff201b3c96b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino de fuego",
+   "completa": true
+  },
+  "lib-0946": {
+   "huella": "d7c123349f7ccb8e9e9844192a9d42bd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de cristal",
+   "completa": true
+  },
+  "lib-0947": {
+   "huella": "7c5cf207febc2ebead6135c1dadda96d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño brillante",
+   "completa": true
+  },
+  "lib-0948": {
+   "huella": "1cb94dba1be52c48b1a20d3d28cc2d84",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de verano",
+   "completa": true
+  },
+  "lib-0949": {
+   "huella": "d3f0159b11b4bdcae23a5c08f21581a6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar libre",
+   "completa": true
+  },
+  "lib-0950": {
+   "huella": "2e6197782cfe56f3fd363446781c5f06",
+   "primera_vez": "2026-12-10",
+   "titulo": "Sueño en la piel",
+   "completa": true
+  },
+  "lib-0951": {
+   "huella": "c0e632d0af391e2184d9eec5a34901b7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco en el aire",
+   "completa": true
+  },
+  "lib-0952": {
+   "huella": "7d6d3f3984455adef6aec82b4e1742b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto sincero",
+   "completa": true
+  },
+  "lib-0953": {
+   "huella": "1afb6723998a8369833cbcc5e3aed91a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego de neón",
+   "completa": true
+  },
+  "lib-0954": {
+   "huella": "8902ee46eafc2e977c2ffa0480e83031",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego sin final",
+   "completa": true
+  },
+  "lib-0955": {
+   "huella": "b6b43b151bbbcb85e119dfa940353e13",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea sin frenos",
+   "completa": true
+  },
+  "lib-0956": {
+   "huella": "c0c6dc0bc1da16c4cc8958c4aa45516c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de invierno",
+   "completa": true
+  },
+  "lib-0957": {
+   "huella": "8267077bc46ae7cd439f11efcaa8e4c6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino sin final",
+   "completa": true
+  },
+  "lib-0958": {
+   "huella": "91540c030400d4cc19d8b02343e8a95b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Llama salvaje",
+   "completa": true
+  },
+  "lib-0959": {
+   "huella": "40a51b970503d0b81735e0c9632a201d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante en mi voz",
+   "completa": true
+  },
+  "lib-0960": {
+   "huella": "8e0bda097008962080a760ecd9f157b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón en mi voz",
+   "completa": true
+  },
+  "lib-0961": {
+   "huella": "c590bf37c87ae0249d552cb450474c50",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de plata",
+   "completa": true
+  },
+  "lib-0962": {
+   "huella": "a5ff7dd8d906d8b3b0f637e3476c4cbe",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de plata",
+   "completa": true
+  },
+  "lib-0963": {
+   "huella": "f2f436b78d5c9e7504de2043700ffe94",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo en la piel",
+   "completa": true
+  },
+  "lib-0964": {
+   "huella": "b35339a52111f4fc6b2afd3bf47a9333",
+   "primera_vez": "2026-12-10",
+   "titulo": "Instante de fuego",
+   "completa": true
+  },
+  "lib-0965": {
+   "huella": "2ca3a065674b9996a7773265a6c1d3b6",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de papel",
+   "completa": true
+  },
+  "lib-0966": {
+   "huella": "084e6eab693402e561bb28ce88be16ab",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón nuevo",
+   "completa": true
+  },
+  "lib-0967": {
+   "huella": "0414ee8a89b47fac935a4261fadb23ea",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle de verano",
+   "completa": true
+  },
+  "lib-0968": {
+   "huella": "ee4ecfe2a30ea6a0dff001e73b39b2c1",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de terciopelo",
+   "completa": true
+  },
+  "lib-0969": {
+   "huella": "fcb5395e4f266b5652a700c66aad0aa9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Frontera de invierno",
+   "completa": true
+  },
+  "lib-0970": {
+   "huella": "f16b6c58a9ac7a7a7fea8e3d8edf923b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto de terciopelo",
+   "completa": true
+  },
+  "lib-0971": {
+   "huella": "f99059dba80699206fe068cf59aa134c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Destino eterno",
+   "completa": true
+  },
+  "lib-0972": {
+   "huella": "ba7c31d35328dc1ea685287fbb4635a2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo salvaje",
+   "completa": true
+  },
+  "lib-0973": {
+   "huella": "e258e881f241b35583920179407f00a0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Canción de invierno",
+   "completa": true
+  },
+  "lib-0974": {
+   "huella": "22aaca37f8c2360cc27b453cff8d6ccd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia infinita",
+   "completa": true
+  },
+  "lib-0975": {
+   "huella": "9e0c760053d1f465d5f09bbc05d181fa",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso encendido",
+   "completa": true
+  },
+  "lib-0976": {
+   "huella": "29b25d8461da4b9816f8a6a2b36847e8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mar de plata",
+   "completa": true
+  },
+  "lib-0977": {
+   "huella": "741d500b37abeb7ef1b0d2b93b558dbd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea bajo la lluvia",
+   "completa": true
+  },
+  "lib-0978": {
+   "huella": "0f456953d181a3fc223ff952281fd973",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ola de cristal",
+   "completa": true
+  },
+  "lib-0979": {
+   "huella": "ed8cafd2d9e6edcc8994d136f078834c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta en la piel",
+   "completa": true
+  },
+  "lib-0980": {
+   "huella": "78407bf6ade6597447561880be582e80",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón nuevo",
+   "completa": true
+  },
+  "lib-0981": {
+   "huella": "4eed0ac386bc1a1836499a61cbf9b4df",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo en mi voz",
+   "completa": true
+  },
+  "lib-0982": {
+   "huella": "56c02863a03d35dbd93d9d030e69f6ab",
+   "primera_vez": "2026-12-10",
+   "titulo": "Noche sin frenos",
+   "completa": true
+  },
+  "lib-0983": {
+   "huella": "fd196f228d28d716f3515a0dd477c93a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Calle sincera",
+   "completa": true
+  },
+  "lib-0984": {
+   "huella": "16e1315fb0ca3c11bd7ae40e3896cf7c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Mirada de papel",
+   "completa": true
+  },
+  "lib-0985": {
+   "huella": "bf9cbdf7a7c9fc3fa209fc3b0b4d62ec",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella del sur",
+   "completa": true
+  },
+  "lib-0986": {
+   "huella": "b4d15f6816d85371bc9ebe51563ef6c7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora en el aire",
+   "completa": true
+  },
+  "lib-0987": {
+   "huella": "158132368f9e53470558533e5f7d1fdd",
+   "primera_vez": "2026-12-10",
+   "titulo": "Secreto infinito",
+   "completa": true
+  },
+  "lib-0988": {
+   "huella": "20a92314a6c408e63db70e9b7ae1b221",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ritmo bajo la lluvia",
+   "completa": true
+  },
+  "lib-0989": {
+   "huella": "2958344cab7f540c2d69edb39b622534",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo salvaje",
+   "completa": true
+  },
+  "lib-0990": {
+   "huella": "16530468f48da405152fb78179683b53",
+   "primera_vez": "2026-12-10",
+   "titulo": "Corazón sin final",
+   "completa": true
+  },
+  "lib-0991": {
+   "huella": "c9957f2d78c2e37a9d79a7ccd73f7016",
+   "primera_vez": "2026-12-10",
+   "titulo": "Pulso de neón",
+   "completa": true
+  },
+  "lib-0992": {
+   "huella": "096d8d6fd43aea6a3c8d5e95b46947b5",
+   "primera_vez": "2026-12-10",
+   "titulo": "Tormenta sin frenos",
+   "completa": true
+  },
+  "lib-0993": {
+   "huella": "50d84c028d6ca14b426888ef0b5e2772",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo sin frenos",
+   "completa": true
+  },
+  "lib-0994": {
+   "huella": "21582bea34daa6ddbbd72249151bd836",
+   "primera_vez": "2026-12-10",
+   "titulo": "Cielo de invierno",
+   "completa": true
+  },
+  "lib-0995": {
+   "huella": "0d20613d24ef2778c6fe0b05d0920475",
+   "primera_vez": "2026-12-10",
+   "titulo": "Aurora encendida",
+   "completa": true
+  },
+  "lib-0996": {
+   "huella": "b6ce62e4e1808a1bf34effcedcc9a658",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz salvaje",
+   "completa": true
+  },
+  "lib-0997": {
+   "huella": "011fc4ac2784f5bf1a10ad31c6d5e1b3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Viento de papel",
+   "completa": true
+  },
+  "lib-0998": {
+   "huella": "a42f65eb59dfaa7143a0b0ba24c0f79a",
+   "primera_vez": "2026-12-10",
+   "titulo": "Silencio eterno",
+   "completa": true
+  },
+  "lib-0999": {
+   "huella": "74d6039d420534adbc662bed6a0b4b39",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de neón",
+   "completa": true
+  },
+  "lib-1000": {
+   "huella": "3db7c976ad33573a23b2317debae0645",
+   "primera_vez": "2026-12-10",
+   "titulo": "Abrazo brillante",
+   "completa": true
+  },
+  "20261209-3": {
+   "huella": "43fac622947d54613e310f80ad83f2b0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de cristal",
+   "completa": true
+  },
+  "20261209-2": {
+   "huella": "90e6bedfe0214c4d0150ce36b0795862",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón en mi voz",
+   "completa": true
+  },
+  "20261209-1": {
+   "huella": "70f693b724ab3e9c9b384b2c5f31e6de",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de verano",
+   "completa": true
+  },
+  "20261208-3": {
+   "huella": "afeb2852f8184b5a9fe55c5a9159a071",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de verano",
+   "completa": true
+  },
+  "20261208-2": {
+   "huella": "03ab1aabe9005afb4080010f1ad848a9",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco de cristal",
+   "completa": true
+  },
+  "20261208-1": {
+   "huella": "64501810abfdab2618fcfb93ea759064",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo eterno",
+   "completa": true
+  },
+  "20261207-3": {
+   "huella": "4d0a06cf2fcf296d4d7d36c1f63d1c63",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad de verano",
+   "completa": true
+  },
+  "20261207-2": {
+   "huella": "c7fd8e957c4213dd2f788aa3eb8dfebf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de medianoche",
+   "completa": true
+  },
+  "20261207-1": {
+   "huella": "ae533545a616057138d191eacf2c6579",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea en calma",
+   "completa": true
+  },
+  "20261206-3": {
+   "huella": "9efd1661e41e3e03002c78735501c957",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella infinita",
+   "completa": true
+  },
+  "20261206-2": {
+   "huella": "c589215baa7bf4559293f0f248f44e79",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido salvaje",
+   "completa": true
+  },
+  "20261206-1": {
+   "huella": "77b856842b0cccca5ae90d134b97a932",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo eterno",
+   "completa": true
+  },
+  "20261205-3": {
+   "huella": "0a5b11c5bd0c4cb33cc6a670fe680932",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo dorado",
+   "completa": true
+  },
+  "20261205-2": {
+   "huella": "fac3ba2cd35306149f5caa5ab44b3f07",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido de medianoche",
+   "completa": true
+  },
+  "20261205-1": {
+   "huella": "18583ba4b4703aa7a0d8a61ed286ef05",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón de cristal",
+   "completa": true
+  },
+  "20261204-3": {
+   "huella": "c60a284896bf1123e6c9fea15efc8982",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de medianoche",
+   "completa": true
+  },
+  "20261204-2": {
+   "huella": "7fb9c72d282691b36846cd22ecd82f0c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Neón en calma",
+   "completa": true
+  },
+  "20261204-1": {
+   "huella": "6aedf485c4cb8acadfd85c6868338745",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea infinita",
+   "completa": true
+  },
+  "20261203-3": {
+   "huella": "53c6e92c6fdf3f3985abc804cb7bcc9c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo de cristal",
+   "completa": true
+  },
+  "20261203-2": {
+   "huella": "b044ef7dd0b93f65bca31831a904a686",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea sin miedo",
+   "completa": true
+  },
+  "20261203-1": {
+   "huella": "445e3a2c3dec7f0c73e2ad674d43eeb3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo de verano",
+   "completa": true
+  },
+  "20261202-3": {
+   "huella": "d5f7d2ce6edf375d21ede6d8ffbf6052",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia sin miedo",
+   "completa": true
+  },
+  "20261202-2": {
+   "huella": "560c9e0a5b71688e429cd378d4774172",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz infinita",
+   "completa": true
+  },
+  "20261202-1": {
+   "huella": "b3d6266cd6a9e9477ae969c46a3dabd3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Brillo en calma",
+   "completa": true
+  },
+  "20261201-3": {
+   "huella": "477c91ed4ecf440f62c768a3d40bc1d3",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego sin miedo",
+   "completa": true
+  },
+  "20261201-2": {
+   "huella": "e750cbf7b038c47ac83b229d25a14811",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia salvaje",
+   "completa": true
+  },
+  "20261201-1": {
+   "huella": "e6bc774aeb08e5b0e34d2301818c58f4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz en mi voz",
+   "completa": true
+  },
+  "20261130-3": {
+   "huella": "380d3c3cb6924466727af8df08700c6f",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte en calma",
+   "completa": true
+  },
+  "20261130-2": {
+   "huella": "cdf6cac40f8e874cbbc2b4b39c1a7b51",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte dorado",
+   "completa": true
+  },
+  "20261130-1": {
+   "huella": "62009f0e6de99339a3fcc3ac3638c46c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz de verano",
+   "completa": true
+  },
+  "20261129-3": {
+   "huella": "b21112eccad4f648324b3b9895a8f98d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia de cristal",
+   "completa": true
+  },
+  "20261129-2": {
+   "huella": "a339a867d98b05a36173410c72f72774",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte en mi voz",
+   "completa": true
+  },
+  "20261129-1": {
+   "huella": "2482e158c53582833846fe9a41853ae4",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella salvaje",
+   "completa": true
+  },
+  "20261128-3": {
+   "huella": "308e6ad8431fb7c0a8dccdf8c97f1fea",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido en mi voz",
+   "completa": true
+  },
+  "20261128-2": {
+   "huella": "b2aad0d9a5d46d5842af15d283df027c",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella en mi voz",
+   "completa": true
+  },
+  "20261128-1": {
+   "huella": "8e3ddcca08f7c8cd67383c5fd40f999b",
+   "primera_vez": "2026-12-10",
+   "titulo": "Latido dorado",
+   "completa": true
+  },
+  "20261127-3": {
+   "huella": "c4cec6946856f34c2768c747429b9caf",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego eterno",
+   "completa": true
+  },
+  "20261127-2": {
+   "huella": "61dcf06255b957cdf7923dca38653b73",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego infinito",
+   "completa": true
+  },
+  "20261127-1": {
+   "huella": "5ad88da3353e078acc48d97192ee90a2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego salvaje",
+   "completa": true
+  },
+  "20261126-9": {
+   "huella": "c1de04cdc241a7022d552760a1a814f0",
+   "primera_vez": "2026-12-10",
+   "titulo": "Lluvia eterna",
+   "completa": true
+  },
+  "20261126-8": {
+   "huella": "cc4378adc700d6710574e39945957a44",
+   "primera_vez": "2026-12-10",
+   "titulo": "Ciudad en calma",
+   "completa": true
+  },
+  "20261126-7": {
+   "huella": "01f19ae0d32f6ccab3ad23239fb9c22d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea de verano",
+   "completa": true
+  },
+  "20261126-6": {
+   "huella": "507b9ab72d3f78a3f86fa9517e254ef8",
+   "primera_vez": "2026-12-10",
+   "titulo": "Luz dorada",
+   "completa": true
+  },
+  "20261126-5": {
+   "huella": "04b0c371cf5f8bee284c234612303c60",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella de cristal",
+   "completa": true
+  },
+  "20261126-4": {
+   "huella": "9b2c0a28932308de97523ff851bb2537",
+   "primera_vez": "2026-12-10",
+   "titulo": "Reflejo salvaje",
+   "completa": true
+  },
+  "20261126-3": {
+   "huella": "69f97b7f3e5be7a7bb1417928e8dc378",
+   "primera_vez": "2026-12-10",
+   "titulo": "Fuego dorado",
+   "completa": true
+  },
+  "20261126-2": {
+   "huella": "4e24eff68d512b01550903c109ed138d",
+   "primera_vez": "2026-12-10",
+   "titulo": "Marea eterna",
+   "completa": true
+  },
+  "20261126-12": {
+   "huella": "67d2bd383b84bb9df409a18092a01499",
+   "primera_vez": "2026-12-10",
+   "titulo": "Horizonte de cristal",
+   "completa": true
+  },
+  "20261126-11": {
+   "huella": "bde68cefcb10aedbe3c9efa159b404ec",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco sin miedo",
+   "completa": true
+  },
+  "20261126-10": {
+   "huella": "b41bc8898f965b0543a62fa71e5507b2",
+   "primera_vez": "2026-12-10",
+   "titulo": "Eco eterno",
+   "completa": true
+  },
+  "20261126-1": {
+   "huella": "5137dd1fcfe606316d06e79e0b2fe1e7",
+   "primera_vez": "2026-12-10",
+   "titulo": "Estrella dorada",
+   "completa": true
+  }
+ },
+ "propietario": "Community16 LLC",
+ "nota": "Huellas SHA-256 de los datos de cada obra (letra, acordes y melodia) con la fecha en que el sistema las vio por primera vez; el historial de git completa la prueba de fecha."
+}

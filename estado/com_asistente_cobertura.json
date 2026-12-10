@@ -1,24 +1,49 @@
 {
  "motor": "com_asistente_cobertura",
  "firma": "— Coro, Atencion y comunidad de SingVoz",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "sin_cobertura": 3,
+  "sin_cobertura": 8,
   "temas": [
    {
     "idioma": "es",
-    "tema": "Mar bajo la lluvia · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0669.html"
+    "tema": "Llama libre · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0074.html"
    },
    {
     "idioma": "es",
-    "tema": "Camino sin final · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0379.html"
+    "tema": "Promesa a contraluz · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0044.html"
    },
    {
     "idioma": "es",
-    "tema": "Lluvia en la piel · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0532.html"
+    "tema": "Rumbo de cristal · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0033.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Camino sin miedo · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0121.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Puerta de neón · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0078.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Marea a contraluz · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0084.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Horizonte infinito · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0200.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Estrella sin frenos · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0022.html"
    }
   ]
  }

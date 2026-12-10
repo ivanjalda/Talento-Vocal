@@ -1,0 +1,14 @@
+{
+ "motor": "voz_reto_semanal",
+ "firma": "— Estudio, Especialista en canciones de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "semanas": 4,
+  "canciones": [
+   "lib-0112",
+   "lib-0963",
+   "lib-0214",
+   "lib-0031"
+  ]
+ }
+}

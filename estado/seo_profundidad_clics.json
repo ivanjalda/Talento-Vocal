@@ -1,0 +1,15 @@
+{
+ "motor": "seo_profundidad_clics",
+ "firma": "— Armonia, Jefa de SEO de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "distribucion": {
+   "0": 2,
+   "1": 6,
+   "2": 1089
+  },
+  "mas_de_3_clics": 0,
+  "sin_camino": 0,
+  "ejemplos": []
+ }
+}

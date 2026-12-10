@@ -1,0 +1,49 @@
+{
+ "motor": "soc_series_contenido",
+ "firma": "— Eco, Redes sociales de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "series": [
+   {
+    "serie": "Serie «Canciones»",
+    "dia": "lunes",
+    "formato": "video vertical 20 s",
+    "origen": "1052 paginas en /canciones/",
+    "pagina_ejemplo": "canciones/20261126-1.html",
+    "gancho": "Estrella dorada · Crystal Heartbeat: lo esencial en 30 segundos"
+   },
+   {
+    "serie": "Serie «Canciones Genero»",
+    "dia": "miercoles",
+    "formato": "carrusel 6 laminas",
+    "origen": "13 paginas en /canciones-genero/",
+    "pagina_ejemplo": "canciones-genero/balada/index.html",
+    "gancho": "Guarda esto: Canciones originales de Balada para cantar"
+   },
+   {
+    "serie": "Serie «Songs»",
+    "dia": "viernes",
+    "formato": "pin vertical",
+    "origen": "13 paginas en /songs/",
+    "pagina_ejemplo": "songs/ballad/index.html",
+    "gancho": "Lo que casi nadie te explica: Original Ballad songs to sing"
+   },
+   {
+    "serie": "Serie «Guias»",
+    "dia": "domingo",
+    "formato": "short 30 s",
+    "origen": "8 paginas en /guias/",
+    "pagina_ejemplo": "guias/autotune-gratis-online.html",
+    "gancho": "Autotune gratis online para tu voz (paso a paso, sin rodeos)"
+   },
+   {
+    "serie": "Serie «Guides»",
+    "dia": "martes",
+    "formato": "mensaje de canal",
+    "origen": "8 paginas en /guides/",
+    "pagina_ejemplo": "guides/free-online-autotune.html",
+    "gancho": "Antes de decidir, mira esto: Free online auto-tune for your voice"
+   }
+  ]
+ }
+}

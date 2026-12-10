@@ -1,0 +1,37 @@
+{
+ "motor": "datos_competencia_precios",
+ "firma": "— Partitura, Datos y fiabilidad de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "fecha": "2026-12-10",
+  "resultados": [
+   {
+    "competidor": "Smule",
+    "url": "https://www.smule.com/",
+    "estado": "no permitido o no accesible",
+    "precios": []
+   },
+   {
+    "competidor": "BandLab",
+    "url": "https://www.bandlab.com/membership",
+    "estado": "leido",
+    "precios": []
+   },
+   {
+    "competidor": "Moises",
+    "url": "https://moises.ai/",
+    "estado": "leido",
+    "precios": []
+   },
+   {
+    "competidor": "Yousician",
+    "url": "https://yousician.com/",
+    "estado": "leido",
+    "precios": [
+     "$28",
+     "$50"
+    ]
+   }
+  ]
+ }
+}

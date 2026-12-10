@@ -1,0 +1,22 @@
+{
+ "motor": "calidad_velocidad_real",
+ "firma": "— Afinador, Calidad tecnica de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": {
+   "https://singvoz.com/": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   },
+   "https://singvoz.com/legal.html": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   },
+   "https://singvoz.com/canciones/": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   }
+  },
+  "bajo_70": []
+ }
+}

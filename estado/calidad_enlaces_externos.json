@@ -1,0 +1,16 @@
+{
+ "motor": "calidad_enlaces_externos",
+ "firma": "— Afinador, Calidad tecnica de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "dominios": {
+   "dashboard.stripe.com": 2,
+   "github.com": 2,
+   "console.firebase.google.com": 2,
+   "app.brevo.com": 2,
+   "t.me": 2
+  },
+  "http": 0,
+  "sin_noopener": 0
+ }
+}

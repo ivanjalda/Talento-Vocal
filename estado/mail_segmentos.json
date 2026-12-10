@@ -1,0 +1,60 @@
+{
+ "motor": "mail_segmentos",
+ "firma": "— Compas, Email y retencion de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "segmentos": [
+   {
+    "nombre": "Idioma ES",
+    "filtro": "LANG = es"
+   },
+   {
+    "nombre": "Idioma EN",
+    "filtro": "LANG = en"
+   },
+   {
+    "nombre": "Nuevos 7 dias",
+    "filtro": "SIGNUP_DATE >= hoy-7"
+   },
+   {
+    "nombre": "Inactivos 30 dias",
+    "filtro": "ultima apertura o clic hace mas de 30 dias"
+   },
+   {
+    "nombre": "Plan de pago",
+    "filtro": "PLAN = pro/premium"
+   },
+   {
+    "nombre": "Gratis con alta actividad",
+    "filtro": "PLAN = free Y 3+ clics en 14 dias"
+   },
+   {
+    "nombre": "Interes: canciones",
+    "filtro": "INTEREST contiene canciones"
+   },
+   {
+    "nombre": "Interes: canciones-genero",
+    "filtro": "INTEREST contiene canciones-genero"
+   },
+   {
+    "nombre": "Interes: songs",
+    "filtro": "INTEREST contiene songs"
+   },
+   {
+    "nombre": "Interes: guias",
+    "filtro": "INTEREST contiene guias"
+   },
+   {
+    "nombre": "Interes: guides",
+    "filtro": "INTEREST contiene guides"
+   }
+  ],
+  "atributos": [
+   "LANG (texto)",
+   "INTEREST (texto)",
+   "SOURCE (texto: canal UTM)",
+   "PLAN (texto)",
+   "SIGNUP_DATE (fecha)"
+  ]
+ }
+}

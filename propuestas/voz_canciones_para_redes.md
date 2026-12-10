@@ -1,6 +1,6 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-09
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-10
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - **Brillo de cristal** (Pop, 99 BPM)

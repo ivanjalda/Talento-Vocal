@@ -1,108 +1,108 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "top": [
    [
     "index.html",
-    127.65
+    132.63
    ],
    [
     "legal.html",
-    83.88
+    85.67
    ],
    [
     "canciones/index.html",
-    64.74
+    71.32
    ],
    [
     "guides/index.html",
-    27.82
+    26.12
    ],
    [
     "guias/index.html",
-    27.82
+    26.12
    ],
    [
     "songs/index.html",
-    21.75
+    20.41
    ],
    [
     "canciones-genero/index.html",
-    21.75
+    20.41
    ],
    [
     "en/index.html",
-    9.69
-   ],
-   [
-    "guias/autotune-gratis-online.html",
-    6.22
-   ],
-   [
-    "guias/canciones-sin-copyright-para-tiktok.html",
-    6.22
-   ],
-   [
-    "guias/como-cantar-mejor.html",
-    6.22
-   ],
-   [
-    "guias/como-enviar-maqueta-discografica.html",
-    6.22
-   ],
-   [
-    "guias/karaoke-gratis-online.html",
-    6.22
-   ],
-   [
-    "guias/prueba-rango-vocal.html",
-    6.22
-   ],
-   [
-    "guias/que-tipo-de-voz-tengo.html",
-    6.22
+    7.3
    ],
    [
     "guides/free-online-autotune.html",
-    6.22
+    5.86
    ],
    [
     "guides/free-online-karaoke.html",
-    6.22
+    5.86
    ],
    [
     "guides/how-to-send-a-demo-to-a-record-label.html",
-    6.22
+    5.86
    ],
    [
     "guides/how-to-sing-better.html",
-    6.22
+    5.86
    ],
    [
     "guides/royalty-free-songs-for-tiktok.html",
-    6.22
+    5.86
    ],
    [
     "guides/vocal-range-test.html",
-    6.22
+    5.86
    ],
    [
     "guides/voice-type-test.html",
-    6.22
+    5.86
    ],
    [
-    "canciones-genero/lo-fi/index.html",
-    3.62
+    "guias/autotune-gratis-online.html",
+    5.86
    ],
    [
-    "canciones-genero/pop/index.html",
-    3.62
+    "guias/canciones-sin-copyright-para-tiktok.html",
+    5.86
    ],
    [
-    "canciones-genero/rnb/index.html",
-    3.62
+    "guias/como-cantar-mejor.html",
+    5.86
+   ],
+   [
+    "guias/como-enviar-maqueta-discografica.html",
+    5.86
+   ],
+   [
+    "guias/karaoke-gratis-online.html",
+    5.86
+   ],
+   [
+    "guias/prueba-rango-vocal.html",
+    5.86
+   ],
+   [
+    "guias/que-tipo-de-voz-tengo.html",
+    5.86
+   ],
+   [
+    "songs/ballad/index.html",
+    1.59
+   ],
+   [
+    "songs/dance/index.html",
+    1.59
+   ],
+   [
+    "songs/latin-urban/index.html",
+    1.59
    ]
   ],
   "con_autoridad_sin_cta": []

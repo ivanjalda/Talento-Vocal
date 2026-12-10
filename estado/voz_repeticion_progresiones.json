@@ -1,0 +1,19 @@
+{
+ "motor": "voz_repeticion_progresiones",
+ "firma": "— Afinador, Calidad tecnica de SingVoz",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "canciones": 1051,
+  "progresiones": 10,
+  "mas_repetida": "i-VI-III-VII",
+  "porcentaje": 0.12,
+  "temas": {
+   "verano": 156,
+   "segunda oportunidad": 155,
+   "amor propio": 188,
+   "libertad": 192,
+   "volver a casa": 175,
+   "noche en la ciudad": 185
+  }
+ }
+}
