@@ -391,8 +391,288 @@
   "voz_cobertura_generos",
   "voz_licencia_aviso",
   "voz_canciones_para_redes",
+  "seo_contenido_fino",
+  "seo_titulos_arreglo",
+  "seo_migas_schema",
+  "seo_descripciones_ajuste",
+  "seo_paginas_pais_ciudad",
+  "seo_hreflang_pares",
+  "seo_sitemap_calidad",
+  "seo_profundidad_clics",
+  "seo_meta_duplicadas",
+  "seo_intencion_busqueda",
+  "seo_keywords_compradoras",
+  "seo_comparativas",
+  "contenido_actualizacion",
+  "idiomas_nuevos",
+  "calidad_json_ld_validez",
+  "calidad_contraste",
+  "calidad_a11y_basica",
+  "calidad_enlaces_externos",
+  "cro_prueba_ab_real",
+  "cro_popup_salida",
+  "cro_cta_arriba",
+  "cro_friccion_checkout",
+  "cro_garantias_confianza",
+  "cro_landings_canal",
+  "cro_upsell_momentos",
+  "cro_boton_microcopy",
+  "cro_formularios_friccion",
+  "soc_mejor_hora",
+  "soc_reciclaje_contenido",
+  "soc_videos_cortos_guion_largo",
+  "soc_series_contenido",
+  "soc_ugc_ideas",
+  "soc_bio_enlaces",
+  "soc_pinterest_tableros",
+  "soc_youtube_seo",
+  "mail_segmentos",
+  "mail_pruebas_asunto",
+  "mail_onboarding_7dias",
+  "mail_estacional_campanas",
+  "mail_borradores_calidad",
+  "captacion_directorios",
+  "captacion_colaboradores",
+  "captacion_podcasts",
+  "captacion_embed_insignias",
+  "com_respuestas_resenas",
+  "datos_embudo_real",
+  "datos_competencia_precios",
+  "datos_vivo_status",
+  "datos_dns_correo",
+  "datos_dependencias_externas",
+  "datos_tendencia_kpi",
+  "datos_alertas_caida",
+  "calidad_velocidad_real",
+  "cumplimiento_cambios_normativa",
+  "leg_cookies_consentimiento",
+  "voz_letras_originales_guardia",
+  "voz_citas_en_redes",
+  "voz_registro_obras",
+  "voz_licencias_creadores",
+  "voz_calidad_musical",
+  "voz_repeticion_progresiones",
+  "voz_catalogo_salud",
+  "voz_rango_canciones",
+  "voz_dificultad_canciones",
+  "voz_bpm_paginas",
+  "voz_paginas_en_huecos",
+  "voz_reto_semanal",
+  "voz_marketplaces_metadatos",
+  "voz_estacional_musical",
+  "voz_cross_sell_cancion",
   "aprendizaje",
   "evolucion",
   "informe_director"
- ]
+ ],
+ "titular": "Community16 LLC",
+ "direccion_legal": "500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA",
+ "generadas": [
+  "canciones/"
+ ],
+ "cta_url": {
+  "es": "https://singvoz.com/#planes",
+  "en": "https://singvoz.com/?lang=en#planes"
+ },
+ "precio_propio": "PRO 2,99 EUR/mes (enlace de pago de Stripe en la portada)",
+ "iman": {
+  "es": "Canta gratis: escanea tu voz y elige entre mas de 1.000 canciones originales.",
+  "en": "Sing free: scan your voice and pick from over 1,000 original songs."
+ },
+ "insignia": {
+  "es": "Canción original de SingVoz",
+  "en": "Original song by SingVoz"
+ },
+ "zonas": {
+  "es": [
+   "Madrid",
+   1
+  ],
+  "en": [
+   "Nueva York",
+   -5
+  ]
+ },
+ "idiomas_prioridad": [
+  "pt",
+  "fr",
+  "de"
+ ],
+ "mercados_paises": [
+  {
+   "nombre": "Mexico",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Espana",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Argentina",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Colombia",
+   "idioma": "es"
+  },
+  {
+   "nombre": "United States",
+   "idioma": "en"
+  },
+  {
+   "nombre": "United Kingdom",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Canada",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Australia",
+   "idioma": "en"
+  }
+ ],
+ "ventajas_reales": {
+  "es": [
+   "Escaner de voz gratis desde el movil",
+   "Mas de 1.000 canciones originales con letra completa",
+   "Licencia gratuita para redes mencionando a SingVoz",
+   "Autoafinado en el navegador"
+  ],
+  "en": [
+   "Free voice scanner on your phone",
+   "Over 1,000 original songs with full lyrics",
+   "Free licence for social media crediting SingVoz",
+   "Auto-tune in the browser"
+  ]
+ },
+ "competidores": [
+  {
+   "nombre": "Smule",
+   "url": "https://www.smule.com/"
+  },
+  {
+   "nombre": "BandLab",
+   "url": "https://www.bandlab.com/",
+   "precios": "https://www.bandlab.com/membership"
+  },
+  {
+   "nombre": "Moises",
+   "url": "https://moises.ai/",
+   "precios": "https://moises.ai/pricing/"
+  },
+  {
+   "nombre": "Yousician",
+   "url": "https://yousician.com/"
+  }
+ ],
+ "upsell": [
+  {
+   "momento": "Tras el test de voz y rango vocal",
+   "donde": "^(guias|guides)/(que-tipo|prueba|vocal|voice)",
+   "es": "Ya sabes tu tipo de voz: con PRO eliges canciones de tu rango y guardas tus mejores tomas.",
+   "en": "Now you know your voice type: with PRO you pick songs in your range and keep your best takes."
+  },
+  {
+   "momento": "Paginas de cancion",
+   "donde": "^canciones/",
+   "es": "Cantala con tu voz y descarga el video para TikTok, Reels y Shorts.",
+   "en": "Sing it with your voice and download the video for TikTok, Reels and Shorts."
+  },
+  {
+   "momento": "Guias de karaoke y autotune",
+   "donde": "(karaoke|autotune)",
+   "es": "Prueba el autoafinado en tu navegador y pasa a PRO si quieres mas.",
+   "en": "Try auto-tune in your browser and move to PRO if you want more."
+  },
+  {
+   "momento": "Guia para enviar una maqueta",
+   "donde": "maqueta|demo",
+   "es": "Graba una maqueta limpia con las herramientas de SingVoz.",
+   "en": "Record a clean demo with SingVoz tools."
+  }
+ ],
+ "directorios": [
+  {
+   "nombre": "Product Hunt",
+   "url": "https://www.producthunt.com/",
+   "nota": "lanzamiento gratuito; preparar imagenes y primer comentario"
+  },
+  {
+   "nombre": "AlternativeTo",
+   "url": "https://alternativeto.net/",
+   "nota": "alta gratuita como alternativa a Smule/Yousician"
+  },
+  {
+   "nombre": "SaaSHub",
+   "url": "https://www.saashub.com/",
+   "nota": "alta gratuita"
+  },
+  {
+   "nombre": "BetaList",
+   "url": "https://betalist.com/",
+   "nota": "revisar si la alta basica es gratuita"
+  },
+  {
+   "nombre": "Indie Hackers",
+   "url": "https://www.indiehackers.com/",
+   "nota": "ficha de producto gratuita"
+  },
+  {
+   "nombre": "Crunchbase",
+   "url": "https://www.crunchbase.com/",
+   "nota": "perfil de empresa gratuito"
+  },
+  {
+   "nombre": "G2",
+   "url": "https://www.g2.com/",
+   "nota": "perfil gratuito de vendedor"
+  },
+  {
+   "nombre": "Capterra",
+   "url": "https://www.capterra.com/",
+   "nota": "alta gratuita"
+  },
+  {
+   "nombre": "Show HN (Hacker News)",
+   "url": "https://news.ycombinator.com/showhn.html",
+   "nota": "solo si hay algo tecnico que contar (autoafinado en navegador)"
+  }
+ ],
+ "normativa": [
+  {
+   "nombre": "FTC: guias de testimonios y resenas",
+   "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+  },
+  {
+   "nombre": "FTC: CAN-SPAM (correo comercial)",
+   "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+  },
+  {
+   "nombre": "FTC: COPPA (menores de 13)",
+   "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+  },
+  {
+   "nombre": "US Copyright Office: que es copyright",
+   "url": "https://www.copyright.gov/what-is-copyright/"
+  }
+ ],
+ "resenas_casos": {
+  "Reclamo de copyright de una plataforma": "Responder con el id de la cancion y su licencia (propiedad de Community16 LLC, uso gratuito en redes con credito) y ofrecer ayuda por correo; nunca discutir en publico.",
+  "Duda sobre uso comercial": "Explicar que la licencia gratuita cubre redes sociales con credito a SingVoz; para otros usos escribir al correo de la marca.",
+  "Cancion que se parece a otra": "Agradecer el aviso, pedir el enlace por correo y revisar de inmediato; si hay duda razonable se retira la pagina."
+ },
+ "ugc": {
+  "etiqueta": "#RetoSingVoz",
+  "ideas": [
+   "Reto: canta el estribillo de una cancion original de SingVoz en 15 segundos y sube tu video",
+   "Antes y despues: tu primera toma frente a la mejor de la semana",
+   "Cuenta que tipo de voz te salio en el escaner (sin datos personales)"
+  ],
+  "reglas": [
+   "Solo se republica con permiso escrito de la persona.",
+   "Solo canciones originales de SingVoz: no se admiten videos con musica de terceros en el contenido republicado.",
+   "Nada con menores identificables ni datos personales."
+  ]
+ }
 }

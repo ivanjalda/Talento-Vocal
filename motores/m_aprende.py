@@ -222,6 +222,14 @@ def informe_director(ctx):
     l = []
     l.append("# Informe diario al Director — %s" % ctx.marca)
     l.append("\n**Fecha:** %s · **De:** equipo %s · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno\n" % (hoy(), ctx.equipo))
+    try:
+        act = [m for m in ctx.cfg.get("motores", []) if m in REGISTRO]
+        tot = len(act)
+        ven = sum(1 for m in act if REGISTRO[m].get("ventas"))
+        l.append("**Motores:** %d en el marco nuevo (%d de ventas y captacion) + 15 scripts existentes = **%d** · ejecutados hoy: %d, con fallo: %d\n" % (
+            tot, ven, tot + 15, len(res), sum(1 for r in res.values() if r.get("ok") is False)))
+    except Exception:
+        pass
     l.append("## 1. Ventas y clientes nuevos")
     hoyk, cam = kpi.get("hoy", {}), kpi.get("cambio_vs_ultimo", {})
     if hoyk:
