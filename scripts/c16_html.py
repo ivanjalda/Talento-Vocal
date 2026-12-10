@@ -143,6 +143,8 @@ def pagina(lang, titulo, desc, canonical, alterna_en, alterna_es, cuerpo, faq, n
     otro_rel = otro_url.replace(SITE, up)
     guias = up + ("guides/" if lang == "en" else "guias/")
     box = "".join("<li>%s</li>" % E(x) for x in t["box"])
+    casa = up + ("en/" if lang == "en" else "")
+    casa_abs = SITE + ("en/" if lang == "en" else "")
     return (
         '<!DOCTYPE html>\n<html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' % lang
         + "<title>%s | SingVoz</title><meta name=\"description\" content=\"%s\"><link rel=\"canonical\" href=\"%s\">" % (E(titulo), E(desc), canonical)
@@ -150,11 +152,11 @@ def pagina(lang, titulo, desc, canonical, alterna_en, alterna_es, cuerpo, faq, n
         + '<meta property="og:type" content="website"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">\n' % (E(titulo), E(desc), canonical)
         + '<meta property="og:image" content="%sog-image.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="%sfavicon.svg"><link rel="apple-touch-icon" href="%slogo.png">\n' % (SITE, up, up)
         + '<meta name="theme-color" content="#07080b"><style>%s</style><script type="application/ld+json">%s</script></head><body>\n' % (CSS, jsonld)
-        + '<header><div class="bar"><a class="brand" href="%s">%s<span>Sing<span class="grad">Voz</span></span></a><span class="sp"></span>\n' % (up, LOGO)
-        + '<a class="btn" href="%s">%s</a><a class="btn" href="%s">%s</a><a class="btn p" href="%s#planes">%s</a></div></header>\n' % (guias, t["guides"], otro_rel, t["otro"], up, t["pro"])
+        + '<header><div class="bar"><a class="brand" href="%s">%s<span>Sing<span class="grad">Voz</span></span></a><span class="sp"></span>\n' % (casa, LOGO)
+        + '<a class="btn" href="%s">%s</a><a class="btn" href="%s">%s</a><a class="btn p" href="%s#planes">%s</a></div></header>\n' % (guias, t["guides"], otro_rel, t["otro"], casa, t["pro"])
         + '<main><article>%s</article><aside><div class="box"><span class="tag">%s</span><ul>%s</ul><div class="cta"><a class="btn p" href="%s#planes">%s</a><a class="btn" href="%s#scanner">%s</a></div></div></aside></main>\n'
-        % (cuerpo, t["box_tag"], box, SITE, t["sing_all"].format(n=n_total), SITE, t["scan"])
-        + '<footer><span>%s</span><span><a href="%slegal.html">%s</a> · <a href="mailto:hola@singvoz.com">hola@singvoz.com</a></span></footer>\n</body></html>\n' % (t["pie"], up, t["legal"])
+        % (cuerpo, t["box_tag"], box, casa_abs, t["sing_all"].format(n=n_total), casa_abs, t["scan"])
+        + '<footer><span>%s</span><span><a href="%slegal.html">%s</a> · <a href="mailto:hola@singvoz.com">hola@singvoz.com</a></span></footer>\n<script src="/asistente/asistente.js" defer></script>\n</body></html>\n' % (t["pie"], up, t["legal"])
     )
 
 
@@ -219,7 +221,7 @@ def pagina_coleccion(lang, tipo, clave, canciones, todas, ref_es, ref_en, nombre
     # enlaces cruzados: otros del mismo tipo + el otro tipo
     otros = otros_enlaces(lang, tipo, clave, todas)
     cuerpo = ("<span class='tag'>%s</span><h1>%s</h1><p class='lead'>%s</p>" % ("SingVoz", h1, E(lead))
-              + "<div class='cta'><a class='btn p' href='%s#scanner'>%s</a><a class='btn' href='%s#planes'>%s</a></div>" % (SITE, t["scan"], SITE, t["sing_all"].format(n=n))
+              + "<div class='cta'><a class='btn p' href='%s#scanner'>%s</a><a class='btn' href='%s#planes'>%s</a></div>" % (SITE + ("en/" if lang == "en" else ""), t["scan"], SITE + ("en/" if lang == "en" else ""), t["sing_all"].format(n=n))
               + "<h2>%s</h2>%s<p class='muted'>%s</p>" % (E(h_list), tabla(lang, canciones), E(nota))
               + "<h2>%s</h2>%s" % (t["faq"], "".join("<details><summary>%s</summary><p>%s</p></details>" % (E(q), E(a)) for q, a in faq))
               + "<h2>%s</h2><div class='more'><a href='%s'><b>%s</b></a>%s</div>" % (t["mas"], volver[1], E(volver[0]), otros))
@@ -288,7 +290,7 @@ def pagina_indice(lang, todas):
             out.append("<a href='%s%s'><b>%s</b><br><span class='muted'>%d</span></a>" % (SITE, ruta, E(nombre), cnt))
         return "".join(out)
     cuerpo = ("<span class='tag'>SingVoz</span><h1>%s</h1><p class='lead'>%s</p>" % (h1, E(lead))
-              + "<div class='cta'><a class='btn p' href='%s#scanner'>%s</a><a class='btn' href='%s#planes'>%s</a></div>" % (SITE, t["scan"], SITE, t["sing_all"].format(n=n))
+              + "<div class='cta'><a class='btn p' href='%s#scanner'>%s</a><a class='btn' href='%s#planes'>%s</a></div>" % (SITE + ("en/" if lang == "en" else ""), t["scan"], SITE + ("en/" if lang == "en" else ""), t["sing_all"].format(n=n))
               + "<h2>%s</h2><div class='more'>%s</div><h2>%s</h2><div class='more'>%s</div>" % (hg, tarjetas("genero"), ht, tarjetas("tema"))
               + "<h2>%s</h2>%s" % (t["faq"], "".join("<details><summary>%s</summary><p>%s</p></details>" % (E(q), E(a)) for q, a in faq)))
     return pagina(lang, titulo, desc, canonical, alt_en, alt_es, cuerpo, faq, n, nivel=1)
