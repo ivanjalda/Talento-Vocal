@@ -1,8 +1,17 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-10
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Reflejo en mi voz** (Lo-fi, 82 BPM)
+  - ES: «Reflejo en mi voz»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Midnight City": an original Lo-fi track at 82 BPM to sing over and post without copyright worries.
+- **Ciudad sin miedo** (Balada, 67 BPM)
+  - ES: «Ciudad sin miedo»: cancion original de Balada a 67 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Northern City": an original Ballad track at 67 BPM to sing over and post without copyright worries.
+- **Ciudad salvaje** (Dance, 123 BPM)
+  - ES: «Ciudad salvaje»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Electric Fire": an original Dance track at 123 BPM to sing over and post without copyright worries.
 - **Brillo de cristal** (Pop, 99 BPM)
   - ES: «Brillo de cristal»: cancion original de Pop a 99 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Electric City": an original Pop track at 99 BPM to sing over and post without copyright worries.
@@ -30,15 +39,6 @@
 - **Marea en calma** (Lo-fi, 72 BPM)
   - ES: «Marea en calma»: cancion original de Lo-fi a 72 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Endless Reflection": an original Lo-fi track at 72 BPM to sing over and post without copyright worries.
-- **Estrella infinita** (Pop, 108 BPM)
-  - ES: «Estrella infinita»: cancion original de Pop a 108 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Quiet Rain": an original Pop track at 108 BPM to sing over and post without copyright worries.
-- **Latido salvaje** (Dance, 126 BPM)
-  - ES: «Latido salvaje»: cancion original de Dance a 126 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Midnight Tide": an original Dance track at 126 BPM to sing over and post without copyright worries.
-- **Brillo eterno** (Dance, 122 BPM)
-  - ES: «Brillo eterno»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Quiet Star": an original Dance track at 122 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

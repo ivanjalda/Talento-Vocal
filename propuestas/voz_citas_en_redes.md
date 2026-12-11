@@ -1,9 +1,9 @@
 # Citas de letras en redes
 
-> Motor `voz_citas_en_redes` · SingVoz · 2026-12-10
+> Motor `voz_citas_en_redes` · SingVoz · 2026-12-11
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Textos de redes revisados: 22.
+Textos de redes revisados: 25.
 
 - Frases entre comillas que NO estan en el catalogo propio: 0
 - Citas demasiado largas: 0

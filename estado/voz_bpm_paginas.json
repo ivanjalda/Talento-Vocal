@@ -1,19 +1,19 @@
 {
  "motor": "voz_bpm_paginas",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "bloques": 8,
   "paginas_propuestas": [
    [
     60,
     79,
-    435
+    436
    ],
    [
     80,
     99,
-    296
+    297
    ],
    [
     100,
@@ -23,7 +23,7 @@
    [
     120,
     139,
-    138
+    139
    ]
   ]
  }

@@ -1,9 +1,9 @@
 {
  "motor": "web_ancho_completo",
  "firma": "— Afinador, Calidad tecnica de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "paginas_con_ancho_limitado": 1097,
+  "paginas_con_ancho_limitado": 1100,
   "ejemplos": [
    [
     "canciones-genero/balada/index.html",

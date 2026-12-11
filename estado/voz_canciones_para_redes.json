@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Reflejo en mi voz",
+    "en": "Midnight City",
+    "genero": "Lo-fi",
+    "bpm": 82,
+    "texto_es": "«Reflejo en mi voz»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Midnight City\": an original Lo-fi track at 82 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Ciudad sin miedo",
+    "en": "Northern City",
+    "genero": "Balada",
+    "bpm": 67,
+    "texto_es": "«Ciudad sin miedo»: cancion original de Balada a 67 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Northern City\": an original Ballad track at 67 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Ciudad salvaje",
+    "en": "Electric Fire",
+    "genero": "Dance",
+    "bpm": 123,
+    "texto_es": "«Ciudad salvaje»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Electric Fire\": an original Dance track at 123 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Brillo de cristal",
     "en": "Electric City",
@@ -75,30 +99,6 @@
     "bpm": 72,
     "texto_es": "«Marea en calma»: cancion original de Lo-fi a 72 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Endless Reflection\": an original Lo-fi track at 72 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Estrella infinita",
-    "en": "Quiet Rain",
-    "genero": "Pop",
-    "bpm": 108,
-    "texto_es": "«Estrella infinita»: cancion original de Pop a 108 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Quiet Rain\": an original Pop track at 108 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Latido salvaje",
-    "en": "Midnight Tide",
-    "genero": "Dance",
-    "bpm": 126,
-    "texto_es": "«Latido salvaje»: cancion original de Dance a 126 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Midnight Tide\": an original Dance track at 126 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Brillo eterno",
-    "en": "Quiet Star",
-    "genero": "Dance",
-    "bpm": 122,
-    "texto_es": "«Brillo eterno»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Quiet Star\": an original Dance track at 122 BPM to sing over and post without copyright worries."
    }
   ]
  }

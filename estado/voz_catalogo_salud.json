@@ -1,15 +1,15 @@
 {
  "motor": "voz_catalogo_salud",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "canciones": 1051,
+  "canciones": 1054,
   "ids_repetidos": [],
   "sin_pagina": [],
   "sin_mapa": 0,
   "rss_items": 40,
   "rss_fechas_mal": 0,
-  "titulos_repetidos": 26,
+  "titulos_repetidos": 29,
   "desfase_contador": 1
  }
 }

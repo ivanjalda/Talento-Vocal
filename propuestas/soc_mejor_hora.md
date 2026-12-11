@@ -1,6 +1,6 @@
 # Horario de publicacion por red
 
-> Motor `soc_mejor_hora` · SingVoz · 2026-12-10
+> Motor `soc_mejor_hora` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Publicaciones medidas hasta hoy: 0. Con menos de 10 medidas no se decide nada: se prueba una hora distinta cada semana (exploracion).

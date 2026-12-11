@@ -1,7 +1,7 @@
 {
  "motor": "soc_utm",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "enlaces": 90,
   "hoja": [
@@ -66,36 +66,6 @@
     "url": "https://singvoz.com/canciones/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "tiktok",
-    "url": "https://singvoz.com/guias/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "instagram",
-    "url": "https://singvoz.com/guias/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "youtube_shorts",
-    "url": "https://singvoz.com/guias/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "pinterest",
-    "url": "https://singvoz.com/guias/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "facebook",
-    "url": "https://singvoz.com/guias/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
-   },
-   {
-    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
-    "canal": "telegram",
-    "url": "https://singvoz.com/guias/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
-   },
-   {
     "tema": "Singing guides: vocal range, voice type, karaoke and more",
     "canal": "tiktok",
     "url": "https://singvoz.com/guides/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
@@ -124,6 +94,36 @@
     "tema": "Singing guides: vocal range, voice type, karaoke and more",
     "canal": "telegram",
     "url": "https://singvoz.com/guides/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "tiktok",
+    "url": "https://singvoz.com/guias/?utm_source=tiktok&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "instagram",
+    "url": "https://singvoz.com/guias/?utm_source=instagram&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "youtube_shorts",
+    "url": "https://singvoz.com/guias/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "pinterest",
+    "url": "https://singvoz.com/guias/?utm_source=pinterest&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "facebook",
+    "url": "https://singvoz.com/guias/?utm_source=facebook&utm_medium=social&utm_campaign=organico"
+   },
+   {
+    "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
+    "canal": "telegram",
+    "url": "https://singvoz.com/guias/?utm_source=telegram&utm_medium=social&utm_campaign=organico"
    },
    {
     "tema": "Canciones originales para cantar por género y tema",

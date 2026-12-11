@@ -1,6 +1,6 @@
 # Embudo real: pendiente de datos
 
-> Motor `datos_embudo_real` · SingVoz · 2026-12-10
+> Motor `datos_embudo_real` · SingVoz · 2026-12-11
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Sin datos reales todavia: la analitica propia esta EN SECO (no envia nada).

@@ -1,9 +1,9 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-10
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-11
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas de cancion revisadas: 1078. Catalogo con datos: 1051 canciones.
+Paginas de cancion revisadas: 1081. Catalogo con datos: 1054 canciones.
 
 - Enlaces a webs de letras de terceros: 0
 - Marcas de version/homenaje/estilo de otro artista: 0
@@ -24,12 +24,12 @@ Regla: solo letra y musica propias; nunca se copian letras ni melodias de tercer
 | mi madre en la ventana | 62 |
 | dejé en la puerta todo lo que pesa | 66 |
 | luces de neón en el asfalto | 53 |
-| un bar pequeño en la esquina | 70 |
-| huele a pan recién hecho | 51 |
+| un bar pequeño en la esquina | 71 |
+| huele a pan recién hecho | 52 |
 | desde la azotea se ve todo | 62 |
 | bailamos descalzos sobre la arena | 50 |
 | guardé en un cajón los errores | 48 |
 | rompí las cadenas que yo mismo até | 54 |
-| me equivoqué lo sé muy bien | 59 |
+| me equivoqué lo sé muy bien | 60 |
 
 — Licencia, Legal y derechos de SingVoz

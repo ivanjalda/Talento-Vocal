@@ -1,6 +1,6 @@
 # Textos de los botones
 
-> Motor `cro_boton_microcopy` · SingVoz · 2026-12-10
+> Motor `cro_boton_microcopy` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Botones distintos: 177.

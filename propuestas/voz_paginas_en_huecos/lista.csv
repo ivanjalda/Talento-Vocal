@@ -1,4 +1,7 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261211-3,Midnight City,Lo-fi,82,songs/midnight-city.html,canciones/20261211-3.html
+20261211-2,Northern City,Ballad,67,songs/northern-city.html,canciones/20261211-2.html
+20261211-1,Electric Fire,Dance,123,songs/electric-fire.html,canciones/20261211-1.html
 20261209-3,Electric City,Pop,99,songs/electric-city.html,canciones/20261209-3.html
 20261209-2,Wild Light,Lo-fi,77,songs/wild-light.html,canciones/20261209-2.html
 20261209-1,Quiet Fire,Pop,100,songs/quiet-fire.html,canciones/20261209-1.html
@@ -141,7 +144,7 @@ lib-0112,Silver Wind,Pop,102,songs/silver-wind.html,canciones/lib-0112.html
 lib-0113,Sweet Secret,Pop,97,songs/sweet-secret.html,canciones/lib-0113.html
 lib-0114,Rising Echo,Ballad,67,songs/rising-echo.html,canciones/lib-0114.html
 lib-0115,Golden Horizon,Ballad,74,songs/golden-horizon.html,canciones/lib-0115.html
-lib-0116,Northern City,Lo-fi,75,songs/northern-city.html,canciones/lib-0116.html
+lib-0116,Northern City,Lo-fi,75,songs/northern-city-2.html,canciones/lib-0116.html
 lib-0117,Endless Signal,R&B,73,songs/endless-signal.html,canciones/lib-0117.html
 lib-0118,Northern Storm,Pop,100,songs/northern-storm.html,canciones/lib-0118.html
 lib-0119,Secret Street,Pop,96,songs/secret-street.html,canciones/lib-0119.html
@@ -187,7 +190,7 @@ lib-0158,Summer Song,Ballad,66,songs/summer-song.html,canciones/lib-0158.html
 lib-0159,Faded Ocean,Latin urban,93,songs/faded-ocean.html,canciones/lib-0159.html
 lib-0160,Neon Dream,Lo-fi,75,songs/neon-dream.html,canciones/lib-0160.html
 lib-0161,Paper Star,Dance,122,songs/paper-star.html,canciones/lib-0161.html
-lib-0162,Midnight City,Lo-fi,86,songs/midnight-city.html,canciones/lib-0162.html
+lib-0162,Midnight City,Lo-fi,86,songs/midnight-city-2.html,canciones/lib-0162.html
 lib-0163,Rising Road,Dance,125,songs/rising-road.html,canciones/lib-0163.html
 lib-0164,Hidden Skyline,R&B,66,songs/hidden-skyline.html,canciones/lib-0164.html
 lib-0165,Burning Flame,Pop,102,songs/burning-flame.html,canciones/lib-0165.html
@@ -656,7 +659,7 @@ lib-0627,Starlit Tide,Latin urban,93,songs/starlit-tide.html,canciones/lib-0627.
 lib-0628,Quiet City,R&B,78,songs/quiet-city.html,canciones/lib-0628.html
 lib-0629,Quiet Wave,Pop,99,songs/quiet-wave.html,canciones/lib-0629.html
 lib-0630,Restless Reflection,Dance,126,songs/restless-reflection.html,canciones/lib-0630.html
-lib-0631,Electric Fire,Pop,110,songs/electric-fire.html,canciones/lib-0631.html
+lib-0631,Electric Fire,Pop,110,songs/electric-fire-2.html,canciones/lib-0631.html
 lib-0632,Midnight Satellite,Ballad,75,songs/midnight-satellite.html,canciones/lib-0632.html
 lib-0633,Rising Runaway,Pop,99,songs/rising-runaway.html,canciones/lib-0633.html
 lib-0634,Fearless Little Pulse,Latin urban,98,songs/fearless-little-pulse.html,canciones/lib-0634.html

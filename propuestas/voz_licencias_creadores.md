@@ -1,6 +1,6 @@
 # Licencia de uso para creadores: claridad
 
-> Motor `voz_licencias_creadores` · SingVoz · 2026-12-10
+> Motor `voz_licencias_creadores` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Licencia real de las canciones (campo license): {"owner": "Community16 LLC", "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.", "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."}

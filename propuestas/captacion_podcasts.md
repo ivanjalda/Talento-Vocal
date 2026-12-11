@@ -1,6 +1,6 @@
 # Podcasts: ficha de invitado y angulos
 
-> Motor `captacion_podcasts` · SingVoz · 2026-12-10
+> Motor `captacion_podcasts` · SingVoz · 2026-12-11
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -11,7 +11,7 @@
 - Temas: Vocal Range Test Online (Free)
 
 ## Angulos de propuesta
-- Lo que hemos aprendido con 1097 paginas y cientos de visitas: datos reales
+- Lo que hemos aprendido con 1100 paginas y cientos de visitas: datos reales
 - Como SingVoz ayuda a cantantes y creadores de contenido para TikTok, Reels y Shorts que buscan canciones originales y herramientas de voz
 - Errores comunes de karaoke gratis online y como evitarlos
 

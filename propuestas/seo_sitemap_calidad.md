@@ -1,11 +1,11 @@
 # Mapas del sitio: calidad
 
-> Motor `seo_sitemap_calidad` · SingVoz · 2026-12-10
+> Motor `seo_sitemap_calidad` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Archivos: sitemap-en.xml, sitemap-motores.xml, sitemap.xml
 
-- URLs totales: 1095
+- URLs totales: 1098
 - No existen: 0
 - Con noindex o alias: 0
 - Repetidas: 0

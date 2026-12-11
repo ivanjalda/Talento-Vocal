@@ -1,6 +1,6 @@
 # Titulos largos pendientes de revisar
 
-> Motor `seo_titulos_arreglo` · SingVoz · 2026-12-10
+> Motor `seo_titulos_arreglo` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (hace falta decidir que parte conservar):

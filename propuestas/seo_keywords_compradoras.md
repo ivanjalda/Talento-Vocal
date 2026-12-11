@@ -1,6 +1,6 @@
 # Palabras clave compradoras sin pagina
 
-> Motor `seo_keywords_compradoras` · SingVoz · 2026-12-10
+> Motor `seo_keywords_compradoras` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Busquedas con intencion de compra que la web aun no responde con una pagina propia (cobertura de palabras < 75 %):

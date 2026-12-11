@@ -1,9 +1,9 @@
 {
  "motor": "datos_alertas_caida",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "paginas_indexables": 1097,
+  "paginas_indexables": 1100,
   "alertas": []
  }
 }

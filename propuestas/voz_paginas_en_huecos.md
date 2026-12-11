@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-10
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1051. Paginas en ingles de cancion existentes: 13. Pendientes: 1051.
+Canciones del catalogo: 1054. Paginas en ingles de cancion existentes: 13. Pendientes: 1054.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261211-3 | Midnight City | Lo-fi | 82 | songs/midnight-city.html |
+| 20261211-2 | Northern City | Ballad | 67 | songs/northern-city.html |
+| 20261211-1 | Electric Fire | Dance | 123 | songs/electric-fire.html |
 | 20261209-3 | Electric City | Pop | 99 | songs/electric-city.html |
 | 20261209-2 | Wild Light | Lo-fi | 77 | songs/wild-light.html |
 | 20261209-1 | Quiet Fire | Pop | 100 | songs/quiet-fire.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261201-3 | Bright Voice | Pop | 114 | songs/bright-voice.html |
 | 20261201-2 | Midnight Rain | R&B | 68 | songs/midnight-rain.html |
 | 20261201-1 | Midnight Echo | Ballad | 76 | songs/midnight-echo.html |
-| lib-0001 | Faded Tide | Ballad | 74 | songs/faded-tide.html |
-| lib-0002 | Restless Heartbeat | Pop | 101 | songs/restless-heartbeat.html |
-| lib-0003 | Summer Sunrise | Ballad | 69 | songs/summer-sunrise.html |
 
 — Estudio, Especialista en canciones de SingVoz

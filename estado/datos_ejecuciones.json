@@ -1,18 +1,18 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 1,
-    "exitos": 1,
+    "ejecuciones": 2,
+    "exitos": 2,
     "fiabilidad": 1.0,
-    "seg_medio": 19.0,
+    "seg_medio": 16.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.0
+    "ejec_por_dia": 1.7
    },
    "c16-competencia.yml": {
     "nombre": "C16 competencia semanal",
@@ -26,23 +26,23 @@
    },
    "c16-publicar.yml": {
     "nombre": "C16 revisar veto y publicar",
-    "ejecuciones": 5,
-    "exitos": 5,
+    "ejecuciones": 6,
+    "exitos": 6,
     "fiabilidad": 1.0,
-    "seg_medio": 15.4,
+    "seg_medio": 14.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.44
+    "ejec_por_dia": 2.17
    },
    "c16-viralidad.yml": {
     "nombre": "C16 viralidad diaria",
-    "ejecuciones": 2,
-    "exitos": 2,
+    "ejecuciones": 3,
+    "exitos": 3,
     "fiabilidad": 1.0,
-    "seg_medio": 14.0,
+    "seg_medio": 13.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.8
+    "ejec_por_dia": 1.37
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
@@ -56,53 +56,53 @@
    },
    "improvement.yml": {
     "nombre": "Motor de mejora diaria",
-    "ejecuciones": 22,
-    "exitos": 22,
+    "ejecuciones": 24,
+    "exitos": 24,
     "fiabilidad": 1.0,
-    "seg_medio": 20.6,
+    "seg_medio": 21.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.14
+    "ejec_por_dia": 2.11
    },
    "maintenance.yml": {
     "nombre": "Mantenimiento y mejora diaria",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 20.7,
+    "seg_medio": 20.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.88
+    "ejec_por_dia": 2.82
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 1,
-    "exitos": 1,
+    "ejecuciones": 2,
+    "exitos": 2,
     "fiabilidad": 1.0,
-    "seg_medio": 19.0,
+    "seg_medio": 22.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.0
+    "ejec_por_dia": 2.0
    },
    "music_update.yml": {
     "nombre": "Motor diario Talento Vocal",
-    "ejecuciones": 21,
-    "exitos": 21,
+    "ejecuciones": 22,
+    "exitos": 22,
     "fiabilidad": 1.0,
-    "seg_medio": 14.2,
+    "seg_medio": 14.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.61
+    "ejec_por_dia": 1.56
    },
    "stripe_sync.yml": {
     "nombre": "Suscriptores PRO (Stripe)",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 11.0,
+    "seg_medio": 11.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.44
+    "ejec_por_dia": 2.36
    }
   },
   "con_problemas": []

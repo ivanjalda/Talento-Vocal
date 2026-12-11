@@ -1,9 +1,9 @@
 # Paginas con poco contenido
 
-> Motor `seo_contenido_fino` · SingVoz · 2026-12-10
+> Motor `seo_contenido_fino` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas con menos de 200 palabras: 0 de 1097. Por carpeta: {}.
+Paginas con menos de 200 palabras: 0 de 1100. Por carpeta: {}.
 
 | Pagina | Palabras | Titulo |
 |---|---|---|

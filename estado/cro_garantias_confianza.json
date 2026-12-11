@@ -1,14 +1,14 @@
 {
  "motor": "cro_garantias_confianza",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
-  "paginas_con_cta": 1097,
+  "paginas_con_cta": 1100,
   "falta": {
-   "cancelacion": 45,
-   "pago_seguro": 1080,
-   "contacto": 1052,
-   "gratis_sin_tarjeta": 720
+   "cancelacion": 42,
+   "pago_seguro": 1083,
+   "contacto": 1055,
+   "gratis_sin_tarjeta": 847
   }
  }
 }

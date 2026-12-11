@@ -1,12 +1,12 @@
 # Cifras reales para generar confianza
 
-> Motor `cro_prueba_social` · SingVoz · 2026-12-10
+> Motor `cro_prueba_social` · SingVoz · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Frases verificables (se calculan cada dia de la propia web):
 
-- 1097 paginas publicadas en 2 idiomas
-- 1052 paginas en la seccion /canciones
+- 1100 paginas publicadas en 2 idiomas
+- 1055 paginas en la seccion /canciones
 - 13 paginas en la seccion /canciones-genero
 - 13 paginas en la seccion /songs
 - 8 paginas en la seccion /guias
