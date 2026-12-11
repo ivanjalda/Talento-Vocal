@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261211-3",
+   "date": "2026-12-11",
+   "title": {
+    "es": "Reflejo en mi voz",
+    "en": "Midnight City"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 82,
+   "key": "D#",
+   "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
+   "lyrics": {
+    "es": [
+     "Un bar pequeño en la esquina",
+     "una canción que no conocía",
+     "tu mirada me ilumina",
+     "y la noche se vuelve mía"
+    ],
+    "en": [
+     "A tiny bar around the corner",
+     "a song I'd never heard before",
+     "your eyes light up the darkness",
+     "and the night is mine once more"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Un bar pequeño en la esquina",
+      "una canción que no conocía",
+      "tu mirada me ilumina",
+      "y la noche se vuelve mía"
+     ],
+     "en": [
+      "A tiny bar around the corner",
+      "a song I'd never heard before",
+      "your eyes light up the darkness",
+      "and the night is mine once more"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Esta ciudad no duerme",
+      "y yo tampoco quiero dormir",
+      "bajo las luces de la noche",
+      "aprendo por fin a vivir"
+     ],
+     "en": [
+      "This city never sleeps",
+      "and I don't wanna sleep tonight",
+      "under all the city lights",
+      "I'm finally feeling alive"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las tres de la mañana",
+      "y el metro ya cerró",
+      "caminamos sin prisa",
+      "hasta que el cielo aclaró"
+     ],
+     "en": [
+      "It's three o'clock in the morning",
+      "the subway closed an hour ago",
+      "we walk along without a warning",
+      "until the sky begins to glow"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261211-2",
+   "date": "2026-12-11",
+   "title": {
+    "es": "Ciudad sin miedo",
+    "en": "Northern City"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 67,
+   "key": "A",
+   "mode": "major",
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
+   "lyrics": {
+    "es": [
+     "Me equivoqué, lo sé muy bien",
+     "perdí el norte y el compás",
+     "pero hoy despierto otra vez",
+     "con ganas de empezar de verdad"
+    ],
+    "en": [
+     "I made mistakes, I know it's true",
+     "I lost my rhythm and my way",
+     "but now I'm waking up brand new",
+     "with the will to start today"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me equivoqué, lo sé muy bien",
+      "perdí el norte y el compás",
+      "pero hoy despierto otra vez",
+      "con ganas de empezar de verdad"
+     ],
+     "en": [
+      "I made mistakes, I know it's true",
+      "I lost my rhythm and my way",
+      "but now I'm waking up brand new",
+      "with the will to start today"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Dame una oportunidad",
+      "y verás quién soy en realidad",
+      "no soy lo que perdí",
+      "soy lo que queda en mí"
+     ],
+     "en": [
+      "Give me one more chance",
+      "and you'll see who I really am",
+      "I'm not what I have lost",
+      "I'm what's left, whatever the cost"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Pedí perdón al espejo",
+      "y el espejo me sonrió",
+      "ya no cargo con lo viejo",
+      "la noche oscura ya pasó"
+     ],
+     "en": [
+      "I said I'm sorry to the mirror",
+      "and the mirror smiled at me",
+      "the old weight is getting lighter",
+      "the darkest night has set me free"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las cicatrices cuentan historias",
+      "de las batallas que gané",
+      "no borraré ninguna memoria",
+      "porque de todas me levanté"
+     ],
+     "en": [
+      "These scars are telling stories",
+      "of every battle that I won",
+      "I won't erase a single memory",
+      "I rose from every single one"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261211-1",
+   "date": "2026-12-11",
+   "title": {
+    "es": "Ciudad salvaje",
+    "en": "Electric Fire"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 123,
+   "key": "G",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Huele a pan recién hecho",
+     "la calle donde aprendí a andar",
+     "llevé el mundo sobre el pecho",
+     "pero hoy vuelvo a mi hogar"
+    ],
+    "en": [
+     "It smells like bread fresh from the oven",
+     "the street where I learned how to walk",
+     "I carried the whole world on my back",
+     "but today I'm finally coming back"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Hogar, hogar, mi lugar",
+      "donde siempre hay una luz",
+      "hogar, hogar, para descansar",
+      "y ese abrazo eres tú"
+     ],
+     "en": [
+      "Home, home, my place to be",
+      "where a light is always on",
+      "home, home, waiting for me",
+      "in your arms is where I belong"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261209-3",
    "date": "2026-12-09",
    "title": {
@@ -5152,5 +5455,5 @@
    }
   }
  ],
- "total": 51
+ "total": 54
 }
