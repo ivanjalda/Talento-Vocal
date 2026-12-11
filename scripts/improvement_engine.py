@@ -255,7 +255,8 @@ def main():
     # 3b) avisar a Bing y otros buscadores de las paginas nuevas
     sent = set(load(os.path.join(data, "indexnow.json"), {}).get("sent", []))
     lib = load(os.path.join(data, "library", "index.json"), {}).get("songs", [])
-    all_urls = [SITE, SITE + "canciones/"] + [f"{SITE}canciones/{s['id']}.html" for s in archive] + [f"{SITE}canciones/{s['id']}.html" for s in lib]
+    guides = load(os.path.join(data, "guides.json"), {}).get("pages", [])
+    all_urls = [SITE, SITE + "canciones/"] + [SITE + g for g in guides] + [f"{SITE}canciones/{s['id']}.html" for s in archive] + [f"{SITE}canciones/{s['id']}.html" for s in lib]
     new_urls = [u for u in all_urls if u not in sent]
     n = indexnow(new_urls)
     if n:

@@ -33,6 +33,9 @@ jobs:
       - name: Biblioteca de 1000+ canciones (solo completa lo que falte)
         run: python scripts/library_engine.py
 
+      - name: Guias de busqueda en ingles y espanol
+        run: python scripts/guides_engine.py
+
       - name: Paginas nuevas, mapa para Google y novedades de portada
         env:
           SITE_URL: ${{ vars.SITE_URL }}
@@ -52,7 +55,7 @@ jobs:
         run: |
           git config user.name "talento-vocal-bot"
           git config user.email "talento-vocal-bot@users.noreply.github.com"
-          git add -A data/ canciones/ social/ sitemap.xml feed.xml
+          git add -A data/ canciones/ guides/ guias/ social/ sitemap.xml feed.xml
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else

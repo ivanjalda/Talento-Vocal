@@ -227,6 +227,11 @@ def main():
     urls = [(SITE, "daily", "1.0", TODAY.isoformat()), (SITE + "canciones/", "daily", "0.9", TODAY.isoformat()),
             (SITE + "legal.html", "monthly", "0.3", None)]
     urls += [(f"{SITE}canciones/{s['id']}.html", "weekly", "0.7", s["date"]) for s in allsongs]
+    try:
+        with open(os.path.join(dpath, "guides.json"), encoding="utf-8") as f:
+            urls += [(SITE + g, "monthly", "0.8", None) for g in json.load(f).get("pages", [])]
+    except Exception:  # noqa: BLE001
+        pass
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, cf, pr, lm in urls:
         sm.append(f"  <url><loc>{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + f"<changefreq>{cf}</changefreq><priority>{pr}</priority></url>")
