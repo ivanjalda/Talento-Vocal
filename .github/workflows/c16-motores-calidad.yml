@@ -1,0 +1,52 @@
+name: C16 motores calidad y ventas
+
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Prueba en seco (no guarda, no envia, no publica)"
+        default: "true"
+  schedule:
+    - cron: "25 14 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c16-motores-calidad-Talento-Vocal
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Embudo de ventas
+        run: python3 scripts/c16_embudo.py $SECO
+      - name: Peso y velocidad
+        run: python3 scripts/c16_rendimiento.py $SECO
+      - name: Accesibilidad
+        run: python3 scripts/c16_accesibilidad.py $SECO
+      - name: Precios de la competencia (solo lunes o a mano)
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/c16_precios_competencia.py $SECO
+          else
+            echo "Hoy no es lunes: se salta."
+          fi
+      - name: Inventario de motores
+        run: python3 scripts/c16_inventario_motores.py $SECO
+      - name: Guardar lo nuevo
+        if: ${{ github.event.inputs.seco != 'true' }}
+        run: |
+          git config user.name "community16-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -q -m "C16 motores calidad y ventas"
+            git pull --rebase -q || true
+            git push -q
+          fi
