@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11",
- "total": 1100,
+ "actualizado": "2026-12-12",
+ "total": 1103,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
   "canciones-genero/dance/index.html": "2026-12-09",
@@ -1101,7 +1101,10 @@
   "canciones/20261209-3.html": "2026-12-10",
   "canciones/20261211-1.html": "2026-12-11",
   "canciones/20261211-2.html": "2026-12-11",
-  "canciones/20261211-3.html": "2026-12-11"
+  "canciones/20261211-3.html": "2026-12-11",
+  "canciones/20261212-1.html": "2026-12-12",
+  "canciones/20261212-2.html": "2026-12-12",
+  "canciones/20261212-3.html": "2026-12-12"
  },
  "hash": {
   "canciones-genero/balada/index.html": "6dcedf91",
@@ -1165,13 +1168,16 @@
   "canciones/20261208-1.html": "d88d9b23",
   "canciones/20261208-2.html": "772cb8f4",
   "canciones/20261208-3.html": "b41fc193",
-  "canciones/20261209-1.html": "8bdfebc8",
-  "canciones/20261209-2.html": "09ffe2a6",
-  "canciones/20261209-3.html": "d9e2301b",
-  "canciones/20261211-1.html": "e1ea2fec",
-  "canciones/20261211-2.html": "c100d589",
-  "canciones/20261211-3.html": "5e5d4483",
-  "canciones/index.html": "471c571e",
+  "canciones/20261209-1.html": "3fd8df70",
+  "canciones/20261209-2.html": "fa9c5719",
+  "canciones/20261209-3.html": "d5a1405a",
+  "canciones/20261211-1.html": "82e77e1b",
+  "canciones/20261211-2.html": "daf3ec58",
+  "canciones/20261211-3.html": "b2db42f4",
+  "canciones/20261212-1.html": "9d7e168d",
+  "canciones/20261212-2.html": "4aef8d2d",
+  "canciones/20261212-3.html": "e23afef9",
+  "canciones/index.html": "12da86ca",
   "canciones/lib-0001.html": "b2c1156a",
   "canciones/lib-0002.html": "6bc9f4f8",
   "canciones/lib-0003.html": "3e4c1e38",
@@ -2206,9 +2212,9 @@
   "songs/theme-summer/index.html": "e5610505"
  },
  "nuevas_hoy": [
-  "canciones/20261211-1.html",
-  "canciones/20261211-2.html",
-  "canciones/20261211-3.html"
+  "canciones/20261212-1.html",
+  "canciones/20261212-2.html",
+  "canciones/20261212-3.html"
  ],
  "borradas_hoy": [],
  "nuevas_7d": [
@@ -2217,6 +2223,9 @@
   "canciones/20261209-3.html",
   "canciones/20261211-1.html",
   "canciones/20261211-2.html",
-  "canciones/20261211-3.html"
+  "canciones/20261211-3.html",
+  "canciones/20261212-1.html",
+  "canciones/20261212-2.html",
+  "canciones/20261212-3.html"
  ]
 }

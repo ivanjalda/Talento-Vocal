@@ -1,15 +1,15 @@
 {
  "motor": "evolucion",
  "firma": "— Metronomo, Aprendizaje y evolucion de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "confianza": "baja",
   "reemplazos": [
    {
     "motor": "calidad_contraste",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -17,7 +17,7 @@
    {
     "motor": "calidad_enlaces_externos",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -25,7 +25,7 @@
    {
     "motor": "cro_autoridad_enlaces",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -33,7 +33,7 @@
    {
     "motor": "cro_cta_paginas",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -41,7 +41,7 @@
    {
     "motor": "cro_embudo_pasos",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -49,7 +49,7 @@
    {
     "motor": "cro_friccion_checkout",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -57,7 +57,7 @@
    {
     "motor": "cro_precios_coherencia",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -65,7 +65,7 @@
    {
     "motor": "cro_upsell_momentos",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -73,7 +73,7 @@
    {
     "motor": "datos_alertas_caida",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -81,7 +81,7 @@
    {
     "motor": "datos_dependencias_externas",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -89,7 +89,7 @@
    {
     "motor": "datos_secretos",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -97,7 +97,7 @@
    {
     "motor": "datos_tendencia_kpi",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -105,7 +105,7 @@
    {
     "motor": "leg_avisos_pie",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -113,13 +113,68 @@
    {
     "motor": "leg_cookies_consentimiento",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
    }
   ],
-  "nuevos": [],
+  "nuevos": [
+   {
+    "hueco": "«voz_licencia_aviso» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "voz_licencia_aviso_arreglo",
+     "rol": "negocio",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de voz_licencia_aviso y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«seo_enlaces_rotos» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "seo_enlaces_rotos_arreglo",
+     "rol": "seo",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de seo_enlaces_rotos y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«datos_idiomas» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "datos_idiomas_arreglo",
+     "rol": "datos",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_idiomas y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«datos_workflows_audit» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "datos_workflows_audit_arreglo",
+     "rol": "datos",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_workflows_audit y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«web_ancho_completo» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "web_ancho_completo_arreglo",
+     "rol": "calidad",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de web_ancho_completo y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«aprendizaje» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "aprendizaje_arreglo",
+     "rol": "aprendizaje",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de aprendizaje y pasa la puerta de calidad."
+    }
+   }
+  ],
   "nota": "Solo propuestas. Ningun motor se borra ni se cambia solo; Claude y el dueno deciden."
  }
 }

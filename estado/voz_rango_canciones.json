@@ -1,14 +1,14 @@
 {
  "motor": "voz_rango_canciones",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "canciones_con_rango": 1054,
+  "canciones_con_rango": 1057,
   "por_voz": {
-   "baritono": 642,
-   "tenor": 836,
-   "contralto": 767,
-   "mezzosoprano": 439,
+   "baritono": 644,
+   "tenor": 839,
+   "contralto": 769,
+   "mezzosoprano": 440,
    "soprano": 191,
    "bajo": 226
   }

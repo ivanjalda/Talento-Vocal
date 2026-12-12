@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Lluvia en calma",
+    "en": "Fearless Voice",
+    "genero": "Urbano latino",
+    "bpm": 94,
+    "texto_es": "«Lluvia en calma»: cancion original de Urbano latino a 94 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Fearless Voice\": an original Latin urban track at 94 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Neón salvaje",
+    "en": "Bright Horizon",
+    "genero": "Urbano latino",
+    "bpm": 93,
+    "texto_es": "«Neón salvaje»: cancion original de Urbano latino a 93 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Bright Horizon\": an original Latin urban track at 93 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Marea en mi voz",
+    "en": "Fearless Tide",
+    "genero": "Lo-fi",
+    "bpm": 86,
+    "texto_es": "«Marea en mi voz»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Fearless Tide\": an original Lo-fi track at 86 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Reflejo en mi voz",
     "en": "Midnight City",
@@ -75,30 +99,6 @@
     "bpm": 70,
     "texto_es": "«Reflejo eterno»: cancion original de R&B a 70 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Burning Horizon\": an original R&B track at 70 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Ciudad de verano",
-    "en": "Golden Echo",
-    "genero": "Pop",
-    "bpm": 104,
-    "texto_es": "«Ciudad de verano»: cancion original de Pop a 104 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Golden Echo\": an original Pop track at 104 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Luz de medianoche",
-    "en": "Fearless Heartbeat",
-    "genero": "Balada",
-    "bpm": 72,
-    "texto_es": "«Luz de medianoche»: cancion original de Balada a 72 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Fearless Heartbeat\": an original Ballad track at 72 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Marea en calma",
-    "en": "Endless Reflection",
-    "genero": "Lo-fi",
-    "bpm": 72,
-    "texto_es": "«Marea en calma»: cancion original de Lo-fi a 72 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Endless Reflection\": an original Lo-fi track at 72 BPM to sing over and post without copyright worries."
    }
   ]
  }

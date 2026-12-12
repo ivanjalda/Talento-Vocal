@@ -1,6 +1,6 @@
 # Pares de idioma (hreflang): problemas
 
-> Motor `seo_hreflang_pares` · SingVoz · 2026-12-11
+> Motor `seo_hreflang_pares` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas con hreflang: 44.

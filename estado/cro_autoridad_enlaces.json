@@ -1,108 +1,108 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "top": [
    [
     "index.html",
-    135.5
+    135.87
    ],
    [
     "legal.html",
-    88.4
+    88.64
    ],
    [
     "canciones/index.html",
-    71.93
+    72.13
    ],
    [
     "guides/index.html",
-    30.46
+    30.54
    ],
    [
     "guias/index.html",
-    27.19
+    27.26
    ],
    [
     "canciones-genero/index.html",
-    20.82
+    20.87
    ],
    [
     "songs/index.html",
-    20.82
+    20.87
    ],
    [
     "guides/how-to-sing-better.html",
-    9.8
+    9.82
    ],
    [
     "guides/vocal-range-test.html",
-    9.8
+    9.82
    ],
    [
     "en/index.html",
-    9.0
+    9.02
    ],
    [
     "guides/free-online-autotune.html",
-    7.44
+    7.46
    ],
    [
     "guides/free-online-karaoke.html",
-    7.44
+    7.46
    ],
    [
     "guides/how-to-send-a-demo-to-a-record-label.html",
-    7.44
+    7.46
    ],
    [
     "guides/royalty-free-songs-for-tiktok.html",
-    7.44
+    7.46
    ],
    [
     "guides/voice-type-test.html",
-    7.44
+    7.46
    ],
    [
     "guias/como-cantar-mejor.html",
-    6.52
+    6.54
    ],
    [
     "guias/prueba-rango-vocal.html",
-    6.52
-   ],
-   [
-    "guias/autotune-gratis-online.html",
-    6.34
-   ],
-   [
-    "guias/canciones-sin-copyright-para-tiktok.html",
-    6.34
-   ],
-   [
-    "guias/como-enviar-maqueta-discografica.html",
-    6.34
-   ],
-   [
-    "guias/karaoke-gratis-online.html",
-    6.34
+    6.54
    ],
    [
     "guias/que-tipo-de-voz-tengo.html",
-    6.34
+    6.35
+   ],
+   [
+    "guias/autotune-gratis-online.html",
+    6.35
+   ],
+   [
+    "guias/canciones-sin-copyright-para-tiktok.html",
+    6.35
+   ],
+   [
+    "guias/como-enviar-maqueta-discografica.html",
+    6.35
+   ],
+   [
+    "guias/karaoke-gratis-online.html",
+    6.35
    ],
    [
     "songs/ballad/index.html",
-    1.61
+    1.62
    ],
    [
     "songs/dance/index.html",
-    1.61
+    1.62
    ],
    [
     "songs/latin-urban/index.html",
-    1.61
+    1.62
    ]
   ],
   "con_autoridad_sin_cta": []

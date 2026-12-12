@@ -1,9 +1,9 @@
 # Siguiente idioma a anadir
 
-> Motor `idiomas_nuevos` · SingVoz · 2026-12-10
+> Motor `idiomas_nuevos` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas actuales por idioma: {'es': 1075, 'en': 22}. Paridad ES/EN: 2 %.
+Paginas actuales por idioma: {'es': 1081, 'en': 22}. Paridad ES/EN: 2 %.
 
 **Regla:** no abrir un tercer idioma hasta que la paridad entre los dos actuales supere el 60 % en las paginas que venden; antes rinde mas completar el segundo idioma.
 

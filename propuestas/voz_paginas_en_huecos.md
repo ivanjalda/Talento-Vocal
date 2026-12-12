@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-11
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1054. Paginas en ingles de cancion existentes: 13. Pendientes: 1054.
+Canciones del catalogo: 1057. Paginas en ingles de cancion existentes: 13. Pendientes: 1057.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261212-3 | Fearless Voice | Latin urban | 94 | songs/fearless-voice.html |
+| 20261212-2 | Bright Horizon | Latin urban | 93 | songs/bright-horizon.html |
+| 20261212-1 | Fearless Tide | Lo-fi | 86 | songs/fearless-tide.html |
 | 20261211-3 | Midnight City | Lo-fi | 82 | songs/midnight-city.html |
 | 20261211-2 | Northern City | Ballad | 67 | songs/northern-city.html |
 | 20261211-1 | Electric Fire | Dance | 123 | songs/electric-fire.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261202-3 | Crystal City | Ballad | 68 | songs/crystal-city.html |
 | 20261202-2 | Midnight Glow | Pop | 115 | songs/midnight-glow.html |
 | 20261202-1 | Burning Echo | Pop | 113 | songs/burning-echo.html |
-| 20261201-3 | Bright Voice | Pop | 114 | songs/bright-voice.html |
-| 20261201-2 | Midnight Rain | R&B | 68 | songs/midnight-rain.html |
-| 20261201-1 | Midnight Echo | Ballad | 76 | songs/midnight-echo.html |
 
 — Estudio, Especialista en canciones de SingVoz

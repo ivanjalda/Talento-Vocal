@@ -1,14 +1,14 @@
 {
  "motor": "soc_series_contenido",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "series": [
    {
     "serie": "Serie «Canciones»",
     "dia": "lunes",
     "formato": "video vertical 20 s",
-    "origen": "1055 paginas en /canciones/",
+    "origen": "1058 paginas en /canciones/",
     "pagina_ejemplo": "canciones/20261126-1.html",
     "gancho": "Estrella dorada · Crystal Heartbeat: lo esencial en 30 segundos"
    },

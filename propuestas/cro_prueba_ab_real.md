@@ -1,6 +1,6 @@
 # Pruebas A/B de titular
 
-> Motor `cro_prueba_ab_real` · SingVoz · 2026-12-11
+> Motor `cro_prueba_ab_real` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Plan de 8 pruebas. Cada una dura al menos 14 dias y se decide con datos de la analitica propia (consentimiento previo).

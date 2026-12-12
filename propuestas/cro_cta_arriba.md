@@ -1,20 +1,20 @@
 # Llamada a la accion demasiado abajo
 
-> Motor `cro_cta_arriba` · SingVoz · 2026-12-11
+> Motor `cro_cta_arriba` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas revisadas: 1098. Sin llamada a la accion: 0. Con la primera llamada pasado el 35 %: 1054.
+Paginas revisadas: 1101. Sin llamada a la accion: 0. Con la primera llamada pasado el 35 %: 1057.
 
-Por plantilla (carpeta): demasiado abajo {'canciones': 1054}; sin llamada {}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
+Por plantilla (carpeta): demasiado abajo {'canciones': 1057}; sin llamada {}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
 
 | % del contenido | Pagina |
 |---|---|
+| 99 | canciones/20261212-3.html |
+| 99 | canciones/20261212-2.html |
+| 99 | canciones/20261212-1.html |
 | 99 | canciones/20261211-3.html |
 | 99 | canciones/20261211-2.html |
 | 99 | canciones/20261211-1.html |
-| 99 | canciones/20261209-3.html |
-| 99 | canciones/20261209-2.html |
-| 99 | canciones/20261209-1.html |
 | 46 | canciones/lib-0999.html |
 | 46 | canciones/lib-0998.html |
 | 46 | canciones/lib-0725.html |

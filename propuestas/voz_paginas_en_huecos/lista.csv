@@ -1,4 +1,7 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261212-3,Fearless Voice,Latin urban,94,songs/fearless-voice.html,canciones/20261212-3.html
+20261212-2,Bright Horizon,Latin urban,93,songs/bright-horizon.html,canciones/20261212-2.html
+20261212-1,Fearless Tide,Lo-fi,86,songs/fearless-tide.html,canciones/20261212-1.html
 20261211-3,Midnight City,Lo-fi,82,songs/midnight-city.html,canciones/20261211-3.html
 20261211-2,Northern City,Ballad,67,songs/northern-city.html,canciones/20261211-2.html
 20261211-1,Electric Fire,Dance,123,songs/electric-fire.html,canciones/20261211-1.html
@@ -353,7 +356,7 @@ lib-0321,Endless Promise,Dance,123,songs/endless-promise.html,canciones/lib-0321
 lib-0322,Northern Satellite,Latin urban,88,songs/northern-satellite.html,canciones/lib-0322.html
 lib-0323,Lost Horizon,Dance,123,songs/lost-horizon.html,canciones/lib-0323.html
 lib-0324,Paper Sunrise,Dance,120,songs/paper-sunrise.html,canciones/lib-0324.html
-lib-0325,Bright Horizon,Lo-fi,74,songs/bright-horizon.html,canciones/lib-0325.html
+lib-0325,Bright Horizon,Lo-fi,74,songs/bright-horizon-2.html,canciones/lib-0325.html
 lib-0326,Fearless Little Promise,R&B,69,songs/fearless-little-promise.html,canciones/lib-0326.html
 lib-0327,Golden Moon,R&B,67,songs/golden-moon.html,canciones/lib-0327.html
 lib-0328,Hidden Horizon,Pop,97,songs/hidden-horizon.html,canciones/lib-0328.html
@@ -537,7 +540,7 @@ lib-0505,Hidden Tide,Lo-fi,84,songs/hidden-tide.html,canciones/lib-0505.html
 lib-0506,Burning Promise,R&B,77,songs/burning-promise.html,canciones/lib-0506.html
 lib-0507,Velvet Storm,Lo-fi,79,songs/velvet-storm.html,canciones/lib-0507.html
 lib-0508,Burning Dream,Latin urban,92,songs/burning-dream.html,canciones/lib-0508.html
-lib-0509,Fearless Tide,R&B,74,songs/fearless-tide.html,canciones/lib-0509.html
+lib-0509,Fearless Tide,R&B,74,songs/fearless-tide-2.html,canciones/lib-0509.html
 lib-0510,Starlit Skyline,Lo-fi,85,songs/starlit-skyline.html,canciones/lib-0510.html
 lib-0511,Silver Night,Dance,122,songs/silver-night.html,canciones/lib-0511.html
 lib-0512,Velvet Door,Dance,126,songs/velvet-door.html,canciones/lib-0512.html

@@ -1,6 +1,6 @@
 # Contraste de colores
 
-> Motor `calidad_contraste` · SingVoz · 2026-12-11
+> Motor `calidad_contraste` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Variables de color leidas: 0 (fondos 0, textos 0). Parejas bajo 4,5:1: 0.

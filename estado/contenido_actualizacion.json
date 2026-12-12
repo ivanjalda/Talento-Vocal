@@ -1,7 +1,7 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Letra, Editora de guias y canciones de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "revisadas": 41,
   "mas_antiguas": [
@@ -10,48 +10,48 @@
     2
    ],
    [
-    "guias/prueba-rango-vocal.html",
-    2
-   ],
-   [
-    "guides/vocal-range-test.html",
-    2
-   ],
-   [
-    "guias/que-tipo-de-voz-tengo.html",
-    2
-   ],
-   [
-    "guides/voice-type-test.html",
-    2
-   ],
-   [
-    "guides/royalty-free-songs-for-tiktok.html",
-    2
-   ],
-   [
-    "guias/canciones-sin-copyright-para-tiktok.html",
-    2
-   ],
-   [
-    "guias/como-cantar-mejor.html",
-    2
-   ],
-   [
-    "guias/como-enviar-maqueta-discografica.html",
-    2
-   ],
-   [
-    "guides/how-to-sing-better.html",
-    2
-   ],
-   [
     "guias/index.html",
     2
    ],
    [
-    "guides/how-to-send-a-demo-to-a-record-label.html",
+    "guides/index.html",
     2
+   ],
+   [
+    "canciones-genero/tema-libertad/index.html",
+    1
+   ],
+   [
+    "canciones-genero/tema-amor-propio/index.html",
+    1
+   ],
+   [
+    "songs/theme-self-love/index.html",
+    1
+   ],
+   [
+    "songs/theme-coming-home/index.html",
+    1
+   ],
+   [
+    "canciones-genero/tema-volver-a-casa/index.html",
+    1
+   ],
+   [
+    "canciones-genero/pop/index.html",
+    1
+   ],
+   [
+    "canciones-genero/rnb/index.html",
+    1
+   ],
+   [
+    "canciones-genero/tema-noche-en-la-ciudad/index.html",
+    1
+   ],
+   [
+    "canciones-genero/urbano-latino/index.html",
+    1
    ]
   ]
  }

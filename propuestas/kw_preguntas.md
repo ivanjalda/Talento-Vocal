@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · SingVoz · 2026-12-11
+> Motor `kw_preguntas` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona textos legales · singvoz? → anadir a https://singvoz.com/legal.html

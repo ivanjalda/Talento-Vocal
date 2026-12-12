@@ -1,8 +1,17 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-11
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Lluvia en calma** (Urbano latino, 94 BPM)
+  - ES: «Lluvia en calma»: cancion original de Urbano latino a 94 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Fearless Voice": an original Latin urban track at 94 BPM to sing over and post without copyright worries.
+- **Neón salvaje** (Urbano latino, 93 BPM)
+  - ES: «Neón salvaje»: cancion original de Urbano latino a 93 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Bright Horizon": an original Latin urban track at 93 BPM to sing over and post without copyright worries.
+- **Marea en mi voz** (Lo-fi, 86 BPM)
+  - ES: «Marea en mi voz»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Fearless Tide": an original Lo-fi track at 86 BPM to sing over and post without copyright worries.
 - **Reflejo en mi voz** (Lo-fi, 82 BPM)
   - ES: «Reflejo en mi voz»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Midnight City": an original Lo-fi track at 82 BPM to sing over and post without copyright worries.
@@ -30,15 +39,6 @@
 - **Reflejo eterno** (R&B, 70 BPM)
   - ES: «Reflejo eterno»: cancion original de R&B a 70 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Burning Horizon": an original R&B track at 70 BPM to sing over and post without copyright worries.
-- **Ciudad de verano** (Pop, 104 BPM)
-  - ES: «Ciudad de verano»: cancion original de Pop a 104 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Golden Echo": an original Pop track at 104 BPM to sing over and post without copyright worries.
-- **Luz de medianoche** (Balada, 72 BPM)
-  - ES: «Luz de medianoche»: cancion original de Balada a 72 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Fearless Heartbeat": an original Ballad track at 72 BPM to sing over and post without copyright worries.
-- **Marea en calma** (Lo-fi, 72 BPM)
-  - ES: «Marea en calma»: cancion original de Lo-fi a 72 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Endless Reflection": an original Lo-fi track at 72 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

@@ -1,9 +1,9 @@
 # Profundidad de clics desde la portada
 
-> Motor `seo_profundidad_clics` · SingVoz · 2026-12-11
+> Motor `seo_profundidad_clics` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Distribucion por clics desde la portada: 0 clics: 2, 1 clics: 8, 2 clics: 1090
+Distribucion por clics desde la portada: 0 clics: 2, 1 clics: 8, 2 clics: 1093
 
 Paginas a mas de 3 clics: 0 (por carpeta: {}). Paginas sin camino desde la portada: 0.
 

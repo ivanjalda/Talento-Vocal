@@ -1,15 +1,15 @@
 # Frases de confianza junto a la llamada a la accion
 
-> Motor `cro_garantias_confianza` · SingVoz · 2026-12-11
+> Motor `cro_garantias_confianza` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas con llamada a la accion revisadas: 1100.
+Paginas con llamada a la accion revisadas: 1103.
 
 | Rasgo de confianza | Paginas donde falta | Ejemplos |
 |---|---|---|
-| pago_seguro | 1083 | canciones-genero/balada/index.html, canciones-genero/dance/index.html, canciones-genero/index.html |
-| contacto | 1055 | canciones/20261126-1.html, canciones/20261126-10.html, canciones/20261126-11.html |
-| gratis_sin_tarjeta | 847 | canciones/20261126-1.html, canciones/20261126-10.html, canciones/20261126-11.html |
+| pago_seguro | 1086 | canciones-genero/balada/index.html, canciones-genero/dance/index.html, canciones-genero/index.html |
+| contacto | 1058 | canciones/20261126-1.html, canciones/20261126-10.html, canciones/20261126-11.html |
+| gratis_sin_tarjeta | 849 | canciones/20261126-1.html, canciones/20261126-10.html, canciones/20261126-11.html |
 | cancelacion | 42 | canciones-genero/balada/index.html, canciones-genero/dance/index.html, canciones-genero/index.html |
 
 ## Frases que la propia web ya usa (reutilizar tal cual, sin inventar garantias nuevas)

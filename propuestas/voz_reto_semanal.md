@@ -1,6 +1,6 @@
 # Reto semanal de canto (4 semanas)
 
-> Motor `voz_reto_semanal` · SingVoz · 2026-12-11
+> Motor `voz_reto_semanal` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ### Semana 1 (empieza 2026-12-14): «Secreto en el aire» / «Silver Wind»

@@ -1,6 +1,6 @@
 # Directorios gratuitos: seguimiento y ficha
 
-> Motor `captacion_directorios` · SingVoz · 2026-12-11
+> Motor `captacion_directorios` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Estado: 9 pendientes de 9. Para marcar uno como hecho, cambiar su estado a «enviado» o «publicado» en `estado/directorios.json`.

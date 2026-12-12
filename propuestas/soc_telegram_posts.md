@@ -1,6 +1,6 @@
 # Mensajes para el canal de Telegram (borradores)
 
-> Motor `soc_telegram_posts` · SingVoz · 2026-12-09
+> Motor `soc_telegram_posts` · SingVoz · 2026-12-12
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -9,7 +9,7 @@
   Aviso legal, términos de uso, suscripción PRO, privacidad y cookies de SingVoz, propiedad de Community16 LLC.
   https://singvoz.com/legal.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
 - [es] Canciones originales para cantar gratis
-  Catálogo de 1048 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.
+  Catálogo de 1057 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.
   https://singvoz.com/canciones/?utm_source=telegram&utm_medium=social&utm_campaign=canal
 - [es] Guías de canto
   Guías gratis de SingVoz: mide tu rango vocal, descubre tu tipo de voz, canta karaoke con letra, afina tu voz y envía tu maqueta.

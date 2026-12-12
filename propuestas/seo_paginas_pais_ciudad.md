@@ -1,6 +1,6 @@
 # Paginas por pais: huecos de busqueda local
 
-> Motor `seo_paginas_pais_ciudad` · SingVoz · 2026-12-10
+> Motor `seo_paginas_pais_ciudad` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Solo se crea una pagina de pais cuando hay un dato propio y real que contar de ese pais (normas locales, moneda, plataformas del pais); sin eso seria relleno.

@@ -1,6 +1,6 @@
 # Aviso de salida con oferta de captacion
 
-> Motor `cro_popup_salida` · SingVoz · 2026-12-11
+> Motor `cro_popup_salida` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Aviso de salida listo en `propuestas/cro_popup_salida/snippet.html` (NO aplicado). Reglas: una vez por visitante y semana, se cierra con Escape y con boton, sin cookies de terceros, nunca en legales ni en categorias para adultos.

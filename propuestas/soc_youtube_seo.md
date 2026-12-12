@@ -1,6 +1,6 @@
 # YouTube: SEO de canal
 
-> Motor `soc_youtube_seo` · SingVoz · 2026-12-11
+> Motor `soc_youtube_seo` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ## Listas de reproduccion

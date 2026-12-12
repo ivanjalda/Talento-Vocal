@@ -1,7 +1,7 @@
 {
  "motor": "leg_frases_prohibidas",
  "firma": "— Licencia, Legal y derechos de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "hallazgos": [],
   "regla": "(?<!no )(?<!not )garantiz(amos|ado)\\s+(el\\s+)?(exito|fama|contrato)|guaranteed\\s+(record|contract|fame|success)|hacerte\\s+famoso\\s+garantizado|garantizado.{0,30}(copyright|derechos)|guaranteed.{0,30}("

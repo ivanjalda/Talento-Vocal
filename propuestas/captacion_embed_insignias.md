@@ -1,6 +1,6 @@
 # Insignia para que enlacen a la marca
 
-> Motor `captacion_embed_insignias` · SingVoz · 2026-12-11
+> Motor `captacion_embed_insignias` · SingVoz · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Insignia lista en `propuestas/captacion_embed_insignias/insignia.html`. Logo: https://singvoz.com/logo.png (existe en el repositorio). Se ofrece como opcion a quien quiera citar la marca; nunca se obliga ni se promete nada a cambio.

@@ -1,21 +1,21 @@
 {
  "motor": "voz_paginas_en_huecos",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "canciones": 1054,
-  "sin_pagina_en": 1054,
+  "canciones": 1057,
+  "sin_pagina_en": 1057,
   "primeras": [
+   "songs/fearless-voice.html",
+   "songs/bright-horizon.html",
+   "songs/fearless-tide.html",
    "songs/midnight-city.html",
    "songs/northern-city.html",
    "songs/electric-fire.html",
    "songs/electric-city.html",
    "songs/wild-light.html",
    "songs/quiet-fire.html",
-   "songs/northern-tide.html",
-   "songs/electric-glow.html",
-   "songs/burning-horizon.html",
-   "songs/golden-echo.html"
+   "songs/northern-tide.html"
   ]
  }
 }
