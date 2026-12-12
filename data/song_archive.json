@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261212-3",
+   "date": "2026-12-12",
+   "title": {
+    "es": "Lluvia en calma",
+    "en": "Fearless Voice"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 94,
+   "key": "G#",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Recorrí mil carreteras",
+      "dormí lejos de mi rincón",
+      "pero ninguna frontera",
+      "me robó este corazón"
+     ],
+     "en": [
+      "I travelled down a thousand highways",
+      "I slept so far from where I'm from",
+      "but not a single border",
+      "could ever steal my heart, my home"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261212-2",
+   "date": "2026-12-12",
+   "title": {
+    "es": "Neón salvaje",
+    "en": "Bright Horizon"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 93,
+   "key": "B",
+   "mode": "minor",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Abrazo mis imperfecciones",
+     "como quien abraza el sol",
+     "no necesito explicaciones",
+     "para saber quién soy yo"
+    ],
+    "en": [
+     "I hold my imperfections close",
+     "the way you hold the morning sun",
+     "I don't need to explain to those",
+     "who never knew who I've become"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261212-1",
+   "date": "2026-12-12",
+   "title": {
+    "es": "Marea en mi voz",
+    "en": "Fearless Tide"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 86,
+   "key": "A",
+   "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261211-3",
    "date": "2026-12-11",
    "title": {
@@ -5455,5 +5758,5 @@
    }
   }
  ],
- "total": 54
+ "total": 57
 }
