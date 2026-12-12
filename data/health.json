@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:07:05Z",
+ "updated": "2026-12-12T00:29:25Z",
  "status": "ok",
  "checks": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Catálogo de canciones",
    "ok": true,
-   "note": "54 canciones"
+   "note": "57 canciones"
   },
   {
    "name": "Ranking",
@@ -65,7 +65,7 @@
   {
    "name": "Canciones de hoy",
    "ok": true,
-   "note": "2026-12-11"
+   "note": "2026-12-12"
   },
   {
    "name": "Web publicada",
