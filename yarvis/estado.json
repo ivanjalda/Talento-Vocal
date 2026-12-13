@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-12T14:42:39+00:00",
+ "actualizado": "2026-12-13T05:55:44+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -68,49 +68,49 @@
   ]
  },
  "ejecuciones": {
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T08:20:44Z",
-   "fallos_recientes": 0
-  },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T04:05:35Z",
-   "fallos_recientes": 0
-  },
-  "stripe_sync.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T03:51:18Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T01:51:50Z",
+   "fecha": "2026-12-13T02:44:04Z",
    "fallos_recientes": 0
   },
   "improvement.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T01:50:26Z",
+   "fecha": "2026-12-13T00:28:22Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T00:23:28Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T23:05:15Z",
    "fallos_recientes": 0
   },
   "music_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T00:29:18Z",
+   "fecha": "2026-12-12T23:05:00Z",
    "fallos_recientes": 0
   },
   "c16-viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T23:57:49Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T23:18:05Z",
+   "fecha": "2026-12-12T22:45:44Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T22:22:30Z",
+   "fecha": "2026-12-12T21:00:31Z",
+   "fallos_recientes": 0
+  },
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T19:04:44Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T14:42:47Z",
    "fallos_recientes": 0
   },
   "c16-competencia.yml": {
