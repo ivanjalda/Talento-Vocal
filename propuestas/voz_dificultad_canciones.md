@@ -1,6 +1,6 @@
 # Canciones faciles para empezar
 
-> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-12
+> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Canciones puntuadas: 1057 (faciles 165, medias 814, dificiles 78).

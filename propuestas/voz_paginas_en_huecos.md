@@ -1,6 +1,6 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-12
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Canciones del catalogo: 1057. Paginas en ingles de cancion existentes: 13. Pendientes: 1057.

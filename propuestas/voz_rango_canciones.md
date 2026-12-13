@@ -1,6 +1,6 @@
 # Canciones por tipo de voz
 
-> Motor `voz_rango_canciones` · SingVoz · 2026-12-12
+> Motor `voz_rango_canciones` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Voz | En ingles | Rango comodo | Canciones que caben |

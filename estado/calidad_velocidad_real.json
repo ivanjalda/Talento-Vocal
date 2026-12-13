@@ -1,7 +1,7 @@
 {
  "motor": "calidad_velocidad_real",
  "firma": "— Afinador, Calidad tecnica de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-13",
  "resultado": {
   "paginas": {
    "https://singvoz.com/": {
@@ -14,6 +14,18 @@
    },
    "https://singvoz.com/canciones/": {
     "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   },
+   "https://singvoz.com/guias/": {
+    "fecha": "2026-12-13",
+    "error": "HTTP 429"
+   },
+   "https://singvoz.com/canciones-genero/": {
+    "fecha": "2026-12-13",
+    "error": "HTTP 429"
+   },
+   "https://singvoz.com/canciones-genero/tema-libertad/": {
+    "fecha": "2026-12-13",
     "error": "HTTP 429"
    }
   },

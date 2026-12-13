@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "total": 1103,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
@@ -2211,11 +2211,7 @@
   "songs/theme-self-love/index.html": "915e5b34",
   "songs/theme-summer/index.html": "e5610505"
  },
- "nuevas_hoy": [
-  "canciones/20261212-1.html",
-  "canciones/20261212-2.html",
-  "canciones/20261212-3.html"
- ],
+ "nuevas_hoy": [],
  "borradas_hoy": [],
  "nuevas_7d": [
   "canciones/20261209-1.html",

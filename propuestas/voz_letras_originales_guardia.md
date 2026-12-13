@@ -1,6 +1,6 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-12
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-13
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas de cancion revisadas: 1084. Catalogo con datos: 1057 canciones.

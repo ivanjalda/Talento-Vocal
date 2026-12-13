@@ -1,9 +1,9 @@
 {
  "motor": "datos_presupuesto_minutos",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
-  "minutos_dia_estimados": 5.2,
+  "minutos_dia_estimados": 4.9,
   "tope": 20,
   "mas_caros": [
    [
@@ -11,23 +11,19 @@
     1.0
    ],
    [
-    "motores80.yml",
-    0.9
-   ],
-   [
     "improvement.yml",
-    0.7
+    0.8
    ],
    [
-    "c16-publicar.yml",
-    0.5
+    "motores80.yml",
+    0.7
    ],
    [
     "director-yarvis.yml",
     0.5
    ],
    [
-    "asistente.yml",
+    "c16-publicar.yml",
     0.4
    ],
    [
@@ -37,6 +33,10 @@
    [
     "stripe_sync.yml",
     0.4
+   ],
+   [
+    "asistente.yml",
+    0.3
    ]
   ]
  }

@@ -1,7 +1,7 @@
 {
  "motor": "datos_kpi",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "hoy": {
    "canciones_creadas_hoy_lote": 57,
@@ -11,11 +11,11 @@
    "paginas_publicadas": 1103
   },
   "cambio_vs_ultimo": {
-   "canciones_creadas_hoy_lote": 3,
-   "paginas_en_sitemap": 3,
+   "canciones_creadas_hoy_lote": 0,
+   "paginas_en_sitemap": 0,
    "suscriptores_pro_detectados": 0,
    "participantes_ranking": 0,
-   "paginas_publicadas": 3
+   "paginas_publicadas": 0
   }
  }
 }

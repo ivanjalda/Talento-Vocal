@@ -1,6 +1,6 @@
 # Consentimiento de cookies y medicion
 
-> Motor `leg_cookies_consentimiento` · SingVoz · 2026-12-12
+> Motor `leg_cookies_consentimiento` · SingVoz · 2026-12-13
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Regla | Cumple |

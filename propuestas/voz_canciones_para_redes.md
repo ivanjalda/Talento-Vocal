@@ -1,6 +1,6 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-12
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - **Lluvia en calma** (Urbano latino, 94 BPM)

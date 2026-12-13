@@ -1,6 +1,6 @@
 # Mapa de intencion de busqueda
 
-> Motor `seo_intencion_busqueda` · SingVoz · 2026-12-12
+> Motor `seo_intencion_busqueda` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Idioma | Intencion | Paginas | Peso | Ejemplos |

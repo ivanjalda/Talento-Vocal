@@ -1,6 +1,6 @@
 # Metadatos del catalogo para tiendas de musica
 
-> Motor `voz_marketplaces_metadatos` · SingVoz · 2026-12-12
+> Motor `voz_marketplaces_metadatos` · SingVoz · 2026-12-13
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Hoja con 1057 canciones en `propuestas/voz_marketplaces_metadatos/catalogo.csv`.
