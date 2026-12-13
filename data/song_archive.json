@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261213-3",
+   "date": "2026-12-13",
+   "title": {
+    "es": "Luz salvaje",
+    "en": "Wild Glow"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 90,
+   "key": "D",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Nadie me dice por dónde pisar",
+     "tengo un mapa dibujado en la piel",
+     "si me equivoco, me vuelvo a levantar",
+     "y lo amargo hoy me sabe a miel"
+    ],
+    "en": [
+     "No one tells me where to go",
+     "there's a map drawn on my skin",
+     "if I stumble, I rise again",
+     "and the bitter turns to sweet within"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Y si me caigo, que sea volando",
+      "y si me pierdo, que sea cantando",
+      "no hay frontera, no hay final",
+      "solo mi voz y la verdad"
+     ],
+     "en": [
+      "And if I fall, let it be while flying",
+      "and if I'm lost, let it be while singing",
+      "there's no border, there's no end",
+      "just my voice and what is real"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261213-2",
+   "date": "2026-12-13",
+   "title": {
+    "es": "Lluvia en mi voz",
+    "en": "Fearless Light"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 76,
+   "key": "D",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261213-1",
+   "date": "2026-12-13",
+   "title": {
+    "es": "Marea salvaje",
+    "en": "Endless Glow"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 71,
+   "key": "A#",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261212-3",
    "date": "2026-12-12",
    "title": {
@@ -5758,5 +6061,5 @@
    }
   }
  ],
- "total": 57
+ "total": 60
 }
