@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T23:05:14Z",
+ "updated": "2026-12-13T00:28:15Z",
  "tip": {
-  "es": "Articula bien las consonantes: la letra se entiende mejor.",
-  "en": "Articulate consonants clearly: lyrics come through better."
+  "es": "Escucha la canción dos veces antes de cantarla.",
+  "en": "Listen to the song twice before singing it."
  },
  "featured": {
   "id": "20261212-3",
@@ -14,6 +14,12 @@
  "pages": 1058,
  "sitemap_urls": 1060,
  "log": [
+  {
+   "date": "2026-12-13",
+   "new_pages": 0,
+   "pages": 1058,
+   "sitemap": 1060
+  },
   {
    "date": "2026-12-12",
    "new_pages": 3,
@@ -99,21 +105,22 @@
  },
  "improvements": [
   {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "done": [
+    "kit de redes del día creado («Lluvia en calma»: post, historia y pin)",
     "canal de novedades actualizado (40 canciones)",
     "nuevo reto de la semana"
    ]
   }
  ],
  "social": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "song": "20261212-3",
   "url": "https://singvoz.com/canciones/20261212-3.html",
   "images": {
-   "post": "https://singvoz.com/social/2026-12-12-post.png",
-   "story": "https://singvoz.com/social/2026-12-12-story.png",
-   "pin": "https://singvoz.com/social/2026-12-12-pin.png"
+   "post": "https://singvoz.com/social/2026-12-13-post.png",
+   "story": "https://singvoz.com/social/2026-12-13-story.png",
+   "pin": "https://singvoz.com/social/2026-12-13-pin.png"
   },
   "caption": {
    "es": "🎤 Canción del día: «Lluvia en calma»\n\n“Vuelvo a casa, vuelvo a ti”\n\nCanción original con letra completa. Cántala gratis, afina tu voz y crea tu vídeo para TikTok y Reels 👉 https://singvoz.com/canciones/20261212-3.html\n\n#SingVoz #cantar #karaoke #canciones #cantante #vozenvivo #aprenderacantar #reels #tiktokmusica",
