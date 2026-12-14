@@ -1,12 +1,24 @@
 {
  "motor": "cro_cta_arriba",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
-  "revisadas": 1101,
+  "revisadas": 1104,
   "sin_cta": 0,
-  "cta_tarde": 1057,
+  "cta_tarde": 1060,
   "ejemplos_tarde": [
+   [
+    99,
+    "canciones/20261213-3.html"
+   ],
+   [
+    99,
+    "canciones/20261213-2.html"
+   ],
+   [
+    99,
+    "canciones/20261213-1.html"
+   ],
    [
     99,
     "canciones/20261212-3.html"
@@ -54,18 +66,6 @@
    [
     45,
     "canciones/lib-1000.html"
-   ],
-   [
-    45,
-    "canciones/lib-0993.html"
-   ],
-   [
-    45,
-    "canciones/lib-0988.html"
-   ],
-   [
-    45,
-    "canciones/lib-0987.html"
    ]
   ],
   "ejemplos_sin": []

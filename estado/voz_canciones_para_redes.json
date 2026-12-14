@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Luz salvaje",
+    "en": "Wild Glow",
+    "genero": "Urbano latino",
+    "bpm": 90,
+    "texto_es": "«Luz salvaje»: cancion original de Urbano latino a 90 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Wild Glow\": an original Latin urban track at 90 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Lluvia en mi voz",
+    "en": "Fearless Light",
+    "genero": "Balada",
+    "bpm": 76,
+    "texto_es": "«Lluvia en mi voz»: cancion original de Balada a 76 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Fearless Light\": an original Ballad track at 76 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Marea salvaje",
+    "en": "Endless Glow",
+    "genero": "Balada",
+    "bpm": 71,
+    "texto_es": "«Marea salvaje»: cancion original de Balada a 71 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Endless Glow\": an original Ballad track at 71 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Lluvia en calma",
     "en": "Fearless Voice",
@@ -75,30 +99,6 @@
     "bpm": 100,
     "texto_es": "«Neón de verano»: cancion original de Pop a 100 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Quiet Fire\": an original Pop track at 100 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Horizonte de verano",
-    "en": "Northern Tide",
-    "genero": "Balada",
-    "bpm": 69,
-    "texto_es": "«Horizonte de verano»: cancion original de Balada a 69 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Northern Tide\": an original Ballad track at 69 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Eco de cristal",
-    "en": "Electric Glow",
-    "genero": "Urbano latino",
-    "bpm": 88,
-    "texto_es": "«Eco de cristal»: cancion original de Urbano latino a 88 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Electric Glow\": an original Latin urban track at 88 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Reflejo eterno",
-    "en": "Burning Horizon",
-    "genero": "R&B",
-    "bpm": 70,
-    "texto_es": "«Reflejo eterno»: cancion original de R&B a 70 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Burning Horizon\": an original R&B track at 70 BPM to sing over and post without copyright worries."
    }
   ]
  }

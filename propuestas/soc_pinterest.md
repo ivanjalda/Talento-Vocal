@@ -1,6 +1,6 @@
 # Pines de Pinterest (borradores)
 
-> Motor `soc_pinterest` · SingVoz · 2026-12-09
+> Motor `soc_pinterest` · SingVoz · 2026-12-14
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -11,7 +11,7 @@
   **Enlace:** https://singvoz.com/legal.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 - [es] **Titulo:** Canciones originales para cantar gratis
-  **Descripcion:** Catálogo de 1048 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts. Canta gratis en singvoz.com
+  **Descripcion:** Catálogo de 1060 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts. Canta gratis en singvoz.com
   **Palabras clave:** canciones, originales, cantar, gratis, catálogo
   **Enlace:** https://singvoz.com/canciones/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres

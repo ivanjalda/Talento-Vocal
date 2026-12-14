@@ -1,6 +1,6 @@
 # Carruseles de Instagram y Facebook (borradores)
 
-> Motor `soc_instagram` · SingVoz · 2026-12-09
+> Motor `soc_instagram` · SingVoz · 2026-12-14
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -11,7 +11,7 @@
   **Enlace:** https://singvoz.com/legal.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [es] **Portada:** Canciones originales para cantar gratis
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
-  **Texto:** Catálogo de 1048 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.
+  **Texto:** Catálogo de 1060 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts.
   **Enlace:** https://singvoz.com/canciones/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [es] **Portada:** Guías de canto
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion

@@ -1,4 +1,7 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261213-3,Wild Glow,Latin urban,90,songs/wild-glow.html,canciones/20261213-3.html
+20261213-2,Fearless Light,Ballad,76,songs/fearless-light.html,canciones/20261213-2.html
+20261213-1,Endless Glow,Ballad,71,songs/endless-glow.html,canciones/20261213-1.html
 20261212-3,Fearless Voice,Latin urban,94,songs/fearless-voice.html,canciones/20261212-3.html
 20261212-2,Bright Horizon,Latin urban,93,songs/bright-horizon.html,canciones/20261212-2.html
 20261212-1,Fearless Tide,Lo-fi,86,songs/fearless-tide.html,canciones/20261212-1.html
@@ -698,7 +701,7 @@ lib-0663,Sacred Border,Ballad,76,songs/sacred-border.html,canciones/lib-0663.htm
 lib-0664,Fearless Heartbeat,Dance,121,songs/fearless-heartbeat-2.html,canciones/lib-0664.html
 lib-0665,Winter Runaway,Ballad,66,songs/winter-runaway.html,canciones/lib-0665.html
 lib-0666,Winter Star,Pop,110,songs/winter-star.html,canciones/lib-0666.html
-lib-0667,Fearless Light,Ballad,70,songs/fearless-light.html,canciones/lib-0667.html
+lib-0667,Fearless Light,Ballad,70,songs/fearless-light-2.html,canciones/lib-0667.html
 lib-0668,Bright Wave,Ballad,65,songs/bright-wave.html,canciones/lib-0668.html
 lib-0669,Summer Satellite,Dance,118,songs/summer-satellite.html,canciones/lib-0669.html
 lib-0670,Restless Skyline,Latin urban,93,songs/restless-skyline.html,canciones/lib-0670.html
@@ -721,7 +724,7 @@ lib-0686,Lost Signal,Latin urban,88,songs/lost-signal.html,canciones/lib-0686.ht
 lib-0687,Electric Moon,Ballad,71,songs/electric-moon.html,canciones/lib-0687.html
 lib-0688,Lost Tide,Lo-fi,81,songs/lost-tide.html,canciones/lib-0688.html
 lib-0689,Paper Glow,Dance,122,songs/paper-glow.html,canciones/lib-0689.html
-lib-0690,Endless Glow,Pop,110,songs/endless-glow.html,canciones/lib-0690.html
+lib-0690,Endless Glow,Pop,110,songs/endless-glow-2.html,canciones/lib-0690.html
 lib-0691,Sacred Sunrise,Pop,100,songs/sacred-sunrise.html,canciones/lib-0691.html
 lib-0692,Fearless Reflection,Pop,106,songs/fearless-reflection.html,canciones/lib-0692.html
 lib-0693,Velvet Song,Ballad,73,songs/velvet-song.html,canciones/lib-0693.html

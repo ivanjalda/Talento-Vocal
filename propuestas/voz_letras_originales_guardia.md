@@ -1,9 +1,9 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-13
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-14
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas de cancion revisadas: 1084. Catalogo con datos: 1057 canciones.
+Paginas de cancion revisadas: 1087. Catalogo con datos: 1060 canciones.
 
 - Enlaces a webs de letras de terceros: 0
 - Marcas de version/homenaje/estilo de otro artista: 0
@@ -17,7 +17,7 @@ Regla: solo letra y musica propias; nunca se copian letras ni melodias de tercer
 | pedí perdón al espejo | 48 |
 | dejé de pedir permiso | 77 |
 | abrazo mis imperfecciones | 58 |
-| nadie me dice por dónde pisar | 72 |
+| nadie me dice por dónde pisar | 73 |
 | huele a sal y a crema de sol | 50 |
 | me miro al espejo sin miedo | 54 |
 | recorrí mil carreteras | 62 |
@@ -29,7 +29,7 @@ Regla: solo letra y musica propias; nunca se copian letras ni melodias de tercer
 | desde la azotea se ve todo | 62 |
 | bailamos descalzos sobre la arena | 50 |
 | guardé en un cajón los errores | 48 |
-| rompí las cadenas que yo mismo até | 55 |
+| rompí las cadenas que yo mismo até | 57 |
 | me equivoqué lo sé muy bien | 60 |
 
 — Licencia, Legal y derechos de SingVoz

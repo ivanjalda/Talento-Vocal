@@ -1,93 +1,77 @@
 {
  "motor": "soc_mejor_hora",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
   "medidas": 0,
-  "registradas": 5,
+  "registradas": 6,
   "horarios": [
    {
     "canal": "tiktok",
     "idioma": "es",
-    "hora_local": 21,
+    "hora_local": 12,
     "ciudad": "Madrid",
-    "hora_utc": 20,
+    "hora_utc": 11,
     "origen": "partida (sin datos medidos aun)"
    },
    {
     "canal": "tiktok",
     "idioma": "en",
-    "hora_local": 21,
+    "hora_local": 12,
     "ciudad": "Nueva York",
-    "hora_utc": 2,
+    "hora_utc": 17,
     "origen": "partida (sin datos medidos aun)"
    },
    {
     "canal": "instagram",
     "idioma": "es",
-    "hora_local": 19,
+    "hora_local": 11,
     "ciudad": "Madrid",
-    "hora_utc": 18,
+    "hora_utc": 10,
     "origen": "partida (sin datos medidos aun)"
    },
    {
     "canal": "instagram",
     "idioma": "en",
-    "hora_local": 19,
+    "hora_local": 11,
     "ciudad": "Nueva York",
-    "hora_utc": 0,
+    "hora_utc": 16,
     "origen": "partida (sin datos medidos aun)"
    },
    {
     "canal": "youtube_shorts",
     "idioma": "es",
-    "hora_local": 19,
+    "hora_local": 15,
     "ciudad": "Madrid",
-    "hora_utc": 18,
-    "origen": "partida (sin datos medidos aun)"
-   },
-   {
-    "canal": "youtube_shorts",
-    "idioma": "en",
-    "hora_local": 19,
-    "ciudad": "Nueva York",
-    "hora_utc": 0,
-    "origen": "partida (sin datos medidos aun)"
-   },
-   {
-    "canal": "pinterest",
-    "idioma": "es",
-    "hora_local": 14,
-    "ciudad": "Madrid",
-    "hora_utc": 13,
-    "origen": "partida (sin datos medidos aun)"
-   },
-   {
-    "canal": "pinterest",
-    "idioma": "en",
-    "hora_local": 14,
-    "ciudad": "Nueva York",
-    "hora_utc": 19,
-    "origen": "partida (sin datos medidos aun)"
-   },
-   {
-    "canal": "facebook",
-    "idioma": "es",
-    "hora_local": 9,
-    "ciudad": "Madrid",
-    "hora_utc": 8,
-    "origen": "partida (sin datos medidos aun)"
-   },
-   {
-    "canal": "facebook",
-    "idioma": "en",
-    "hora_local": 9,
-    "ciudad": "Nueva York",
     "hora_utc": 14,
     "origen": "partida (sin datos medidos aun)"
    },
    {
-    "canal": "telegram",
+    "canal": "youtube_shorts",
+    "idioma": "en",
+    "hora_local": 15,
+    "ciudad": "Nueva York",
+    "hora_utc": 20,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "pinterest",
+    "idioma": "es",
+    "hora_local": 20,
+    "ciudad": "Madrid",
+    "hora_utc": 19,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "pinterest",
+    "idioma": "en",
+    "hora_local": 20,
+    "ciudad": "Nueva York",
+    "hora_utc": 1,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "facebook",
     "idioma": "es",
     "hora_local": 13,
     "ciudad": "Madrid",
@@ -95,11 +79,27 @@
     "origen": "partida (sin datos medidos aun)"
    },
    {
-    "canal": "telegram",
+    "canal": "facebook",
     "idioma": "en",
     "hora_local": 13,
     "ciudad": "Nueva York",
     "hora_utc": 18,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "telegram",
+    "idioma": "es",
+    "hora_local": 9,
+    "ciudad": "Madrid",
+    "hora_utc": 8,
+    "origen": "partida (sin datos medidos aun)"
+   },
+   {
+    "canal": "telegram",
+    "idioma": "en",
+    "hora_local": 9,
+    "ciudad": "Nueva York",
+    "hora_utc": 14,
     "origen": "partida (sin datos medidos aun)"
    }
   ],

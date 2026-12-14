@@ -1,8 +1,11 @@
 {
- "fecha": "2026-12-13",
- "cambios_aceptados": 1,
+ "fecha": "2026-12-14",
+ "cambios_aceptados": 4,
  "rechazados": [],
  "archivos": [
+  "canciones/20261213-1.html",
+  "canciones/20261213-2.html",
+  "canciones/20261213-3.html",
   "sitemap-motores.xml"
  ]
 }

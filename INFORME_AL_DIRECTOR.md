@@ -1,27 +1,30 @@
 # Informe diario al Director — SingVoz
 
-**Fecha:** 2026-12-13 · **De:** equipo Diapason · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-14 · **De:** equipo Diapason · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 
-**Motores:** 135 en el marco nuevo (95 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 107, con fallo: 0
+**Motores:** 135 en el marco nuevo (95 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 104, con fallo: 0
 
 ## 1. Ventas y clientes nuevos
-- canciones creadas hoy lote: **57**
-- paginas en sitemap: **1060**
+- canciones creadas hoy lote: **60** (+3 vs ayer)
+- paginas en sitemap: **1063** (+3 vs ayer)
 - suscriptores pro detectados: **0**
 - participantes ranking: **0**
-- paginas publicadas: **1103**
+- paginas publicadas: **1106** (+3 vs ayer)
 - PRO (2,99 EUR/mes) ya tiene enlace de pago activo; los suscriptores se sincronizan con Stripe.
 
 ## 2. Cinco acciones principales para ALTAIR
 1. Dar de alta en «Product Hunt» _(motor captacion_directorios)_
-2. Subir la llamada a la accion en la plantilla «canciones» (1057 paginas) _(motor cro_cta_arriba)_
+2. Subir la llamada a la accion en la plantilla «canciones» (1060 paginas) _(motor cro_cta_arriba)_
 3. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 4. Crear pagina de aterrizaje para pinterest _(motor cro_landings_canal)_
 5. Decidir si se activa el aviso de salida en las paginas mas vistas _(motor cro_popup_salida)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **1**; revertidos por la puerta de calidad: **0**
+- Archivos cambiados: **4**; revertidos por la puerta de calidad: **0**
+  - seo_descripciones_ajuste: 3
+  - seo_migas_schema: 3
   - seo_sitemap_huerfanas: 1
+  - voz_cross_sell_cancion: 3
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (100)
@@ -33,7 +36,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Anadir al menos una clave de IA gratuita como secreto del repositorio (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY): hasta entonces los borradores usan plantillas propias.
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **107**, con fallo: **0**
+- Ejecutados hoy: **104**, con fallo: **0**
 - Tiempo total: 13 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_velocidad_real, cro_autoridad_enlaces, cro_cta_paginas, cro_embudo_pasos
 

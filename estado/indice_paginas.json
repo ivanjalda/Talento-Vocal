@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-13",
- "total": 1103,
+ "actualizado": "2026-12-14",
+ "total": 1106,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
   "canciones-genero/dance/index.html": "2026-12-09",
@@ -1104,7 +1104,10 @@
   "canciones/20261211-3.html": "2026-12-11",
   "canciones/20261212-1.html": "2026-12-12",
   "canciones/20261212-2.html": "2026-12-12",
-  "canciones/20261212-3.html": "2026-12-12"
+  "canciones/20261212-3.html": "2026-12-12",
+  "canciones/20261213-1.html": "2026-12-14",
+  "canciones/20261213-2.html": "2026-12-14",
+  "canciones/20261213-3.html": "2026-12-14"
  },
  "hash": {
   "canciones-genero/balada/index.html": "6dcedf91",
@@ -1174,10 +1177,13 @@
   "canciones/20261211-1.html": "82e77e1b",
   "canciones/20261211-2.html": "daf3ec58",
   "canciones/20261211-3.html": "b2db42f4",
-  "canciones/20261212-1.html": "9d7e168d",
-  "canciones/20261212-2.html": "4aef8d2d",
-  "canciones/20261212-3.html": "e23afef9",
-  "canciones/index.html": "12da86ca",
+  "canciones/20261212-1.html": "9592ecdd",
+  "canciones/20261212-2.html": "87d0fff0",
+  "canciones/20261212-3.html": "0efcb489",
+  "canciones/20261213-1.html": "ed1e32c1",
+  "canciones/20261213-2.html": "11c1d27c",
+  "canciones/20261213-3.html": "4262cbef",
+  "canciones/index.html": "54b300e9",
   "canciones/lib-0001.html": "b2c1156a",
   "canciones/lib-0002.html": "6bc9f4f8",
   "canciones/lib-0003.html": "3e4c1e38",
@@ -2211,7 +2217,11 @@
   "songs/theme-self-love/index.html": "915e5b34",
   "songs/theme-summer/index.html": "e5610505"
  },
- "nuevas_hoy": [],
+ "nuevas_hoy": [
+  "canciones/20261213-1.html",
+  "canciones/20261213-2.html",
+  "canciones/20261213-3.html"
+ ],
  "borradas_hoy": [],
  "nuevas_7d": [
   "canciones/20261209-1.html",
@@ -2222,6 +2232,9 @@
   "canciones/20261211-3.html",
   "canciones/20261212-1.html",
   "canciones/20261212-2.html",
-  "canciones/20261212-3.html"
+  "canciones/20261212-3.html",
+  "canciones/20261213-1.html",
+  "canciones/20261213-2.html",
+  "canciones/20261213-3.html"
  ]
 }

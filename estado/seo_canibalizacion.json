@@ -1,9 +1,9 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Armonia, Jefa de SEO de SingVoz",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
-  "grupos": 83,
+  "grupos": 84,
   "ejemplos": [
    [
     "canción cantar original",
@@ -25,6 +25,17 @@
      "canciones/lib-0222.html",
      "canciones/lib-0228.html",
      "canciones/lib-0357.html"
+    ]
+   ],
+   [
+    "canción cantar original salvaje",
+    [
+     "canciones/20261213-3.html",
+     "canciones/lib-0275.html",
+     "canciones/lib-0414.html",
+     "canciones/lib-0434.html",
+     "canciones/lib-0542.html",
+     "canciones/lib-0996.html"
     ]
    ],
    [
@@ -137,16 +148,6 @@
      "canciones/lib-0406.html",
      "canciones/lib-0525.html",
      "canciones/lib-0806.html"
-    ]
-   ],
-   [
-    "canción cantar original salvaje",
-    [
-     "canciones/lib-0275.html",
-     "canciones/lib-0414.html",
-     "canciones/lib-0434.html",
-     "canciones/lib-0542.html",
-     "canciones/lib-0996.html"
     ]
    ],
    [

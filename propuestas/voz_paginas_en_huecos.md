@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-13
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-14
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1057. Paginas en ingles de cancion existentes: 13. Pendientes: 1057.
+Canciones del catalogo: 1060. Paginas en ingles de cancion existentes: 13. Pendientes: 1060.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261213-3 | Wild Glow | Latin urban | 90 | songs/wild-glow.html |
+| 20261213-2 | Fearless Light | Ballad | 76 | songs/fearless-light.html |
+| 20261213-1 | Endless Glow | Ballad | 71 | songs/endless-glow.html |
 | 20261212-3 | Fearless Voice | Latin urban | 94 | songs/fearless-voice.html |
 | 20261212-2 | Bright Horizon | Latin urban | 93 | songs/bright-horizon.html |
 | 20261212-1 | Fearless Tide | Lo-fi | 86 | songs/fearless-tide.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261203-3 | Crystal Echo | Lo-fi | 86 | songs/crystal-echo.html |
 | 20261203-2 | Neon Light | R&B | 75 | songs/neon-light.html |
 | 20261203-1 | Endless Horizon | Latin urban | 97 | songs/endless-horizon.html |
-| 20261202-3 | Crystal City | Ballad | 68 | songs/crystal-city.html |
-| 20261202-2 | Midnight Glow | Pop | 115 | songs/midnight-glow.html |
-| 20261202-1 | Burning Echo | Pop | 113 | songs/burning-echo.html |
 
 — Estudio, Especialista en canciones de SingVoz
