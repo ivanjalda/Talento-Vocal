@@ -139,6 +139,12 @@ def song_page(s, free_ids, others):
     pro = ('<div class="pro"><p data-enh="&lt;b&gt;SingVoz PRO:&lt;/b&gt; sing this song and 1000+ original songs, with clean downloads and videos (no sound tag or stamp) and up to 50 saved creations. Cancel anytime.">'
            '<b>SingVoz PRO:</b> canta esta canción y más de 1000 canciones originales, con descargas y vídeos limpios (sin firma sonora ni sello) y hasta 50 creaciones guardadas. Cancela cuando quieras.</p>'
            '<div class="cta" style="margin:14px 0 0"><a class="btn p" href="../#planes" data-en="See PRO →">Ver PRO →</a></div></div>')
+    # Las canciones nuevas (gratis 3 dias) son las que mas se comparten: tambien llevan la oferta PRO, sin prometer de mas
+    pro_free = ('<div class="pro"><p data-enh="&lt;b&gt;Free while it\'s new (' + str(FREE_DAYS) + ' days):&lt;/b&gt; sing it, tune it and download it with the SingVoz sound tag. '
+                '&lt;b&gt;With PRO:&lt;/b&gt; the full-length song (48 bars), clean downloads and videos (no sound tag or stamp), 1000+ original songs and up to 50 saved creations. Cancel anytime.">'
+                f'<b>Gratis mientras es nueva ({FREE_DAYS} días):</b> cántala, afínala y descárgala con la firma sonora de SingVoz. '
+                '<b>Con PRO:</b> la canción completa (48 compases), descargas y vídeos limpios (sin firma sonora ni sello), más de 1000 canciones originales y hasta 50 creaciones guardadas. Cancela cuando quieras.</p>'
+                '<div class="cta" style="margin:14px 0 0"><a class="btn" href="../#planes" data-en="See PRO →">Ver PRO →</a></div></div>')
     lyr_es, lyr_en = sheet_html(s, "es"), sheet_html(s, "en")
     more = "".join(f'<a href="{E(o["id"])}.html"><b data-en="{E(o["title"]["en"])}">{E(o["title"]["es"])}</b><br><small>{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
     canon = f"{SITE}canciones/{s['id']}.html"
@@ -150,7 +156,7 @@ def song_page(s, free_ids, others):
 <div class="facts"><div><small data-en="Genre">Género</small><b data-en="{E(g_en)}">{E(g_es)}</b></div><div><small>Tempo</small><b>{s['bpm']} BPM</b></div>
 <div><small data-en="Key">Tonalidad</small><b data-en="{E(s.get('key', ''))} {mode_en}">{E(s.get('key', ''))} {mode}</b></div><div><small data-en="Published">Publicada</small><b>{E(s['date'])}</b></div></div>
 <div class="cta">{sing}<a class="btn" href="../#scanner" data-en="Find your voice type">Descubre tu tipo de voz</a></div>
-{"" if free else pro}<p class="muted" style="font-size:14px;margin-top:14px"{f' data-en="{E(lic_en)}"' if lic_en else ""}>{E(s['license']['es'])}</p></div>
+{pro_free if free else pro}<p class="muted" style="font-size:14px;margin-top:14px"{f' data-en="{E(lic_en)}"' if lic_en else ""}>{E(s['license']['es'])}</p></div>
 <div class="card lyr lyrs"><div class="ls"><h2 data-en="Lyrics (Spanish)">Letra</h2>{lyr_es}</div><div class="le"><h2 data-en="Lyrics">Letra en inglés</h2>{lyr_en}</div></div></div>
 <h2 style="margin:40px 0 14px" data-en="More original songs">Más canciones originales</h2><div class="list">{more}</div>"""
     ld = {"@context": "https://schema.org", "@type": "MusicComposition", "name": t_es, "alternateName": t_en,
