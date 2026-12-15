@@ -1,6 +1,612 @@
 {
  "songs": [
   {
+   "id": "20261215-3",
+   "date": "2026-12-15",
+   "title": {
+    "es": "Estrella de verano",
+    "en": "Endless Heartbeat"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 124,
+   "key": "E",
+   "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Helado de fresa en tu boca",
+     "postales que nunca enviamos",
+     "el sol de agosto nos provoca",
+     "y en cada ola nos buscamos"
+    ],
+    "en": [
+     "Strawberry ice cream on your lips",
+     "the postcards that we never sent",
+     "the August sun, the lazy trips",
+     "in every wave a day well spent"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Helado de fresa en tu boca",
+      "postales que nunca enviamos",
+      "el sol de agosto nos provoca",
+      "y en cada ola nos buscamos"
+     ],
+     "en": [
+      "Strawberry ice cream on your lips",
+      "the postcards that we never sent",
+      "the August sun, the lazy trips",
+      "in every wave a day well spent"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Verano, verano, quédate aquí",
+      "pinta de oro cada rincón",
+      "verano, verano, contigo y sin fin",
+      "enciende fuerte esta canción"
+     ],
+     "en": [
+      "Summer, summer, stay right here",
+      "paint every corner gold and bright",
+      "summer, summer, the sky is clear",
+      "turn the music up tonight"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a sal y a crema de sol",
+      "las calles arden al mediodía",
+      "tu risa suena como el mar",
+      "y el reloj se olvida del día"
+     ],
+     "en": [
+      "It smells like salt and summer sun",
+      "the streets are burning in the noon",
+      "your laugh is like the ocean's song",
+      "and time forgets to end so soon"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Una hoguera en la orilla",
+      "mil estrellas sobre ti",
+      "la vida es tan sencilla",
+      "cuando estamos aquí"
+     ],
+     "en": [
+      "A bonfire burning by the shore",
+      "a thousand stars above your head",
+      "life is easy, nothing more",
+      "with every word that we have said"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261215-2",
+   "date": "2026-12-15",
+   "title": {
+    "es": "Brillo infinito",
+    "en": "Midnight Light"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 97,
+   "key": "F#",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Abre las alas, no mires atrás",
+      "hoy el miedo se queda sin voz",
+      "abre las alas y vuela un poco más",
+      "que el cielo es nuestro, de los dos"
+     ],
+     "en": [
+      "Spread your wings, don't look behind",
+      "today the fear has lost its voice",
+      "spread your wings and fly a little higher",
+      "the sky is ours, it's our choice"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Dejé en la puerta todo lo que pesa",
+      "las dudas viejas, el qué dirán",
+      "mi corazón ya no pide promesas",
+      "solo un camino y ganas de cantar"
+     ],
+     "en": [
+      "I left the heavy things outside the door",
+      "the old doubts and what people say",
+      "my heart won't beg for promises anymore",
+      "just one road and a song to play"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cierro los ojos, respiro hondo",
+      "siento la tierra latir conmigo",
+      "ya no hay muros, ya no hay fondo",
+      "solo el horizonte como testigo"
+     ],
+     "en": [
+      "I close my eyes and breathe in deep",
+      "I feel the earth beat next to me",
+      "no more walls and no more floor",
+      "just the horizon watching me soar"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261215-1",
+   "date": "2026-12-15",
+   "title": {
+    "es": "Horizonte salvaje",
+    "en": "Neon Star"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 75,
+   "key": "G#",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Hogar, hogar, mi lugar",
+      "donde siempre hay una luz",
+      "hogar, hogar, para descansar",
+      "y ese abrazo eres tú"
+     ],
+     "en": [
+      "Home, home, my place to be",
+      "where a light is always on",
+      "home, home, waiting for me",
+      "in your arms is where I belong"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261214-3",
+   "date": "2026-12-14",
+   "title": {
+    "es": "Marea dorada",
+    "en": "Fearless Horizon"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 73,
+   "key": "C#",
+   "mode": "minor",
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Mi madre en la ventana",
+     "la radio sonando igual",
+     "las sábanas a lavanda",
+     "y risas en el portal"
+    ],
+    "en": [
+     "My mother waiting by the window",
+     "the radio still plays the same",
+     "the sheets that smell of lavender",
+     "and laughter calling out my name"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Mi madre en la ventana",
+      "la radio sonando igual",
+      "las sábanas a lavanda",
+      "y risas en el portal"
+     ],
+     "en": [
+      "My mother waiting by the window",
+      "the radio still plays the same",
+      "the sheets that smell of lavender",
+      "and laughter calling out my name"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Vuelvo a casa, vuelvo a ti",
+      "donde todo empezó a latir",
+      "vuelvo a casa, sé que es aquí",
+      "donde quiero vivir"
+     ],
+     "en": [
+      "I'm coming home, coming back to you",
+      "where my heart began to beat",
+      "I'm coming home, I know it's true",
+      "this is where my life's complete"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Huele a pan recién hecho",
+      "la calle donde aprendí a andar",
+      "llevé el mundo sobre el pecho",
+      "pero hoy vuelvo a mi hogar"
+     ],
+     "en": [
+      "It smells like bread fresh from the oven",
+      "the street where I learned how to walk",
+      "I carried the whole world on my back",
+      "but today I'm finally coming back"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "No importa cuánto tarde",
+      "ni lo lejos que me vaya",
+      "siempre habrá quien me guarde",
+      "un sitio en esta casa"
+     ],
+     "en": [
+      "It doesn't matter if I'm late",
+      "or how far away I roam",
+      "there's always someone who will wait",
+      "and save a place for me at home"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261214-2",
+   "date": "2026-12-14",
+   "title": {
+    "es": "Estrella eterna",
+    "en": "Bright Reflection"
+   },
+   "genre": "dance",
+   "genre_name": {
+    "es": "Dance",
+    "en": "Dance"
+   },
+   "bpm": 122,
+   "key": "E",
+   "mode": "major",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
+   "lyrics": {
+    "es": [
+     "Desde la azotea se ve todo",
+     "mil ventanas, mil historias",
+     "la ciudad me abraza a su modo",
+     "y esta noche escribe mi memoria"
+    ],
+    "en": [
+     "From the rooftop I see it all",
+     "a thousand windows, thousand lives",
+     "the city holds me, big and tall",
+     "and tonight my story comes alive"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Esta ciudad no duerme",
+      "y yo tampoco quiero dormir",
+      "bajo las luces de la noche",
+      "aprendo por fin a vivir"
+     ],
+     "en": [
+      "This city never sleeps",
+      "and I don't wanna sleep tonight",
+      "under all the city lights",
+      "I'm finally feeling alive"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Luces de neón en el asfalto",
+      "taxis que cruzan sin mirar",
+      "la ciudad respira en lo alto",
+      "y yo me dejo llevar"
+     ],
+     "en": [
+      "Neon lights across the pavement",
+      "taxis passing in a blur",
+      "the city's breathing high above me",
+      "and I let it take me far"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Sirenas a lo lejos",
+      "un saxo en el portal",
+      "la luna en los reflejos",
+      "de un charco de cristal"
+     ],
+     "en": [
+      "Sirens somewhere far away",
+      "a saxophone behind a door",
+      "the moon is caught in the display",
+      "of puddles on the city floor"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261214-1",
+   "date": "2026-12-14",
+   "title": {
+    "es": "Reflejo de verano",
+    "en": "Burning Light"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 65,
+   "key": "F",
+   "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Me miro al espejo sin miedo",
+     "y por fin me sé querer",
+     "ya no busco en otros cielos",
+     "lo que llevo dentro de mi ser"
+    ],
+    "en": [
+     "I look into the mirror unafraid",
+     "and finally I love what I see",
+     "I'm not searching other skies",
+     "for what was always inside of me"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Mírate bien, eres luz",
+      "no la apagues por nadie",
+      "mírate bien, eres tú",
+      "la canción que nadie más sabe"
+     ],
+     "en": [
+      "Take a look, you are the light",
+      "don't you dim it for anyone",
+      "take a look, you're shining bright",
+      "you're the song that no one else has sung"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261213-3",
    "date": "2026-12-13",
    "title": {
@@ -6061,5 +6667,5 @@
    }
   }
  ],
- "total": 60
+ "total": 66
 }
