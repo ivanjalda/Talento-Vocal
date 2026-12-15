@@ -1,9 +1,9 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-14
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-15
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas de cancion revisadas: 1087. Catalogo con datos: 1060 canciones.
+Paginas de cancion revisadas: 1093. Catalogo con datos: 1066 canciones.
 
 - Enlaces a webs de letras de terceros: 0
 - Marcas de version/homenaje/estilo de otro artista: 0
@@ -13,23 +13,23 @@ Paginas de cancion revisadas: 1087. Catalogo con datos: 1060 canciones.
 Regla: solo letra y musica propias; nunca se copian letras ni melodias de terceros. Si aparece algo en esta lista, se retira la pagina o se reescribe antes de publicar.
 | Primera linea repetida | Canciones |
 |---|---|
-| helado de fresa en tu boca | 56 |
+| helado de fresa en tu boca | 57 |
 | pedí perdón al espejo | 48 |
 | dejé de pedir permiso | 77 |
 | abrazo mis imperfecciones | 58 |
 | nadie me dice por dónde pisar | 73 |
 | huele a sal y a crema de sol | 50 |
-| me miro al espejo sin miedo | 54 |
+| me miro al espejo sin miedo | 55 |
 | recorrí mil carreteras | 62 |
-| mi madre en la ventana | 63 |
+| mi madre en la ventana | 65 |
 | dejé en la puerta todo lo que pesa | 66 |
 | luces de neón en el asfalto | 53 |
 | un bar pequeño en la esquina | 71 |
 | huele a pan recién hecho | 52 |
-| desde la azotea se ve todo | 62 |
+| desde la azotea se ve todo | 63 |
 | bailamos descalzos sobre la arena | 50 |
 | guardé en un cajón los errores | 48 |
-| rompí las cadenas que yo mismo até | 57 |
+| rompí las cadenas que yo mismo até | 58 |
 | me equivoqué lo sé muy bien | 60 |
 
 — Licencia, Legal y derechos de SingVoz

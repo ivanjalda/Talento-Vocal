@@ -1,8 +1,26 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-14
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Estrella de verano** (Dance, 124 BPM)
+  - ES: «Estrella de verano»: cancion original de Dance a 124 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Endless Heartbeat": an original Dance track at 124 BPM to sing over and post without copyright worries.
+- **Brillo infinito** (Urbano latino, 97 BPM)
+  - ES: «Brillo infinito»: cancion original de Urbano latino a 97 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Midnight Light": an original Latin urban track at 97 BPM to sing over and post without copyright worries.
+- **Horizonte salvaje** (Balada, 75 BPM)
+  - ES: «Horizonte salvaje»: cancion original de Balada a 75 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Neon Star": an original Ballad track at 75 BPM to sing over and post without copyright worries.
+- **Marea dorada** (Lo-fi, 73 BPM)
+  - ES: «Marea dorada»: cancion original de Lo-fi a 73 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Fearless Horizon": an original Lo-fi track at 73 BPM to sing over and post without copyright worries.
+- **Estrella eterna** (Dance, 122 BPM)
+  - ES: «Estrella eterna»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Bright Reflection": an original Dance track at 122 BPM to sing over and post without copyright worries.
+- **Reflejo de verano** (Balada, 65 BPM)
+  - ES: «Reflejo de verano»: cancion original de Balada a 65 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Burning Light": an original Ballad track at 65 BPM to sing over and post without copyright worries.
 - **Luz salvaje** (Urbano latino, 90 BPM)
   - ES: «Luz salvaje»: cancion original de Urbano latino a 90 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Wild Glow": an original Latin urban track at 90 BPM to sing over and post without copyright worries.
@@ -21,24 +39,6 @@
 - **Marea en mi voz** (Lo-fi, 86 BPM)
   - ES: «Marea en mi voz»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Fearless Tide": an original Lo-fi track at 86 BPM to sing over and post without copyright worries.
-- **Reflejo en mi voz** (Lo-fi, 82 BPM)
-  - ES: «Reflejo en mi voz»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Midnight City": an original Lo-fi track at 82 BPM to sing over and post without copyright worries.
-- **Ciudad sin miedo** (Balada, 67 BPM)
-  - ES: «Ciudad sin miedo»: cancion original de Balada a 67 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Northern City": an original Ballad track at 67 BPM to sing over and post without copyright worries.
-- **Ciudad salvaje** (Dance, 123 BPM)
-  - ES: «Ciudad salvaje»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Electric Fire": an original Dance track at 123 BPM to sing over and post without copyright worries.
-- **Brillo de cristal** (Pop, 99 BPM)
-  - ES: «Brillo de cristal»: cancion original de Pop a 99 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Electric City": an original Pop track at 99 BPM to sing over and post without copyright worries.
-- **Neón en mi voz** (Lo-fi, 77 BPM)
-  - ES: «Neón en mi voz»: cancion original de Lo-fi a 77 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Wild Light": an original Lo-fi track at 77 BPM to sing over and post without copyright worries.
-- **Neón de verano** (Pop, 100 BPM)
-  - ES: «Neón de verano»: cancion original de Pop a 100 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Quiet Fire": an original Pop track at 100 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

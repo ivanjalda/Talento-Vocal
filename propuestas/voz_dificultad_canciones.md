@@ -1,9 +1,9 @@
 # Canciones faciles para empezar
 
-> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-14
+> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones puntuadas: 1060 (faciles 165, medias 817, dificiles 78).
+Canciones puntuadas: 1066 (faciles 165, medias 821, dificiles 80).
 
 ## Candidatas a «Canciones faciles para empezar a cantar»
 - [Marea sincera](https://singvoz.com/canciones/lib-0231.html) · Balada · 67 BPM · dificultad 26.0

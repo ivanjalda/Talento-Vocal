@@ -1,9 +1,9 @@
 # Calidad musical del catalogo
 
-> Motor `voz_calidad_musical` · SingVoz · 2026-12-14
+> Motor `voz_calidad_musical` · SingVoz · 2026-12-15
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones con datos completos revisadas: 1060.
+Canciones con datos completos revisadas: 1066.
 
 | Problema | Canciones | Ejemplos |
 |---|---|---|

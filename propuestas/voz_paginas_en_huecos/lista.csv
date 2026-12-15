@@ -1,4 +1,10 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261215-3,Endless Heartbeat,Dance,124,songs/endless-heartbeat.html,canciones/20261215-3.html
+20261215-2,Midnight Light,Latin urban,97,songs/midnight-light.html,canciones/20261215-2.html
+20261215-1,Neon Star,Ballad,75,songs/neon-star.html,canciones/20261215-1.html
+20261214-3,Fearless Horizon,Lo-fi,73,songs/fearless-horizon.html,canciones/20261214-3.html
+20261214-2,Bright Reflection,Dance,122,songs/bright-reflection.html,canciones/20261214-2.html
+20261214-1,Burning Light,Ballad,65,songs/burning-light.html,canciones/20261214-1.html
 20261213-3,Wild Glow,Latin urban,90,songs/wild-glow.html,canciones/20261213-3.html
 20261213-2,Fearless Light,Ballad,76,songs/fearless-light.html,canciones/20261213-2.html
 20261213-1,Endless Glow,Ballad,71,songs/endless-glow.html,canciones/20261213-1.html
@@ -460,7 +466,7 @@ lib-0422,Faded Wave,Dance,118,songs/faded-wave.html,canciones/lib-0422.html
 lib-0423,Sacred Signal,Dance,120,songs/sacred-signal.html,canciones/lib-0423.html
 lib-0424,Midnight Fire,Dance,121,songs/midnight-fire.html,canciones/lib-0424.html
 lib-0425,Winter Lights,Lo-fi,81,songs/winter-lights.html,canciones/lib-0425.html
-lib-0426,Neon Star,R&B,71,songs/neon-star.html,canciones/lib-0426.html
+lib-0426,Neon Star,R&B,71,songs/neon-star-2.html,canciones/lib-0426.html
 lib-0427,Endless Skyline,Lo-fi,76,songs/endless-skyline.html,canciones/lib-0427.html
 lib-0428,Neon Pulse,Dance,125,songs/neon-pulse.html,canciones/lib-0428.html
 lib-0429,Fearless Night,Lo-fi,81,songs/fearless-night.html,canciones/lib-0429.html
@@ -490,7 +496,7 @@ lib-0452,Electric Blue Moon,Latin urban,89,songs/electric-blue-moon.html,cancion
 lib-0453,Quiet Tide,Pop,97,songs/quiet-tide.html,canciones/lib-0453.html
 lib-0454,Wild Rain,R&B,67,songs/wild-rain.html,canciones/lib-0454.html
 lib-0455,Lost Flame,Ballad,74,songs/lost-flame.html,canciones/lib-0455.html
-lib-0456,Endless Heartbeat,Pop,104,songs/endless-heartbeat.html,canciones/lib-0456.html
+lib-0456,Endless Heartbeat,Pop,104,songs/endless-heartbeat-2.html,canciones/lib-0456.html
 lib-0457,Restless Satellite,Latin urban,93,songs/restless-satellite.html,canciones/lib-0457.html
 lib-0458,Wildfire Light,Lo-fi,81,songs/wildfire-light.html,canciones/lib-0458.html
 lib-0459,Broken Moon,Lo-fi,82,songs/broken-moon.html,canciones/lib-0459.html
@@ -737,7 +743,7 @@ lib-0699,Neon Mirror,Pop,117,songs/neon-mirror.html,canciones/lib-0699.html
 lib-0700,Quiet Moon,Latin urban,89,songs/quiet-moon.html,canciones/lib-0700.html
 lib-0701,Faded Storm,Dance,124,songs/faded-storm.html,canciones/lib-0701.html
 lib-0702,Midnight Sunrise,Lo-fi,75,songs/midnight-sunrise.html,canciones/lib-0702.html
-lib-0703,Midnight Light,Pop,116,songs/midnight-light.html,canciones/lib-0703.html
+lib-0703,Midnight Light,Pop,116,songs/midnight-light-2.html,canciones/lib-0703.html
 lib-0704,Broken City,Pop,108,songs/broken-city.html,canciones/lib-0704.html
 lib-0705,Midnight Song,Ballad,70,songs/midnight-song.html,canciones/lib-0705.html
 lib-0706,Lost Door,Ballad,75,songs/lost-door.html,canciones/lib-0706.html
@@ -777,7 +783,7 @@ lib-0739,Burning Paradise,Latin urban,91,songs/burning-paradise.html,canciones/l
 lib-0740,Starlit Rhythm,Pop,106,songs/starlit-rhythm.html,canciones/lib-0740.html
 lib-0741,Electric Blue Flame,Pop,99,songs/electric-blue-flame.html,canciones/lib-0741.html
 lib-0742,Summer Runaway,Ballad,69,songs/summer-runaway.html,canciones/lib-0742.html
-lib-0743,Burning Light,R&B,79,songs/burning-light.html,canciones/lib-0743.html
+lib-0743,Burning Light,R&B,79,songs/burning-light-2.html,canciones/lib-0743.html
 lib-0744,Secret Star,Ballad,65,songs/secret-star.html,canciones/lib-0744.html
 lib-0745,Fearless Skyline,Pop,117,songs/fearless-skyline.html,canciones/lib-0745.html
 lib-0746,Burning Street,Pop,97,songs/burning-street.html,canciones/lib-0746.html
@@ -790,7 +796,7 @@ lib-0752,Faded City,Ballad,70,songs/faded-city.html,canciones/lib-0752.html
 lib-0753,Silver Pulse,Latin urban,90,songs/silver-pulse.html,canciones/lib-0753.html
 lib-0754,Burning Tide,Dance,120,songs/burning-tide.html,canciones/lib-0754.html
 lib-0755,Burning Pulse,Latin urban,98,songs/burning-pulse.html,canciones/lib-0755.html
-lib-0756,Fearless Horizon,Lo-fi,75,songs/fearless-horizon.html,canciones/lib-0756.html
+lib-0756,Fearless Horizon,Lo-fi,75,songs/fearless-horizon-2.html,canciones/lib-0756.html
 lib-0757,Summer Rain,R&B,68,songs/summer-rain.html,canciones/lib-0757.html
 lib-0758,Rising Flame,Latin urban,93,songs/rising-flame.html,canciones/lib-0758.html
 lib-0759,Northern Wave,Lo-fi,77,songs/northern-wave.html,canciones/lib-0759.html
@@ -846,7 +852,7 @@ lib-0808,Fearless Rain,Pop,105,songs/fearless-rain.html,canciones/lib-0808.html
 lib-0809,Paper Ocean,R&B,68,songs/paper-ocean.html,canciones/lib-0809.html
 lib-0810,Starlit Flame,Pop,117,songs/starlit-flame.html,canciones/lib-0810.html
 lib-0811,Fearless Border,Ballad,76,songs/fearless-border.html,canciones/lib-0811.html
-lib-0812,Bright Reflection,R&B,77,songs/bright-reflection.html,canciones/lib-0812.html
+lib-0812,Bright Reflection,R&B,77,songs/bright-reflection-2.html,canciones/lib-0812.html
 lib-0813,Endless Lights,Dance,124,songs/endless-lights.html,canciones/lib-0813.html
 lib-0814,Electric Reflection,Dance,122,songs/electric-reflection.html,canciones/lib-0814.html
 lib-0815,Wildfire Mirror,Ballad,68,songs/wildfire-mirror.html,canciones/lib-0815.html

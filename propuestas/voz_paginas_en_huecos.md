@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-14
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1060. Paginas en ingles de cancion existentes: 13. Pendientes: 1060.
+Canciones del catalogo: 1066. Paginas en ingles de cancion existentes: 13. Pendientes: 1066.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,12 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261215-3 | Endless Heartbeat | Dance | 124 | songs/endless-heartbeat.html |
+| 20261215-2 | Midnight Light | Latin urban | 97 | songs/midnight-light.html |
+| 20261215-1 | Neon Star | Ballad | 75 | songs/neon-star.html |
+| 20261214-3 | Fearless Horizon | Lo-fi | 73 | songs/fearless-horizon.html |
+| 20261214-2 | Bright Reflection | Dance | 122 | songs/bright-reflection.html |
+| 20261214-1 | Burning Light | Ballad | 65 | songs/burning-light.html |
 | 20261213-3 | Wild Glow | Latin urban | 90 | songs/wild-glow.html |
 | 20261213-2 | Fearless Light | Ballad | 76 | songs/fearless-light.html |
 | 20261213-1 | Endless Glow | Ballad | 71 | songs/endless-glow.html |
@@ -35,11 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261205-3 | Golden Glow | Lo-fi | 73 | songs/golden-glow.html |
 | 20261205-2 | Golden Star | Pop | 107 | songs/golden-star.html |
 | 20261205-1 | Northern Star | Latin urban | 96 | songs/northern-star.html |
-| 20261204-3 | Crystal Glow | Latin urban | 94 | songs/crystal-glow.html |
-| 20261204-2 | Quiet Echo | Pop | 113 | songs/quiet-echo.html |
-| 20261204-1 | Quiet Light | Dance | 120 | songs/quiet-light.html |
-| 20261203-3 | Crystal Echo | Lo-fi | 86 | songs/crystal-echo.html |
-| 20261203-2 | Neon Light | R&B | 75 | songs/neon-light.html |
-| 20261203-1 | Endless Horizon | Latin urban | 97 | songs/endless-horizon.html |
 
 — Estudio, Especialista en canciones de SingVoz

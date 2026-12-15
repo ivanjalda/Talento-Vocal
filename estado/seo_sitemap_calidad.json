@@ -1,14 +1,14 @@
 {
  "motor": "seo_sitemap_calidad",
  "firma": "— Armonia, Jefa de SEO de SingVoz",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "archivos": [
    "sitemap-en.xml",
    "sitemap-motores.xml",
    "sitemap.xml"
   ],
-  "urls": 1104,
+  "urls": 1110,
   "no_existen": 0,
   "noindex_o_alias": 0,
   "repetidas": 0,
