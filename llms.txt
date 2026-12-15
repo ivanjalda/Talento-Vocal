@@ -1,0 +1,42 @@
+# SingVoz
+
+> Escanea tu voz gratis, descubre tu tipo de voz y canta canciones originales libres de derechos. Descarga tu pista afinada para TikTok, Reels y Shorts.
+
+SingVoz (https://singvoz.com/) is a website of Community16 LLC, available in Spanish and English.
+
+## Main pages
+- [SingVoz · Descubre el ADN de tu voz](https://singvoz.com/)
+- [Canciones originales para cantar por género y tema — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/)
+- [Canciones originales para cantar gratis | SingVoz](https://singvoz.com/canciones/)
+- [SingVoz · Discover your vocal DNA](https://singvoz.com/en/)
+- [Original songs to sing by genre and theme — lyrics & karaoke | SingVoz](https://singvoz.com/songs/)
+- [Canciones originales de Balada para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/balada/)
+- [Canciones originales de Dance para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/dance/)
+- [Canciones originales de Lo-fi para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/lo-fi/)
+- [Canciones originales de Pop para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/pop/)
+- [Canciones originales de R&B para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/rnb/)
+- [Canciones originales sobre amor propio para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-amor-propio/)
+- [Canciones originales sobre libertad para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-libertad/)
+- [Canciones originales sobre noche en la ciudad para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/)
+- [Canciones originales sobre segunda oportunidad para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-segunda-oportunidad/)
+- [Canciones originales sobre verano para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-verano/)
+- [Canciones originales sobre volver a casa para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/tema-volver-a-casa/)
+- [Canciones originales de Urbano latino para cantar — letra y karaoke | SingVoz](https://singvoz.com/canciones-genero/urbano-latino/)
+- [Original Ballad songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/ballad/)
+- [Original Dance songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/dance/)
+- [Original Latin urban songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/latin-urban/)
+- [Original Lo-fi songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/lo-fi/)
+- [Original Pop songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/pop/)
+- [Original R&B songs to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/rnb/)
+- [Original songs about city night to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-city-night/)
+- [Original songs about coming home to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-coming-home/)
+- [Original songs about freedom to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-freedom/)
+- [Original songs about second chance to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-second-chance/)
+- [Original songs about self-love to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-self-love/)
+- [Original songs about summer to sing — lyrics & karaoke | SingVoz](https://singvoz.com/songs/theme-summer/)
+
+## Site map
+- [XML sitemap](https://singvoz.com/sitemap.xml)
+
+## Optional
+- [Textos legales · SingVoz](https://singvoz.com/legal.html)
