@@ -146,7 +146,7 @@ def song_page(s, free_ids, others):
                 '<b>Con PRO:</b> la canción completa (48 compases), descargas y vídeos limpios (sin firma sonora ni sello), más de 1000 canciones originales y hasta 50 creaciones guardadas. Cancela cuando quieras.</p>'
                 '<div class="cta" style="margin:14px 0 0"><a class="btn" href="../#planes" data-en="See PRO →">Ver PRO →</a></div></div>')
     lyr_es, lyr_en = sheet_html(s, "es"), sheet_html(s, "en")
-    more = "".join(f'<a href="{E(o["id"])}.html"><b data-en="{E(o["title"]["en"])}">{E(o["title"]["es"])}</b><br><small>{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
+    more = "".join(f'<a href="{E(o["id"])}.html"><b data-en="{E(o["title"]["en"])}">{E(o["title"]["es"])}</b><br><small data-en="{E(o.get("genre_name", {}).get("en", "") or o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM">{E(o.get("genre_name", {}).get("es", ""))} · {o["bpm"]} BPM</small></a>' for o in others)
     canon = f"{SITE}canciones/{s['id']}.html"
     desc = f"«{t_es}» ({t_en}): canción original con letra completa de {g_es.lower()} a {s['bpm']} BPM en {s.get('key', '')} {mode}. Canta sobre ella, afina tu voz y descarga tu vídeo para TikTok, Reels y Shorts."
     desc_en = f"“{t_en}” ({t_es}): original {g_en.lower()} song with full lyrics at {s['bpm']} BPM in {s.get('key', '')} {mode_en}. Sing over it, tune your voice and download your video for TikTok, Reels and Shorts."
