@@ -537,7 +537,7 @@ footer a:hover{color:var(--text)}
         <div class="meta" id="stMeta" style="margin-top:8px"></div>
         <div class="ctrl">
           <div class="box"><label data-i18n="studio.song">Canción</label><select id="stSelect" aria-label="Canción"></select></div>
-          <div class="box"><label><span data-i18n="studio.key">Tono para tu voz</span> <output id="trOut">0</output></label><input type="range" id="transpose" min="-7" max="7" value="0" aria-label="Tono"></div>
+          <div class="box"><label for="transpose"><span data-i18n="studio.key">Tono para tu voz</span> <output id="trOut">0</output></label><input type="range" id="transpose" min="-7" max="7" value="0" aria-label="Tono"></div>
           <div class="box"><label data-i18n="studio.len">Duración</label><select id="loops" aria-label="Duración"><option value="1" data-i18n="studio.short">Estrofa (8 compases)</option><option value="2" selected data-i18n="studio.long">Estrofa + estribillo (16 compases)</option><option value="4" data-i18n="studio.l4">Media canción (32 compases)</option><option value="6" data-i18n="studio.l6">⭐ Canción entera (48 compases) · PRO</option></select></div>
           <div class="box"><label data-i18n="studio.klang">Letra en</label><select id="kLang" aria-label="Letra"><option value="es">Español</option><option value="en">English</option></select></div>
           <div class="box"><label><input type="checkbox" id="guide" checked> <span data-i18n="studio.guide">Melodía guía</span></label><label style="margin-top:8px"><input type="checkbox" id="phones" checked> <span data-i18n="studio.phones">Uso auriculares</span></label></div>
@@ -557,12 +557,12 @@ footer a:hover{color:var(--text)}
     <div class="panel mixer" id="mixer">
       <div class="sh" style="margin-bottom:10px"><div><span class="tag" data-i18n="mix.tag">Mezcla automática</span><h2 style="font-size:28px" data-i18n="mix.title">Tu pista está lista</h2></div></div>
       <div class="ctrl">
-        <div class="box"><label><span data-i18n="mix.tune">Autoafinado</span> <output id="o_tune">75%</output></label><input type="range" id="k_tune" min="0" max="100" value="75"></div>
-        <div class="box"><label><span data-i18n="mix.speed">Naturalidad</span> <output id="o_speed">50%</output></label><input type="range" id="k_speed" min="0" max="100" value="50"></div>
-        <div class="box"><label><span data-i18n="mix.reverb">Reverberación</span> <output id="o_rev">30%</output></label><input type="range" id="k_rev" min="0" max="100" value="30"></div>
-        <div class="box"><label><span data-i18n="mix.voice">Volumen voz</span> <output id="o_voice">100%</output></label><input type="range" id="k_voice" min="20" max="160" value="100"></div>
-        <div class="box"><label><span data-i18n="mix.beat">Volumen base</span> <output id="o_beat">70%</output></label><input type="range" id="k_beat" min="0" max="140" value="70"></div>
-        <div class="box"><label><span data-i18n="mix.sync">Ajuste de sincronía</span> <output id="o_sync">0 ms</output></label><input type="range" id="k_sync" min="-250" max="250" step="5" value="0"></div>
+        <div class="box"><label for="k_tune"><span data-i18n="mix.tune">Autoafinado</span> <output id="o_tune">75%</output></label><input type="range" id="k_tune" min="0" max="100" value="75"></div>
+        <div class="box"><label for="k_speed"><span data-i18n="mix.speed">Naturalidad</span> <output id="o_speed">50%</output></label><input type="range" id="k_speed" min="0" max="100" value="50"></div>
+        <div class="box"><label for="k_rev"><span data-i18n="mix.reverb">Reverberación</span> <output id="o_rev">30%</output></label><input type="range" id="k_rev" min="0" max="100" value="30"></div>
+        <div class="box"><label for="k_voice"><span data-i18n="mix.voice">Volumen voz</span> <output id="o_voice">100%</output></label><input type="range" id="k_voice" min="20" max="160" value="100"></div>
+        <div class="box"><label for="k_beat"><span data-i18n="mix.beat">Volumen base</span> <output id="o_beat">70%</output></label><input type="range" id="k_beat" min="0" max="140" value="70"></div>
+        <div class="box"><label for="k_sync"><span data-i18n="mix.sync">Ajuste de sincronía</span> <output id="o_sync">0 ms</output></label><input type="range" id="k_sync" min="-250" max="250" step="5" value="0"></div>
       </div>
       <div class="transport">
         <button class="btn ghost small" id="remixBtn" data-i18n="mix.apply">Aplicar cambios</button>
@@ -588,9 +588,9 @@ footer a:hover{color:var(--text)}
         <div class="ctrl">
           <div class="box"><label data-i18n="studio.song">Canción</label><select id="djSong" aria-label="Canción"></select></div>
           <div class="box"><label data-i18n="dj.beat">Ritmo</label><select id="djBeat" aria-label="Ritmo"></select></div>
-          <div class="box"><label><span data-i18n="dj.tempo">Velocidad</span> <output id="djTempoO">100%</output></label><input type="range" id="djTempo" min="70" max="140" value="100"></div>
-          <div class="box"><label><span data-i18n="dj.filter">Filtro</span> <output id="djFiltO">100%</output></label><input type="range" id="djFilt" min="0" max="100" value="100"></div>
-          <div class="box"><label><span data-i18n="dj.bass">Graves</span> <output id="djBassO">0 dB</output></label><input type="range" id="djBass" min="0" max="12" value="0"></div>
+          <div class="box"><label for="djTempo"><span data-i18n="dj.tempo">Velocidad</span> <output id="djTempoO">100%</output></label><input type="range" id="djTempo" min="70" max="140" value="100"></div>
+          <div class="box"><label for="djFilt"><span data-i18n="dj.filter">Filtro</span> <output id="djFiltO">100%</output></label><input type="range" id="djFilt" min="0" max="100" value="100"></div>
+          <div class="box"><label for="djBass"><span data-i18n="dj.bass">Graves</span> <output id="djBassO">0 dB</output></label><input type="range" id="djBass" min="0" max="12" value="0"></div>
           <div class="box"><label><input type="checkbox" id="djEcho"> <span data-i18n="dj.echo">Eco</span></label><label style="margin-top:8px"><input type="checkbox" id="djMel" checked> <span data-i18n="dj.melody">Melodía</span></label></div>
         </div>
         <div class="djvis"><canvas id="djCv" width="1200" height="160"></canvas></div>
@@ -617,13 +617,13 @@ footer a:hover{color:var(--text)}
       <div class="panel" style="padding:22px">
         <h3 data-i18n="lb.kit">Tu envío</h3>
         <div class="form">
-          <input type="text" id="lbName" placeholder="Nombre artístico" data-i18n-ph="lb.name" maxlength="40">
-          <input type="email" id="lbEmail" placeholder="Tu correo de contacto" data-i18n-ph="lb.email" maxlength="80">
-          <input type="text" id="lbCity" placeholder="Ciudad y país" data-i18n-ph="lb.city" maxlength="60">
-          <input type="text" id="lbLink" placeholder="Tu Instagram, TikTok o YouTube (opcional)" data-i18n-ph="lb.link" maxlength="120">
-          <textarea id="lbBio" rows="3" placeholder="Cuéntanos quién eres en 2 o 3 frases" data-i18n-ph="lb.bio" maxlength="500"></textarea>
+          <input type="text" id="lbName" aria-label="Nombre artístico" placeholder="Nombre artístico" data-i18n-ph="lb.name" maxlength="40">
+          <input type="email" id="lbEmail" aria-label="Tu correo de contacto" placeholder="Tu correo de contacto" data-i18n-ph="lb.email" maxlength="80">
+          <input type="text" id="lbCity" aria-label="Ciudad y país" placeholder="Ciudad y país" data-i18n-ph="lb.city" maxlength="60">
+          <input type="text" id="lbLink" aria-label="Tu Instagram, TikTok o YouTube (opcional)" placeholder="Tu Instagram, TikTok o YouTube (opcional)" data-i18n-ph="lb.link" maxlength="120">
+          <textarea id="lbBio" rows="3" aria-label="Cuéntanos quién eres en 2 o 3 frases" placeholder="Cuéntanos quién eres en 2 o 3 frases" data-i18n-ph="lb.bio" maxlength="500"></textarea>
           <select id="lbTake" aria-label="Grabación"></select>
-          <input type="email" id="lbTo" placeholder="Correo de destino (de la discográfica o del contacto)" data-i18n-ph="lb.to" maxlength="120">
+          <input type="email" id="lbTo" aria-label="Correo de destino (de la discográfica o del contacto)" placeholder="Correo de destino (de la discográfica o del contacto)" data-i18n-ph="lb.to" maxlength="120">
         </div>
         <div class="transport"><button class="btn primary" id="lbSend" data-i18n="lb.send">📤 Enviar mi maqueta</button><button class="btn ghost small" id="lbDossier" data-i18n="lb.dossier">📄 Descargar mi dossier</button></div>
         <p class="note" data-i18n="lb.note">El envío sale desde tu propio correo, con tu grabación adjunta. En el móvil se abre directamente tu app de correo.</p>
@@ -826,9 +826,9 @@ footer a:hover{color:var(--text)}
     <p class="muted" data-i18n="au.sub">Tu cuenta es gratis y guarda tu espacio, tus favoritos y tu plan.</p>
     <button class="btn gbtn" id="googleBtn"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.3 0-9.7-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></svg><span data-i18n="au.google">Continuar con Google</span></button>
     <div class="or" data-i18n="au.or">o con tu correo</div>
-    <input type="text" id="auName" placeholder="Tu nombre" data-i18n-ph="au.name" autocomplete="name" style="display:none">
-    <input type="text" id="auEmail" placeholder="Correo electrónico" data-i18n-ph="au.email" autocomplete="email" inputmode="email">
-    <input type="password" id="auPass" placeholder="Contraseña (mínimo 6)" data-i18n-ph="au.pass" autocomplete="current-password" style="background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px">
+    <input type="text" id="auName" aria-label="Tu nombre" placeholder="Tu nombre" data-i18n-ph="au.name" autocomplete="name" style="display:none">
+    <input type="text" id="auEmail" aria-label="Correo electrónico" placeholder="Correo electrónico" data-i18n-ph="au.email" autocomplete="email" inputmode="email">
+    <input type="password" id="auPass" aria-label="Contraseña (mínimo 6)" placeholder="Contraseña (mínimo 6)" data-i18n-ph="au.pass" autocomplete="current-password" style="background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px">
     <button class="btn primary" id="auSubmit" data-i18n="au.login">Entrar</button>
     <button class="linkbtn" id="auSwitch" data-i18n="au.toSignup">¿No tienes cuenta? Créala gratis</button>
     <button class="linkbtn" id="auReset" data-i18n="au.reset">He olvidado mi contraseña</button>
@@ -1062,7 +1062,7 @@ function toast(msg){ const el = $("#toast"); el.textContent = msg; el.classList.
 function applyLang(l){
   LANG = l; document.documentElement.lang = l;
   $$("[data-i18n]").forEach(el => { const k = el.dataset.i18n; if(I18N[l][k]) el.textContent = I18N[l][k]; });
-  $$("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  $$("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); if (el.hasAttribute("aria-label")) el.setAttribute("aria-label", el.placeholder); });
   $$(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === l));
   document.title = l === "es" ? "SingVoz · Descubre el ADN de tu voz" : "SingVoz · Discover your vocal DNA";
   store("tv_lang", l);
