@@ -1443,7 +1443,7 @@ function showView(id, keepScroll){
 }
 Element.prototype.scrollIntoView = function(o){
   const sec = this.closest && this.closest("main > section");
-  if(sec && !sec.classList.contains("active")){ showView(sec.id, true); try{ history.replaceState(null, "", "#" + sec.id); }catch(e){} }
+  if(sec && !sec.classList.contains("active")){ showView(sec.id, true); try{ history.replaceState(null, "", location.pathname + location.search + "#" + sec.id); }catch(e){} }
   if(sec === this){ scrollTo({ top:0, behavior:"smooth" }); return; }
   return _siv.call(this, o);
 };
@@ -2329,7 +2329,7 @@ function openBot(){ const p = $("#botPanel"); p.classList.toggle("show"); if(p.c
   $("#yr").textContent = new Date().getFullYear();
   const eq = $("#heroEq"); for(let i = 0; i < 32; i++){ const b = document.createElement("i"); b.style.animationDelay = (-Math.random() * 1.2) + "s"; b.style.animationDuration = (0.6 + Math.random() * 0.9) + "s"; eq.appendChild(b); }
   const qp = new URLSearchParams(location.search), ql = qp.get("lang");
-  const IS_EN = location.pathname.indexOf("/en/") === 0; if(ql === "en" && !IS_EN){ location.replace("/en/" + location.hash); } LANG = IS_EN ? "en" : "es";
+  const IS_EN = location.pathname.indexOf("/en/") === 0; if(ql === "en" && !IS_EN){ location.replace("/en/" + location.search + location.hash); } LANG = IS_EN ? "en" : "es";
   $$(".lang button").forEach(b => b.onclick = () => { const l = b.dataset.lang; if(l === LANG) return; try{ localStorage.setItem("tv_lang", l); localStorage.setItem("tv_lang_pick", l); }catch(e){} location.href = (l === "en" ? "/en/" : "/") + location.hash; });
   $("#burger").onclick = () => $("#nav").classList.toggle("open");
   $$("#nav a").forEach(a => a.addEventListener("click", () => $("#nav").classList.remove("open")));
