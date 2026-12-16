@@ -9,7 +9,7 @@
 | paginas_en_sitemap | 1072 | 21 | 21 |
 | suscriptores_pro_detectados | 0 | 0 | 0 |
 | participantes_ranking | 0 | 0 | 0 |
-| paginas_publicadas | 1115 | 21 | 21 |
+| paginas_publicadas | 1117 | 23 | 23 |
 
 Sin moverse en 5 dias: suscriptores_pro_detectados, participantes_ranking
 

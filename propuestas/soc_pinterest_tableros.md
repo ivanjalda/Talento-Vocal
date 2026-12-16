@@ -8,8 +8,8 @@
 | canciones | es | 1070 | canción, original, cantar, singvoz, fuego, estrella |
 | canciones-genero | es | 13 | canciones, originales, cantar, letra, karaoke, singvoz |
 | songs | en | 13 | original, songs, sing, lyrics, karaoke, singvoz |
-| guias | es | 8 | singvoz, gratis, online, vocal, cantar, cómo |
-| guides | en | 8 | singvoz, free, online, voice, vocal, karaoke |
+| guias | es | 9 | singvoz, gratis, cantar, online, vocal, cómo |
+| guides | en | 9 | singvoz, free, online, voice, sing, vocal |
 
 Pines enriquecidos: 0 paginas sin og:title/description/image completos (se necesitan para que Pinterest muestre titulo y descripcion).
 

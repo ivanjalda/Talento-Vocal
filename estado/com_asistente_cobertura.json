@@ -3,7 +3,7 @@
  "firma": "— Coro, Atencion y comunidad de SingVoz",
  "fecha": "2026-12-16",
  "resultado": {
-  "sin_cobertura": 8,
+  "sin_cobertura": 9,
   "temas": [
    {
     "idioma": "es",
@@ -44,6 +44,11 @@
     "idioma": "es",
     "tema": "Estrella sin frenos · Canción original para cantar",
     "url": "https://singvoz.com/canciones/lib-0022.html"
+   },
+   {
+    "idioma": "en",
+    "tema": "Learn to Sing in 2027: Free 4-Week Plan for Your New Year's Resolution",
+    "url": "https://singvoz.com/guides/learn-to-sing-in-2027.html"
    }
   ]
  }

@@ -5,12 +5,12 @@
 
 Frases verificables (se calculan cada dia de la propia web):
 
-- 1115 paginas publicadas en 2 idiomas
+- 1117 paginas publicadas en 2 idiomas
 - 1070 paginas en la seccion /canciones
 - 13 paginas en la seccion /canciones-genero
 - 13 paginas en la seccion /songs
-- 8 paginas en la seccion /guias
-- 8 paginas en la seccion /guides
+- 9 paginas en la seccion /guias
+- 9 paginas en la seccion /guides
 
 No se inventan testimonios ni cifras de usuarios. Cuando existan resenas reales, anadirlas aqui con su fuente.
 

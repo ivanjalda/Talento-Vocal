@@ -3,9 +3,9 @@
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
  "fecha": "2026-12-16",
  "resultado": {
-  "paginas_con_cta": 1115,
+  "paginas_con_cta": 1117,
   "falta": {
-   "cancelacion": 36,
+   "cancelacion": 37,
    "pago_seguro": 1098,
    "contacto": 1070,
    "gratis_sin_tarjeta": 735

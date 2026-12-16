@@ -3,7 +3,7 @@
 > Motor `seo_hreflang_pares` · SingVoz · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas con hreflang: 44.
+Paginas con hreflang: 46.
 
 - Sin autorreferencia: 0
 - Pareja inexistente: 0

@@ -20,6 +20,7 @@ Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (
 | canciones-genero/tema-verano/index.html | 73 | Canciones originales sobre verano para cantar — letra y karaoke / SingVoz |
 | canciones-genero/tema-volver-a-casa/index.html | 80 | Canciones originales sobre volver a casa para cantar — letra y karaoke / SingVoz |
 | canciones-genero/urbano-latino/index.html | 77 | Canciones originales de Urbano latino para cantar — letra y karaoke / SingVoz |
+| guias/aprender-a-cantar-en-2027.html | 92 | Aprender a cantar en 2027: plan gratis de 4 semanas para tu propósito de Año Nuevo / SingVoz |
 | guias/autotune-gratis-online.html | 76 | Autotune gratis online para tu voz (en el navegador, sin instalar) / SingVoz |
 | guias/canciones-sin-copyright-para-tiktok.html | 71 | Canciones sin copyright para cantar en TikTok, Reels y Shorts / SingVoz |
 | guias/como-enviar-maqueta-discografica.html | 72 | Cómo enviar una maqueta a una discográfica (y que te escuchen) / SingVoz |
@@ -28,6 +29,7 @@ Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (
 | guias/que-tipo-de-voz-tengo.html | 89 | ¿Qué tipo de voz tengo? Test gratis: soprano, contralto, tenor, barítono o bajo / SingVoz |
 | guides/free-online-autotune.html | 68 | Free Online Auto-Tune for Your Voice (Browser, No Install) / SingVoz |
 | guides/index.html | 67 | Singing guides: vocal range, voice type, karaoke and more / SingVoz |
+| guides/learn-to-sing-in-2027.html | 80 | Learn to Sing in 2027: Free 4-Week Plan for Your New Year's Resolution / SingVoz |
 | guides/vocal-range-test.html | 75 | Vocal Range Test Online (Free): Find Your Lowest and Highest Note / SingVoz |
 | guides/voice-type-test.html | 82 | What Is My Voice Type? Free Test: Soprano, Alto, Tenor, Baritone or Bass / SingVoz |
 | songs/index.html | 70 | Original songs to sing by genre and theme — lyrics & karaoke / SingVoz |

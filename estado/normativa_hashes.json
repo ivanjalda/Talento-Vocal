@@ -6,21 +6,21 @@
   "cambio_detectado": null
  },
  "FTC: guias de testimonios y resenas": {
-  "hash": "8c84a78dcd57850c",
+  "hash": "33a330df7ff76264",
   "fecha": "2026-12-16",
   "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
-  "cambio_detectado": null
+  "cambio_detectado": "2026-12-16"
  },
  "FTC: CAN-SPAM (correo comercial)": {
-  "hash": "fa16741f597b112f",
+  "hash": "ebb627455e7779dc",
   "fecha": "2026-12-16",
   "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
-  "cambio_detectado": null
+  "cambio_detectado": "2026-12-16"
  },
  "FTC: COPPA (menores de 13)": {
-  "hash": "7479ffa3fdb455e5",
+  "hash": "fcb57a2d6135fae3",
   "fecha": "2026-12-16",
   "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
-  "cambio_detectado": null
+  "cambio_detectado": "2026-12-16"
  }
 }

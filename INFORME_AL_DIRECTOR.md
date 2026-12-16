@@ -9,7 +9,7 @@
 - paginas en sitemap: **1072** (+3 vs ayer)
 - suscriptores pro detectados: **0**
 - participantes ranking: **0**
-- paginas publicadas: **1115** (+3 vs ayer)
+- paginas publicadas: **1117** (+5 vs ayer)
 - PRO (2,99 EUR/mes) ya tiene enlace de pago activo; los suscriptores se sincronizan con Stripe.
 
 ## 2. Cinco acciones principales para ALTAIR
@@ -37,7 +37,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **105**, con fallo: **0**
-- Tiempo total: 12 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_velocidad_real, cro_autoridad_enlaces, cro_cta_paginas, cro_embudo_pasos
+- Tiempo total: 17 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 132 motores puntuados, confianza media; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_velocidad_real, cro_autoridad_enlaces, cro_cta_paginas, cro_embudo_pasos
 
 — Diapason, equipo de SingVoz · reporta a ALTAIR

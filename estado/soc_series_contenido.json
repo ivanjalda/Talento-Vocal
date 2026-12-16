@@ -32,15 +32,15 @@
     "serie": "Serie «Guias»",
     "dia": "domingo",
     "formato": "short 30 s",
-    "origen": "8 paginas en /guias/",
-    "pagina_ejemplo": "guias/autotune-gratis-online.html",
-    "gancho": "Autotune gratis online para tu voz (paso a paso, sin rodeos)"
+    "origen": "9 paginas en /guias/",
+    "pagina_ejemplo": "guias/aprender-a-cantar-en-2027.html",
+    "gancho": "Aprender a cantar en 2027 (paso a paso, sin rodeos)"
    },
    {
     "serie": "Serie «Guides»",
     "dia": "martes",
     "formato": "mensaje de canal",
-    "origen": "8 paginas en /guides/",
+    "origen": "9 paginas en /guides/",
     "pagina_ejemplo": "guides/free-online-autotune.html",
     "gancho": "Antes de decidir, mira esto: Free online auto-tune for your voice"
    }

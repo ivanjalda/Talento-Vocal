@@ -3,7 +3,7 @@
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
  "fecha": "2026-12-16",
  "resultado": {
-  "botones_distintos": 177,
+  "botones_distintos": 183,
   "genericos": [
    [
     "Send",
@@ -19,6 +19,16 @@
   "largos": [
    [
     "🎵 Pick a song for my voice",
+    "en",
+    1
+   ],
+   [
+    "🎙️ Empieza con el escáner de voz gratis",
+    "es",
+    1
+   ],
+   [
+    "🎙️ Start with the free voice scanner",
     "en",
     1
    ]

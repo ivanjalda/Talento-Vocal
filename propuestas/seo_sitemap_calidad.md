@@ -5,7 +5,7 @@
 
 Archivos: sitemap-c16.xml, sitemap-en.xml, sitemap-motores.xml, sitemap.xml
 
-- URLs totales: 1115
+- URLs totales: 1117
 - No existen: 0
 - Con noindex o alias: 0
 - Repetidas: 0

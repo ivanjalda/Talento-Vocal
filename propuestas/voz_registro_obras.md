@@ -3,7 +3,7 @@
 > Motor `voz_registro_obras` · SingVoz · 2026-12-16
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Obras registradas: 1069 (nuevas hoy: 3). Titular: Community16 LLC.
+Obras registradas: 1069 (nuevas hoy: 0). Titular: Community16 LLC.
 
 Siguiente paso opcional (decision del dueno, puede tener coste): registrar el catalogo en el registro de copyright de su pais y en una sociedad de gestion; esta lista y las huellas sirven de anexo.
 

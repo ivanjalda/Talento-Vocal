@@ -10,6 +10,6 @@
 | boton para cambiar la decision | si |
 | sin terceros publicitarios | si |
 
-Paginas con analitica propia: 2 de 1115. Portadas sin ella: ninguna. Paginas con scripts de terceros de medicion: 0.
+Paginas con analitica propia: 2 de 1117. Portadas sin ella: ninguna. Paginas con scripts de terceros de medicion: 0.
 
 — Licencia, Legal y derechos de SingVoz

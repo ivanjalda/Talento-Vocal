@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-16",
- "total": 1115,
+ "total": 1117,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
   "canciones-genero/dance/index.html": "2026-12-09",
@@ -1116,7 +1116,9 @@
   "canciones/20261215-3.html": "2026-12-15",
   "canciones/20261216-1.html": "2026-12-16",
   "canciones/20261216-2.html": "2026-12-16",
-  "canciones/20261216-3.html": "2026-12-16"
+  "canciones/20261216-3.html": "2026-12-16",
+  "guias/aprender-a-cantar-en-2027.html": "2026-12-16",
+  "guides/learn-to-sing-in-2027.html": "2026-12-16"
  },
  "hash": {
   "canciones-genero/balada/index.html": "6dcedf91",
@@ -2203,19 +2205,21 @@
   "canciones/lib-0999.html": "28204de8",
   "canciones/lib-1000.html": "8f02f93a",
   "en/index.html": "c6a6a71d",
+  "guias/aprender-a-cantar-en-2027.html": "20e83f05",
   "guias/autotune-gratis-online.html": "0a63db30",
   "guias/canciones-sin-copyright-para-tiktok.html": "b866ed24",
-  "guias/como-cantar-mejor.html": "0958e2de",
+  "guias/como-cantar-mejor.html": "b835208f",
   "guias/como-enviar-maqueta-discografica.html": "c1232ed6",
-  "guias/index.html": "238fc203",
+  "guias/index.html": "4ce2a0fa",
   "guias/karaoke-gratis-online.html": "f672cbbb",
   "guias/prueba-rango-vocal.html": "9c55d576",
   "guias/que-tipo-de-voz-tengo.html": "e8b58f01",
   "guides/free-online-autotune.html": "2b370ca5",
   "guides/free-online-karaoke.html": "6c342763",
   "guides/how-to-send-a-demo-to-a-record-label.html": "49d233af",
-  "guides/how-to-sing-better.html": "926d225d",
-  "guides/index.html": "28f8501b",
+  "guides/how-to-sing-better.html": "1746149b",
+  "guides/index.html": "e025ee6f",
+  "guides/learn-to-sing-in-2027.html": "cda38436",
   "guides/royalty-free-songs-for-tiktok.html": "0ed096f6",
   "guides/vocal-range-test.html": "2561d516",
   "guides/voice-type-test.html": "876573f7",
@@ -2236,9 +2240,8 @@
   "songs/theme-summer/index.html": "e5610505"
  },
  "nuevas_hoy": [
-  "canciones/20261216-1.html",
-  "canciones/20261216-2.html",
-  "canciones/20261216-3.html"
+  "guias/aprender-a-cantar-en-2027.html",
+  "guides/learn-to-sing-in-2027.html"
  ],
  "borradas_hoy": [],
  "nuevas_7d": [
@@ -2262,6 +2265,8 @@
   "canciones/20261215-3.html",
   "canciones/20261216-1.html",
   "canciones/20261216-2.html",
-  "canciones/20261216-3.html"
+  "canciones/20261216-3.html",
+  "guias/aprender-a-cantar-en-2027.html",
+  "guides/learn-to-sing-in-2027.html"
  ]
 }
