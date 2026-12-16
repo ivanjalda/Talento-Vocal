@@ -41,4 +41,5 @@ var t=d.querySelector('meta[name=title-en]');if(t){if(!d.documentElement.dataset
 d.querySelectorAll('a[href^="../"]').forEach(function(a){var h=a.getAttribute('href').replace(/[?&]lang=(en|es)/,'').replace('?#','#');var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b+(b.indexOf('?')<0?'?':'&')+'lang='+l+x);});
 var g=d.getElementById('lg');if(g)g.textContent=l==='en'?'ES':'EN';}
 var g=d.getElementById('lg');if(g)g.onclick=function(){var n=L==='en'?'es':'en';try{localStorage.setItem('tv_lang',n)}catch(e){}ap(n);};ap(L);})();</script>
+<script src="/asistente/asistente.js" defer></script>
 </body></html>
