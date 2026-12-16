@@ -218,8 +218,9 @@ def main():
         with open(os.path.join(out, f"{s['id']}.html"), "w", encoding="utf-8") as f:
             f.write(song_page(s, free_ids, others))
 
-    cards = "".join(f'<a href="{E(s["id"])}.html"><b>{E(s["title"]["es"])}</b> · <span class="muted">{E(s["title"]["en"])}</span>{"" if s["id"] in free_ids else " <small>· PRO</small>"}<br>'
-                    f'<small>{E(s.get("genre_name", {}).get("es", ""))} · {s["bpm"]} BPM · {E(s["date"])}</small></a>' for s in allsongs)
+    # en inglés: título en inglés delante y género en inglés (el visitante de EE. UU. no ve «Balada» ni «Urbano latino»)
+    cards = "".join(f'<a href="{E(s["id"])}.html"><b data-en="{E(s["title"]["en"])}">{E(s["title"]["es"])}</b> · <span class="muted" data-en="{E(s["title"]["es"])}">{E(s["title"]["en"])}</span>{"" if s["id"] in free_ids else " <small>· PRO</small>"}<br>'
+                    f'<small data-en="{E(s.get("genre_name", {}).get("en", "") or s.get("genre_name", {}).get("es", ""))} · {s["bpm"]} BPM · {E(s["date"])}">{E(s.get("genre_name", {}).get("es", ""))} · {s["bpm"]} BPM · {E(s["date"])}</small></a>' for s in allsongs)
     body = (f'<span class="tag" data-en="Catalogue">Catálogo</span><h1 data-enh="Original songs &lt;span class=&quot;grad&quot;&gt;to sing&lt;/span&gt;">Canciones originales <span class="grad">para cantar</span></h1>'
             f'<p class="muted" style="max-width:820px" data-en="{len(allsongs)} original songs with full lyrics, new every day. The songs of the last {FREE_DAYS} days are free; with PRO you sing all of them. Tune your voice and download your video for social media.">'
             f'{len(allsongs)} canciones originales con letra completa, nuevas cada día. Las de los últimos {FREE_DAYS} días son gratis; con PRO las cantas todas. '
