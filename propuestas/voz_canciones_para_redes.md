@@ -1,8 +1,17 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-15
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Marea de cristal** (Dance, 122 BPM)
+  - ES: «Marea de cristal»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Neon Echo": an original Dance track at 122 BPM to sing over and post without copyright worries.
+- **Eco en calma** (Lo-fi, 82 BPM)
+  - ES: «Eco en calma»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Electric Heartbeat": an original Lo-fi track at 82 BPM to sing over and post without copyright worries.
+- **Ciudad dorada** (Dance, 123 BPM)
+  - ES: «Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Burning City": an original Dance track at 123 BPM to sing over and post without copyright worries.
 - **Estrella de verano** (Dance, 124 BPM)
   - ES: «Estrella de verano»: cancion original de Dance a 124 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Endless Heartbeat": an original Dance track at 124 BPM to sing over and post without copyright worries.
@@ -30,15 +39,6 @@
 - **Marea salvaje** (Balada, 71 BPM)
   - ES: «Marea salvaje»: cancion original de Balada a 71 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Endless Glow": an original Ballad track at 71 BPM to sing over and post without copyright worries.
-- **Lluvia en calma** (Urbano latino, 94 BPM)
-  - ES: «Lluvia en calma»: cancion original de Urbano latino a 94 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Fearless Voice": an original Latin urban track at 94 BPM to sing over and post without copyright worries.
-- **Neón salvaje** (Urbano latino, 93 BPM)
-  - ES: «Neón salvaje»: cancion original de Urbano latino a 93 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Bright Horizon": an original Latin urban track at 93 BPM to sing over and post without copyright worries.
-- **Marea en mi voz** (Lo-fi, 86 BPM)
-  - ES: «Marea en mi voz»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Fearless Tide": an original Lo-fi track at 86 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

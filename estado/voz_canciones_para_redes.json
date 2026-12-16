@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Marea de cristal",
+    "en": "Neon Echo",
+    "genero": "Dance",
+    "bpm": 122,
+    "texto_es": "«Marea de cristal»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Neon Echo\": an original Dance track at 122 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Eco en calma",
+    "en": "Electric Heartbeat",
+    "genero": "Lo-fi",
+    "bpm": 82,
+    "texto_es": "«Eco en calma»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Electric Heartbeat\": an original Lo-fi track at 82 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Ciudad dorada",
+    "en": "Burning City",
+    "genero": "Dance",
+    "bpm": 123,
+    "texto_es": "«Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Burning City\": an original Dance track at 123 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Estrella de verano",
     "en": "Endless Heartbeat",
@@ -75,30 +99,6 @@
     "bpm": 71,
     "texto_es": "«Marea salvaje»: cancion original de Balada a 71 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Endless Glow\": an original Ballad track at 71 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Lluvia en calma",
-    "en": "Fearless Voice",
-    "genero": "Urbano latino",
-    "bpm": 94,
-    "texto_es": "«Lluvia en calma»: cancion original de Urbano latino a 94 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Fearless Voice\": an original Latin urban track at 94 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Neón salvaje",
-    "en": "Bright Horizon",
-    "genero": "Urbano latino",
-    "bpm": 93,
-    "texto_es": "«Neón salvaje»: cancion original de Urbano latino a 93 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Bright Horizon\": an original Latin urban track at 93 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Marea en mi voz",
-    "en": "Fearless Tide",
-    "genero": "Lo-fi",
-    "bpm": 86,
-    "texto_es": "«Marea en mi voz»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Fearless Tide\": an original Lo-fi track at 86 BPM to sing over and post without copyright worries."
    }
   ]
  }

@@ -1,21 +1,21 @@
 {
  "motor": "datos_tendencia_kpi",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "dias": 7,
+  "dias": 8,
   "filas": [
    [
     "canciones_creadas_hoy_lote",
-    66,
-    15,
-    15
+    69,
+    18,
+    18
    ],
    [
     "paginas_en_sitemap",
-    1069,
-    18,
-    18
+    1072,
+    21,
+    21
    ],
    [
     "suscriptores_pro_detectados",
@@ -31,9 +31,9 @@
    ],
    [
     "paginas_publicadas",
-    1112,
-    18,
-    18
+    1115,
+    21,
+    21
    ]
   ],
   "parados_5_dias": [

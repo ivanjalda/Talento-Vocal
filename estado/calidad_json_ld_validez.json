@@ -1,9 +1,9 @@
 {
  "motor": "calidad_json_ld_validez",
  "firma": "— Afinador, Calidad tecnica de SingVoz",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "bloques": 1157,
+  "bloques": 1304,
   "json_invalido": 0,
   "sin_tipo": 0,
   "tipo_repetido": 0,

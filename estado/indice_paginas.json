@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-15",
- "total": 1112,
+ "actualizado": "2026-12-16",
+ "total": 1115,
  "vistas": {
   "canciones-genero/balada/index.html": "2026-12-09",
   "canciones-genero/dance/index.html": "2026-12-09",
@@ -1113,7 +1113,10 @@
   "canciones/20261214-3.html": "2026-12-15",
   "canciones/20261215-1.html": "2026-12-15",
   "canciones/20261215-2.html": "2026-12-15",
-  "canciones/20261215-3.html": "2026-12-15"
+  "canciones/20261215-3.html": "2026-12-15",
+  "canciones/20261216-1.html": "2026-12-16",
+  "canciones/20261216-2.html": "2026-12-16",
+  "canciones/20261216-3.html": "2026-12-16"
  },
  "hash": {
   "canciones-genero/balada/index.html": "6dcedf91",
@@ -1186,16 +1189,19 @@
   "canciones/20261212-1.html": "6843ea55",
   "canciones/20261212-2.html": "5fbac31f",
   "canciones/20261212-3.html": "840adaa2",
-  "canciones/20261213-1.html": "e6475801",
-  "canciones/20261213-2.html": "cf940b97",
-  "canciones/20261213-3.html": "ad1bb618",
-  "canciones/20261214-1.html": "f13ccb08",
-  "canciones/20261214-2.html": "2ccf62d9",
-  "canciones/20261214-3.html": "1c9712a6",
-  "canciones/20261215-1.html": "bb3175a0",
-  "canciones/20261215-2.html": "14471f29",
-  "canciones/20261215-3.html": "df2de4fb",
-  "canciones/index.html": "28680eef",
+  "canciones/20261213-1.html": "1f56fa70",
+  "canciones/20261213-2.html": "227aedf4",
+  "canciones/20261213-3.html": "b032fa93",
+  "canciones/20261214-1.html": "9c23651b",
+  "canciones/20261214-2.html": "08d77415",
+  "canciones/20261214-3.html": "4a67ed8a",
+  "canciones/20261215-1.html": "1beeab37",
+  "canciones/20261215-2.html": "8a99684f",
+  "canciones/20261215-3.html": "fc6216af",
+  "canciones/20261216-1.html": "1b4e2e3e",
+  "canciones/20261216-2.html": "2beb2c4d",
+  "canciones/20261216-3.html": "a0d2be82",
+  "canciones/index.html": "7e2dc450",
   "canciones/lib-0001.html": "b2c1156a",
   "canciones/lib-0002.html": "6bc9f4f8",
   "canciones/lib-0003.html": "3e4c1e38",
@@ -2230,12 +2236,9 @@
   "songs/theme-summer/index.html": "e5610505"
  },
  "nuevas_hoy": [
-  "canciones/20261214-1.html",
-  "canciones/20261214-2.html",
-  "canciones/20261214-3.html",
-  "canciones/20261215-1.html",
-  "canciones/20261215-2.html",
-  "canciones/20261215-3.html"
+  "canciones/20261216-1.html",
+  "canciones/20261216-2.html",
+  "canciones/20261216-3.html"
  ],
  "borradas_hoy": [],
  "nuevas_7d": [
@@ -2256,6 +2259,9 @@
   "canciones/20261214-3.html",
   "canciones/20261215-1.html",
   "canciones/20261215-2.html",
-  "canciones/20261215-3.html"
+  "canciones/20261215-3.html",
+  "canciones/20261216-1.html",
+  "canciones/20261216-2.html",
+  "canciones/20261216-3.html"
  ]
 }

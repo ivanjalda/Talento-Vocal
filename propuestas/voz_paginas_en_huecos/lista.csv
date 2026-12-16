@@ -1,4 +1,7 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261216-3,Neon Echo,Dance,122,songs/neon-echo.html,canciones/20261216-3.html
+20261216-2,Electric Heartbeat,Lo-fi,82,songs/electric-heartbeat.html,canciones/20261216-2.html
+20261216-1,Burning City,Dance,123,songs/burning-city.html,canciones/20261216-1.html
 20261215-3,Endless Heartbeat,Dance,124,songs/endless-heartbeat.html,canciones/20261215-3.html
 20261215-2,Midnight Light,Latin urban,97,songs/midnight-light.html,canciones/20261215-2.html
 20261215-1,Neon Star,Ballad,75,songs/neon-star.html,canciones/20261215-1.html
@@ -659,7 +662,7 @@ lib-0615,Crystal Wind,Dance,125,songs/crystal-wind.html,canciones/lib-0615.html
 lib-0616,Rising Paradise,Latin urban,97,songs/rising-paradise.html,canciones/lib-0616.html
 lib-0617,Fearless Silence,R&B,68,songs/fearless-silence.html,canciones/lib-0617.html
 lib-0618,Neon Ocean,Lo-fi,80,songs/neon-ocean.html,canciones/lib-0618.html
-lib-0619,Burning City,Pop,114,songs/burning-city.html,canciones/lib-0619.html
+lib-0619,Burning City,Pop,114,songs/burning-city-2.html,canciones/lib-0619.html
 lib-0620,Golden Reflection,R&B,72,songs/golden-reflection.html,canciones/lib-0620.html
 lib-0621,Winter Signal,R&B,78,songs/winter-signal.html,canciones/lib-0621.html
 lib-0622,Northern Heartbeat,R&B,66,songs/northern-heartbeat.html,canciones/lib-0622.html
@@ -914,7 +917,7 @@ lib-0870,Secret Silence,Ballad,76,songs/secret-silence.html,canciones/lib-0870.h
 lib-0871,Crystal Voice,R&B,66,songs/crystal-voice.html,canciones/lib-0871.html
 lib-0872,Electric Rhythm,R&B,75,songs/electric-rhythm.html,canciones/lib-0872.html
 lib-0873,Crystal Song,Dance,126,songs/crystal-song.html,canciones/lib-0873.html
-lib-0874,Neon Echo,Lo-fi,85,songs/neon-echo.html,canciones/lib-0874.html
+lib-0874,Neon Echo,Lo-fi,85,songs/neon-echo-2.html,canciones/lib-0874.html
 lib-0875,Broken Satellite,Latin urban,95,songs/broken-satellite.html,canciones/lib-0875.html
 lib-0876,Sacred Silence,Lo-fi,73,songs/sacred-silence.html,canciones/lib-0876.html
 lib-0877,Midnight Promise,Ballad,76,songs/midnight-promise.html,canciones/lib-0877.html

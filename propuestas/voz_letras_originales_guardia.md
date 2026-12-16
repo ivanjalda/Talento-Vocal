@@ -1,9 +1,9 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-15
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-16
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas de cancion revisadas: 1093. Catalogo con datos: 1066 canciones.
+Paginas de cancion revisadas: 1096. Catalogo con datos: 1069 canciones.
 
 - Enlaces a webs de letras de terceros: 0
 - Marcas de version/homenaje/estilo de otro artista: 0
@@ -19,17 +19,17 @@ Regla: solo letra y musica propias; nunca se copian letras ni melodias de tercer
 | abrazo mis imperfecciones | 58 |
 | nadie me dice por dónde pisar | 73 |
 | huele a sal y a crema de sol | 50 |
-| me miro al espejo sin miedo | 55 |
+| me miro al espejo sin miedo | 56 |
 | recorrí mil carreteras | 62 |
 | mi madre en la ventana | 65 |
 | dejé en la puerta todo lo que pesa | 66 |
 | luces de neón en el asfalto | 53 |
 | un bar pequeño en la esquina | 71 |
-| huele a pan recién hecho | 52 |
+| huele a pan recién hecho | 53 |
 | desde la azotea se ve todo | 63 |
 | bailamos descalzos sobre la arena | 50 |
 | guardé en un cajón los errores | 48 |
-| rompí las cadenas que yo mismo até | 58 |
+| rompí las cadenas que yo mismo até | 59 |
 | me equivoqué lo sé muy bien | 60 |
 
 — Licencia, Legal y derechos de SingVoz

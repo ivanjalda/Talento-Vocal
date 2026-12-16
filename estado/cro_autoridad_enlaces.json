@@ -1,107 +1,107 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "top": [
    [
     "index.html",
-    136.98
+    137.35
    ],
    [
     "legal.html",
-    89.37
+    89.61
    ],
    [
     "canciones/index.html",
-    72.73
+    72.93
    ],
    [
     "guides/index.html",
-    30.79
+    30.87
    ],
    [
     "guias/index.html",
-    27.48
+    27.55
    ],
    [
     "canciones-genero/index.html",
-    21.04
+    21.1
    ],
    [
     "songs/index.html",
-    21.04
+    21.1
    ],
    [
     "guides/how-to-sing-better.html",
-    9.9
+    9.92
    ],
    [
     "guides/vocal-range-test.html",
-    9.9
+    9.92
    ],
    [
     "en/index.html",
-    9.09
+    9.11
    ],
    [
     "guides/free-online-autotune.html",
-    7.52
+    7.54
    ],
    [
     "guides/free-online-karaoke.html",
-    7.52
+    7.54
    ],
    [
     "guides/how-to-send-a-demo-to-a-record-label.html",
-    7.52
+    7.54
    ],
    [
     "guides/royalty-free-songs-for-tiktok.html",
-    7.52
+    7.54
    ],
    [
     "guides/voice-type-test.html",
-    7.52
+    7.54
    ],
    [
     "guias/como-cantar-mejor.html",
-    6.59
+    6.6
    ],
    [
     "guias/prueba-rango-vocal.html",
-    6.59
+    6.6
    ],
    [
     "guias/autotune-gratis-online.html",
-    6.4
+    6.42
    ],
    [
     "guias/canciones-sin-copyright-para-tiktok.html",
-    6.4
+    6.42
    ],
    [
     "guias/como-enviar-maqueta-discografica.html",
-    6.4
+    6.42
    ],
    [
     "guias/karaoke-gratis-online.html",
-    6.4
+    6.42
    ],
    [
     "guias/que-tipo-de-voz-tengo.html",
-    6.4
+    6.42
    ],
    [
-    "songs/ballad/index.html",
+    "canciones-genero/balada/index.html",
     1.63
    ],
    [
-    "songs/dance/index.html",
+    "canciones-genero/dance/index.html",
     1.63
    ],
    [
-    "songs/latin-urban/index.html",
+    "canciones-genero/lo-fi/index.html",
     1.63
    ]
   ],

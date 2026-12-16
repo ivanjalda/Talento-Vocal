@@ -1,6 +1,6 @@
 # Ideas de YouTube Shorts (borradores)
 
-> Motor `soc_shorts` · SingVoz · 2026-12-09
+> Motor `soc_shorts` · SingVoz · 2026-12-16
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -9,7 +9,7 @@
   **Descripcion:** Aviso legal, términos de uso, suscripción PRO, privacidad y cookies de SingVoz, propiedad de Community16 LLC. https://singvoz.com/legal.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Canciones originales para cantar gratis | SingVoz
-  **Descripcion:** Catálogo de 1048 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts. https://singvoz.com/canciones/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+  **Descripcion:** Catálogo de 1069 canciones originales para cantar, afinar tu voz y crear vídeos para TikTok, Reels y Shorts. https://singvoz.com/canciones/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Guías de canto | SingVoz
   **Descripcion:** Guías gratis de SingVoz: mide tu rango vocal, descubre tu tipo de voz, canta karaoke con letra, afina tu voz y envía tu maqueta. https://singvoz.com/guias/?utm_source=youtube&utm_medium=social&utm_campaign=shorts

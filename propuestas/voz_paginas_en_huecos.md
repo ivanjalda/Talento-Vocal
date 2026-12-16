@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-15
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1066. Paginas en ingles de cancion existentes: 13. Pendientes: 1066.
+Canciones del catalogo: 1069. Paginas en ingles de cancion existentes: 13. Pendientes: 1069.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261216-3 | Neon Echo | Dance | 122 | songs/neon-echo.html |
+| 20261216-2 | Electric Heartbeat | Lo-fi | 82 | songs/electric-heartbeat.html |
+| 20261216-1 | Burning City | Dance | 123 | songs/burning-city.html |
 | 20261215-3 | Endless Heartbeat | Dance | 124 | songs/endless-heartbeat.html |
 | 20261215-2 | Midnight Light | Latin urban | 97 | songs/midnight-light.html |
 | 20261215-1 | Neon Star | Ballad | 75 | songs/neon-star.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261206-3 | Quiet Rain | Pop | 108 | songs/quiet-rain.html |
 | 20261206-2 | Midnight Tide | Dance | 126 | songs/midnight-tide.html |
 | 20261206-1 | Quiet Star | Dance | 122 | songs/quiet-star.html |
-| 20261205-3 | Golden Glow | Lo-fi | 73 | songs/golden-glow.html |
-| 20261205-2 | Golden Star | Pop | 107 | songs/golden-star.html |
-| 20261205-1 | Northern Star | Latin urban | 96 | songs/northern-star.html |
 
 — Estudio, Especialista en canciones de SingVoz
