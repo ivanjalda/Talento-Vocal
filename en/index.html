@@ -381,14 +381,14 @@ footer a:hover{color:var(--text)}
         <button class="btn ghost" id="installBtn" style="display:none" data-i18n="d.install">📲 Install app</button>
       </div>
       <small class="trynote" data-i18n="try.note">Free · no sign-up · 15 seconds · opens your mic right away</small>
-      <div class="want"><b data-i18n="want.q">What do you want?</b><a href="#coach" data-i18n="want.a">🎯 Sing better</a><a href="#studio" data-i18n="want.b">🎚️ Tune my voice</a><a href="#songs" data-i18n="want.c">🎵 Create my song</a></div>
-      <div class="heardemo"><button class="btn ghost" id="heroListen" type="button" data-i18n="hd.play">▶ Listen to today's song</button><small data-i18n="hd.note">Original song made automatically by SingVoz · free</small></div>
       <div class="offer" id="heroOffer">
         <div><b data-i18n="of.free">Free forever</b><small data-i18n="of.freeS">Scanner, karaoke, DJ and vocal coach</small></div>
         <div class="pro"><b><span data-i18n="of.pro">PRO</span> · <span class="op">2,99 €</span><span data-i18n="plan.month"> / month</span></b><small data-i18n="of.proS">1000+ songs, full-length songs and clean downloads</small></div>
         <a class="btn primary" href="#planes" data-pro-cta data-i18n="of.cta">⭐ Go PRO</a>
         <span class="note" data-i18n="of.note">Secure payment with Stripe · Billed in euros (€2.99), your bank converts it · Cancel any time</span>
       </div>
+      <div class="want"><b data-i18n="want.q">What do you want?</b><a href="#coach" data-i18n="want.a">🎯 Sing better</a><a href="#studio" data-i18n="want.b">🎚️ Tune my voice</a><a href="#songs" data-i18n="want.c">🎵 Create my song</a><a href="/guides/learn-to-sing-in-2027.html" data-i18n="want.d" data-i18n-href="want.d.href">🎆 Learn to sing in 2027</a></div>
+      <div class="heardemo"><button class="btn ghost" id="heroListen" type="button" data-i18n="hd.play">▶ Listen to today's song</button><small data-i18n="hd.note">Original song made automatically by SingVoz · free</small></div>
       <div class="daily" id="daily" style="display:none"><span class="dl-k" data-i18n="dl.k">Today on SingVoz</span><a id="dlSong" href="#songs" aria-label="Today's song"></a><span class="dl-tip" id="dlTip"></span><span class="dl-tip" id="dlCh"></span></div>
       <div class="stats">
         <div class="stat"><b id="stSongs">—</b><small data-i18n="hero.s1">original songs in the catalogue</small></div>
@@ -876,7 +876,7 @@ const I18N = {
   "nav.scan":"Escáner vocal","nav.songs":"Canciones","nav.studio":"Estudio","nav.lib":"Mis creaciones","nav.rank":"Ranking","nav.plans":"Planes","nav.faq":"Ayuda",
   "hero.eyebrow":"Estudio vocal en tu móvil","hero.t1":"Descubre el","hero.t2":"ADN de tu voz.",
   "hero.lead":"Canta 15 segundos y conoce tu tipo de voz, tu afinación, tu rango y tu puntuación de potencial. Después canta sobre canciones originales libres de derechos y descarga tu pista afinada y mezclada, en audio o en vídeo, lista para TikTok, Reels y Shorts.",
-  "hero.cta":"🎙️ Prueba el escáner ahora","hero.cta2":"Ver canciones del día","try.note":"Gratis · sin registro · 15 segundos · abre el micrófono al momento","want.q":"¿Qué quieres?","want.a":"🎯 Cantar mejor","want.b":"🎚️ Afinar mi voz","want.c":"🎵 Crear mi canción","hd.play":"▶ Escucha la canción de hoy","hd.stop":"■ Parar","hd.note":"Canción original creada automáticamente por SingVoz · gratis","hero.s1":"canciones originales en catálogo","hero.s2":"nuevas hoy","hero.s3":"voces en el ranking","hero.s3b":"para conocer tu tipo de voz, gratis","hero.s4":"privado: tu voz se queda en tu móvil",
+  "hero.cta":"🎙️ Prueba el escáner ahora","hero.cta2":"Ver canciones del día","try.note":"Gratis · sin registro · 15 segundos · abre el micrófono al momento","want.q":"¿Qué quieres?","want.a":"🎯 Cantar mejor","want.b":"🎚️ Afinar mi voz","want.c":"🎵 Crear mi canción","want.d":"🎆 Aprender a cantar en 2027","want.d.href":"/guias/aprender-a-cantar-en-2027.html","hd.play":"▶ Escucha la canción de hoy","hd.stop":"■ Parar","hd.note":"Canción original creada automáticamente por SingVoz · gratis","hero.s1":"canciones originales en catálogo","hero.s2":"nuevas hoy","hero.s3":"voces en el ranking","hero.s3b":"para conocer tu tipo de voz, gratis","hero.s4":"privado: tu voz se queda en tu móvil",
   "scan.tag":"Módulo 1 · Detector de talento","scan.title":"Escáner de potencial vocal","scan.sub":"Mide tu frecuencia fundamental, la estabilidad de tu afinación, tu rango y la pureza de tus armónicos. Todo se calcula dentro de tu móvil.",
   "scan.note":"Nota","scan.freq":"Frecuencia","scan.tune":"Afinación","scan.st1":"1 · Nota cómoda","scan.st2":"2 · Sube a lo más agudo","scan.st3":"3 · Baja a lo más grave",
   "scan.hint":"Pulsa el botón rojo, canta una nota cómoda y mantenla, luego sube poco a poco hasta tu nota más aguda y baja hasta la más grave. Mejor en un sitio silencioso.",
@@ -966,7 +966,7 @@ const I18N = {
   "nav.scan":"Vocal scan","nav.songs":"Songs","nav.studio":"Studio","nav.lib":"My creations","nav.rank":"Ranking","nav.plans":"Plans","nav.faq":"Help",
   "hero.eyebrow":"Vocal studio on your phone","hero.t1":"Discover your","hero.t2":"vocal DNA.",
   "hero.lead":"Sing for 15 seconds and find out your voice type, pitch accuracy, range and potential score. Then sing over original royalty-free songs and download your tuned, mixed track as audio or video, ready for TikTok, Reels and Shorts.",
-  "hero.cta":"🎙️ Try the scanner now","hero.cta2":"See today's songs","try.note":"Free · no sign-up · 15 seconds · opens your mic right away","want.q":"What do you want?","want.a":"🎯 Sing better","want.b":"🎚️ Tune my voice","want.c":"🎵 Create my song","hd.play":"▶ Listen to today's song","hd.stop":"■ Stop","hd.note":"Original song made automatically by SingVoz · free","hero.s1":"original songs in the catalogue","hero.s2":"new today","hero.s3":"voices in the ranking","hero.s3b":"to find your voice type, free","hero.s4":"private: your voice stays on your phone",
+  "hero.cta":"🎙️ Try the scanner now","hero.cta2":"See today's songs","try.note":"Free · no sign-up · 15 seconds · opens your mic right away","want.q":"What do you want?","want.a":"🎯 Sing better","want.b":"🎚️ Tune my voice","want.c":"🎵 Create my song","want.d":"🎆 Learn to sing in 2027","want.d.href":"/guides/learn-to-sing-in-2027.html","hd.play":"▶ Listen to today's song","hd.stop":"■ Stop","hd.note":"Original song made automatically by SingVoz · free","hero.s1":"original songs in the catalogue","hero.s2":"new today","hero.s3":"voices in the ranking","hero.s3b":"to find your voice type, free","hero.s4":"private: your voice stays on your phone",
   "scan.tag":"Module 1 · Talent detector","scan.title":"Vocal potential scanner","scan.sub":"It measures your fundamental frequency, pitch stability, range and harmonic purity. Everything is calculated on your phone.",
   "scan.note":"Note","scan.freq":"Frequency","scan.tune":"Tuning","scan.st1":"1 · Comfortable note","scan.st2":"2 · Go up to your highest","scan.st3":"3 · Go down to your lowest",
   "scan.hint":"Tap the red button, sing a comfortable note and hold it, then slide slowly up to your highest note and down to your lowest. A quiet room works best.",
@@ -1063,6 +1063,7 @@ function toast(msg){ const el = $("#toast"); el.textContent = msg; el.classList.
 function applyLang(l){
   LANG = l; document.documentElement.lang = l;
   $$("[data-i18n]").forEach(el => { const k = el.dataset.i18n; if(I18N[l][k]) el.textContent = I18N[l][k]; });
+  $$("[data-i18n-href]").forEach(el => { el.setAttribute("href", t(el.dataset.i18nHref)); });
   $$("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); if (el.hasAttribute("aria-label")) el.setAttribute("aria-label", el.placeholder); });
   $$(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === l));
   document.title = l === "es" ? "SingVoz · Descubre el ADN de tu voz" : "SingVoz · Discover your vocal DNA";
