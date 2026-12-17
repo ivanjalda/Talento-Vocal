@@ -1,4 +1,7 @@
 id,titulo_en,genero_en,bpm,pagina_en_propuesta,pagina_es_actual
+20261217-3,Neon Glow,Lo-fi,79,songs/neon-glow.html,canciones/20261217-3.html
+20261217-2,Wild Star,Latin urban,89,songs/wild-star.html,canciones/20261217-2.html
+20261217-1,Golden Tide,Lo-fi,81,songs/golden-tide.html,canciones/20261217-1.html
 20261216-3,Neon Echo,Dance,122,songs/neon-echo.html,canciones/20261216-3.html
 20261216-2,Electric Heartbeat,Lo-fi,82,songs/electric-heartbeat.html,canciones/20261216-2.html
 20261216-1,Burning City,Dance,123,songs/burning-city.html,canciones/20261216-1.html
@@ -882,7 +885,7 @@ lib-0835,Crystal Border,Latin urban,88,songs/crystal-border.html,canciones/lib-0
 lib-0836,Sweet Sunrise,Latin urban,94,songs/sweet-sunrise.html,canciones/lib-0836.html
 lib-0837,Sweet Satellite,Lo-fi,82,songs/sweet-satellite.html,canciones/lib-0837.html
 lib-0838,Neon Satellite,Ballad,71,songs/neon-satellite.html,canciones/lib-0838.html
-lib-0839,Golden Tide,Latin urban,98,songs/golden-tide.html,canciones/lib-0839.html
+lib-0839,Golden Tide,Latin urban,98,songs/golden-tide-2.html,canciones/lib-0839.html
 lib-0840,Bright Song,Dance,119,songs/bright-song.html,canciones/lib-0840.html
 lib-0841,Wildfire Lights,R&B,80,songs/wildfire-lights.html,canciones/lib-0841.html
 lib-0842,Sacred Sky,Lo-fi,81,songs/sacred-sky.html,canciones/lib-0842.html

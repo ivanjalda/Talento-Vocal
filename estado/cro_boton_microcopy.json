@@ -1,9 +1,9 @@
 {
  "motor": "cro_boton_microcopy",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "botones_distintos": 183,
+  "botones_distintos": 189,
   "genericos": [
    [
     "Send",
@@ -25,10 +25,20 @@
    [
     "🎙️ Empieza con el escáner de voz gratis",
     "es",
+    2
+   ],
+   [
+    "⭐ Mira qué añade PRO · 2,99 €/mes",
+    "es",
     1
    ],
    [
     "🎙️ Start with the free voice scanner",
+    "en",
+    2
+   ],
+   [
+    "⭐ See what PRO adds · €2.99/month",
     "en",
     1
    ]

@@ -1,7 +1,7 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "hashtags": {
    "es": [
@@ -25,18 +25,18 @@
     "#songs",
     "#original",
     "#voice",
+    "#vocal",
     "#singers",
     "#titles",
     "#first",
     "#lines",
-    "#vocal",
+    "#singing",
     "#range",
     "#karaoke",
     "#singvoz",
-    "#singing",
-    "#lyrics",
     "#browser",
-    "#record"
+    "#lyrics",
+    "#minute"
    ]
   }
  }

@@ -1,13 +1,14 @@
 {
  "motor": "voz_licencias_creadores",
  "firma": "— Licencia, Legal y derechos de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas_con_claim": 20,
-  "sin_condiciones": 14,
+  "paginas_con_claim": 22,
+  "sin_condiciones": 16,
   "ejemplos": [
    "guias/aprender-a-cantar-en-2027.html",
    "guias/autotune-gratis-online.html",
+   "guias/chuleta-consejos-de-canto.html",
    "guias/como-cantar-mejor.html",
    "guias/como-enviar-maqueta-discografica.html",
    "guias/karaoke-gratis-online.html",
@@ -18,6 +19,7 @@
    "guides/how-to-send-a-demo-to-a-record-label.html",
    "guides/how-to-sing-better.html",
    "guides/learn-to-sing-in-2027.html",
+   "guides/singing-tips-cheat-sheet.html",
    "guides/vocal-range-test.html",
    "guides/voice-type-test.html"
   ]

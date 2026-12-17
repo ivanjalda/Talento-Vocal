@@ -1,9 +1,9 @@
 {
  "motor": "datos_competencia_precios",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "resultado": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-17",
   "resultados": [
    {
     "competidor": "Smule",
@@ -15,7 +15,10 @@
     "competidor": "BandLab",
     "url": "https://www.bandlab.com/membership",
     "estado": "leido",
-    "precios": []
+    "precios": [
+     "$1",
+     "$0"
+    ]
    },
    {
     "competidor": "Moises",

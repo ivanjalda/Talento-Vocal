@@ -1,14 +1,14 @@
 {
  "motor": "soc_series_contenido",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "series": [
    {
     "serie": "Serie «Canciones»",
     "dia": "lunes",
     "formato": "video vertical 20 s",
-    "origen": "1070 paginas en /canciones/",
+    "origen": "1073 paginas en /canciones/",
     "pagina_ejemplo": "canciones/20261126-1.html",
     "gancho": "Estrella dorada · Crystal Heartbeat: lo esencial en 30 segundos"
    },
@@ -32,7 +32,7 @@
     "serie": "Serie «Guias»",
     "dia": "domingo",
     "formato": "short 30 s",
-    "origen": "9 paginas en /guias/",
+    "origen": "10 paginas en /guias/",
     "pagina_ejemplo": "guias/aprender-a-cantar-en-2027.html",
     "gancho": "Aprender a cantar en 2027 (paso a paso, sin rodeos)"
    },
@@ -40,7 +40,7 @@
     "serie": "Serie «Guides»",
     "dia": "martes",
     "formato": "mensaje de canal",
-    "origen": "9 paginas en /guides/",
+    "origen": "10 paginas en /guides/",
     "pagina_ejemplo": "guides/free-online-autotune.html",
     "gancho": "Antes de decidir, mira esto: Free online auto-tune for your voice"
    }

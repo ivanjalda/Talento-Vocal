@@ -1,6 +1,6 @@
 # Campanas por fechas clave
 
-> Motor `mail_estacional_campanas` · SingVoz · 2026-12-16
+> Motor `mail_estacional_campanas` · SingVoz · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ### Despues de Navidad: nuevos objetivos de ano [es] · enviar el 2026-12-23

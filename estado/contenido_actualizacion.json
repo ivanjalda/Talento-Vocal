@@ -1,57 +1,57 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Letra, Editora de guias y canciones de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "revisadas": 43,
+  "revisadas": 45,
   "mas_antiguas": [
    [
     "legal.html",
-    0
+    1
    ],
    [
     "canciones-genero/tema-libertad/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/tema-amor-propio/index.html",
-    0
+    1
    ],
    [
     "songs/theme-self-love/index.html",
-    0
+    1
    ],
    [
     "songs/theme-coming-home/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/tema-volver-a-casa/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/pop/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/rnb/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/tema-noche-en-la-ciudad/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/urbano-latino/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/tema-verano/index.html",
-    0
+    1
    ],
    [
     "canciones-genero/balada/index.html",
-    0
+    1
    ]
   ]
  }

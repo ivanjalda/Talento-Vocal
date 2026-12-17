@@ -1,21 +1,15 @@
 {
  "motor": "calidad_a11y_basica",
  "firma": "— Afinador, Calidad tecnica de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas": 1117,
+  "paginas": 1122,
   "problemas": {
-   "sin_enlace_de_salto": 1117,
-   "campo_sin_etiqueta": 18,
+   "sin_enlace_de_salto": 1122,
    "salto_de_encabezados": 2,
    "h1_no_unico": 3
   },
   "ejemplos": {
-   "campo_sin_etiqueta": [
-    "en/index.html",
-    "en/index.html",
-    "en/index.html"
-   ],
    "salto_de_encabezados": [
     "en/index.html",
     "index.html"

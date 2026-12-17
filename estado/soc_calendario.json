@@ -1,12 +1,12 @@
 {
  "motor": "soc_calendario",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "entradas": 30,
   "calendario": [
    {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "canal": "tiktok",
     "idioma": "es",
     "tema": "Textos legales · SingVoz",
@@ -17,7 +17,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "canal": "instagram",
     "idioma": "en",
     "tema": "Original songs to sing by genre and theme",
@@ -28,7 +28,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Canciones originales de Pop para cantar",
@@ -39,7 +39,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "Original Dance songs to sing",
@@ -50,7 +50,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "canal": "facebook",
     "idioma": "es",
     "tema": "Neón de neón · Canción original para cantar",
@@ -61,7 +61,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
@@ -72,7 +72,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "canal": "tiktok",
     "idioma": "es",
     "tema": "Fuego del sur · Canción original para cantar",
@@ -83,18 +83,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "canal": "instagram",
     "idioma": "en",
-    "tema": "Original songs about self-love to sing",
-    "gancho": "If this is you, read: Original songs about self-love to sing",
+    "tema": "Original songs to sing by genre and theme",
+    "gancho": "If this is you, read: Original songs to sing by genre and theme",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://singvoz.com/songs/theme-self-love/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Viento de medianoche · Canción original para cantar",
@@ -105,18 +105,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "canal": "pinterest",
     "idioma": "en",
-    "tema": "Original Ballad songs to sing",
-    "gancho": "Original Ballad songs to sing: the 30-second version",
+    "tema": "Original Dance songs to sing",
+    "gancho": "Original Dance songs to sing: the 30-second version",
     "formato": "pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres",
-    "enlace": "https://singvoz.com/songs/ballad/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://singvoz.com/songs/dance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "canal": "facebook",
     "idioma": "es",
     "tema": "Aurora de terciopelo · Canción original para cantar",
@@ -127,18 +127,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "canal": "telegram",
     "idioma": "en",
-    "tema": "Free Online Karaoke with Lyrics",
-    "gancho": "What most people never explain: Free Online Karaoke with Lyrics",
+    "tema": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
+    "gancho": "What most people never explain: Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
     "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://singvoz.com/guides/free-online-karaoke.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "canal": "tiktok",
     "idioma": "es",
     "tema": "Guías de canto: rango vocal, tipo de voz, karaoke y más",
@@ -149,40 +149,40 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "canal": "instagram",
     "idioma": "en",
-    "tema": "Original songs about coming home to sing",
-    "gancho": "Before you decide, check this: Original songs about coming home to sing",
+    "tema": "Original songs to sing by genre and theme",
+    "gancho": "Before you decide, check this: Original songs to sing by genre and theme",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://singvoz.com/songs/theme-coming-home/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
-    "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
-    "estado": "borrador"
-   },
-   {
-    "fecha": "2026-12-31",
-    "canal": "youtube_shorts",
-    "idioma": "es",
-    "tema": "Canciones originales de Urbano latino para cantar",
-    "gancho": "Si te pasa esto, lee: Canciones originales de Urbano latino para cantar",
-    "formato": "short vertical de menos de 45 s con titulo claro y logo",
-    "enlace": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-01",
-    "canal": "pinterest",
-    "idioma": "en",
-    "tema": "Original songs about city night to sing",
-    "gancho": "If this is you, read: Original songs about city night to sing",
-    "formato": "pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres",
-    "enlace": "https://singvoz.com/songs/theme-city-night/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+    "canal": "youtube_shorts",
+    "idioma": "es",
+    "tema": "Canciones originales de Urbano latino para cantar",
+    "gancho": "Si te pasa esto, lee: Canciones originales de Urbano latino para cantar",
+    "formato": "short vertical de menos de 45 s con titulo claro y logo",
+    "enlace": "https://singvoz.com/canciones-genero/urbano-latino/?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
     "fecha": "2027-01-02",
+    "canal": "pinterest",
+    "idioma": "en",
+    "tema": "Original Dance songs to sing",
+    "gancho": "If this is you, read: Original Dance songs to sing",
+    "formato": "pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres",
+    "enlace": "https://singvoz.com/songs/dance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+    "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
+    "estado": "borrador"
+   },
+   {
+    "fecha": "2027-01-03",
     "canal": "facebook",
     "idioma": "es",
     "tema": "Canción del sur · Canción original para cantar",
@@ -193,18 +193,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-03",
+    "fecha": "2027-01-04",
     "canal": "telegram",
     "idioma": "en",
-    "tema": "Free Online Auto-Tune for Your Voice (Browser, No Install)",
-    "gancho": "Free Online Auto-Tune for Your Voice (Browser, No Install): the 30-second version",
+    "tema": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
+    "gancho": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts: the 30-second version",
     "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://singvoz.com/guides/free-online-autotune.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-04",
+    "fecha": "2027-01-05",
     "canal": "tiktok",
     "idioma": "es",
     "tema": "Horizonte infinito · Canción original para cantar",
@@ -215,18 +215,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-05",
+    "fecha": "2027-01-06",
     "canal": "instagram",
     "idioma": "en",
-    "tema": "Original songs about freedom to sing",
-    "gancho": "What most people never explain: Original songs about freedom to sing",
+    "tema": "Original songs to sing by genre and theme",
+    "gancho": "What most people never explain: Original songs to sing by genre and theme",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://singvoz.com/songs/theme-freedom/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-06",
+    "fecha": "2027-01-07",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Brillo dorado · Canción original para cantar",
@@ -237,18 +237,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-07",
+    "fecha": "2027-01-08",
     "canal": "pinterest",
     "idioma": "en",
-    "tema": "Original songs about second chance to sing",
-    "gancho": "Before you decide, check this: Original songs about second chance to sing",
+    "tema": "Original Dance songs to sing",
+    "gancho": "Before you decide, check this: Original Dance songs to sing",
     "formato": "pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres",
-    "enlace": "https://singvoz.com/songs/theme-second-chance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/songs/dance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-08",
+    "fecha": "2027-01-09",
     "canal": "facebook",
     "idioma": "es",
     "tema": "Rumbo libre · Canción original para cantar",
@@ -259,18 +259,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-09",
+    "fecha": "2027-01-10",
     "canal": "telegram",
     "idioma": "en",
-    "tema": "How to Send a Demo to a Record Label (and Get Noticed)",
-    "gancho": "If this is you, read: How to Send a Demo to a Record Label (and Get Noticed)",
+    "tema": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
+    "gancho": "If this is you, read: Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
     "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://singvoz.com/guides/how-to-send-a-demo-to-a-record-label.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-10",
+    "fecha": "2027-01-11",
     "canal": "tiktok",
     "idioma": "es",
     "tema": "Canciones originales sobre libertad para cantar",
@@ -281,18 +281,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-11",
+    "fecha": "2027-01-12",
     "canal": "instagram",
     "idioma": "en",
-    "tema": "Original R&B songs to sing",
-    "gancho": "Original R&B songs to sing: the 30-second version",
+    "tema": "Original songs to sing by genre and theme",
+    "gancho": "Original songs to sing by genre and theme: the 30-second version",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://singvoz.com/songs/rnb/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/songs/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-12",
+    "fecha": "2027-01-13",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Canciones originales de Balada para cantar",
@@ -303,18 +303,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-13",
+    "fecha": "2027-01-14",
     "canal": "pinterest",
     "idioma": "en",
-    "tema": "Vocal Range Test Online (Free): Find Your Lowest and Highest Note",
-    "gancho": "What most people never explain: Vocal Range Test Online (Free)",
+    "tema": "Original Dance songs to sing",
+    "gancho": "What most people never explain: Original Dance songs to sing",
     "formato": "pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres",
-    "enlace": "https://singvoz.com/guides/vocal-range-test.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/songs/dance/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-14",
+    "fecha": "2027-01-15",
     "canal": "facebook",
     "idioma": "es",
     "tema": "Rumbo de cristal · Canción original para cantar",
@@ -325,13 +325,13 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-15",
+    "fecha": "2027-01-16",
     "canal": "telegram",
     "idioma": "en",
-    "tema": "Learn to Sing in 2027: Free 4-Week Plan for Your New Year's Resolution",
-    "gancho": "Before you decide, check this: Learn to Sing in 2027",
+    "tema": "Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
+    "gancho": "Before you decide, check this: Royalty-Free Songs to Sing on TikTok, Reels and Shorts",
     "formato": "mensaje corto con enlace; el canal es del propio negocio",
-    "enlace": "https://singvoz.com/guides/learn-to-sing-in-2027.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+    "enlace": "https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de SingVoz; sin renders planos ni recortes con borde",
     "estado": "borrador"
    }

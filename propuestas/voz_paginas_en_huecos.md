@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-16
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1069. Paginas en ingles de cancion existentes: 13. Pendientes: 1069.
+Canciones del catalogo: 1072. Paginas en ingles de cancion existentes: 13. Pendientes: 1072.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261217-3 | Neon Glow | Lo-fi | 79 | songs/neon-glow.html |
+| 20261217-2 | Wild Star | Latin urban | 89 | songs/wild-star.html |
+| 20261217-1 | Golden Tide | Lo-fi | 81 | songs/golden-tide.html |
 | 20261216-3 | Neon Echo | Dance | 122 | songs/neon-echo.html |
 | 20261216-2 | Electric Heartbeat | Lo-fi | 82 | songs/electric-heartbeat.html |
 | 20261216-1 | Burning City | Dance | 123 | songs/burning-city.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261207-3 | Golden Echo | Pop | 104 | songs/golden-echo.html |
 | 20261207-2 | Fearless Heartbeat | Ballad | 72 | songs/fearless-heartbeat.html |
 | 20261207-1 | Endless Reflection | Lo-fi | 72 | songs/endless-reflection.html |
-| 20261206-3 | Quiet Rain | Pop | 108 | songs/quiet-rain.html |
-| 20261206-2 | Midnight Tide | Dance | 126 | songs/midnight-tide.html |
-| 20261206-1 | Quiet Star | Dance | 122 | songs/quiet-star.html |
 
 — Estudio, Especialista en canciones de SingVoz

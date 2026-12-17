@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Estrella de medianoche",
+    "en": "Neon Glow",
+    "genero": "Lo-fi",
+    "bpm": 79,
+    "texto_es": "«Estrella de medianoche»: cancion original de Lo-fi a 79 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Neon Glow\": an original Lo-fi track at 79 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Reflejo dorado",
+    "en": "Wild Star",
+    "genero": "Urbano latino",
+    "bpm": 89,
+    "texto_es": "«Reflejo dorado»: cancion original de Urbano latino a 89 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Wild Star\": an original Latin urban track at 89 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Latido sin miedo",
+    "en": "Golden Tide",
+    "genero": "Lo-fi",
+    "bpm": 81,
+    "texto_es": "«Latido sin miedo»: cancion original de Lo-fi a 81 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Golden Tide\": an original Lo-fi track at 81 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Marea de cristal",
     "en": "Neon Echo",
@@ -75,30 +99,6 @@
     "bpm": 65,
     "texto_es": "«Reflejo de verano»: cancion original de Balada a 65 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Burning Light\": an original Ballad track at 65 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Luz salvaje",
-    "en": "Wild Glow",
-    "genero": "Urbano latino",
-    "bpm": 90,
-    "texto_es": "«Luz salvaje»: cancion original de Urbano latino a 90 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Wild Glow\": an original Latin urban track at 90 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Lluvia en mi voz",
-    "en": "Fearless Light",
-    "genero": "Balada",
-    "bpm": 76,
-    "texto_es": "«Lluvia en mi voz»: cancion original de Balada a 76 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Fearless Light\": an original Ballad track at 76 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Marea salvaje",
-    "en": "Endless Glow",
-    "genero": "Balada",
-    "bpm": 71,
-    "texto_es": "«Marea salvaje»: cancion original de Balada a 71 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Endless Glow\": an original Ballad track at 71 BPM to sing over and post without copyright worries."
    }
   ]
  }

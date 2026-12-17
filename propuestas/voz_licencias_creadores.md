@@ -1,11 +1,11 @@
 # Licencia de uso para creadores: claridad
 
-> Motor `voz_licencias_creadores` · SingVoz · 2026-12-16
+> Motor `voz_licencias_creadores` · SingVoz · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Licencia real de las canciones (campo license): {"owner": "Community16 LLC", "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.", "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."}
 
-Paginas que dicen «sin copyright / libre de derechos»: 20; sin explicar condiciones cerca: 14.
+Paginas que dicen «sin copyright / libre de derechos»: 22; sin explicar condiciones cerca: 16.
 
 Las canciones SI tienen derechos de autor (son de Community16 LLC); lo que se ofrece es una **licencia gratuita de uso**. Texto propuesto para las paginas y la FAQ:
 
@@ -15,6 +15,7 @@ Las canciones SI tienen derechos de autor (son de Community16 LLC); lo que se of
 Paginas a revisar:
 - guias/aprender-a-cantar-en-2027.html
 - guias/autotune-gratis-online.html
+- guias/chuleta-consejos-de-canto.html
 - guias/como-cantar-mejor.html
 - guias/como-enviar-maqueta-discografica.html
 - guias/karaoke-gratis-online.html
@@ -25,6 +26,7 @@ Paginas a revisar:
 - guides/how-to-send-a-demo-to-a-record-label.html
 - guides/how-to-sing-better.html
 - guides/learn-to-sing-in-2027.html
+- guides/singing-tips-cheat-sheet.html
 - guides/vocal-range-test.html
 - guides/voice-type-test.html
 

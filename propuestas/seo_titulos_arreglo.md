@@ -1,6 +1,6 @@
 # Titulos largos pendientes de revisar
 
-> Motor `seo_titulos_arreglo` · SingVoz · 2026-12-16
+> Motor `seo_titulos_arreglo` · SingVoz · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (hace falta decidir que parte conservar):
@@ -23,6 +23,7 @@ Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (
 | guias/aprender-a-cantar-en-2027.html | 92 | Aprender a cantar en 2027: plan gratis de 4 semanas para tu propósito de Año Nuevo / SingVoz |
 | guias/autotune-gratis-online.html | 76 | Autotune gratis online para tu voz (en el navegador, sin instalar) / SingVoz |
 | guias/canciones-sin-copyright-para-tiktok.html | 71 | Canciones sin copyright para cantar en TikTok, Reels y Shorts / SingVoz |
+| guias/chuleta-consejos-de-canto.html | 95 | Chuleta de consejos de canto: calentamiento vocal de 12 minutos para guardar (gratis) / SingVoz |
 | guias/como-enviar-maqueta-discografica.html | 72 | Cómo enviar una maqueta a una discográfica (y que te escuchen) / SingVoz |
 | guias/karaoke-gratis-online.html | 71 | Karaoke gratis online con letra: sin app y sin descargar nada / SingVoz |
 | guias/prueba-rango-vocal.html | 76 | Prueba de rango vocal online gratis: tu nota más grave y más aguda / SingVoz |
@@ -30,6 +31,7 @@ Titulos que superan los 65 caracteres y no tienen un recorte seguro automatico (
 | guides/free-online-autotune.html | 68 | Free Online Auto-Tune for Your Voice (Browser, No Install) / SingVoz |
 | guides/index.html | 67 | Singing guides: vocal range, voice type, karaoke and more / SingVoz |
 | guides/learn-to-sing-in-2027.html | 80 | Learn to Sing in 2027: Free 4-Week Plan for Your New Year's Resolution / SingVoz |
+| guides/singing-tips-cheat-sheet.html | 74 | Singing Tips Cheat Sheet: 12-Minute Vocal Warm-Up to Save (Free) / SingVoz |
 | guides/vocal-range-test.html | 75 | Vocal Range Test Online (Free): Find Your Lowest and Highest Note / SingVoz |
 | guides/voice-type-test.html | 82 | What Is My Voice Type? Free Test: Soprano, Alto, Tenor, Baritone or Bass / SingVoz |
 | songs/index.html | 70 | Original songs to sing by genre and theme — lyrics & karaoke / SingVoz |

@@ -1,12 +1,10 @@
 {
  "motor": "cro_landings_canal",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "canales": 6,
-  "sin_pagina_propia": [
-   "pinterest"
-  ],
+  "sin_pagina_propia": [],
   "enlaces": [
    [
     "tiktok",
@@ -22,7 +20,7 @@
    ],
    [
     "pinterest",
-    "https://singvoz.com/#planes?utm_source=pinterest&utm_medium=social&utm_campaign=landing"
+    "https://singvoz.com/guias/chuleta-consejos-de-canto.html?utm_source=pinterest&utm_medium=social&utm_campaign=landing"
    ],
    [
     "facebook",

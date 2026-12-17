@@ -1,9 +1,9 @@
 # Guardia de originalidad de letras
 
-> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-16
+> Motor `voz_letras_originales_guardia` · SingVoz · 2026-12-17
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas de cancion revisadas: 1096. Catalogo con datos: 1069 canciones.
+Paginas de cancion revisadas: 1099. Catalogo con datos: 1072 canciones.
 
 - Enlaces a webs de letras de terceros: 0
 - Marcas de version/homenaje/estilo de otro artista: 0
@@ -16,12 +16,12 @@ Regla: solo letra y musica propias; nunca se copian letras ni melodias de tercer
 | helado de fresa en tu boca | 57 |
 | pedí perdón al espejo | 48 |
 | dejé de pedir permiso | 77 |
-| abrazo mis imperfecciones | 58 |
+| abrazo mis imperfecciones | 59 |
 | nadie me dice por dónde pisar | 73 |
-| huele a sal y a crema de sol | 50 |
+| huele a sal y a crema de sol | 51 |
 | me miro al espejo sin miedo | 56 |
 | recorrí mil carreteras | 62 |
-| mi madre en la ventana | 65 |
+| mi madre en la ventana | 66 |
 | dejé en la puerta todo lo que pesa | 66 |
 | luces de neón en el asfalto | 53 |
 | un bar pequeño en la esquina | 71 |
