@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T12:52:19+00:00",
+ "actualizado": "2026-12-17T19:41:14+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -71,64 +71,59 @@
   ]
  },
  "ejecuciones": {
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T18:51:59Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:11:02Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:30:01Z",
+   "fallos_recientes": 0
+  },
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:28:19Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:20:21Z",
+   "fallos_recientes": 0
+  },
+  "improvement.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:19:17Z",
+   "fallos_recientes": 0
+  },
+  "music_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T14:20:16Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:50:03Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:52:26Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T11:53:44Z",
    "fallos_recientes": 0
   },
-  "stripe_sync.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T08:51:49Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T06:50:52Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T06:30:44Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:41:21Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T20:14:55Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:54:23Z",
-   "fallos_recientes": 0
-  },
-  "improvement.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:06:01Z",
-   "fallos_recientes": 0
-  },
-  "music_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:56:50Z",
-   "fallos_recientes": 0
-  },
   "c16-competencia.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T17:53:57Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:37:50Z",
-   "fallos_recientes": 0
-  },
-  "c16-prediccion.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T05:21:34Z",
    "fallos_recientes": 0
   }
  },
