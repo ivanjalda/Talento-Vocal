@@ -52,6 +52,70 @@ def all_titles(seed):
     return es, en
 
 
+def _clave(sheet):
+    return json.dumps(sheet, ensure_ascii=False, sort_keys=True)
+
+
+def letras_unicas():
+    """Cada canción de la biblioteca con su propia letra completa (sin repetir dentro de la biblioteca
+    ni con el archivo de canciones diarias). Conserva la letra de la primera canción que la usa y solo
+    cambia las repetidas, por otra combinación de estrofas de su mismo tema. Seguro repetirlo."""
+    pages = sorted(f for f in os.listdir(LIB) if f.startswith("page-") and f.endswith(".json"))
+    if not pages:
+        return 0
+    datos = {}
+    for fn in pages:
+        with open(os.path.join(LIB, fn), encoding="utf-8") as f:
+            datos[fn] = json.load(f)
+    usadas = set()
+    try:
+        with open(os.path.join(ROOT, "data", "song_archive.json"), encoding="utf-8") as f:
+            usadas |= {_clave(x["sheet"]) for x in json.load(f).get("songs", []) if x.get("sheet")}
+    except Exception:  # noqa: BLE001
+        pass
+    temas = m.LYRICS["es"]["theme"]
+    libres = {}
+    for th, bank in enumerate(m.SHEETS):
+        combos = [[{"p": "v1", **v1}, {"p": "ch", **ch}, {"p": "v2", **v2}, {"p": "br", **br}]
+                  for v1 in bank["v"] for v2 in bank["v"] if v2 is not v1 for ch in bank["c"] for br in bank["b"]]
+        random.Random(f"letras-{th}").shuffle(combos)
+        libres[th] = combos
+    canciones = sorted((s for d in datos.values() for s in d["songs"]), key=lambda s: s["id"])
+    vistas, cambiadas = set(), 0
+    for s in canciones:  # primero se guardan las letras que ya son únicas
+        k = _clave(s.get("sheet", []))
+        if s.get("sheet") and k not in vistas and k not in usadas:
+            vistas.add(k)
+            s["_ok"] = True
+    for s in canciones:
+        if s.pop("_ok", False):
+            continue
+        th = temas.index(s["theme"]["es"]) if s.get("theme", {}).get("es") in temas else 0
+        nueva = next((c for c in libres[th] if _clave(c) not in vistas and _clave(c) not in usadas), None)
+        if nueva is None:
+            continue
+        s["sheet"] = nueva
+        s["lyrics"] = {"es": nueva[0]["es"], "en": nueva[0]["en"]}
+        vistas.add(_clave(nueva))
+        cambiadas += 1
+    if cambiadas:
+        for fn, d in datos.items():
+            with open(os.path.join(LIB, fn), "w", encoding="utf-8") as f:
+                json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
+        ip = os.path.join(LIB, "index.json")
+        with open(ip, encoding="utf-8") as f:
+            index = json.load(f)
+        por_id = {s["id"]: s for s in canciones}
+        for x in index.get("songs", []):
+            s = por_id.get(x["id"])
+            if s:
+                x["first"] = {"es": s["sheet"][1]["es"][0], "en": s["sheet"][1]["en"][0]}
+        with open(ip, "w", encoding="utf-8") as f:
+            json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Letras: {cambiadas} canciones con letra nueva propia")
+    return cambiadas
+
+
 def main():
     os.makedirs(LIB, exist_ok=True)
     ip = os.path.join(LIB, "index.json")
@@ -63,6 +127,7 @@ def main():
     have = len(index["songs"])
     if have >= TARGET:
         print(f"Biblioteca completa: {have} canciones")
+        letras_unicas()
         return
     es, en = all_titles(20261130)
     live = set()
@@ -99,6 +164,7 @@ def main():
     with open(ip, "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Biblioteca: {have} -> {index['total']} canciones")
+    letras_unicas()
 
 
 if __name__ == "__main__":

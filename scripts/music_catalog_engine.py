@@ -298,6 +298,17 @@ SHEETS = [
 ]
 
 
+# Estrofas ORIGINALES nuevas (18/12/2026) en data/letras_extra.json: se suman a cada tema para que
+# las 1000 canciones de la biblioteca puedan tener cada una su letra (6 estrofas x 4 estribillos x 4 puentes por tema).
+try:
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "letras_extra.json"), encoding="utf-8") as _f:
+        for _bank, _extra in zip(SHEETS, json.load(_f)):
+            for _k in ("v", "c", "b"):
+                _bank[_k] = _bank[_k] + [x for x in _extra.get(_k, []) if x not in _bank[_k]]
+except (FileNotFoundError, ValueError):
+    pass
+
+
 def make_sheet(rng, th):
     """Letra completa: [{p:'v1'|'ch'|'v2'|'br', es:[...], en:[...]}]."""
     bank = SHEETS[th % len(SHEETS)]
