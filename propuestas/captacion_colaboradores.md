@@ -1,66 +1,21 @@
 # Colaboradores: tipos, busquedas y mensajes
 
-> Motor `captacion_colaboradores` · SingVoz · 2026-12-11
+> Motor `captacion_colaboradores` · SingVoz · 2026-12-18
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-**Origen:** plantilla propia con datos reales de la web (sin IA hoy)
+**Origen:** IA gratuita (groq) — borrador pendiente de revisión por Claude antes de publicarse
 
-Solo negocios y creadores publicos; nunca personas privadas ni listas compradas.
+**Colaboradores potenciales y mensaje breve de colaboración (español / english).**  
+Cada propuesta está diseñada para ser clara, honesta y sin promesas de resultados o licencias que no estén disponibles en SingVoz.  
 
-### profesores de canto online
-- Busqueda publica: `"profesores de canto online" karaoke gratis online` y `profesores de canto online karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en profesores de canto online y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on profesores de canto online and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### creadores de karaoke
-- Busqueda publica: `"creadores de karaoke" karaoke gratis online` y `creadores de karaoke karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en creadores de karaoke y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on creadores de karaoke and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### academias de produccion musical
-- Busqueda publica: `"academias de produccion musical" karaoke gratis online` y `academias de produccion musical karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en academias de produccion musical y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on academias de produccion musical and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### comunidades de creadores de TikTok
-- Busqueda publica: `"comunidades de creadores de TikTok" karaoke gratis online` y `comunidades de creadores de TikTok karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en comunidades de creadores de TikTok y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on comunidades de creadores de TikTok and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### blogs de canto y tecnica vocal
-- Busqueda publica: `"blogs de canto y tecnica vocal" karaoke gratis online` y `blogs de canto y tecnica vocal karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en blogs de canto y tecnica vocal y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on blogs de canto y tecnica vocal and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### escuelas de musica
-- Busqueda publica: `"escuelas de musica" karaoke gratis online` y `escuelas de musica karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en escuelas de musica y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on escuelas de musica and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### directorios de herramientas para creadores
-- Busqueda publica: `"directorios de herramientas para creadores" karaoke gratis online` y `directorios de herramientas para creadores karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en directorios de herramientas para creadores y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on directorios de herramientas para creadores and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
-
-### blogs de TikTok y contenido
-- Busqueda publica: `"blogs de TikTok y contenido" karaoke gratis online` y `blogs de TikTok y contenido karaoke gratis online`
-- Que se ofrece: contenido o dato propio que les sirva, sin coste y con credito claro
-- Mensaje (ES): «Hola, soy del equipo de SingVoz. Vi vuestro trabajo en blogs de TikTok y contenido y hemos preparado Biblioteca de mas de 1000 canciones originales libres de derechos para que podria interesar a vuestra audiencia. Si os encaja, os lo compartimos sin compromiso.»
-- Mensaje (EN): «Hi, I'm from the SingVoz team. I liked your work on blogs de TikTok y contenido and we prepared Biblioteca de mas de 1000 canciones originales libres de derechos para that your audience might enjoy. Happy to share it, no strings attached.»
-- Seguimiento: una sola respuesta de cortesia a la semana; si no contestan, se cierra
+| # | Tipo de colaborador | Mensaje corto (ES) | Short message (EN) |
+|---|---------------------|--------------------|--------------------|
+| 1 | **Profesores de canto online** | Hola [Nombre],<br><br>Soy [Tu nombre] de **SingVoz** (https://singvoz.com). Nuestra app permite a los alumnos escanear su voz, practicar con > 1 000 canciones originales libres de derechos y usar auto‑afinación – todo desde el móvil. Nos gustaría ofrecer a tus estudiantes acceso gratuito a nuestras guías de canto (<https://singvoz.com/guias/>) y a nuestro catálogo de canciones (<https://singvoz.com/canciones/>). A cambio, podríamos mencionar tu estudio en nuestras redes y en la sección de recursos para profesores. <br><br>¿Te interesa conversar? | Hi [Name],<br><br>I’m [Your name] from **SingVoz** (https://singvoz.com). Our mobile app lets singers scan their voice, practice with > 1 000 original royalty‑free songs and use auto‑tune – all on a phone. We’d love to give your online students free access to our singing guides (<https://singvoz.com/guides/>) and song catalog (<https://singvoz.com/songs/>). In return we can feature your studio in our teacher resources and social channels. <br><br>Would you like to discuss? |
+| 2 | **Creadores de karaoke** | Hola [Nombre],<br><br>En **SingVoz** disponemos de más de 1 000 canciones originales con letra y pista karaoke (<https://singvoz.com/canciones/>). Creemos que tu plataforma de karaoke podría enriquecer su catálogo con nuestras pistas libres de derechos, y a cambio podríamos incluir tu branding en la sección “Karaoke recomendado” de nuestra web y en los emails a usuarios. <br><br>¿Te parece una buena idea? | Hi [Name],<br><br>**SingVoz** offers over 1 000 original songs with lyrics and karaoke tracks (<https://singvoz.com/songs/>). Your karaoke platform could add our royalty‑free tracks, and we would feature your brand in our “Recommended Karaoke” page and in user newsletters. <br><br>Does this sound interesting? |
+| 3 | **Academias de producción musical** | Estimado [Nombre],<br><br>SingVoz brinda una herramienta de escaneo vocal y un catálogo de canciones originales (<https://singvoz.com/canciones-genero/>) que pueden usarse como material de práctica y demo para tus alumnos. Proponemos una colaboración donde tus cursos incluyan un módulo corto sobre nuestro escáner de voz y, a cambio, publicaremos un artículo destacado sobre tu academia en nuestro blog de guías (<https://singvoz.com/guias/>). <br><br>¿Te gustaría explorarlo? | Dear [Name],<br><br>SingVoz provides a voice‑scanner and a catalog of original songs (<https://singvoz.com/songs/>), useful as practice material and demo tracks for your students. We propose a partnership where your courses feature a short module on our voice scanner, and we publish a spotlight article about your academy on our guides blog (<https://singvoz.com/guides/>). <br><br>Would you like to explore this? |
+| 4 | **Comunidades de creadores de TikTok / Reels / Shorts** | Hola [Nombre],<br><br>En **SingVoz** los creadores pueden encontrar canciones originales listas para usar en TikTok, Reels y Shorts (<https://singvoz.com/canciones/>), además de un escáner de voz que ayuda a afinar la pista. Nos gustaría ofrecer a tu comunidad acceso anticipado a nuevas temáticas (p. ej., “amor propio”, “libertad”) y, a cambio, que compartan sus videos usando el hashtag #SingVoz en sus feeds. Podemos destacar los mejores clips en nuestra página y redes. <br><br>¿Te animas? | Hi [Name],<br><br>With **SingVoz**, creators get original songs ready for TikTok, Reels and Shorts (<https://singvoz.com/songs/>) plus a voice‑scanner for quick tuning. We’d like to give your community early access to new themes (e.g., “self‑love”, “freedom”) and, in return, ask them to share videos with #SingVoz. We’ll showcase the best clips on our site and social channels. <br><br>Interested? |
+| 5 | **Blogs de canto y técnica vocal** | Estimado [Nombre],<br><br>SingVoz publica guías gratuitas de técnica vocal y karaoke (<https://singvoz.com/guias/>). Nos encantaría que tu blog incluyera una reseña o tutorial sobre nuestro escáner de voz y nuestras canciones originales (<https://singvoz.com/canciones/>). A cambio, enlazaremos tu artículo desde nuestra sección de recursos y te enviaremos un código de prueba PRO para tus lectores. <br><br>¿Te parece? | Dear [Name],<br><br>SingVoz offers free vocal‑technique guides and karaoke resources (<https://singvoz.com/guides/>). We’d love for your blog to feature a review or tutorial of our voice scanner and original songs (<https://singvoz.com/songs/>). In exchange, we’ll link to your post from our resources page and provide a PRO trial code for your readers. <br><br>How does that sound? |
+| 6 | **Escuelas de música** | Hola [Nombre],<br><br>SingVoz permite a los alumnos medir su rango vocal, descubrir su tipo de voz y cantar con pistas originales (<https://singvoz.com/guias/> y <https://singvoz.com/canciones/>). Proponemos una colaboración donde tus estudiantes reciban acceso gratuito a la versión PRO durante un trimestre y, a cambio, la escuela aparezca como partner oficial en nuestra web y newsletters. <br><br>¿Te gustaría conversar? | Hi [Name],<br><br>SingVoz lets students test vocal range, identify voice type and sing with original tracks (<https://singvoz.com/guides/> & <https://singvoz.com/songs/>). We propose giving your students free PRO access for a quarter, and in return your school would be listed as an official partner on our site and newsletters. <br><br>Would you like to discuss? |
+| 7 | **Directorios de herramientas para creadores** | Estimado [Nombre],<br><br>SingVoz
 
 — Escenario, Captacion y alianzas de SingVoz

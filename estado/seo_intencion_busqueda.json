@@ -1,19 +1,19 @@
 {
  "motor": "seo_intencion_busqueda",
  "firma": "— Armonia, Jefa de SEO de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "por_idioma": {
    "es": {
-    "otra": 939,
-    "local": 149,
-    "compra": 7,
+    "otra": 936,
+    "local": 155,
+    "compra": 6,
     "aprender": 4,
     "comparar": 1
    },
    "en": {
     "otra": 13,
-    "compra": 8,
+    "compra": 7,
     "aprender": 6
    }
   },
@@ -21,7 +21,7 @@
    [
     "es",
     "compra",
-    7
+    6
    ],
    [
     "es",

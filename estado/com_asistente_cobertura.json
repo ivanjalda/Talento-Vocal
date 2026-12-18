@@ -1,15 +1,10 @@
 {
  "motor": "com_asistente_cobertura",
  "firma": "— Coro, Atencion y comunidad de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "sin_cobertura": 9,
+  "sin_cobertura": 7,
   "temas": [
-   {
-    "idioma": "es",
-    "tema": "Llama libre · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0074.html"
-   },
    {
     "idioma": "es",
     "tema": "Promesa a contraluz · Canción original para cantar",
@@ -17,23 +12,8 @@
    },
    {
     "idioma": "es",
-    "tema": "Rumbo de cristal · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0033.html"
-   },
-   {
-    "idioma": "es",
-    "tema": "Camino sin miedo · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0121.html"
-   },
-   {
-    "idioma": "es",
-    "tema": "Puerta de neón · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0078.html"
-   },
-   {
-    "idioma": "es",
-    "tema": "Marea a contraluz · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0084.html"
+    "tema": "Viento sin miedo · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0146.html"
    },
    {
     "idioma": "es",
@@ -42,13 +22,23 @@
    },
    {
     "idioma": "es",
-    "tema": "Estrella sin frenos · Canción original para cantar",
-    "url": "https://singvoz.com/canciones/lib-0022.html"
+    "tema": "Llama a contraluz · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0123.html"
    },
    {
-    "idioma": "en",
-    "tema": "Singing Tips Cheat Sheet: 12-Minute Vocal Warm-Up to Save (Free)",
-    "url": "https://singvoz.com/guides/singing-tips-cheat-sheet.html"
+    "idioma": "es",
+    "tema": "Rumbo de cristal · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0033.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Marea a contraluz · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0084.html"
+   },
+   {
+    "idioma": "es",
+    "tema": "Camino sin miedo · Canción original para cantar",
+    "url": "https://singvoz.com/canciones/lib-0121.html"
    }
   ]
  }

@@ -1,13 +1,13 @@
 # Pagina de destino por red social
 
-> Motor `cro_landings_canal` · SingVoz · 2026-12-17
+> Motor `cro_landings_canal` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Canal | Mejor pagina | Puntos de encaje | Enlace con UTM |
 |---|---|---|---|
 | tiktok | guias/canciones-sin-copyright-para-tiktok.html | 10 | https://singvoz.com/guias/canciones-sin-copyright-para-tiktok.html?utm_source=tiktok&utm_medium=social&utm_campaign=landing |
 | instagram | en/index.html | 5 | https://singvoz.com/en/?utm_source=instagram&utm_medium=social&utm_campaign=landing |
-| youtube_shorts | guias/canciones-sin-copyright-para-tiktok.html | 5 | https://singvoz.com/guias/canciones-sin-copyright-para-tiktok.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=landing |
+| youtube_shorts | guides/royalty-free-songs-for-tiktok.html | 5 | https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=landing |
 | pinterest | guias/chuleta-consejos-de-canto.html | 4 | https://singvoz.com/guias/chuleta-consejos-de-canto.html?utm_source=pinterest&utm_medium=social&utm_campaign=landing |
 | facebook | canciones-genero/balada/index.html | 1 | https://singvoz.com/canciones-genero/balada/?utm_source=facebook&utm_medium=social&utm_campaign=landing |
 | telegram | en/index.html | 4 | https://singvoz.com/en/?utm_source=telegram&utm_medium=social&utm_campaign=landing |
@@ -28,10 +28,10 @@
 
 ### youtube_shorts
 - Quien llega: cantantes y creadores de contenido para TikTok, Reels y Shorts que buscan canciones originales y herramientas de voz
-- Pagina de destino: guias/canciones-sin-copyright-para-tiktok.html
+- Pagina de destino: guides/royalty-free-songs-for-tiktok.html
 - Titular que debe ver: el mismo tema y promesa que el contenido que le trajo, en su idioma
 - Una sola accion: Canta gratis en singvoz.com
-- Enlace: https://singvoz.com/guias/canciones-sin-copyright-para-tiktok.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=landing
+- Enlace: https://singvoz.com/guides/royalty-free-songs-for-tiktok.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=landing
 
 ### pinterest
 - Quien llega: cantantes y creadores de contenido para TikTok, Reels y Shorts que buscan canciones originales y herramientas de voz

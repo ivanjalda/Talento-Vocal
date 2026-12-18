@@ -1,9 +1,9 @@
 # Temas de temporada para el catalogo
 
-> Motor `voz_estacional_musical` · SingVoz · 2026-12-17
+> Motor `voz_estacional_musical` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Temas actuales del catalogo: libertad (198), amor propio (192), noche en la ciudad (187), volver a casa (181), verano (158), segunda oportunidad (156). Paginas de tema publicadas: 6.
+Temas actuales del catalogo: libertad (199), amor propio (194), noche en la ciudad (187), volver a casa (181), verano (158), segunda oportunidad (156). Paginas de tema publicadas: 6.
 
 | Fecha | Tema ES | Tema EN | Canciones con ese tema |
 |---|---|---|---|

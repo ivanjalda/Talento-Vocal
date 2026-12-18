@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · SingVoz · 2026-12-17
+> Motor `kw_preguntas` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona textos legales · singvoz? → anadir a https://singvoz.com/legal.html
@@ -9,24 +9,24 @@
 - [es] ¿Que errores evitar con canciones originales para cantar gratis? → anadir a https://singvoz.com/canciones/
 - [es] ¿Como funciona guías de canto? → anadir a https://singvoz.com/guias/
 - [es] ¿Que errores evitar con guías de canto? → anadir a https://singvoz.com/guias/
-- [es] ¿Como funciona canciones originales para cantar por género y tema? → anadir a https://singvoz.com/canciones-genero/
-- [es] ¿Que errores evitar con canciones originales para cantar por género y tema? → anadir a https://singvoz.com/canciones-genero/
-- [es] ¿Como funciona canciones originales sobre libertad para cantar? → anadir a https://singvoz.com/canciones-genero/tema-libertad/
-- [es] ¿Que errores evitar con canciones originales sobre libertad para cantar? → anadir a https://singvoz.com/canciones-genero/tema-libertad/
-- [es] ¿Como funciona canciones originales sobre amor propio para cantar? → anadir a https://singvoz.com/canciones-genero/tema-amor-propio/
-- [es] ¿Que errores evitar con canciones originales sobre amor propio para cantar? → anadir a https://singvoz.com/canciones-genero/tema-amor-propio/
-- [es] ¿Como funciona canciones originales sobre volver a casa para cantar? → anadir a https://singvoz.com/canciones-genero/tema-volver-a-casa/
-- [es] ¿Que errores evitar con canciones originales sobre volver a casa para cantar? → anadir a https://singvoz.com/canciones-genero/tema-volver-a-casa/
-- [es] ¿Como funciona canciones originales de pop para cantar? → anadir a https://singvoz.com/canciones-genero/pop/
-- [es] ¿Que errores evitar con canciones originales de pop para cantar? → anadir a https://singvoz.com/canciones-genero/pop/
-- [es] ¿Como funciona canciones originales sobre noche en la ciudad para cantar? → anadir a https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/
-- [es] ¿Que errores evitar con canciones originales sobre noche en la ciudad para cantar? → anadir a https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/
-- [es] ¿Como funciona canciones originales de urbano latino para cantar? → anadir a https://singvoz.com/canciones-genero/urbano-latino/
-- [es] ¿Que errores evitar con canciones originales de urbano latino para cantar? → anadir a https://singvoz.com/canciones-genero/urbano-latino/
-- [es] ¿Como funciona canciones originales sobre verano para cantar? → anadir a https://singvoz.com/canciones-genero/tema-verano/
-- [es] ¿Que errores evitar con canciones originales sobre verano para cantar? → anadir a https://singvoz.com/canciones-genero/tema-verano/
-- [es] ¿Como funciona canciones originales de balada para cantar? → anadir a https://singvoz.com/canciones-genero/balada/
-- [es] ¿Que errores evitar con canciones originales de balada para cantar? → anadir a https://singvoz.com/canciones-genero/balada/
+- [es] ¿Como funciona canciones originales por género y tema, con letra? → anadir a https://singvoz.com/canciones-genero/
+- [es] ¿Que errores evitar con canciones originales por género y tema, con letra? → anadir a https://singvoz.com/canciones-genero/
+- [es] ¿Como funciona canciones sobre libertad con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-libertad/
+- [es] ¿Que errores evitar con canciones sobre libertad con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-libertad/
+- [es] ¿Como funciona canciones sobre amor propio con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-amor-propio/
+- [es] ¿Que errores evitar con canciones sobre amor propio con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-amor-propio/
+- [es] ¿Como funciona canciones sobre volver a casa con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-volver-a-casa/
+- [es] ¿Que errores evitar con canciones sobre volver a casa con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-volver-a-casa/
+- [es] ¿Como funciona canciones originales de pop con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/pop/
+- [es] ¿Que errores evitar con canciones originales de pop con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/pop/
+- [es] ¿Como funciona canciones sobre noche en la ciudad con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/
+- [es] ¿Que errores evitar con canciones sobre noche en la ciudad con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-noche-en-la-ciudad/
+- [es] ¿Como funciona canciones sobre verano con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-verano/
+- [es] ¿Que errores evitar con canciones sobre verano con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/tema-verano/
+- [es] ¿Como funciona canciones originales de urbano latino con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/urbano-latino/
+- [es] ¿Que errores evitar con canciones originales de urbano latino con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/urbano-latino/
+- [es] ¿Como funciona canciones originales de balada con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/balada/
+- [es] ¿Que errores evitar con canciones originales de balada con letra y karaoke? → anadir a https://singvoz.com/canciones-genero/balada/
 - [en] How does singing guides work? → anadir a https://singvoz.com/guides/
 - [en] What mistakes should you avoid with singing guides? → anadir a https://singvoz.com/guides/
 - [en] How does original songs to sing by genre and theme work? → anadir a https://singvoz.com/songs/

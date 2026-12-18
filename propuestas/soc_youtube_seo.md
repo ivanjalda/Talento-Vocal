@@ -1,6 +1,6 @@
 # YouTube: SEO de canal
 
-> Motor `soc_youtube_seo` · SingVoz · 2026-12-17
+> Motor `soc_youtube_seo` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ## Listas de reproduccion
@@ -25,7 +25,7 @@ Suscribete para mas. #{palabra_clave} #singvoz
 ```
 
 ## Titulos (maximo 70 caracteres)
-- Vocal Range Test Online (Free)
+- Free Online Vocal Range Test
 
 ## Pantalla final
 Un video relacionado + enlace a https://singvoz.com/#planes. Miniaturas: foto de aspecto real o captura real con el logo de la marca; nada de renders planos ni recortes con borde feo.

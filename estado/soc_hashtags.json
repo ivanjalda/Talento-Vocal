@@ -1,20 +1,20 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Eco, Redes sociales de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "hashtags": {
    "es": [
-    "#cantar",
     "#canción",
     "#original",
+    "#cantar",
+    "#letra",
     "#canciones",
     "#originales",
     "#tiktok",
     "#reels",
     "#shorts",
     "#canta",
-    "#letra",
     "#afina",
     "#completa",
     "#descarga",
@@ -23,8 +23,8 @@
    ],
    "en": [
     "#songs",
-    "#original",
     "#voice",
+    "#original",
     "#vocal",
     "#singers",
     "#titles",
@@ -34,8 +34,8 @@
     "#range",
     "#karaoke",
     "#singvoz",
-    "#browser",
     "#lyrics",
+    "#browser",
     "#minute"
    ]
   }

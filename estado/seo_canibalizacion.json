@@ -1,19 +1,19 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Armonia, Jefa de SEO de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "grupos": 94,
+  "grupos": 66,
   "ejemplos": [
    [
     "canción cantar original",
     [
      "canciones/20261201-1.html",
+     "canciones/20261217-3.html",
      "canciones/lib-0031.html",
      "canciones/lib-0089.html",
      "canciones/lib-0135.html",
-     "canciones/lib-0619.html",
-     "canciones/lib-0747.html"
+     "canciones/lib-0356.html"
     ]
    ],
    [
@@ -22,20 +22,9 @@
      "canciones/20261209-2.html",
      "canciones/lib-0051.html",
      "canciones/lib-0172.html",
-     "canciones/lib-0222.html",
      "canciones/lib-0228.html",
-     "canciones/lib-0357.html"
-    ]
-   ],
-   [
-    "canción cantar original salvaje",
-    [
-     "canciones/20261213-3.html",
-     "canciones/lib-0275.html",
-     "canciones/lib-0414.html",
-     "canciones/lib-0434.html",
-     "canciones/lib-0542.html",
-     "canciones/lib-0996.html"
+     "canciones/lib-0357.html",
+     "canciones/lib-0358.html"
     ]
    ],
    [
@@ -74,28 +63,28 @@
     "canción cantar original verano",
     [
      "canciones/20261130-1.html",
-     "canciones/lib-0055.html",
-     "canciones/lib-0380.html",
-     "canciones/lib-0480.html",
-     "canciones/lib-0688.html"
+     "canciones/lib-0322.html",
+     "canciones/lib-0371.html",
+     "canciones/lib-0473.html",
+     "canciones/lib-0847.html"
     ]
    ],
    [
-    "canción cantar medianoche original",
+    "canción cantar original salvaje",
     [
-     "canciones/20261207-2.html",
-     "canciones/lib-0050.html",
-     "canciones/lib-0091.html",
-     "canciones/lib-0227.html",
-     "canciones/lib-0518.html"
+     "canciones/20261213-3.html",
+     "canciones/lib-0275.html",
+     "canciones/lib-0414.html",
+     "canciones/lib-0434.html",
+     "canciones/lib-0542.html"
     ]
    ],
    [
     "calma canción cantar original",
     [
      "canciones/20261216-2.html",
+     "canciones/lib-0091.html",
      "canciones/lib-0136.html",
-     "canciones/lib-0382.html",
      "canciones/lib-0583.html",
      "canciones/lib-0788.html"
     ]
@@ -124,8 +113,8 @@
     "canción cantar invierno original",
     [
      "canciones/lib-0096.html",
-     "canciones/lib-0757.html",
      "canciones/lib-0842.html",
+     "canciones/lib-0929.html",
      "canciones/lib-0956.html",
      "canciones/lib-0973.html"
     ]
@@ -138,6 +127,26 @@
      "canciones/lib-0876.html",
      "canciones/lib-0932.html",
      "canciones/lib-0976.html"
+    ]
+   ],
+   [
+    "canción cantar original piel",
+    [
+     "canciones/lib-0152.html",
+     "canciones/lib-0194.html",
+     "canciones/lib-0286.html",
+     "canciones/lib-0560.html",
+     "canciones/lib-0767.html"
+    ]
+   ],
+   [
+    "canción cantar original papel",
+    [
+     "canciones/lib-0157.html",
+     "canciones/lib-0251.html",
+     "canciones/lib-0617.html",
+     "canciones/lib-0906.html",
+     "canciones/lib-0938.html"
     ]
    ],
    [
@@ -171,30 +180,31 @@
     ]
    ],
    [
+    "amanecer canción cantar original",
+    [
+     "canciones/lib-0363.html",
+     "canciones/lib-0578.html",
+     "canciones/lib-0658.html",
+     "canciones/lib-0909.html",
+     "canciones/lib-0936.html"
+    ]
+   ],
+   [
     "canción cantar cristal original",
     [
      "canciones/20261208-2.html",
-     "canciones/lib-0577.html",
      "canciones/lib-0879.html",
+     "canciones/lib-0942.html",
      "canciones/lib-0978.html"
     ]
    ],
    [
-    "canción cantar original piel",
+    "canción cantar medianoche original",
     [
-     "canciones/lib-0152.html",
-     "canciones/lib-0194.html",
-     "canciones/lib-0560.html",
-     "canciones/lib-0767.html"
-    ]
-   ],
-   [
-    "canción cantar original papel",
-    [
-     "canciones/lib-0157.html",
-     "canciones/lib-0251.html",
-     "canciones/lib-0617.html",
-     "canciones/lib-0906.html"
+     "canciones/20261218-2.html",
+     "canciones/lib-0050.html",
+     "canciones/lib-0227.html",
+     "canciones/lib-0249.html"
     ]
    ],
    [
@@ -216,16 +226,7 @@
     ]
    ],
    [
-    "amanecer canción cantar original",
-    [
-     "canciones/lib-0578.html",
-     "canciones/lib-0658.html",
-     "canciones/lib-0909.html",
-     "canciones/lib-0936.html"
-    ]
-   ],
-   [
-    "canciones cantar originales",
+    "canciones karaoke letra originales",
     [
      "canciones-genero/lo-fi/index.html",
      "canciones-genero/pop/index.html",
@@ -241,11 +242,11 @@
     ]
    ],
    [
-    "canción cantar infinita original",
+    "canción cantar encendida original",
     [
-     "canciones/20261202-2.html",
-     "canciones/lib-0011.html",
-     "canciones/lib-0746.html"
+     "canciones/lib-0049.html",
+     "canciones/lib-0065.html",
+     "canciones/lib-0664.html"
     ]
    ]
   ]

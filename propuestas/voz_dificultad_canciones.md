@@ -1,9 +1,9 @@
 # Canciones faciles para empezar
 
-> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-17
+> Motor `voz_dificultad_canciones` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones puntuadas: 1072 (faciles 167, medias 824, dificiles 81).
+Canciones puntuadas: 1075 (faciles 168, medias 826, dificiles 81).
 
 ## Candidatas a «Canciones faciles para empezar a cantar»
 - [Marea sincera](https://singvoz.com/canciones/lib-0231.html) · Balada · 67 BPM · dificultad 26.0
@@ -14,9 +14,9 @@ Canciones puntuadas: 1072 (faciles 167, medias 824, dificiles 81).
 - [Frontera dorada](https://singvoz.com/canciones/lib-0043.html) · Lo-fi · 73 BPM · dificultad 30.4
 - [Neón en la piel](https://singvoz.com/canciones/lib-0572.html) · Lo-fi · 81 BPM · dificultad 30.4
 - [Marea libre](https://singvoz.com/canciones/lib-0870.html) · Balada · 76 BPM · dificultad 30.4
-- [Marea de cristal](https://singvoz.com/canciones/lib-0929.html) · Urbano latino · 93 BPM · dificultad 30.4
+- [Ola de invierno](https://singvoz.com/canciones/lib-0929.html) · Urbano latino · 93 BPM · dificultad 30.4
 - [Mirada de verano](https://singvoz.com/canciones/lib-0856.html) · Lo-fi · 78 BPM · dificultad 30.6
-- [Neón de verano](https://singvoz.com/canciones/lib-0738.html) · Lo-fi · 79 BPM · dificultad 31.3
+- [Promesa de plata](https://singvoz.com/canciones/lib-0738.html) · Lo-fi · 79 BPM · dificultad 31.3
 - [Latido en mi voz](https://singvoz.com/canciones/20261128-3.html) · Pop · 113 BPM · dificultad 31.4
 
 Pagina propuesta: «Canciones faciles para cantar si empiezas» / «Easy songs to sing for beginners». Es una busqueda con intencion clara y sirve de puerta al escaner de voz.

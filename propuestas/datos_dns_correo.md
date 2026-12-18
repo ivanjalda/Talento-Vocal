@@ -1,6 +1,6 @@
 # Autenticacion del correo del dominio
 
-> Motor `datos_dns_correo` · SingVoz · 2026-12-11
+> Motor `datos_dns_correo` · SingVoz · 2026-12-18
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Dominio: singvoz.com

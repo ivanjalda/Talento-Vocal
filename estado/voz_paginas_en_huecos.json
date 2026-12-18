@@ -1,21 +1,21 @@
 {
  "motor": "voz_paginas_en_huecos",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "canciones": 1072,
-  "sin_pagina_en": 1072,
+  "canciones": 1075,
+  "sin_pagina_en": 1075,
   "primeras": [
+   "songs/wild-heartbeat.html",
+   "songs/wild-voice.html",
+   "songs/fearless-reflection.html",
    "songs/neon-glow.html",
    "songs/wild-star.html",
    "songs/golden-tide.html",
    "songs/neon-echo.html",
    "songs/electric-heartbeat.html",
    "songs/burning-city.html",
-   "songs/endless-heartbeat.html",
-   "songs/midnight-light.html",
-   "songs/neon-star.html",
-   "songs/fearless-horizon.html"
+   "songs/endless-heartbeat.html"
   ]
  }
 }

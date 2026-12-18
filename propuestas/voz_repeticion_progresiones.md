@@ -1,20 +1,20 @@
 # Variedad musical del catalogo
 
-> Motor `voz_repeticion_progresiones` · SingVoz · 2026-12-17
+> Motor `voz_repeticion_progresiones` · SingVoz · 2026-12-18
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones completas: 1072. Progresiones distintas: 10. La mas repetida: `i-VI-III-VII` (12 %).
+Canciones completas: 1075. Progresiones distintas: 10. La mas repetida: `i-VI-III-VII` (12 %).
 
 | Progresion | Canciones |
 |---|---|
 | i-VI-III-VII | 131 |
 | i-iv-VII-III | 125 |
 | i-VII-VI-VII | 125 |
+| i-iv-VI-v | 121 |
 | VI-VII-i-i | 121 |
-| i-iv-VI-v | 119 |
 | I-IV-vi-V | 107 |
 | I-vi-IV-V | 101 |
-| IV-I-V-vi | 84 |
+| IV-I-V-vi | 85 |
 
 | Tonalidad | Canciones |
 |---|---|
@@ -22,18 +22,18 @@ Canciones completas: 1072. Progresiones distintas: 10. La mas repetida: `i-VI-II
 | F# minor | 57 |
 | E minor | 56 |
 | F minor | 56 |
+| G# minor | 54 |
 | A# minor | 53 |
-| G# minor | 53 |
 | G minor | 50 |
-| C minor | 49 |
+| A minor | 50 |
 
 | Tempo (bloque de 10) | Canciones |
 |---|---|
 | 60 | 119 |
 | 70 | 323 |
 | 80 | 134 |
-| 90 | 171 |
-| 100 | 75 |
+| 90 | 173 |
+| 100 | 76 |
 | 110 | 107 |
 | 120 | 143 |
 

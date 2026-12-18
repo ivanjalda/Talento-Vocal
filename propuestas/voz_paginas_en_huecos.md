@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-17
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1072. Paginas en ingles de cancion existentes: 13. Pendientes: 1072.
+Canciones del catalogo: 1075. Paginas en ingles de cancion existentes: 13. Pendientes: 1075.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261218-3 | Wild Heartbeat | Pop | 107 | songs/wild-heartbeat.html |
+| 20261218-2 | Wild Voice | Pop | 99 | songs/wild-voice.html |
+| 20261218-1 | Fearless Reflection | Latin urban | 90 | songs/fearless-reflection.html |
 | 20261217-3 | Neon Glow | Lo-fi | 79 | songs/neon-glow.html |
 | 20261217-2 | Wild Star | Latin urban | 89 | songs/wild-star.html |
 | 20261217-1 | Golden Tide | Lo-fi | 81 | songs/golden-tide.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261208-3 | Northern Tide | Ballad | 69 | songs/northern-tide.html |
 | 20261208-2 | Electric Glow | Latin urban | 88 | songs/electric-glow.html |
 | 20261208-1 | Burning Horizon | R&B | 70 | songs/burning-horizon.html |
-| 20261207-3 | Golden Echo | Pop | 104 | songs/golden-echo.html |
-| 20261207-2 | Fearless Heartbeat | Ballad | 72 | songs/fearless-heartbeat.html |
-| 20261207-1 | Endless Reflection | Lo-fi | 72 | songs/endless-reflection.html |
 
 — Estudio, Especialista en canciones de SingVoz

@@ -1,15 +1,39 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "canciones": [
    {
-    "cancion": "Estrella de medianoche",
+    "cancion": "Horizonte sin miedo",
+    "en": "Wild Heartbeat",
+    "genero": "Pop",
+    "bpm": 107,
+    "texto_es": "«Horizonte sin miedo»: cancion original de Pop a 107 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Wild Heartbeat\": an original Pop track at 107 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Eco de medianoche",
+    "en": "Wild Voice",
+    "genero": "Pop",
+    "bpm": 99,
+    "texto_es": "«Eco de medianoche»: cancion original de Pop a 99 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Wild Voice\": an original Pop track at 99 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Fuego de medianoche",
+    "en": "Fearless Reflection",
+    "genero": "Urbano latino",
+    "bpm": 90,
+    "texto_es": "«Fuego de medianoche»: cancion original de Urbano latino a 90 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Fearless Reflection\": an original Latin urban track at 90 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Ola del sur",
     "en": "Neon Glow",
     "genero": "Lo-fi",
     "bpm": 79,
-    "texto_es": "«Estrella de medianoche»: cancion original de Lo-fi a 79 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_es": "«Ola del sur»: cancion original de Lo-fi a 79 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Neon Glow\": an original Lo-fi track at 79 BPM to sing over and post without copyright worries."
    },
    {
@@ -75,30 +99,6 @@
     "bpm": 75,
     "texto_es": "«Horizonte salvaje»: cancion original de Balada a 75 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Neon Star\": an original Ballad track at 75 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Marea dorada",
-    "en": "Fearless Horizon",
-    "genero": "Lo-fi",
-    "bpm": 73,
-    "texto_es": "«Marea dorada»: cancion original de Lo-fi a 73 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Fearless Horizon\": an original Lo-fi track at 73 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Estrella eterna",
-    "en": "Bright Reflection",
-    "genero": "Dance",
-    "bpm": 122,
-    "texto_es": "«Estrella eterna»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Bright Reflection\": an original Dance track at 122 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Reflejo de verano",
-    "en": "Burning Light",
-    "genero": "Balada",
-    "bpm": 65,
-    "texto_es": "«Reflejo de verano»: cancion original de Balada a 65 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Burning Light\": an original Ballad track at 65 BPM to sing over and post without copyright worries."
    }
   ]
  }

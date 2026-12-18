@@ -1,15 +1,15 @@
 # Tableros de Pinterest
 
-> Motor `soc_pinterest_tableros` · SingVoz · 2026-12-17
+> Motor `soc_pinterest_tableros` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Seccion | Idioma | Paginas | Palabras clave del tablero |
 |---|---|---|---|
-| canciones | es | 1073 | canción, original, cantar, singvoz, fuego, estrella |
-| canciones-genero | es | 13 | canciones, originales, cantar, letra, karaoke, singvoz |
+| canciones | es | 1076 | canción, original, cantar, singvoz, fuego, salvaje |
+| canciones-genero | es | 13 | canciones, letra, singvoz, karaoke, originales, balada |
 | songs | en | 13 | original, songs, sing, lyrics, karaoke, singvoz |
 | guias | es | 10 | singvoz, gratis, vocal, cantar, online, canto |
-| guides | en | 10 | singvoz, free, vocal, online, voice, sing |
+| guides | en | 10 | singvoz, free, voice, vocal, online, sing |
 
 Pines enriquecidos: 0 paginas sin og:title/description/image completos (se necesitan para que Pinterest muestre titulo y descripcion).
 

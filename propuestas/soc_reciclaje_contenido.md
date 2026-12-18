@@ -1,9 +1,9 @@
 # Piezas para reciclar
 
-> Motor `soc_reciclaje_contenido` · SingVoz · 2026-12-17
+> Motor `soc_reciclaje_contenido` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Piezas registradas: 56. Elegibles para reciclar (mas de 60 dias): 0. La primera sera elegible el 2027-01-28.
+Piezas registradas: 65. Elegibles para reciclar (mas de 60 dias): 0. La primera sera elegible el 2027-01-28.
 
 
 

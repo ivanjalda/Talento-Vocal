@@ -1,16 +1,16 @@
 {
  "motor": "cro_friccion_checkout",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "paginas_con_pago": 1122,
+  "paginas_con_pago": 1125,
   "clics_minimos": 0,
   "elementos": {
    "precio visible": 21,
-   "cancelacion": 1093,
+   "cancelacion": 1096,
    "pago seguro": 21,
    "contacto": 49,
-   "sin tarjeta o prueba": 1122,
+   "sin tarjeta o prueba": 1125,
    "devolucion": 2
   },
   "faltan_en_todas": []

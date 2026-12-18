@@ -1,6 +1,6 @@
 # Paginas a actualizar primero
 
-> Motor `contenido_actualizacion` · SingVoz · 2026-12-17
+> Motor `contenido_actualizacion` · SingVoz · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):
@@ -8,17 +8,17 @@ Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):
 | Dias | Pagina | Palabras | Titulo |
 |---|---|---|---|
 | 1 | legal.html | 1658 | Textos legales · SingVoz |
-| 1 | canciones-genero/tema-libertad/index.html | 734 | Canciones originales sobre libertad para cantar — letra |
-| 1 | canciones-genero/tema-amor-propio/index.html | 713 | Canciones originales sobre amor propio para cantar — le |
-| 1 | songs/theme-self-love/index.html | 713 | Original songs about self-love to sing — lyrics & karao |
 | 1 | songs/theme-coming-home/index.html | 709 | Original songs about coming home to sing — lyrics & kar |
-| 1 | canciones-genero/tema-volver-a-casa/index.html | 708 | Canciones originales sobre volver a casa para cantar —  |
-| 1 | canciones-genero/pop/index.html | 703 | Canciones originales de Pop para cantar — letra y karao |
-| 1 | canciones-genero/rnb/index.html | 701 | Canciones originales de R&B para cantar — letra y karao |
-| 1 | canciones-genero/tema-noche-en-la-ciudad/index.html | 700 | Canciones originales sobre noche en la ciudad para cant |
-| 1 | canciones-genero/urbano-latino/index.html | 700 | Canciones originales de Urbano latino para cantar — let |
-| 1 | canciones-genero/tema-verano/index.html | 698 | Canciones originales sobre verano para cantar — letra y |
-| 1 | canciones-genero/balada/index.html | 696 | Canciones originales de Balada para cantar — letra y ka |
+| 1 | songs/latin-urban/index.html | 677 | Original Latin urban songs to sing — lyrics & karaoke / |
+| 1 | guias/index.html | 424 | Guías de canto: rango vocal, tipo de voz, karaoke y más |
+| 1 | guias/como-cantar-mejor.html | 376 | Cómo cantar mejor: rutina vocal diaria de 12 minutos /  |
+| 1 | guides/how-to-sing-better.html | 351 | How to Sing Better: A 12-Minute Daily Vocal Routine / S |
+| 1 | guides/royalty-free-songs-for-tiktok.html | 349 | Royalty-Free Songs to Sing on TikTok, Reels and Shorts  |
+| 1 | guides/how-to-send-a-demo-to-a-record-label.html | 322 | How to Send a Demo to a Record Label (and Get Noticed)  |
+| 1 | guides/free-online-karaoke.html | 292 | Free Online Karaoke with Lyrics — No App, No Download / |
+| 0 | canciones-genero/tema-libertad/index.html | 731 | Canciones sobre libertad con letra y karaoke / SingVoz |
+| 0 | songs/theme-self-love/index.html | 713 | Original songs about self-love to sing — lyrics & karao |
+| 0 | canciones-genero/tema-amor-propio/index.html | 710 | Canciones sobre amor propio con letra y karaoke / SingV |
 
 ## Brief de actualizacion (para cada una)
 - Comprobar cifras, enlaces y capturas; anadir 1 dato nuevo de este mes (fuente publica o dato propio).
