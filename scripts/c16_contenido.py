@@ -46,8 +46,45 @@ def leer_pagina(url, base):
             "lang": lang.group(1) if lang else "es"}
 
 
+def kit_del_dia(hoy):
+    """Publicacion del kit diario de SingVoz (data/social.json): imagen real del dia y textos ES/EN ya revisados."""
+    try:
+        dias = json.load(open(os.path.join(RAIZ, "data", "social.json"), encoding="utf-8")).get("days", [])
+    except Exception:
+        return None
+    for d in dias:
+        try:
+            edad = (hoy.date() - datetime.strptime(d.get("date", ""), "%Y-%m-%d").date()).days
+        except ValueError:
+            continue
+        cap = d.get("caption") or {}
+        if 0 <= edad <= 2 and (cap.get("es") or cap.get("en")):
+            return d
+    return None
+
+
 def main():
     cfg = V.config()
+    hoy0 = datetime.now(timezone.utc)
+    d = kit_del_dia(hoy0)
+    if d:
+        url = d.get("url", "")
+        sep = "&" if "?" in url else "?"
+        datos = {"fecha": d["date"], "plan": url, "imagen_url": (d.get("images") or {}).get("post") or cfg.get("imagen", ""),
+                 "enlace_es": url, "enlace_en": url + sep + "lang=en" if url else ""}
+        for k in ("es", "en"):
+            txt = (d.get("caption") or {}).get(k, "")
+            if txt:
+                datos[k] = txt.replace(url, url + sep + "utm_content=@@ID@@", 1) if url else txt
+        V.aplicar(datos, d["date"].replace("-", ""), hoy0.timetuple().tm_yday, False)  # mismo id para el mismo kit: no se repite
+        for k in ("es", "en"):
+            if datos.get(k):
+                datos[k] = datos[k].replace("@@ID@@", datos["id_viral"])
+        os.makedirs(os.path.join(RAIZ, "publicaciones"), exist_ok=True)
+        with open(os.path.join(RAIZ, "publicaciones", "ultima.json"), "w", encoding="utf-8") as f:
+            json.dump(datos, f, ensure_ascii=False, indent=1)
+        print("Publicacion preparada desde el kit del dia:", d["date"], url, "· gancho:", datos.get("gancho"))
+        return
     base = cfg.get("url", "").rstrip("/") + "/"
     hoy = datetime.now(timezone.utc)
     pag = None

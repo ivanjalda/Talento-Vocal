@@ -6,8 +6,11 @@ on:
       seco:
         description: "Prueba en seco (no guarda, no envia, no publica)"
         default: "true"
+  workflow_run:
+    workflows: ["Motor de mejora diaria"]
+    types: [completed]       # justo despues de crear el kit de redes del dia
   schedule:
-    - cron: "50 6 * * *"
+    - cron: "20 12 * * *"    # respaldo diario si la mejora no avisa
 
 permissions:
   contents: write
