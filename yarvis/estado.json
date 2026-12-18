@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T00:27:10+00:00",
+ "actualizado": "2026-12-18T09:26:22+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -73,22 +73,22 @@
  "ejecuciones": {
   "stripe_sync.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T23:14:33Z",
+   "fecha": "2026-12-18T08:33:16Z",
    "fallos_recientes": 0
   },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T22:39:01Z",
+   "fecha": "2026-12-18T07:41:57Z",
    "fallos_recientes": 0
   },
   "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T20:44:32Z",
+   "fecha": "2026-12-18T05:51:34Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T19:41:20Z",
+   "fecha": "2026-12-18T00:27:16Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
