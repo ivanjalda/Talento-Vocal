@@ -116,6 +116,90 @@ def letras_unicas():
     return cambiadas
 
 
+# Palabras de título que casan con cada tema (mismo orden que LYRICS["es"]["theme"]).
+AFINES = [
+    (["libre", "sin frenos", "sin miedo", "salvaje", "Viento", "Rumbo", "Camino", "Frontera", "Cielo", "en el aire"],
+     ["Wild", "Fearless", "Restless", "Runaway", "Road", "Wind", "Sky", "Border", "Horizon"]),
+    (["de verano", "Mar ", "Ola", "Marea", "al amanecer", "del sur", "dorad", "en la piel", "Fuego", "Brillo"],
+     ["Summer", "Golden", "Ocean", "Wave", "Tide", "Sunrise", "Paradise", "Burning", "Bright"]),
+    (["nuev", "Promesa", "Destino", "Aurora", "al amanecer", "Puerta", "sin final", "Instante"],
+     ["Rising", "Sunrise", "Promise", "Door", "Horizon", "Endless", "Signal"]),
+    (["Noche", "Ciudad", "Calle", "Neón", "de neón", "de medianoche", "Luna", "de plata", "Ritmo"],
+     ["Midnight", "Neon", "City", "Street", "Night", "Skyline", "Lights", "Electric", "Moon", "Starlit"]),
+    (["Corazón", "en mi voz", "sincer", "Reflejo", "Mirada", "Latido", "Pulso", "en calma", "Luz "],
+     ["Heart", "Heartbeat", "Voice", "Mirror", "Reflection", "Sacred", "Quiet", "Pulse", "Glow"]),
+    (["Camino", "Huella", "Abrazo", "Puerta", "Rumbo", "Horizonte", "de invierno", "Silencio", "Eco "],
+     ["Northern", "Road", "Door", "Echo", "Heart", "Winter", "Signal", "Light"]),
+]
+
+
+def titulos_coherentes():
+    """Cambia SOLO los títulos que contradicen el tema de su letra (m.titulo_choca), en la biblioteca y en las
+    canciones diarias, por un título libre que casa con el tema. Devuelve [(id, idioma, viejo, nuevo)]. Seguro repetirlo."""
+    temas = m.LYRICS["es"]["theme"]
+    pages = sorted(f for f in os.listdir(LIB) if f.startswith("page-") and f.endswith(".json")) if os.path.isdir(LIB) else []
+    datos = {}
+    for fn in pages:
+        with open(os.path.join(LIB, fn), encoding="utf-8") as f:
+            datos[os.path.join(LIB, fn)] = json.load(f)
+    for extra in ("generated_songs.json", "song_archive.json"):
+        fp = os.path.join(ROOT, "data", extra)
+        if os.path.exists(fp):
+            with open(fp, encoding="utf-8") as f:
+                datos[fp] = json.load(f)
+    todas = [s for d in datos.values() for s in d.get("songs", [])]
+    usados = {t for s in todas for t in s.get("title", {}).values()}
+    es_pool, en_pool = all_titles(20261218)
+    es_pool += [f"{n} {a[1] if (isinstance(a, tuple) and g == 'f') else (a[0] if isinstance(a, tuple) else a)}"
+                for n, g in m.LYRICS["es"]["title_a"] for a in m.LYRICS["es"]["title_b"]]
+    pool = {"es": list(dict.fromkeys(es_pool)), "en": list(dict.fromkeys(en_pool))}
+    hecho, cambios = {}, []
+    for s in sorted(todas, key=lambda x: x["id"]):
+        th = temas.index(s["theme"]["es"]) if s.get("theme", {}).get("es") in temas else None
+        if th is None:
+            continue
+        for lang, k in (("es", 0), ("en", 1)):
+            viejo = s["title"].get(lang, "")
+            clave = (s["id"], lang)
+            if clave in hecho:  # la misma canción en otro archivo (diarias + archivo): mismo título nuevo
+                if viejo == hecho[clave][0]:
+                    s["title"][lang] = hecho[clave][1]
+                continue
+            if not m.titulo_choca(viejo, th):
+                continue
+            afines = AFINES[th][k]
+            r = random.Random(f"titulo-{s['id']}-{lang}")
+            cand = [t for t in pool[lang] if t not in usados and not m.titulo_choca(t, th)]
+            buenos = [t for t in cand if any(w in t + " " for w in afines)]
+            elegido = r.choice(buenos or cand) if (buenos or cand) else None
+            if not elegido:
+                continue
+            usados.add(elegido)
+            s["title"][lang] = elegido
+            hecho[clave] = (viejo, elegido)
+            cambios.append((s["id"], lang, viejo, elegido))
+    if cambios:
+        for fp, d in datos.items():
+            with open(fp, "w", encoding="utf-8") as f:
+                if fp.endswith("song_archive.json") or fp.endswith("generated_songs.json"):
+                    json.dump(d, f, ensure_ascii=False, indent=1)
+                else:
+                    json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
+        ip = os.path.join(LIB, "index.json")
+        if os.path.exists(ip):
+            with open(ip, encoding="utf-8") as f:
+                index = json.load(f)
+            nuevos = {(i, l): n for i, l, _, n in cambios}
+            for x in index.get("songs", []):
+                for lang in ("es", "en"):
+                    if (x["id"], lang) in nuevos:
+                        x["title"][lang] = nuevos[(x["id"], lang)]
+            with open(ip, "w", encoding="utf-8") as f:
+                json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Títulos: {len(cambios)} cambiados para que casen con su letra")
+    return cambios
+
+
 def main():
     os.makedirs(LIB, exist_ok=True)
     ip = os.path.join(LIB, "index.json")
@@ -128,6 +212,7 @@ def main():
     if have >= TARGET:
         print(f"Biblioteca completa: {have} canciones")
         letras_unicas()
+        titulos_coherentes()
         return
     es, en = all_titles(20261130)
     live = set()
@@ -165,6 +250,7 @@ def main():
         json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Biblioteca: {have} -> {index['total']} canciones")
     letras_unicas()
+    titulos_coherentes()
 
 
 if __name__ == "__main__":
