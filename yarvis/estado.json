@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T09:26:22+00:00",
+ "actualizado": "2026-12-18T17:39:58+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -71,54 +71,54 @@
   ]
  },
  "ejecuciones": {
-  "stripe_sync.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:33:16Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T07:41:57Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:51:34Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:27:16Z",
-   "fallos_recientes": 0
-  },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T17:11:02Z",
+   "fecha": "2026-12-18T16:42:28Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:30:01Z",
+   "fecha": "2026-12-18T16:12:44Z",
+   "fallos_recientes": 0
+  },
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:19:09Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:16:29Z",
    "fallos_recientes": 0
   },
   "improvement.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T15:19:17Z",
+   "fecha": "2026-12-18T15:16:01Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T14:38:36Z",
    "fallos_recientes": 0
   },
   "music_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T14:20:16Z",
+   "fecha": "2026-12-18T13:50:05Z",
    "fallos_recientes": 0
   },
   "c16-viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T13:50:03Z",
+   "fecha": "2026-12-18T13:27:19Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:53:44Z",
+   "fecha": "2026-12-18T11:36:05Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:26:28Z",
    "fallos_recientes": 0
   },
   "c16-competencia.yml": {
