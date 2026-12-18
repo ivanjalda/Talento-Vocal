@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261218-3",
+   "date": "2026-12-18",
+   "title": {
+    "es": "Horizonte sin miedo",
+    "en": "Wild Heartbeat"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 107,
+   "key": "A",
+   "mode": "minor",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Dejé de pedir permiso",
+     "para ocupar mi lugar",
+     "mi voz no es un compromiso",
+     "es mi forma de brillar"
+    ],
+    "en": [
+     "I stopped asking for permission",
+     "to take up space and stand my ground",
+     "my voice is not an imposition",
+     "it's how I shine and make a sound"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Abrazo mis imperfecciones",
+      "como quien abraza el sol",
+      "no necesito explicaciones",
+      "para saber quién soy yo"
+     ],
+     "en": [
+      "I hold my imperfections close",
+      "the way you hold the morning sun",
+      "I don't need to explain to those",
+      "who never knew who I've become"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Mírate bien, eres luz",
+      "no la apagues por nadie",
+      "mírate bien, eres tú",
+      "la canción que nadie más sabe"
+     ],
+     "en": [
+      "Take a look, you are the light",
+      "don't you dim it for anyone",
+      "take a look, you're shining bright",
+      "you're the song that no one else has sung"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261218-2",
+   "date": "2026-12-18",
+   "title": {
+    "es": "Eco de medianoche",
+    "en": "Wild Voice"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "bpm": 99,
+   "key": "G",
+   "mode": "major",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Dejé de pedir permiso",
+     "para ocupar mi lugar",
+     "mi voz no es un compromiso",
+     "es mi forma de brillar"
+    ],
+    "en": [
+     "I stopped asking for permission",
+     "to take up space and stand my ground",
+     "my voice is not an imposition",
+     "it's how I shine and make a sound"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Dejé de pedir permiso",
+      "para ocupar mi lugar",
+      "mi voz no es un compromiso",
+      "es mi forma de brillar"
+     ],
+     "en": [
+      "I stopped asking for permission",
+      "to take up space and stand my ground",
+      "my voice is not an imposition",
+      "it's how I shine and make a sound"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Soy suficiente tal como soy",
+      "no me hace falta brillar por ti",
+      "soy suficiente, aquí estoy",
+      "con todo lo que vive en mí"
+     ],
+     "en": [
+      "I'm enough just as I am",
+      "I don't need to shine for you",
+      "I'm enough, here I stand",
+      "with everything I'm going through"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me miro al espejo sin miedo",
+      "y por fin me sé querer",
+      "ya no busco en otros cielos",
+      "lo que llevo dentro de mi ser"
+     ],
+     "en": [
+      "I look into the mirror unafraid",
+      "and finally I love what I see",
+      "I'm not searching other skies",
+      "for what was always inside of me"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Hay días en que cuesta creer",
+      "en la fuerza que me habita",
+      "pero me abrazo y respiro",
+      "y la calma me visita"
+     ],
+     "en": [
+      "Some days it's hard to believe",
+      "in the strength that lives in me",
+      "but I hold myself and breathe",
+      "and the calm comes quietly"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261218-1",
+   "date": "2026-12-18",
+   "title": {
+    "es": "Fuego de medianoche",
+    "en": "Fearless Reflection"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 90,
+   "key": "G#",
+   "mode": "minor",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que suene mi voz bien alta",
+      "que la oiga todo el mundo",
+      "sin cadenas, sin fronteras",
+      "libre y feliz, hasta el fondo"
+     ],
+     "en": [
+      "Let my voice ring out so high",
+      "let it travel far and wide",
+      "no more chains and no more borders",
+      "I'm free and glad, with nothing to hide"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Nadie me dice por dónde pisar",
+      "tengo un mapa dibujado en la piel",
+      "si me equivoco, me vuelvo a levantar",
+      "y lo amargo hoy me sabe a miel"
+     ],
+     "en": [
+      "No one tells me where to go",
+      "there's a map drawn on my skin",
+      "if I stumble, I rise again",
+      "and the bitter turns to sweet within"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Hay una puerta sin cerradura",
+      "dentro de cada pensamiento",
+      "basta empujar con ternura",
+      "y se abre todo el firmamento"
+     ],
+     "en": [
+      "There's a door that has no lock",
+      "inside every thought you own",
+      "push it softly, no need to knock",
+      "and the whole sky is yours alone"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261217-3",
    "date": "2026-12-17",
    "title": {
@@ -7273,5 +7576,5 @@
    }
   }
  ],
- "total": 72
+ "total": 75
 }
