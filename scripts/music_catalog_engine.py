@@ -412,6 +412,16 @@ def make_lyrics(rng, lang, bars):
     return lines
 
 
+# Títulos que casan con la letra: un título no puede contradecir el tema de su letra
+# (p. ej. «Estrella de medianoche» con letra de verano, o «Luz de verano» con letra de volver a casa).
+def titulo_choca(texto, th):
+    t = (texto or "").lower()
+    verano = "verano" in t or "summer" in t
+    if th == 1:  # verano
+        return "invierno" in t or "winter" in t or (not verano and any(w in t for w in ("medianoche", "midnight", "noche", "night")))
+    return verano
+
+
 def make_title(rng):
     noun, gender = rng.choice(LYRICS["es"]["title_a"])
     adj = rng.choice(LYRICS["es"]["title_b"])
@@ -441,7 +451,8 @@ def compose_song(day, index, used_titles=()):
     sheet = make_sheet(random.Random(seed + 3), th)
     title = make_title(rng)
     for _ in range(30):  # sin titulos repetidos en el catalogo
-        if title["es"] not in used_titles and title["en"] not in used_titles:
+        if (title["es"] not in used_titles and title["en"] not in used_titles
+                and not titulo_choca(title["es"], th) and not titulo_choca(title["en"], th)):
             break
         title = make_title(rng)
     return {
