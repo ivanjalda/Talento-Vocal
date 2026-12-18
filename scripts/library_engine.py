@@ -135,7 +135,8 @@ AFINES = [
 
 def titulos_coherentes():
     """Cambia SOLO los títulos que contradicen el tema de su letra (m.titulo_choca), en la biblioteca y en las
-    canciones diarias, por un título libre que casa con el tema. Devuelve [(id, idioma, viejo, nuevo)]. Seguro repetirlo."""
+    canciones diarias, y los de la biblioteca que repiten el título de una canción diaria, por un título libre
+    que casa con el tema. Devuelve [(id, idioma, viejo, nuevo)]. Seguro repetirlo."""
     temas = m.LYRICS["es"]["theme"]
     pages = sorted(f for f in os.listdir(LIB) if f.startswith("page-") and f.endswith(".json")) if os.path.isdir(LIB) else []
     datos = {}
@@ -149,6 +150,11 @@ def titulos_coherentes():
                 datos[fp] = json.load(f)
     todas = [s for d in datos.values() for s in d.get("songs", [])]
     usados = {t for s in todas for t in s.get("title", {}).values()}
+    diarias = {}  # título -> ids de canciones diarias que lo usan
+    for s in todas:
+        if not s.get("lib"):
+            for t in s.get("title", {}).values():
+                diarias.setdefault(t, set()).add(s["id"])
     es_pool, en_pool = all_titles(20261218)
     es_pool += [f"{n} {a[1] if (isinstance(a, tuple) and g == 'f') else (a[0] if isinstance(a, tuple) else a)}"
                 for n, g in m.LYRICS["es"]["title_a"] for a in m.LYRICS["es"]["title_b"]]
@@ -165,7 +171,8 @@ def titulos_coherentes():
                 if viejo == hecho[clave][0]:
                     s["title"][lang] = hecho[clave][1]
                 continue
-            if not m.titulo_choca(viejo, th):
+            repetido = bool(s.get("lib")) and bool(diarias.get(viejo, set()) - {s["id"]})
+            if not m.titulo_choca(viejo, th) and not repetido:
                 continue
             afines = AFINES[th][k]
             r = random.Random(f"titulo-{s['id']}-{lang}")
@@ -196,7 +203,7 @@ def titulos_coherentes():
                         x["title"][lang] = nuevos[(x["id"], lang)]
             with open(ip, "w", encoding="utf-8") as f:
                 json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"Títulos: {len(cambios)} cambiados para que casen con su letra")
+    print(f"Títulos: {len(cambios)} cambiados para que casen con su letra o no repitan uno diario")
     return cambios
 
 

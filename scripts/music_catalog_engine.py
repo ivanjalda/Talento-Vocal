@@ -430,6 +430,45 @@ def make_title(rng):
     return {"es": f"{noun} {adj}", "en": f'{rng.choice(LYRICS["en"]["title_a"])} {rng.choice(LYRICS["en"]["title_b"])}'}
 
 
+# Vocabulario amplio para cuando los títulos cortos ya están usados (la biblioteca de 1000 canciones gasta casi
+# todos los de LYRICS): así una canción diaria nunca repite el título de otra página.
+NOMBRES_AMPLIOS_ES = [("Luz", "f"), ("Eco", "m"), ("Latido", "m"), ("Ciudad", "f"), ("Fuego", "m"), ("Marea", "f"), ("Neón", "m"),
+                      ("Horizonte", "m"), ("Reflejo", "m"), ("Brillo", "m"), ("Lluvia", "f"), ("Estrella", "f"), ("Noche", "f"),
+                      ("Verano", "m"), ("Camino", "m"), ("Sueño", "m"), ("Corazón", "m"), ("Tormenta", "f"), ("Promesa", "f"),
+                      ("Viento", "m"), ("Luna", "f"), ("Mar", "m"), ("Ritmo", "m"), ("Calle", "f"), ("Llama", "f"), ("Ola", "f"),
+                      ("Cielo", "m"), ("Destino", "m"), ("Aurora", "f"), ("Silencio", "m"), ("Huella", "f"), ("Puerta", "f"),
+                      ("Frontera", "f"), ("Abrazo", "m"), ("Secreto", "m"), ("Canción", "f"), ("Mirada", "f"), ("Instante", "m"),
+                      ("Pulso", "m"), ("Rumbo", "m"), ("Faro", "m"), ("Brújula", "f"), ("Raíz", "f"), ("Vuelo", "m"), ("Chispa", "f"),
+                      ("Orilla", "f"), ("Refugio", "m"), ("Alba", "f"), ("Bruma", "f"), ("Cometa", "m"), ("Jardín", "m"), ("Río", "m"),
+                      ("Isla", "f"), ("Espejo", "m"), ("Nube", "f"), ("Sendero", "m"), ("Ventana", "f"), ("Melodía", "f"),
+                      ("Eclipse", "m"), ("Latitud", "f")]
+MODOS_AMPLIOS_ES = ["de medianoche", "sin miedo", "en mi voz", "de verano", ("infinito", "infinita"), ("dorado", "dorada"), "en calma",
+                    "salvaje", "de cristal", ("eterno", "eterna"), "de neón", "en la piel", "al amanecer", ("perdido", "perdida"),
+                    "de fuego", ("nuevo", "nueva"), "sin final", "de papel", "bajo la lluvia", ("encendido", "encendida"), "de plata",
+                    "en el aire", ("sincero", "sincera"), "del sur", "de invierno", "libre", "a contraluz", "sin frenos",
+                    "de terciopelo", "brillante"]
+ADJ_AMPLIOS_EN = ["Midnight", "Fearless", "Golden", "Wild", "Endless", "Neon", "Quiet", "Electric", "Burning", "Bright", "Crystal",
+                  "Northern", "Silver", "Velvet", "Restless", "Broken", "Sacred", "Electric Blue", "Lost", "Sweet", "Rising", "Faded",
+                  "Secret", "Summer", "Winter", "Hidden", "Fearless Little", "Paper", "Wildfire", "Starlit"]
+NOMBRES_AMPLIOS_EN = ["Light", "Echo", "Heartbeat", "City", "Fire", "Tide", "Horizon", "Reflection", "Voice", "Glow", "Rain", "Star",
+                      "Night", "Road", "Dream", "Storm", "Promise", "Wind", "Moon", "Ocean", "Rhythm", "Street", "Flame", "Wave", "Sky",
+                      "Sunrise", "Silence", "Door", "Border", "Secret", "Song", "Pulse", "Heart", "Lights", "Skyline", "Runaway",
+                      "Paradise", "Signal", "Mirror", "Satellite", "Lighthouse", "Compass", "Roots", "Flight", "Spark", "Shore",
+                      "Harbor", "Dawn", "Mist", "Comet", "Garden", "River", "Island", "Cloud", "Trail", "Window", "Melody", "Eclipse",
+                      "Anthem", "Ember"]
+
+
+def titulo_libre(rng, lang, used_titles, th):
+    """Un título que nadie usa todavía y que no choca con el tema de la letra (o None si no queda ninguno)."""
+    if lang == "es":
+        todos = [f"{n} {a[1] if (isinstance(a, tuple) and g == 'f') else (a[0] if isinstance(a, tuple) else a)}"
+                 for n, g in NOMBRES_AMPLIOS_ES for a in MODOS_AMPLIOS_ES]
+    else:
+        todos = [f"{a} {n}" for a in ADJ_AMPLIOS_EN for n in NOMBRES_AMPLIOS_EN]
+    libres = sorted(t for t in set(todos) if t not in used_titles and not titulo_choca(t, th))
+    return rng.choice(libres) if libres else None
+
+
 def compose_song(day, index, used_titles=()):
     seed = int(hashlib.sha256(f"talento-vocal-{day}-{index}".encode()).hexdigest(), 16)
     rng = random.Random(seed)
@@ -455,6 +494,9 @@ def compose_song(day, index, used_titles=()):
                 and not titulo_choca(title["es"], th) and not titulo_choca(title["en"], th)):
             break
         title = make_title(rng)
+    for lang in ("es", "en"):  # si los 30 intentos no bastan, se busca en el vocabulario amplio
+        if title[lang] in used_titles or titulo_choca(title[lang], th):
+            title[lang] = titulo_libre(random.Random(seed + 7 + len(lang)), lang, used_titles, th) or title[lang]
     return {
         "id": f"{day.replace('-', '')}-{index + 1}",
         "date": day,
@@ -490,6 +532,9 @@ def update_catalog(today):
             s["lyrics"] = {"es": sheet[0]["es"], "en": sheet[0]["en"]}
     have = {s["id"] for s in songs}
     used = {t for s in songs for t in s["title"].values()}
+    # tampoco repetir un título de la biblioteca ni del archivo (Google ve dos páginas con el mismo título)
+    for extra in (os.path.join(DATA, "library", "index.json"), os.path.join(DATA, "song_archive.json")):
+        used.update(t for s in load_json(extra, {"songs": []}).get("songs", []) for t in (s.get("title") or {}).values())
     count = 12 if not songs else SONGS_PER_DAY  # catalogo inicial mas grande
     for i in range(count):
         s = compose_song(today, i, used)
