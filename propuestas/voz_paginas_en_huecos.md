@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-18
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1075. Paginas en ingles de cancion existentes: 13. Pendientes: 1075.
+Canciones del catalogo: 1078. Paginas en ingles de cancion existentes: 13. Pendientes: 1078.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261219-3 | Faded Mist | Dance | 121 | songs/faded-mist.html |
+| 20261219-2 | Hidden Island | Dance | 119 | songs/hidden-island.html |
+| 20261219-1 | Wildfire Window | R&B | 67 | songs/wildfire-window.html |
 | 20261218-3 | Wild Heartbeat | Pop | 107 | songs/wild-heartbeat.html |
 | 20261218-2 | Wild Voice | Pop | 99 | songs/wild-voice.html |
 | 20261218-1 | Fearless Reflection | Latin urban | 90 | songs/fearless-reflection.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261209-3 | Electric City | Pop | 99 | songs/electric-city.html |
 | 20261209-2 | Wild Light | Lo-fi | 77 | songs/wild-light.html |
 | 20261209-1 | Quiet Fire | Pop | 100 | songs/quiet-fire.html |
-| 20261208-3 | Northern Tide | Ballad | 69 | songs/northern-tide.html |
-| 20261208-2 | Electric Glow | Latin urban | 88 | songs/electric-glow.html |
-| 20261208-1 | Burning Horizon | R&B | 70 | songs/burning-horizon.html |
 
 — Estudio, Especialista en canciones de SingVoz

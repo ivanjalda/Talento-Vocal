@@ -1,7 +1,7 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Letra, Editora de guias y canciones de SingVoz",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "revisadas": 45,
   "mas_antiguas": [
@@ -10,48 +10,48 @@
     1
    ],
    [
+    "canciones-genero/tema-libertad/index.html",
+    1
+   ],
+   [
+    "songs/theme-self-love/index.html",
+    1
+   ],
+   [
+    "canciones-genero/tema-amor-propio/index.html",
+    1
+   ],
+   [
     "songs/theme-coming-home/index.html",
     1
    ],
    [
-    "songs/latin-urban/index.html",
+    "canciones-genero/tema-volver-a-casa/index.html",
     1
    ],
    [
-    "guias/index.html",
+    "canciones-genero/pop/index.html",
     1
    ],
    [
-    "guias/como-cantar-mejor.html",
+    "canciones-genero/tema-noche-en-la-ciudad/index.html",
     1
    ],
    [
-    "guides/how-to-sing-better.html",
+    "canciones-genero/rnb/index.html",
     1
    ],
    [
-    "guides/royalty-free-songs-for-tiktok.html",
+    "canciones-genero/tema-verano/index.html",
     1
    ],
    [
-    "guides/how-to-send-a-demo-to-a-record-label.html",
+    "canciones-genero/urbano-latino/index.html",
     1
    ],
    [
-    "guides/free-online-karaoke.html",
+    "canciones-genero/balada/index.html",
     1
-   ],
-   [
-    "canciones-genero/tema-libertad/index.html",
-    0
-   ],
-   [
-    "songs/theme-self-love/index.html",
-    0
-   ],
-   [
-    "canciones-genero/tema-amor-propio/index.html",
-    0
    ]
   ]
  }

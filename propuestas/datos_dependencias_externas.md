@@ -1,6 +1,6 @@
 # Servidores de terceros que cargan las paginas
 
-> Motor `datos_dependencias_externas` · SingVoz · 2026-12-18
+> Motor `datos_dependencias_externas` · SingVoz · 2026-12-19
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Servidor | Tipo | Paginas | Etiquetas |

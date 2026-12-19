@@ -1,15 +1,15 @@
 # Canciones por tipo de voz
 
-> Motor `voz_rango_canciones` · SingVoz · 2026-12-18
+> Motor `voz_rango_canciones` · SingVoz · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Voz | En ingles | Rango comodo | Canciones que caben |
 |---|---|---|---|
-| bajo | bass | Mi2-Mi4 | 229 |
-| baritono | baritone | La2-La4 | 654 |
-| tenor | tenor | Do3-Do5 | 853 |
-| contralto | alto | Fa3-Fa5 | 782 |
-| mezzosoprano | mezzo-soprano | La3-La5 | 449 |
+| bajo | bass | Mi2-Mi4 | 230 |
+| baritono | baritone | La2-La4 | 655 |
+| tenor | tenor | Do3-Do5 | 856 |
+| contralto | alto | Fa3-Fa5 | 784 |
+| mezzosoprano | mezzo-soprano | La3-La5 | 450 |
 | soprano | soprano | Do4-Do6 | 195 |
 
 Paginas propuestas (solo las que tienen al menos 15 canciones): «Canciones para voz de bajo» / «Songs for a bass voice» (ya existe algo parecido), «Canciones para voz de baritono» / «Songs for a baritone voice», «Canciones para voz de tenor» / «Songs for a tenor voice», «Canciones para voz de contralto» / «Songs for a alto voice», «Canciones para voz de mezzosoprano» / «Songs for a mezzo-soprano voice», «Canciones para voz de soprano» / «Songs for a soprano voice»

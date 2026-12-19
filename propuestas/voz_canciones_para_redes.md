@@ -1,8 +1,17 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-18
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Eclipse de medianoche** (Dance, 121 BPM)
+  - ES: «Eclipse de medianoche»: cancion original de Dance a 121 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Faded Mist": an original Dance track at 121 BPM to sing over and post without copyright worries.
+- **Fuego de invierno** (Dance, 119 BPM)
+  - ES: «Fuego de invierno»: cancion original de Dance a 119 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Hidden Island": an original Dance track at 119 BPM to sing over and post without copyright worries.
+- **Vuelo perdido** (R&B, 67 BPM)
+  - ES: «Vuelo perdido»: cancion original de R&B a 67 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Wildfire Window": an original R&B track at 67 BPM to sing over and post without copyright worries.
 - **Horizonte sin miedo** (Pop, 107 BPM)
   - ES: «Horizonte sin miedo»: cancion original de Pop a 107 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Wild Heartbeat": an original Pop track at 107 BPM to sing over and post without copyright worries.
@@ -30,15 +39,6 @@
 - **Ciudad dorada** (Dance, 123 BPM)
   - ES: «Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Burning City": an original Dance track at 123 BPM to sing over and post without copyright worries.
-- **Estrella de verano** (Dance, 124 BPM)
-  - ES: «Estrella de verano»: cancion original de Dance a 124 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Endless Heartbeat": an original Dance track at 124 BPM to sing over and post without copyright worries.
-- **Brillo infinito** (Urbano latino, 97 BPM)
-  - ES: «Brillo infinito»: cancion original de Urbano latino a 97 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Midnight Light": an original Latin urban track at 97 BPM to sing over and post without copyright worries.
-- **Horizonte salvaje** (Balada, 75 BPM)
-  - ES: «Horizonte salvaje»: cancion original de Balada a 75 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Neon Star": an original Ballad track at 75 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

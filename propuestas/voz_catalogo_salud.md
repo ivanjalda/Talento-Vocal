@@ -1,11 +1,11 @@
 # Salud del catalogo de canciones
 
-> Motor `voz_catalogo_salud` · SingVoz · 2026-12-18
+> Motor `voz_catalogo_salud` · SingVoz · 2026-12-19
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Control | Resultado |
 |---|---|
-| canciones en el catalogo | 1075 |
+| canciones en el catalogo | 1078 |
 | ids repetidos | 0 |
 | sin pagina | 0 |
 | sin entrada en el mapa del sitio | 0 |
@@ -13,6 +13,6 @@
 | fechas del RSS con formato incorrecto | 0 |
 | enlaces del RSS a paginas que no existen | 0 |
 | titulos en espanol repetidos | 0 |
-| contador de crecimiento vs paginas reales | 1076 vs 1075 |
+| contador de crecimiento vs paginas reales | 1079 vs 1078 |
 
 — Partitura, Datos y fiabilidad de SingVoz

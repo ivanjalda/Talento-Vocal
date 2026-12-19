@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Eclipse de medianoche",
+    "en": "Faded Mist",
+    "genero": "Dance",
+    "bpm": 121,
+    "texto_es": "«Eclipse de medianoche»: cancion original de Dance a 121 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Faded Mist\": an original Dance track at 121 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Fuego de invierno",
+    "en": "Hidden Island",
+    "genero": "Dance",
+    "bpm": 119,
+    "texto_es": "«Fuego de invierno»: cancion original de Dance a 119 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Hidden Island\": an original Dance track at 119 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Vuelo perdido",
+    "en": "Wildfire Window",
+    "genero": "R&B",
+    "bpm": 67,
+    "texto_es": "«Vuelo perdido»: cancion original de R&B a 67 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Wildfire Window\": an original R&B track at 67 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Horizonte sin miedo",
     "en": "Wild Heartbeat",
@@ -75,30 +99,6 @@
     "bpm": 123,
     "texto_es": "«Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Burning City\": an original Dance track at 123 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Estrella de verano",
-    "en": "Endless Heartbeat",
-    "genero": "Dance",
-    "bpm": 124,
-    "texto_es": "«Estrella de verano»: cancion original de Dance a 124 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Endless Heartbeat\": an original Dance track at 124 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Brillo infinito",
-    "en": "Midnight Light",
-    "genero": "Urbano latino",
-    "bpm": 97,
-    "texto_es": "«Brillo infinito»: cancion original de Urbano latino a 97 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Midnight Light\": an original Latin urban track at 97 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Horizonte salvaje",
-    "en": "Neon Star",
-    "genero": "Balada",
-    "bpm": 75,
-    "texto_es": "«Horizonte salvaje»: cancion original de Balada a 75 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Neon Star\": an original Ballad track at 75 BPM to sing over and post without copyright worries."
    }
   ]
  }
