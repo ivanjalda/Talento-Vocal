@@ -1,9 +1,9 @@
 {
  "motor": "voz_citas_en_redes",
  "firma": "— Licencia, Legal y derechos de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
-  "textos": 49,
+  "textos": 52,
   "citas_no_propias": [],
   "citas_largas": []
  }

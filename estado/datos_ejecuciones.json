@@ -1,18 +1,18 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 11,
-    "exitos": 11,
+    "ejecuciones": 12,
+    "exitos": 12,
     "fiabilidad": 1.0,
-    "seg_medio": 16.3,
+    "seg_medio": 16.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.13
+    "ejec_por_dia": 1.12
    },
    "c16-competencia.yml": {
     "nombre": "C16 competencia semanal",
@@ -36,93 +36,93 @@
    },
    "c16-publicar.yml": {
     "nombre": "C16 revisar veto y publicar",
-    "ejecuciones": 28,
-    "exitos": 28,
+    "ejecuciones": 30,
+    "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 14.4,
+    "seg_medio": 14.8,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.47
+    "ejec_por_dia": 2.8
    },
    "c16-seo-diario.yml": {
     "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
-    "ejecuciones": 5,
-    "exitos": 5,
+    "ejecuciones": 6,
+    "exitos": 6,
     "fiabilidad": 1.0,
-    "seg_medio": 16.2,
+    "seg_medio": 18.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.25
+    "ejec_por_dia": 1.2
    },
    "c16-viralidad.yml": {
     "nombre": "C16 viralidad diaria",
-    "ejecuciones": 12,
-    "exitos": 12,
+    "ejecuciones": 13,
+    "exitos": 13,
     "fiabilidad": 1.0,
     "seg_medio": 15.1,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.12
+    "ejec_por_dia": 1.11
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 27,
-    "exitos": 27,
+    "ejecuciones": 30,
+    "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 15.4,
+    "seg_medio": 16.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.13
+    "ejec_por_dia": 2.32
    },
    "improvement.yml": {
     "nombre": "Motor de mejora diaria",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 23.5,
+    "seg_medio": 24.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.32
+    "ejec_por_dia": 2.34
    },
    "maintenance.yml": {
     "nombre": "Mantenimiento y mejora diaria",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 18.1,
+    "seg_medio": 19.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.05
+    "ejec_por_dia": 3.49
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 11,
-    "exitos": 11,
+    "ejecuciones": 12,
+    "exitos": 12,
     "fiabilidad": 1.0,
-    "seg_medio": 26.2,
+    "seg_medio": 26.9,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.24
+    "ejec_por_dia": 1.22
    },
    "music_update.yml": {
     "nombre": "Motor diario Talento Vocal",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 15.4,
+    "seg_medio": 15.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.44
+    "ejec_por_dia": 1.43
    },
    "stripe_sync.yml": {
     "nombre": "Suscriptores PRO (Stripe)",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 13.3,
+    "seg_medio": 14.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.52
+    "ejec_por_dia": 3.09
    }
   },
   "con_problemas": []

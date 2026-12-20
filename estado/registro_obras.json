@@ -6467,6 +6467,24 @@
    "primera_vez": "2026-12-19",
    "titulo": "Vuelo perdido",
    "completa": true
+  },
+  "20261220-3": {
+   "huella": "c0af341c6b8e1ad175d592efd8cf71e9",
+   "primera_vez": "2026-12-20",
+   "titulo": "Faro sin miedo",
+   "completa": true
+  },
+  "20261220-2": {
+   "huella": "1662239f5b0c32eb7609aac4bc5c080b",
+   "primera_vez": "2026-12-20",
+   "titulo": "Alba de invierno",
+   "completa": true
+  },
+  "20261220-1": {
+   "huella": "b22b0208fb0abc564079c14b5667c16f",
+   "primera_vez": "2026-12-20",
+   "titulo": "Estrella de medianoche",
+   "completa": true
   }
  },
  "propietario": "Community16 LLC",

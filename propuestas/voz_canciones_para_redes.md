@@ -1,8 +1,17 @@
 # Canciones nuevas para redes (borrador)
 
-> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-19
+> Motor `voz_canciones_para_redes` · SingVoz · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
+- **Faro sin miedo** (R&B, 77 BPM)
+  - ES: «Faro sin miedo»: cancion original de R&B a 77 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Hidden Eclipse": an original R&B track at 77 BPM to sing over and post without copyright worries.
+- **Alba de invierno** (Lo-fi, 86 BPM)
+  - ES: «Alba de invierno»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Bright Flight": an original Lo-fi track at 86 BPM to sing over and post without copyright worries.
+- **Estrella de medianoche** (Urbano latino, 98 BPM)
+  - ES: «Estrella de medianoche»: cancion original de Urbano latino a 98 BPM para cantar y subir a TikTok sin problemas de copyright.
+  - EN: "Silver Door": an original Latin urban track at 98 BPM to sing over and post without copyright worries.
 - **Eclipse de medianoche** (Dance, 121 BPM)
   - ES: «Eclipse de medianoche»: cancion original de Dance a 121 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Faded Mist": an original Dance track at 121 BPM to sing over and post without copyright worries.
@@ -30,15 +39,6 @@
 - **Latido sin miedo** (Lo-fi, 81 BPM)
   - ES: «Latido sin miedo»: cancion original de Lo-fi a 81 BPM para cantar y subir a TikTok sin problemas de copyright.
   - EN: "Golden Tide": an original Lo-fi track at 81 BPM to sing over and post without copyright worries.
-- **Marea de cristal** (Dance, 122 BPM)
-  - ES: «Marea de cristal»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Neon Echo": an original Dance track at 122 BPM to sing over and post without copyright worries.
-- **Eco en calma** (Lo-fi, 82 BPM)
-  - ES: «Eco en calma»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Electric Heartbeat": an original Lo-fi track at 82 BPM to sing over and post without copyright worries.
-- **Ciudad dorada** (Dance, 123 BPM)
-  - ES: «Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.
-  - EN: "Burning City": an original Dance track at 123 BPM to sing over and post without copyright worries.
 
 Imagen: foto de aspecto real o captura real de la app con el logo de SingVoz; nada de renders planos.
 

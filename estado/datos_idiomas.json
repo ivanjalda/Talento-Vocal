@@ -1,13 +1,13 @@
 {
  "motor": "datos_idiomas",
  "firma": "— Partitura, Datos y fiabilidad de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
   "paginas_por_idioma": {
-   "es": 1104,
+   "es": 1107,
    "en": 24
   },
-  "sin_version_en_otro_idioma": 1080,
+  "sin_version_en_otro_idioma": 1083,
   "ejemplos": [
    "canciones/20261126-1.html",
    "canciones/20261126-10.html",

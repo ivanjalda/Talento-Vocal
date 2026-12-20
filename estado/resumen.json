@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-19",
- "segundos": 19.2,
- "motores_ejecutados": 106,
+ "fecha": "2026-12-20",
+ "segundos": 17.4,
+ "motores_ejecutados": 108,
  "fallos": [],
  "aplicados_total": 451,
  "ia_usada": {
@@ -18,11 +18,11 @@
   },
   "calidad_a11y_basica": {
    "ok": true,
-   "resumen": "1128 paginas revisadas; graves: 0 (sin lang 0, botones 0, campos 0); saltos de encabezado 2",
+   "resumen": "1131 paginas revisadas; graves: 0 (sin lang 0, botones 0, campos 0); saltos de encabezado 2",
    "h": 2,
    "a": 0,
    "ap": 0,
-   "s": 1.99
+   "s": 0.96
   },
   "calidad_contraste": {
    "ok": true,
@@ -30,7 +30,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.01
   },
   "calidad_enlaces_externos": {
    "ok": true,
@@ -38,15 +38,23 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 2.46
+   "s": 2.69
   },
   "calidad_json_ld_validez": {
    "ok": true,
-   "resumen": "1321 bloques JSON-LD; 0 invalidos, 0 sin tipo, 0 tipos repetidos",
+   "resumen": "1324 bloques JSON-LD; 0 invalidos, 0 sin tipo, 0 tipos repetidos",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.56
+   "s": 0.09
+  },
+  "calidad_velocidad_real": {
+   "ok": true,
+   "resumen": "3 paginas medidas hoy; 0 con nota bajo 70",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.43
   },
   "captacion_directorios": {
    "ok": true,
@@ -54,7 +62,7 @@
    "h": 9,
    "a": 5,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "captacion_embed_insignias": {
    "ok": true,
@@ -70,7 +78,7 @@
    "h": 7,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.04
   },
   "com_respuestas_resenas": {
    "ok": true,
@@ -86,7 +94,7 @@
    "h": 12,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -94,7 +102,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.12
+   "s": 0.08
   },
   "cro_boton_microcopy": {
    "ok": true,
@@ -102,15 +110,15 @@
    "h": 7,
    "a": 1,
    "ap": 0,
-   "s": 2.24
+   "s": 2.34
   },
   "cro_cta_arriba": {
    "ok": true,
-   "resumen": "0 paginas sin llamada a la accion y 1078 con ella demasiado abajo (de 1126); plantillas mas afectadas: canciones",
-   "h": 1078,
+   "resumen": "0 paginas sin llamada a la accion y 1081 con ella demasiado abajo (de 1129); plantillas mas afectadas: canciones",
+   "h": 1081,
    "a": 1,
    "ap": 0,
-   "s": 2.57
+   "s": 2.85
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -118,7 +126,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.15
+   "s": 0.09
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -126,7 +134,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.1
+   "s": 0.08
   },
   "cro_estacional": {
    "ok": true,
@@ -134,7 +142,15 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.11
+   "s": 0.09
+  },
+  "cro_faq_objeciones": {
+   "ok": true,
+   "resumen": "4 objeciones preparadas (IA)",
+   "h": 0,
+   "a": 4,
+   "ap": 0,
+   "s": 1.84
   },
   "cro_formularios_friccion": {
    "ok": true,
@@ -142,7 +158,7 @@
    "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 2.36
+   "s": 2.35
   },
   "cro_friccion_checkout": {
    "ok": true,
@@ -150,15 +166,23 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 11.05
+   "s": 10.99
   },
   "cro_garantias_confianza": {
    "ok": true,
-   "resumen": "1128 paginas con llamada a la accion; rasgo que mas falta: pago_seguro (1107)",
-   "h": 3013,
+   "resumen": "1131 paginas con llamada a la accion; rasgo que mas falta: pago_seguro (1110)",
+   "h": 3023,
    "a": 1,
    "ap": 0,
-   "s": 2.83
+   "s": 2.79
+  },
+  "cro_imanes": {
+   "ok": true,
+   "resumen": "5 imanes de captacion propuestos (IA)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 3.17
   },
   "cro_landings_canal": {
    "ok": true,
@@ -168,18 +192,10 @@
    "ap": 0,
    "s": 0.19
   },
-  "cro_paquetes": {
-   "ok": true,
-   "resumen": "propuesta de estructura de planes (IA)",
-   "h": 0,
-   "a": 1,
-   "ap": 0,
-   "s": 3.57
-  },
   "cro_popup_salida": {
    "ok": true,
-   "resumen": "aviso de salida preparado para 1119 paginas candidatas",
-   "h": 1119,
+   "resumen": "aviso de salida preparado para 1122 paginas candidatas",
+   "h": 1122,
    "a": 1,
    "ap": 0,
    "s": 0.01
@@ -190,7 +206,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.46
+   "s": 0.32
   },
   "cro_prueba_ab_real": {
    "ok": true,
@@ -198,7 +214,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "cro_prueba_social": {
    "ok": true,
@@ -206,7 +222,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.17
+   "s": 0.06
   },
   "cro_upsell_momentos": {
    "ok": true,
@@ -222,11 +238,11 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.14
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "1128 paginas: 3 nuevas, 8 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "1131 paginas: 3 nuevas, 9 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
@@ -238,7 +254,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 4.12
+   "s": 3.94
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -246,7 +262,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 8.7
+   "s": 8.4
   },
   "datos_embudo_real": {
    "ok": true,
@@ -254,12 +270,12 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.08
   },
   "datos_idiomas": {
    "ok": true,
-   "resumen": "{'es': 1104, 'en': 24}; 1080 de 1128 paginas sin enlace a su version en el otro idioma",
-   "h": 1080,
+   "resumen": "{'es': 1107, 'en': 24}; 1083 de 1131 paginas sin enlace a su version en el otro idioma",
+   "h": 1083,
    "a": 1,
    "ap": 0,
    "s": 0.0
@@ -270,15 +286,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.16
+   "s": 0.09
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "5.8 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "6.4 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 8.7
+   "s": 8.31
   },
   "datos_secretos": {
    "ok": true,
@@ -286,7 +302,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 2.75
+   "s": 0.99
   },
   "datos_tendencia_kpi": {
    "ok": true,
@@ -294,15 +310,15 @@
    "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "datos_vivo_status": {
    "ok": true,
-   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 138 ms)",
+   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 238 ms)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 2.4
+   "s": 4.08
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -310,7 +326,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.01
   },
   "evolucion": {
    "ok": true,
@@ -318,15 +334,7 @@
    "h": 14,
    "a": 20,
    "ap": 0,
-   "s": 0.07
-  },
-  "idiomas_nuevos": {
-   "ok": true,
-   "resumen": "paridad ES/EN 2 %; primero completar el segundo idioma para abrir pt",
-   "h": 0,
-   "a": 1,
-   "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "informe_director": {
    "ok": true,
@@ -342,7 +350,7 @@
    "h": 9,
    "a": 9,
    "ap": 0,
-   "s": 0.39
+   "s": 0.19
   },
   "kw_preguntas": {
    "ok": true,
@@ -350,7 +358,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 0.25
+   "s": 0.14
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -366,7 +374,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 4.95
+   "s": 4.72
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -382,7 +390,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.24
+   "s": 0.23
   },
   "leg_fuentes": {
    "ok": true,
@@ -406,7 +414,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.03
   },
   "mail_borradores_calidad": {
    "ok": true,
@@ -414,7 +422,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.06
   },
   "mail_estacional_campanas": {
    "ok": true,
@@ -430,7 +438,15 @@
    "h": 0,
    "a": 24,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
+  },
+  "mail_reactivacion": {
+   "ok": true,
+   "resumen": "3 correos de reactivacion (plantilla)",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 3.05
   },
   "mail_segmentos": {
    "ok": true,
@@ -446,7 +462,15 @@
    "h": 66,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.03
+  },
+  "seo_comparativas": {
+   "ok": true,
+   "resumen": "8 briefs de comparativa (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 1.28
   },
   "seo_contenido_fino": {
    "ok": true,
@@ -454,15 +478,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "seo_descripciones_ajuste": {
    "ok": true,
-   "resumen": "1081 descripciones largas (1078 con recorte por frase; 150 aplicadas hoy)",
-   "h": 1081,
+   "resumen": "1084 descripciones largas (1081 con recorte por frase; 150 aplicadas hoy)",
+   "h": 1084,
    "a": 150,
    "ap": 150,
-   "s": 1.18
+   "s": 0.22
   },
   "seo_enlaces_internos": {
    "ok": true,
@@ -470,7 +494,7 @@
    "h": 1,
    "a": 0,
    "ap": 0,
-   "s": 0.67
+   "s": 0.63
   },
   "seo_enlaces_rotos": {
    "ok": true,
@@ -478,7 +502,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.78
+   "s": 0.69
   },
   "seo_hreflang_pares": {
    "ok": true,
@@ -486,7 +510,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "seo_indexnow": {
    "ok": true,
@@ -494,7 +518,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.13
   },
   "seo_intencion_busqueda": {
    "ok": true,
@@ -502,7 +526,7 @@
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.06
   },
   "seo_keywords_compradoras": {
    "ok": true,
@@ -510,7 +534,7 @@
    "h": 71,
    "a": 8,
    "ap": 0,
-   "s": 0.87
+   "s": 0.76
   },
   "seo_meta_duplicadas": {
    "ok": true,
@@ -522,11 +546,11 @@
   },
   "seo_migas_schema": {
    "ok": true,
-   "resumen": "150 paginas con miga de pan estructurada anadida hoy; 1078 candidatas en total",
-   "h": 1078,
+   "resumen": "150 paginas con miga de pan estructurada anadida hoy; 1081 candidatas en total",
+   "h": 1081,
    "a": 0,
    "ap": 150,
-   "s": 0.76
+   "s": 0.08
   },
   "seo_og": {
    "ok": true,
@@ -536,21 +560,13 @@
    "ap": 0,
    "s": 0.0
   },
-  "seo_paginas_pais_ciudad": {
-   "ok": true,
-   "resumen": "26 huecos de busqueda local en 8 mercados",
-   "h": 26,
-   "a": 5,
-   "ap": 0,
-   "s": 0.21
-  },
   "seo_profundidad_clics": {
    "ok": true,
    "resumen": "0 paginas a mas de 3 clics y 0 sin camino desde la portada",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.04
   },
   "seo_robots": {
    "ok": true,
@@ -562,11 +578,11 @@
   },
   "seo_sitemap_calidad": {
    "ok": true,
-   "resumen": "1128 URLs en 4 mapas; 0 con problema (inexistentes 0, noindex/alias 0, repetidas 0)",
+   "resumen": "1131 URLs en 4 mapas; 0 con problema (inexistentes 0, noindex/alias 0, repetidas 0)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.04
   },
   "seo_sitemap_huerfanas": {
    "ok": true,
@@ -574,7 +590,7 @@
    "h": 44,
    "a": 0,
    "ap": 1,
-   "s": 1.15
+   "s": 1.35
   },
   "seo_titulos_arreglo": {
    "ok": true,
@@ -582,7 +598,15 @@
    "h": 6,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.08
+  },
+  "soc_backlinks": {
+   "ok": true,
+   "resumen": "4 tipos de objetivo de enlaces (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 3.08
   },
   "soc_bio_enlaces": {
    "ok": true,
@@ -598,7 +622,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.1
+   "s": 0.12
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -608,21 +632,13 @@
    "ap": 0,
    "s": 0.13
   },
-  "soc_foros": {
-   "ok": true,
-   "resumen": "borradores para 5 comunidades (IA)",
-   "h": 0,
-   "a": 6,
-   "ap": 0,
-   "s": 4.44
-  },
   "soc_hashtags": {
    "ok": true,
    "resumen": "hashtags actualizados: es=15, en=15",
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.05
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -642,11 +658,11 @@
   },
   "soc_reciclaje_contenido": {
    "ok": true,
-   "resumen": "66 piezas registradas, 0 listas para reciclar (primera: 2027-01-28)",
+   "resumen": "67 piezas registradas, 0 listas para reciclar (primera: 2027-01-28)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_series_contenido": {
    "ok": true,
@@ -656,13 +672,13 @@
    "ap": 0,
    "s": 0.01
   },
-  "soc_telegram_posts": {
+  "soc_tiktok": {
    "ok": true,
-   "resumen": "12 ideas para Telegram (IA)",
+   "resumen": "16 ideas para TikTok (IA)",
    "h": 0,
-   "a": 6,
+   "a": 8,
    "ap": 0,
-   "s": 2.11
+   "s": 4.7
   },
   "soc_ugc_ideas": {
    "ok": true,
@@ -678,7 +694,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.06
   },
   "soc_youtube_seo": {
    "ok": true,
@@ -698,11 +714,11 @@
   },
   "voz_calidad_musical": {
    "ok": true,
-   "resumen": "1078 canciones revisadas; 0 problemas (ninguno)",
+   "resumen": "1081 canciones revisadas; 0 problemas (ninguno)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
   },
   "voz_canciones_para_redes": {
    "ok": true,
@@ -710,23 +726,23 @@
    "h": 0,
    "a": 12,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "voz_catalogo_salud": {
    "ok": true,
-   "resumen": "1078 canciones; 0 inconsistencias (sin pagina 0, fuera del mapa 0, RSS 0, titulos repetidos 0)",
+   "resumen": "1081 canciones; 0 inconsistencias (sin pagina 0, fuera del mapa 0, RSS 0, titulos repetidos 0)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.1
+   "s": 0.08
   },
   "voz_citas_en_redes": {
    "ok": true,
-   "resumen": "49 textos de redes; 0 citas no propias y 0 demasiado largas",
+   "resumen": "52 textos de redes; 0 citas no propias y 0 demasiado largas",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.19
+   "s": 0.15
   },
   "voz_cobertura_generos": {
    "ok": true,
@@ -734,19 +750,19 @@
    "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "voz_cross_sell_cancion": {
    "ok": true,
-   "resumen": "150 paginas de cancion con venta cruzada anadida hoy (1078 candidatas)",
-   "h": 1078,
+   "resumen": "150 paginas de cancion con venta cruzada anadida hoy (1081 candidatas)",
+   "h": 1081,
    "a": 0,
    "ap": 150,
-   "s": 0.15
+   "s": 0.13
   },
   "voz_dificultad_canciones": {
    "ok": true,
-   "resumen": "1078 canciones puntuadas; 169 faciles para la lista de principiantes",
+   "resumen": "1081 canciones puntuadas; 169 faciles para la lista de principiantes",
    "h": 169,
    "a": 1,
    "ap": 0,
@@ -758,15 +774,15 @@
    "h": 3,
    "a": 3,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "voz_letras_originales_guardia": {
    "ok": true,
-   "resumen": "1078 canciones y 1105 paginas revisadas; alertas de derechos: 0; primeras lineas repetidas: 36",
+   "resumen": "1081 canciones y 1108 paginas revisadas; alertas de derechos: 0; primeras lineas repetidas: 36",
    "h": 36,
    "a": 0,
    "ap": 0,
-   "s": 5.17
+   "s": 5.08
   },
   "voz_licencia_aviso": {
    "ok": true,
@@ -774,7 +790,7 @@
    "h": 14,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.05
   },
   "voz_licencias_creadores": {
    "ok": true,
@@ -782,11 +798,11 @@
    "h": 16,
    "a": 1,
    "ap": 0,
-   "s": 4.74
+   "s": 4.57
   },
   "voz_marketplaces_metadatos": {
    "ok": true,
-   "resumen": "hoja de metadatos con 1078 canciones lista para tiendas de musica",
+   "resumen": "hoja de metadatos con 1081 canciones lista para tiendas de musica",
    "h": 0,
    "a": 1,
    "ap": 0,
@@ -794,27 +810,27 @@
   },
   "voz_paginas_en_huecos": {
    "ok": true,
-   "resumen": "1078 canciones sin pagina propia en ingles (lista en propuestas/voz_paginas_en_huecos/lista.csv)",
-   "h": 1078,
+   "resumen": "1081 canciones sin pagina propia en ingles (lista en propuestas/voz_paginas_en_huecos/lista.csv)",
+   "h": 1081,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.04
   },
   "voz_rango_canciones": {
    "ok": true,
-   "resumen": "rango de 1078 canciones; 6 tipos de voz con 15+ canciones",
+   "resumen": "rango de 1081 canciones; 6 tipos de voz con 15+ canciones",
    "h": 6,
    "a": 6,
    "ap": 0,
-   "s": 0.06
+   "s": 0.05
   },
   "voz_registro_obras": {
    "ok": true,
-   "resumen": "1078 obras con huella y fecha (3 nuevas)",
+   "resumen": "1081 obras con huella y fecha (3 nuevas)",
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.1
   },
   "voz_repeticion_progresiones": {
    "ok": true,
@@ -830,15 +846,15 @@
    "h": 0,
    "a": 4,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "web_ancho_completo": {
    "ok": true,
-   "resumen": "1128 paginas con max-width fijo en su CSS (revisar si limitan el ancho)",
-   "h": 1128,
+   "resumen": "1131 paginas con max-width fijo en su CSS (revisar si limitan el ancho)",
+   "h": 1131,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.07
   },
   "web_correo_marca": {
    "ok": true,
@@ -854,7 +870,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 3.43
+   "s": 0.75
   }
  }
 }

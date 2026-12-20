@@ -1,21 +1,21 @@
 {
  "motor": "voz_paginas_en_huecos",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
-  "canciones": 1078,
-  "sin_pagina_en": 1078,
+  "canciones": 1081,
+  "sin_pagina_en": 1081,
   "primeras": [
+   "songs/hidden-eclipse.html",
+   "songs/bright-flight.html",
+   "songs/silver-door.html",
    "songs/faded-mist.html",
    "songs/hidden-island.html",
    "songs/wildfire-window.html",
    "songs/wild-heartbeat.html",
    "songs/wild-voice.html",
    "songs/fearless-reflection.html",
-   "songs/neon-glow.html",
-   "songs/wild-star.html",
-   "songs/golden-tide.html",
-   "songs/neon-echo.html"
+   "songs/neon-glow.html"
   ]
  }
 }

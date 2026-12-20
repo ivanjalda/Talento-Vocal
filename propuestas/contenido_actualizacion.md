@@ -1,6 +1,6 @@
 # Paginas a actualizar primero
 
-> Motor `contenido_actualizacion` · SingVoz · 2026-12-19
+> Motor `contenido_actualizacion` · SingVoz · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):

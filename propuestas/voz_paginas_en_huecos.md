@@ -1,9 +1,9 @@
 # Canciones sin pagina propia en ingles
 
-> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-19
+> Motor `voz_paginas_en_huecos` · SingVoz · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Canciones del catalogo: 1078. Paginas en ingles de cancion existentes: 13. Pendientes: 1078.
+Canciones del catalogo: 1081. Paginas en ingles de cancion existentes: 13. Pendientes: 1081.
 
 Lista completa en `propuestas/voz_paginas_en_huecos/lista.csv` (id, titulo en ingles, genero, bpm, direccion propuesta).
 
@@ -11,6 +11,9 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 
 | Id | Titulo EN | Genero | BPM | Pagina EN propuesta |
 |---|---|---|---|---|
+| 20261220-3 | Hidden Eclipse | R&B | 77 | songs/hidden-eclipse.html |
+| 20261220-2 | Bright Flight | Lo-fi | 86 | songs/bright-flight.html |
+| 20261220-1 | Silver Door | Latin urban | 98 | songs/silver-door.html |
 | 20261219-3 | Faded Mist | Dance | 121 | songs/faded-mist.html |
 | 20261219-2 | Hidden Island | Dance | 119 | songs/hidden-island.html |
 | 20261219-1 | Wildfire Window | R&B | 67 | songs/wildfire-window.html |
@@ -38,8 +41,5 @@ Plantilla de cada pagina: title «{Titulo EN} · Original song to sing | SingVoz
 | 20261211-3 | Midnight City | Lo-fi | 82 | songs/midnight-city.html |
 | 20261211-2 | Northern City | Ballad | 67 | songs/northern-city.html |
 | 20261211-1 | Electric Fire | Dance | 123 | songs/electric-fire.html |
-| 20261209-3 | Electric City | Pop | 99 | songs/electric-city.html |
-| 20261209-2 | Wild Light | Lo-fi | 77 | songs/wild-light.html |
-| 20261209-1 | Quiet Fire | Pop | 100 | songs/quiet-fire.html |
 
 — Estudio, Especialista en canciones de SingVoz

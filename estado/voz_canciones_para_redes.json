@@ -1,9 +1,33 @@
 {
  "motor": "voz_canciones_para_redes",
  "firma": "— Estudio, Especialista en canciones de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
   "canciones": [
+   {
+    "cancion": "Faro sin miedo",
+    "en": "Hidden Eclipse",
+    "genero": "R&B",
+    "bpm": 77,
+    "texto_es": "«Faro sin miedo»: cancion original de R&B a 77 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Hidden Eclipse\": an original R&B track at 77 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Alba de invierno",
+    "en": "Bright Flight",
+    "genero": "Lo-fi",
+    "bpm": 86,
+    "texto_es": "«Alba de invierno»: cancion original de Lo-fi a 86 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Bright Flight\": an original Lo-fi track at 86 BPM to sing over and post without copyright worries."
+   },
+   {
+    "cancion": "Estrella de medianoche",
+    "en": "Silver Door",
+    "genero": "Urbano latino",
+    "bpm": 98,
+    "texto_es": "«Estrella de medianoche»: cancion original de Urbano latino a 98 BPM para cantar y subir a TikTok sin problemas de copyright.",
+    "texto_en": "\"Silver Door\": an original Latin urban track at 98 BPM to sing over and post without copyright worries."
+   },
    {
     "cancion": "Eclipse de medianoche",
     "en": "Faded Mist",
@@ -75,30 +99,6 @@
     "bpm": 81,
     "texto_es": "«Latido sin miedo»: cancion original de Lo-fi a 81 BPM para cantar y subir a TikTok sin problemas de copyright.",
     "texto_en": "\"Golden Tide\": an original Lo-fi track at 81 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Marea de cristal",
-    "en": "Neon Echo",
-    "genero": "Dance",
-    "bpm": 122,
-    "texto_es": "«Marea de cristal»: cancion original de Dance a 122 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Neon Echo\": an original Dance track at 122 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Eco en calma",
-    "en": "Electric Heartbeat",
-    "genero": "Lo-fi",
-    "bpm": 82,
-    "texto_es": "«Eco en calma»: cancion original de Lo-fi a 82 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Electric Heartbeat\": an original Lo-fi track at 82 BPM to sing over and post without copyright worries."
-   },
-   {
-    "cancion": "Ciudad dorada",
-    "en": "Burning City",
-    "genero": "Dance",
-    "bpm": 123,
-    "texto_es": "«Ciudad dorada»: cancion original de Dance a 123 BPM para cantar y subir a TikTok sin problemas de copyright.",
-    "texto_en": "\"Burning City\": an original Dance track at 123 BPM to sing over and post without copyright worries."
    }
   ]
  }

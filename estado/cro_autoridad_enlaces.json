@@ -1,108 +1,108 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Estribillo, Jefe de conversion de SingVoz",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "resultado": {
   "top": [
    [
     "index.html",
-    137.04
+    137.41
    ],
    [
     "legal.html",
-    87.5
+    87.74
    ],
    [
     "canciones/index.html",
-    71.59
+    71.78
    ],
    [
     "guides/index.html",
-    26.74
+    26.81
    ],
    [
     "guias/index.html",
-    26.5
+    26.56
    ],
    [
     "guias/aprender-a-cantar-en-2027.html",
-    19.97
-   ],
-   [
-    "songs/index.html",
-    18.07
+    20.03
    ],
    [
     "canciones-genero/index.html",
-    18.07
+    18.12
+   ],
+   [
+    "songs/index.html",
+    18.12
    ],
    [
     "guides/how-to-sing-better.html",
-    8.82
+    8.84
    ],
    [
     "guides/vocal-range-test.html",
-    8.82
+    8.84
    ],
    [
     "guias/prueba-rango-vocal.html",
-    8.57
+    8.6
    ],
    [
     "guias/como-cantar-mejor.html",
-    8.57
+    8.59
    ],
    [
     "guias/autotune-gratis-online.html",
-    8.45
+    8.47
    ],
    [
     "guias/canciones-sin-copyright-para-tiktok.html",
-    8.45
+    8.47
    ],
    [
     "guias/karaoke-gratis-online.html",
-    8.45
+    8.47
    ],
    [
     "guias/que-tipo-de-voz-tengo.html",
-    8.45
+    8.47
    ],
    [
     "en/index.html",
-    8.35
+    8.37
    ],
    [
     "guides/free-online-autotune.html",
-    7.18
+    7.2
    ],
    [
     "guides/free-online-karaoke.html",
-    7.18
+    7.2
    ],
    [
     "guides/royalty-free-songs-for-tiktok.html",
-    7.18
+    7.2
    ],
    [
     "guides/voice-type-test.html",
-    7.18
+    7.2
    ],
    [
     "guias/como-enviar-maqueta-discografica.html",
-    6.76
+    6.78
    ],
    [
     "guides/how-to-send-a-demo-to-a-record-label.html",
-    6.4
+    6.42
    ],
    [
     "guides/learn-to-sing-in-2027.html",
-    6.19
+    6.21
    ],
    [
     "guides/singing-tips-cheat-sheet.html",
-    2.88
+    2.89
    ]
   ],
   "con_autoridad_sin_cta": []

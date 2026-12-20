@@ -1,23 +1,24 @@
 # Llamada a la accion demasiado abajo
 
-> Motor `cro_cta_arriba` · SingVoz · 2026-12-19
+> Motor `cro_cta_arriba` · SingVoz · 2026-12-20
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas revisadas: 1126. Sin llamada a la accion: 0. Con la primera llamada pasado el 35 %: 1078.
+Paginas revisadas: 1129. Sin llamada a la accion: 0. Con la primera llamada pasado el 35 %: 1081.
 
-Por plantilla (carpeta): demasiado abajo {'canciones': 1078}; sin llamada {}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
+Por plantilla (carpeta): demasiado abajo {'canciones': 1081}; sin llamada {}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
 
 | % del contenido | Pagina |
 |---|---|
-| 49 | canciones/20261219-3.html |
-| 48 | canciones/20261219-2.html |
+| 47 | canciones/20261220-3.html |
+| 47 | canciones/20261220-2.html |
+| 47 | canciones/20261220-1.html |
+| 46 | canciones/20261219-3.html |
+| 46 | canciones/20261219-2.html |
 | 45 | canciones/lib-1000.html |
 | 45 | canciones/lib-0999.html |
 | 45 | canciones/20261218-3.html |
 | 45 | canciones/20261218-2.html |
 | 45 | canciones/20261218-1.html |
-| 45 | canciones/20261217-2.html |
-| 45 | canciones/20261217-1.html |
 | 44 | canciones/lib-0998.html |
 | 44 | canciones/lib-0992.html |
 | 44 | canciones/lib-0991.html |
@@ -38,7 +39,6 @@ Por plantilla (carpeta): demasiado abajo {'canciones': 1078}; sin llamada {}. Si
 | 44 | canciones/lib-0943.html |
 | 44 | canciones/lib-0942.html |
 | 44 | canciones/lib-0940.html |
-| 44 | canciones/lib-0937.html |
 
 Sin llamada:
 
