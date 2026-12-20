@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261220-3",
+   "date": "2026-12-20",
+   "title": {
+    "es": "Faro sin miedo",
+    "en": "Hidden Eclipse"
+   },
+   "genre": "rnb",
+   "genre_name": {
+    "es": "R&B",
+    "en": "R&B"
+   },
+   "bpm": 77,
+   "key": "F",
+   "mode": "major",
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Rompí las cadenas que yo mismo até",
+     "dejé la ventana abierta de par en par",
+     "el viento me llama y no sé por qué",
+     "pero esta noche me toca volar"
+    ],
+    "en": [
+     "I broke the chains I tied around myself",
+     "I left the window open wide",
+     "the wind keeps calling, I can't tell why",
+     "but tonight it's my turn to fly"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Rompí las cadenas que yo mismo até",
+      "dejé la ventana abierta de par en par",
+      "el viento me llama y no sé por qué",
+      "pero esta noche me toca volar"
+     ],
+     "en": [
+      "I broke the chains I tied around myself",
+      "I left the window open wide",
+      "the wind keeps calling, I can't tell why",
+      "but tonight it's my turn to fly"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que suene mi voz bien alta",
+      "que la oiga todo el mundo",
+      "sin cadenas, sin fronteras",
+      "libre y feliz, hasta el fondo"
+     ],
+     "en": [
+      "Let my voice ring out so high",
+      "let it travel far and wide",
+      "no more chains and no more borders",
+      "I'm free and glad, with nothing to hide"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Sin maleta y sin destino",
+      "cruzo el campo a paso ligero",
+      "cada huella es mi camino",
+      "y el mundo entero es mi sendero"
+     ],
+     "en": [
+      "No bags to carry, no map to follow",
+      "I walk the fields with a lighter stride",
+      "every footprint is my own tomorrow",
+      "and the whole wide world is open wide"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Hay una puerta sin cerradura",
+      "dentro de cada pensamiento",
+      "basta empujar con ternura",
+      "y se abre todo el firmamento"
+     ],
+     "en": [
+      "There's a door that has no lock",
+      "inside every thought you own",
+      "push it softly, no need to knock",
+      "and the whole sky is yours alone"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261220-2",
+   "date": "2026-12-20",
+   "title": {
+    "es": "Alba de invierno",
+    "en": "Bright Flight"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 86,
+   "key": "C#",
+   "mode": "minor",
+   "theme": {
+    "es": "noche en la ciudad",
+    "en": "city night"
+   },
+   "lyrics": {
+    "es": [
+     "Desde la azotea se ve todo",
+     "mil ventanas, mil historias",
+     "la ciudad me abraza a su modo",
+     "y esta noche escribe mi memoria"
+    ],
+    "en": [
+     "From the rooftop I see it all",
+     "a thousand windows, thousand lives",
+     "the city holds me, big and tall",
+     "and tonight my story comes alive"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Desde la azotea se ve todo",
+      "mil ventanas, mil historias",
+      "la ciudad me abraza a su modo",
+      "y esta noche escribe mi memoria"
+     ],
+     "en": [
+      "From the rooftop I see it all",
+      "a thousand windows, thousand lives",
+      "the city holds me, big and tall",
+      "and tonight my story comes alive"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Noche, noche, llévame lejos",
+      "entre luces y canciones",
+      "noche, noche, soy un destello",
+      "en tus mil emociones"
+     ],
+     "en": [
+      "Night, oh night, carry me far",
+      "through the music and the lights",
+      "night, oh night, I'm a shining star",
+      "in the heart of your city nights"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Pizza caliente en la acera",
+      "risas que suben al balcón",
+      "la noche es larga y sincera",
+      "y suena nuestra canción"
+     ],
+     "en": [
+      "Hot slices on the curb outside",
+      "laughter climbing up the wall",
+      "the night is long and open wide",
+      "and our song is playing for us all"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Las tres de la mañana",
+      "y el metro ya cerró",
+      "caminamos sin prisa",
+      "hasta que el cielo aclaró"
+     ],
+     "en": [
+      "It's three o'clock in the morning",
+      "the subway closed an hour ago",
+      "we walk along without a warning",
+      "until the sky begins to glow"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261220-1",
+   "date": "2026-12-20",
+   "title": {
+    "es": "Estrella de medianoche",
+    "en": "Silver Door"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 98,
+   "key": "G#",
+   "mode": "minor",
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
+   "lyrics": {
+    "es": [
+     "Hoy rompí la lista de excusas",
+     "y abrí la puerta sin temblar",
+     "la vida es una ruta confusa",
+     "pero siempre se puede empezar"
+    ],
+    "en": [
+     "I tore up my list of excuses today",
+     "and opened the door without fear",
+     "the road may twist and lose its way",
+     "but a fresh start is always near"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Hoy rompí la lista de excusas",
+      "y abrí la puerta sin temblar",
+      "la vida es una ruta confusa",
+      "pero siempre se puede empezar"
+     ],
+     "en": [
+      "I tore up my list of excuses today",
+      "and opened the door without fear",
+      "the road may twist and lose its way",
+      "but a fresh start is always near"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Nunca es tarde para empezar",
+      "el reloj vuelve a girar",
+      "nunca es tarde para soñar",
+      "y volver a intentar"
+     ],
+     "en": [
+      "It's never too late to start",
+      "the clock begins to spin",
+      "it's never too late for the heart",
+      "to live and to begin"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Pedí perdón al espejo",
+      "y el espejo me sonrió",
+      "ya no cargo con lo viejo",
+      "la noche oscura ya pasó"
+     ],
+     "en": [
+      "I said I'm sorry to the mirror",
+      "and the mirror smiled at me",
+      "the old weight is getting lighter",
+      "the darkest night has set me free"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Lo que se rompe se puede unir",
+      "con paciencia y con cariño",
+      "las grietas dejan entrar la luz",
+      "y brilla más lo que fue vivido"
+     ],
+     "en": [
+      "What's broken can be mended slow",
+      "with patience and with care",
+      "the cracks let in a golden glow",
+      "and the light is shining there"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261219-3",
    "date": "2026-12-19",
    "title": {
@@ -7879,5 +8182,5 @@
    }
   }
  ],
- "total": 78
+ "total": 81
 }
