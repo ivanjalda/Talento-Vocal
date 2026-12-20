@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-20T11:59:41+00:00",
+ "actualizado": "2026-12-20T17:13:08+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -71,54 +71,54 @@
   ]
  },
  "ejecuciones": {
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T11:06:50Z",
-   "fallos_recientes": 0
-  },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T11:03:06Z",
-   "fallos_recientes": 0
-  },
-  "stripe_sync.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T07:59:39Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T05:34:31Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T04:48:33Z",
+   "fecha": "2026-12-20T16:16:21Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T15:48:34Z",
+   "fecha": "2026-12-20T16:03:54Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T15:27:39Z",
+   "fecha": "2026-12-20T15:40:37Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T14:47:17Z",
    "fallos_recientes": 0
   },
   "improvement.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T14:30:33Z",
+   "fecha": "2026-12-20T14:46:07Z",
+   "fallos_recientes": 0
+  },
+  "stripe_sync.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T14:07:12Z",
    "fallos_recientes": 0
   },
   "music_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T13:13:33Z",
+   "fecha": "2026-12-20T13:17:06Z",
    "fallos_recientes": 0
   },
   "c16-viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T12:49:30Z",
+   "fecha": "2026-12-20T12:54:41Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T11:59:46Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T11:06:50Z",
    "fallos_recientes": 0
   }
  },
