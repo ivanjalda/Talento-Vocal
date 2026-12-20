@@ -3,7 +3,7 @@
  "repo": "Talento-Vocal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-20T04:48:28+00:00",
+ "actualizado": "2026-12-20T11:59:41+00:00",
  "dominio": "singvoz.com",
  "web": {
   "responde": true,
@@ -71,24 +71,29 @@
   ]
  },
  "ejecuciones": {
-  "stripe_sync.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T02:10:31Z",
+   "fecha": "2026-12-20T11:06:50Z",
    "fallos_recientes": 0
   },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T00:24:29Z",
+   "fecha": "2026-12-20T11:03:06Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
+  "stripe_sync.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T23:51:46Z",
+   "fecha": "2026-12-20T07:59:39Z",
    "fallos_recientes": 0
   },
   "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T23:26:49Z",
+   "fecha": "2026-12-20T05:34:31Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T04:48:33Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -114,11 +119,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T12:49:30Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T10:58:57Z",
    "fallos_recientes": 0
   }
  },
