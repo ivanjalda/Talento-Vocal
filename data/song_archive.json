@@ -1,6 +1,309 @@
 {
  "songs": [
   {
+   "id": "20261221-3",
+   "date": "2026-12-21",
+   "title": {
+    "es": "Faro de papel",
+    "en": "Golden Island"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "bpm": 95,
+   "key": "A",
+   "mode": "minor",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Una sombrilla de colores",
+     "un chapuzón al mediodía",
+     "música, risas, mil sabores",
+     "y una tarde que no termina"
+    ],
+    "en": [
+     "A rainbow umbrella by the shore",
+     "a splash at noon, a laugh, a cheer",
+     "music, flavors, and so much more",
+     "and an evening that won't disappear"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Una sombrilla de colores",
+      "un chapuzón al mediodía",
+      "música, risas, mil sabores",
+      "y una tarde que no termina"
+     ],
+     "en": [
+      "A rainbow umbrella by the shore",
+      "a splash at noon, a laugh, a cheer",
+      "music, flavors, and so much more",
+      "and an evening that won't disappear"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que no se acabe este verano",
+      "que el sol se quede un poco más",
+      "dame la mano, dame la mano",
+      "y vamos juntos hasta el mar"
+     ],
+     "en": [
+      "Don't let this summer fade away",
+      "let the sun stay a little more",
+      "just take my hand, just take my hand",
+      "and run with me down to the shore"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Salimos en bici al atardecer",
+      "con el viento jugando en el pelo",
+      "no sabemos adónde ir, qué más da",
+      "si el verano es todo el cielo"
+     ],
+     "en": [
+      "We ride our bikes at the end of day",
+      "with the wind playing in our hair",
+      "we don't know where we're going, but hey",
+      "the summer sky is everywhere"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Cuando el sol se va despacio",
+      "el cielo se pinta de rosa",
+      "yo me quedo aquí, sin prisa",
+      "guardando este instante precioso"
+     ],
+     "en": [
+      "When the sun slips slowly down",
+      "the sky turns pink above the sea",
+      "I stay right here without a sound",
+      "and keep this moment close to me"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261221-2",
+   "date": "2026-12-21",
+   "title": {
+    "es": "Latitud brillante",
+    "en": "Neon Cloud"
+   },
+   "genre": "lofi",
+   "genre_name": {
+    "es": "Lo-fi",
+    "en": "Lo-fi"
+   },
+   "bpm": 79,
+   "key": "D#",
+   "mode": "minor",
+   "theme": {
+    "es": "amor propio",
+    "en": "self-love"
+   },
+   "lyrics": {
+    "es": [
+     "Hoy me hablo con ternura",
+     "como a un amigo del alma",
+     "si el día no sale perfecto",
+     "respiro y todo se calma"
+    ],
+    "en": [
+     "Today I talk to me with care",
+     "the way I'd talk to a dear friend",
+     "if the day goes wrong somewhere",
+     "I breathe and let it all mend"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Hoy me hablo con ternura",
+      "como a un amigo del alma",
+      "si el día no sale perfecto",
+      "respiro y todo se calma"
+     ],
+     "en": [
+      "Today I talk to me with care",
+      "the way I'd talk to a dear friend",
+      "if the day goes wrong somewhere",
+      "I breathe and let it all mend"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Brillo por dentro, brillo por fuera",
+      "soy mi mejor compañía",
+      "tengo mi risa, mi fuerza entera",
+      "y lo que venga, con alegría"
+     ],
+     "en": [
+      "I glow inside, I glow outside",
+      "I'm my own best company",
+      "I've got my laugh, I've got my pride",
+      "and I'm as happy as can be"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Me visto con mis colores",
+      "camino con paso firme",
+      "mis rarezas son mis flores",
+      "y no hay nada que me limite"
+     ],
+     "en": [
+      "I wear my colors, bold and bright",
+      "I walk with steady, certain feet",
+      "my quirks are flowers in the light",
+      "and I won't accept defeat"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "A mi yo de ayer le digo",
+      "que lo hicimos bastante bien",
+      "que el miedo ya no va conmigo",
+      "que hoy empieza otra vez"
+     ],
+     "en": [
+      "To the kid I used to be I say",
+      "we did better than we thought",
+      "the fear is gone, it's out of the way",
+      "and today is all we've got"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261221-1",
+   "date": "2026-12-21",
+   "title": {
+    "es": "Raíz nueva",
+    "en": "Secret Skyline"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "bpm": 73,
+   "key": "G",
+   "mode": "major",
+   "theme": {
+    "es": "verano",
+    "en": "summer"
+   },
+   "lyrics": {
+    "es": [
+     "Persianas verdes, tarde de siesta",
+     "el ventilador canta bajito",
+     "hay sandía abierta en la mesa",
+     "y el día se estira despacito"
+    ],
+    "en": [
+     "Green shutters on a sleepy street",
+     "the ceiling fan hums soft and slow",
+     "a watermelon, cold and sweet",
+     "and lazy hours come and go"
+    ]
+   },
+   "sheet": [
+    {
+     "p": "v1",
+     "es": [
+      "Persianas verdes, tarde de siesta",
+      "el ventilador canta bajito",
+      "hay sandía abierta en la mesa",
+      "y el día se estira despacito"
+     ],
+     "en": [
+      "Green shutters on a sleepy street",
+      "the ceiling fan hums soft and slow",
+      "a watermelon, cold and sweet",
+      "and lazy hours come and go"
+     ]
+    },
+    {
+     "p": "ch",
+     "es": [
+      "Que no se acabe este verano",
+      "que el sol se quede un poco más",
+      "dame la mano, dame la mano",
+      "y vamos juntos hasta el mar"
+     ],
+     "en": [
+      "Don't let this summer fade away",
+      "let the sun stay a little more",
+      "just take my hand, just take my hand",
+      "and run with me down to the shore"
+     ]
+    },
+    {
+     "p": "v2",
+     "es": [
+      "Bailamos descalzos sobre la arena",
+      "la luna nos guarda el secreto",
+      "una guitarra, una noche buena",
+      "y el mundo entero en un momento"
+     ],
+     "en": [
+      "We're dancing barefoot on the sand",
+      "the moon is keeping our secret tight",
+      "a guitar playing in your hand",
+      "the whole world fits in one night"
+     ]
+    },
+    {
+     "p": "br",
+     "es": [
+      "Los veranos pasan volando",
+      "pero dejan su huella en la arena",
+      "los recuerdos siguen cantando",
+      "mucho después de la luna llena"
+     ],
+     "en": [
+      "Summers fly by in a gleam",
+      "but leave their footprints in the sand",
+      "the memories live on like a dream",
+      "long after the waves have left the land"
+     ]
+    }
+   ],
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (SingVoz). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a SingVoz. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (SingVoz). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting SingVoz. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
    "id": "20261220-3",
    "date": "2026-12-20",
    "title": {
@@ -8182,5 +8485,5 @@
    }
   }
  ],
- "total": 81
+ "total": 84
 }
